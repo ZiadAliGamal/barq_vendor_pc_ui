@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ხმოვანი დაინსტალირებულია</string>
+    <string name="current_tts_locale">ნაგულისხმევი ხმი</string>
+    <string name="engine_settings">eSpeak TTS პარამეტრები</string>
+    <string name="error_message">ნუგეშის, eSpeak ვერ დაიწყო.</string>
+    <string name="installing_voice_data">ხმოვანი მონაცემების ინსტალაცია…</string>
+    <string name="loading">ჩატვირთვა, გთხოვთ, მოლოდინოთ…</string>
+    <string name="sample_text">ეს არის %s-ში ტექსტის მაგალითი</string>
+    <string name="set_default_message">eSpeak არ არის დაყენებული ტექსტის ნაგულისხმევი სისტემაში.</string>
+    <string name="setting_default_pitch">სიმაღლე</string>
+    <string name="setting_default_rate">მეტყველების ტემპი</string>
+    <string name="tts_settings">ჩვეულებრივი TTS პარამეტრები</string>
+    <string name="tts_settings_label">eSpeak TTS პარამეტრები</string>
+    <string name="voice_data_failed_message">eSpeak ხმოვანი მონაცემების ინსტალაცია ვერ მოხერხდა. გთხოვთ, შეამოწმოთ თქვენი SD ბარათი.</string>
+</resources>

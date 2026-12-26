@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Røyste installert</string>
+    <string name="current_tts_locale">Standard stemme</string>
+    <string name="engine_settings">eSpeak TTS-innstillingar</string>
+    <string name="error_message">Slått, eSpeak klarte ikkje å starte.</string>
+    <string name="installing_voice_data">Installere stemmedata…</string>
+    <string name="loading">Laste inn, vent…</string>
+    <string name="sample_text">Dette er eit eksempel på tekst som er snakka i %s</string>
+    <string name="set_default_message">eSpeak er ikkje sett som standard tekst-til-tale-motor.</string>
+    <string name="setting_default_pitch">Tonehøgd</string>
+    <string name="setting_default_rate">Talesnøggleik</string>
+    <string name="tts_settings">Generelle TTS-innstillingar</string>
+    <string name="tts_settings_label">eSpeak TTS-innstillinger</string>
+    <string name="voice_data_failed_message">eSpeak klarte ikkje å installera stemmedata.</string>
+</resources>

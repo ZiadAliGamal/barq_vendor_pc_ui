@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classical">Xatcho‘plar</string>
+    <string name="custom">Maxsus</string>
+    <string name="custom_n">Maxsus %1$d</string>
+    <string name="dance">Raqs</string>
+    <string name="device_headset">Audio moslama</string>
+    <string name="device_line_out">Chiziqdan chiqish</string>
+    <string name="device_speaker">Karnay</string>
+    <string name="devices">Qurilmalar</string>
+    <string name="effect_unavalable_for_speaker">Ovozli rejim uchun taʼsiri yoʻq.</string>
+    <string name="electronic">Elektron</string>
+    <string name="flat">Yassi</string>
+    <string name="folk">Xalq</string>
+    <string name="heavy_metal">Ogʻir metall</string>
+    <string name="multimedia">multimedia</string>
+    <string name="normal">Odatiy</string>
+    <string name="picker_title">Musiqa effektlarini boshqarish paneli</string>
+    <string name="remove_custom_preset_warning_message">%1$sni olib tashlamoqchimisiz?</string>
+    <string name="rename">Qayta nomlash</string>
+    <string name="reverb">Orqaga qaytish</string>
+    <string name="rock">Rok</string>
+    <string name="small_speakers">Kichik nutqlar</string>
+    <string name="snack_bar_not_default">AudioFX sizning standart effektlarni boshqarish panelingiz emas.</string>
+    <string name="snack_bar_not_default_not_now">Keyinroq</string>
+    <string name="snack_bar_not_default_set">Asosiy qilib belgilash</string>
+    <string name="virtualizer">Virtualizator</string>
+</resources>

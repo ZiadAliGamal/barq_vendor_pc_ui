@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ຄລິບບອດ</string>
+    <string name="back">ກັບຄືນ</string>
+    <string name="clear_all">ລຶບລ້າງທັງໝົດ</string>
+    <string name="copied">ສໍາເນົາແລ້ວ. ກະແຈມັນດ້ວຍ Ctrl+V.</string>
+    <string name="empty_hint">ສໍາເນົາຂໍ້ຄວາມ ຫຼື ຮູບແລ້ວ ແລະ ມັນສະແດງບ່ອນນີ້.</string>
+    <string name="empty_title">ຍັງບໍ່ມີສໍາເນົາໄດ້</string>
+    <string name="history_size">ຂະຫນາດຂອງ ປະຫວັດຄລິບບອດ</string>
+    <string name="history_size_hint">ລຶບລາຍການທີ່ເກົ່າແລ້ວເມື່ອປະຫວັດເຕັມ.</string>
+    <string name="history_size_items">%1$d ລາຍການ</string>
+    <string name="image">ຮູບພາບ</string>
+    <string name="panel_title">ຄລິບບອດ</string>
+    <string name="remove">ລຶບອອກ</string>
+    <string name="settings">​ການ​ຕັ້ງ​ຄ່າ</string>
+</resources>

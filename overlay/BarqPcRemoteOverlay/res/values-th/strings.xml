@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">สิทธิ์เข้าถึง</string>
+    <string name="action_back">กลับ</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_copy">คัดลอก</string>
+    <string name="action_disconnect">ยกเลิกการเชื่อมต่อ</string>
+    <string name="action_save">บันทึก</string>
+    <string name="app_name">เดสก์ท็อประยะไกล</string>
+    <string name="channel_connected">การเชื่อมต่อเดสก์ท็อประยะไกล</string>
+    <string name="channel_listening">เดสก์ท็อประยะไกลเปิดอยู่</string>
+    <string name="client_unknown">ที่อยู่ที่ไม่รู้จัก</string>
+    <string name="client_user">เป็น %1$s</string>
+    <string name="clients_none">ไม่มีใครเชื่อมต่ออยู่</string>
+    <string name="clients_title">เชื่อมต่อแล้ว</string>
+    <string name="connect_no_network">คอมพิวเตอร์เครื่องนี้ไม่ได้เชื่อมต่อกับเครือข่าย</string>
+    <string name="connect_text">ในแอปเดสก์ท็อประยะไกลในคอมพิวเตอร์เครื่องอื่น ให้พิมพ์หนึ่งในที่อยู่เหล่านี้ จากนั้นผู้ใช้และรหัสผ่านด้านล่าง</string>
+    <string name="connect_title">วิธีเชื่อมต่อ</string>
+    <string name="label_address">ที่อยู่</string>
+    <string name="label_password">รหัสผ่าน</string>
+    <string name="label_password_again">รหัสผ่านอีกครั้ง</string>
+    <string name="label_port">พอร์ต</string>
+    <string name="label_user">ผู้ใช้</string>
+    <string name="notification_connected">มีคนใช้คอมพิวเตอร์เครื่องนี้จากระยะไกล</string>
+    <string name="notification_no_network">กําลังรอเครือข่าย</string>
+    <string name="notification_on">เดสก์ท็อประยะไกลเปิดอยู่</string>
+    <string name="notification_on_text">เชื่อมต่อกับ %1$s</string>
+    <string name="password_not_set">ไม่ได้ตั้งค่า ตั้งค่าหนึ่งเพื่อเปิดเดสก์ท็อประยะไกล</string>
+    <string name="password_set">ตั้งค่า</string>
+    <string name="password_text">ใช้อักขระอย่างน้อย %1$d ตัว ใครก็ตามที่ใช้รหัสผ่านนี้และที่อยู่สามารถใช้คอมพิวเตอร์เครื่องนี้ได้</string>
+    <string name="password_title">รหัสผ่านสําหรับการเข้าถึงระยะไกล</string>
+    <string name="password_yours">หนึ่งที่คุณตั้งค่าสําหรับการเข้าถึงระยะไกล</string>
+    <string name="status_connected">ตอนนี้มีคนเชื่อมต่ออยู่</string>
+    <string name="status_failed">เปิดไม่ได้ ลองใช้พอร์ตอื่น</string>
+    <string name="status_listening">เปิด กําลังรอการเชื่อมต่อ</string>
+    <string name="status_off">ปิด คอมพิวเตอร์เครื่องอื่นๆ เชื่อมต่อไม่ได้</string>
+    <string name="status_starting">กำลังเปิด</string>
+    <string name="switch_title">เดสก์ท็อประยะไกล</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Информации за апликација</string>
+    <string name="action_key_mapper">Мапирање тастатура за игри</string>
+    <string name="action_play">Пушти</string>
+    <string name="action_uninstall">Деинсталирај</string>
+    <string name="app_name">Игри</string>
+    <string name="cannot_open">%1$s не може да се отвори.</string>
+    <string name="channel_notices">Зачувани снимки</string>
+    <string name="channel_recording">Снимање на последните моменти се извршува</string>
+    <string name="empty_library">Се уште нема игри.Игрите што ги инсталирате од Play Store или во контејнер на Линукс се појавуваат тука.</string>
+    <string name="empty_search">Не се совпаѓа со играта „%1$s“.</string>
+    <string name="hint_options">Опции</string>
+    <string name="hint_search">Пребарај</string>
+    <string name="length_minutes">%1$d мин.</string>
+    <string name="length_seconds">%1$d секунди</string>
+    <string name="replay_chip_off">Снимање на последните моменти</string>
+    <string name="replay_chip_on">Снимање на последните моменти на</string>
+    <string name="replay_failed">Репродукцијата е прекината. Вклучете ја повторно за да продолжите со снимањето.</string>
+    <string name="replay_length">Времетраење</string>
+    <string name="replay_length_capped">Меморијата на оваа резолуција овозможува до %1$s, така што репризата го задржува %1$s.</string>
+    <string name="replay_length_custom">Друга должина (1:30 или 1.5)</string>
+    <string name="replay_length_min">Најкратката реприза е %1$d секунди.</string>
+    <string name="replay_length_wrong">Внесете минути и секунди, како 1:30, или минути, како 1,5.</string>
+    <string name="replay_max_length">Во оваа резолуција, репризата може да се задржи до %1$s.</string>
+    <string name="replay_no_encoder">На репродукцијата ѝ треба видеокодерот на графичката картичка, кој овој компјутер го нема или е исклучен.</string>
+    <string name="replay_recording_text">Задржи го последниот %1$s.</string>
+    <string name="replay_recording_title">Снимање на последните моменти е на</string>
+    <string name="replay_resolution">Резолуција</string>
+    <string name="replay_restarted">Репризата започна одново со новите поставки.</string>
+    <string name="replay_save">Зачувајте ја снимката</string>
+    <string name="replay_save_failed">Репризата не може да се зачува. Обидете се повторно.</string>
+    <string name="replay_saved">Репризата е зачувана во „Филмови/Репризи“.</string>
+    <string name="replay_status_off">Снимање на последните моменти е исклучено.</string>
+    <string name="replay_status_recording">Репризата е вклучена. Зачувајте ја од тука или од нејзиното известување.</string>
+    <string name="replay_summary">Ги задржува последните моменти од екранот и звукот, подготвени да се зачуваат во Филмови/Репризи.</string>
+    <string name="replay_title">Снимање на последните моменти</string>
+    <string name="replay_turn_off">Исклучи</string>
+    <string name="replay_turn_on">Вклучи</string>
+    <string name="resolution_screen">Екран</string>
+    <string name="search_hint">Име на играта</string>
+    <string name="shelf_android">Андроид игри</string>
+    <string name="shelf_linux">Linux игри</string>
+    <string name="source_linux">Линукс, %1$s</string>
+</resources>

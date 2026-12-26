@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+</resources>

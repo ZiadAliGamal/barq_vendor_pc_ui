@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download_error">Fout bij het downloaden van het bestand</string>
+    <string name="download_successful">Downloaden geslaagd</string>
+    <string name="share">Delen</string>
+</resources>

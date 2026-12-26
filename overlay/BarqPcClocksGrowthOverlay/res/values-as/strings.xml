@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ডাঙৰ নম্বৰৰ জৰিয়তে এনালগ ডায়েল</string>
+    <string name="clock_bignum_name">ডাঙৰ সংখ্যা</string>
+    <string name="clock_calligraphy_description">ইটালিক সেরিফ সংখ্যা</string>
+    <string name="clock_calligraphy_name">ক’লিগ্ৰাফি</string>
+    <string name="clock_growth_description">Stencil কাষ্ট কৰি থোৱা সবিশেষ</string>
+    <string name="clock_growth_name">স্টাইল</string>
+    <string name="clock_inflate_description">একেবাৰে অংকৰ ওপৰত ঘূৰাওক</string>
+    <string name="clock_inflate_name">বেলুনৰ শৈলী</string>
+    <string name="clock_metro_description">পৰিবহনৰ লাইন হিচাপে অংক কৰা হৈছে</string>
+    <string name="clock_metro_name">ৰাজহুৱা পৰিবহন</string>
+    <string name="clock_numoverlap_description">দুটা ৰংত ডাঙৰ অংক</string>
+    <string name="clock_numoverlap_name">ওভাৰলেপ কৰি থকা</string>
+    <string name="clock_weather_description">তাৰিখ আৰু বতৰৰ সৈতে সময়</string>
+    <string name="clock_weather_name">বতৰ</string>
+</resources>

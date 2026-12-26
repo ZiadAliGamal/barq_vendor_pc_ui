@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Құқықтарға кіру</string>
+    <string name="action_back">Артқа</string>
+    <string name="action_cancel">Бас тарту</string>
+    <string name="action_copy">Көшіру</string>
+    <string name="action_disconnect">Ажырату</string>
+    <string name="action_save">Сақтау</string>
+    <string name="app_name">Қашықтағы жұмыс үстелі</string>
+    <string name="channel_connected">Жұмыс үстелдерін қашықтан басқару</string>
+    <string name="channel_listening">Қашықтан жұмыс үстелі қосулы</string>
+    <string name="client_unknown">Беймәлім мекенжай</string>
+    <string name="client_user">%1$s ретінде</string>
+    <string name="clients_none">Ешкім араласқан жоқ.</string>
+    <string name="clients_title">Қазір қосылды</string>
+    <string name="connect_no_network">Бұл компьютер желіге қосылмаған.</string>
+    <string name="connect_text">Басқа компьютерде қашықтан жұмыс үстелі қолданбасында осы адрестердің біреуін, содан кейін пайдаланушы мен құпия сөзді төменде теріңіз.</string>
+    <string name="connect_title">Байланысу жолы</string>
+    <string name="label_address">Мекенжай</string>
+    <string name="label_password">Құпия сөз</string>
+    <string name="label_password_again">Қайтадан құпия сөз</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Пайдаланушы</string>
+    <string name="notification_connected">Біреу бұл компьютерді қашықтан пайдаланып жатыр</string>
+    <string name="notification_no_network">Желіні күту</string>
+    <string name="notification_on">Қашықтан жұмыс үстелі қосулы</string>
+    <string name="notification_on_text">%1$s профайлына жалғау</string>
+    <string name="password_not_set">Орнатылмаған. Қашықтан жұмыс үстелін қосу үшін біреуін орнатыңыз.</string>
+    <string name="password_set">Орнату</string>
+    <string name="password_text">Кем дегенде %1$d таңбаларын пайдаланыңыз. Осы құпия сөз және мекен-жайы бар кез келген адам осы компьютерді пайдалана алады.</string>
+    <string name="password_title">Қашықтан қатынау үшін құпия сөз</string>
+    <string name="password_yours">Қашықтан қатынауды орнатқан адам</string>
+    <string name="status_connected">Қазір біреу байланысқа шықты.</string>
+    <string name="status_failed">Қосу мүмкін болмады. Басқа портты қолданып көріңіз.</string>
+    <string name="status_listening">байланыс орнатуды күту.</string>
+    <string name="status_off">Өшіру. Басқа компьютерлер қосылмады.</string>
+    <string name="status_starting">Қосылып жатыр…</string>
+    <string name="switch_title">Қашықтағы жұмыс үстелі</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vaqtinchalik xotira</string>
+    <string name="back">Orqaga</string>
+    <string name="clear_all">Hammasini tozalash</string>
+    <string name="copied">Nusxalangan. Uni Ctrl+V bilan joylashtiring.</string>
+    <string name="empty_hint">Matn yoki rasmni nusxa oling va u bu erda paydo bo\'ladi.</string>
+    <string name="empty_title">Hali hech narsa oʻzgarmadi</string>
+    <string name="history_size">Klipbord tarixi</string>
+    <string name="history_size_hint">Hikoya toʻldirilganda eski buyumlar olib tashlanadi.</string>
+    <string name="history_size_items">%1$d ta element</string>
+    <string name="image">Rasm</string>
+    <string name="panel_title">Vaqtinchalik xotira</string>
+    <string name="remove">Olib tashlash</string>
+    <string name="settings">Sozlamalar</string>
+</resources>

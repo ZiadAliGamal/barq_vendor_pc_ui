@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info_shortcuts">在每个应用中使用的键盘快捷键</string>
+    <string name="remote_active">%1$s 可以输入 Linux 窗口</string>
+    <string name="remote_active_text">轻按即可结束。</string>
+    <string name="remote_channel">由应用程序输入</string>
+    <string name="remote_message">它可以在 Linux 窗口中输入和粘贴焦点，直到您从通知中停止。</string>
+    <string name="remote_stop">停止</string>
+    <string name="remote_title">是否允许 %1$s 在 Linux 窗口中输入？</string>
+    <string name="remote_title_unknown">允许 %1$s 的应用程序输入 Linux 窗口？</string>
+    <string name="shortcuts_close">关闭</string>
+    <string name="shortcuts_list_title">Linux 应用程序的全域捷径</string>
+    <string name="shortcuts_none">没有全域捷径。</string>
+    <string name="shortcuts_refused">无法使用，密钥正在使用：%1$s</string>
+    <string name="shortcuts_remove">移除</string>
+    <string name="shortcuts_title">要允许“%1$s”使用全域快捷方式吗？</string>
+    <string name="shortcuts_title_unknown">要允许“%1$s”应用使用全局快捷方式吗？</string>
+    <string name="shortcuts_unavailable">Linux 应用所要求的密钥正在使用中。请在应用中选择其他密钥。</string>
+</resources>

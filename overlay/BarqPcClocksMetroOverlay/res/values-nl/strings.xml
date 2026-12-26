@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analoog bellen met grote cijfers</string>
+    <string name="clock_bignum_name">Grote aantallen</string>
+    <string name="clock_calligraphy_description">Cursieve serif cijfers</string>
+    <string name="clock_calligraphy_name">Kalligrafie</string>
+    <string name="clock_growth_description">Lange cijfers met stencil sneden</string>
+    <string name="clock_growth_name">Stencilstijl</string>
+    <string name="clock_inflate_description">Ronde overlappende cijfers</string>
+    <string name="clock_inflate_name">Ballonstijl</string>
+    <string name="clock_metro_description">Digits getekend als doorvoerlijnen</string>
+    <string name="clock_metro_name">Openbaar vervoer</string>
+    <string name="clock_numoverlap_description">Grote overlappende cijfers in 2 kleuren</string>
+    <string name="clock_numoverlap_name">Overlappen</string>
+    <string name="clock_weather_description">Tijd met de datum en het weer</string>
+    <string name="clock_weather_name">Weer</string>
+</resources>

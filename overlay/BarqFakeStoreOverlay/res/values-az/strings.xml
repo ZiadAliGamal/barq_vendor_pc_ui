@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">microG Companion-dan yüklənən tətbiqləri quraşdırmaq üçün \"%1$s\"a icazə verin</string>
+    <string name="app_install_needs_permissions_title">Tətbiq Quraşdırıcısı</string>
+    <string name="app_install_not_remind_again">Bu seçimi saxlayın və bir daha soruşmayın</string>
+    <string name="app_install_permission_allowed">İcazə verin</string>
+    <string name="app_install_refuse_permission_remind">Ləğv etsəniz, tətbiq quraşdırma uğursuz olacaq.</string>
+    <string name="app_install_refuse_permission_remind_sub">microG Service ayarlarında istənilən vaxt deaktiv status icazələrini dəyişə bilərsiniz.</string>
+    <string name="billing_permission_desc">İstifadəçiyə bu tətbiq daxilindən Google Play vasitəsilə əşyalar almağa icazə verir.</string>
+    <string name="billing_permission_label">Google Play faktura xidməti</string>
+    <string name="download_notification_attachment_file">%s üçün əlavə fayllar</string>
+    <string name="download_notification_tips">Endirilir</string>
+    <string name="error_retry">Yenidən yoxla</string>
+    <string name="installer_dependency_noun">%s üçün tələb olunan komponentlər</string>
+    <string name="installer_notification_channel_description">Tətbiq və komponent quraşdırma irəliləyişini, müvəffəqiyyət və uğursuzluq mesajlarını göstərir.</string>
+    <string name="installer_notification_channel_name">Tətbiq və komponent quraşdırılması</string>
+    <string name="installer_notification_progress_commiting">\"%s\" quraşdırılması</string>
+    <string name="installer_notification_progress_complete">\"%s\" quraşdırılmışdır</string>
+    <string name="installer_notification_progress_downloading">\"%s\" yükləyin</string>
+    <string name="installer_notification_progress_failed">\"%s\" quraşdırmadı</string>
+    <string name="installer_notification_progress_splitinstall_click_install">%s tərəfindən tələb olunan komponentləri quraşdırmaq üçün klikləyin</string>
+    <string name="installer_notification_progress_splitinstall_commiting">%s üçün tələb olunan komponentləri quraşdırmaq</string>
+    <string name="installer_notification_progress_splitinstall_downloading">%s üçün tələb olunan komponentləri yükləyin</string>
+    <string name="vending_activity_name">İş tətbiqi mağazası</string>
+    <string name="vending_overview_enterprise_no_apps_available">Administratorunuz tərəfindən tətbiq tapılmadı.</string>
+    <string name="vending_overview_enterprise_no_apps_available_wait">Tətbiqlər yüklənməyə hazır olana qədər iş profilinizi qurduqdan bir neçə saat sonra ola bilər.</string>
+    <string name="vending_overview_enterprise_row_mandatory">Tələb olunan stimul</string>
+    <string name="vending_overview_enterprise_row_mandatory_hint">Administratorunuz bu tətbiqlərin idarə olunan profilinizdə quraşdırılmasını tələb edir.</string>
+    <string name="vending_overview_enterprise_row_mandatory_missing_hint">Cihaz administratorunuz tərəfindən seçilmiş məcburi tətbiqlərdən məhrumdur.</string>
+    <string name="vending_overview_enterprise_row_offered">Mövcud tətbiqlər</string>
+    <string name="vending_overview_enterprise_row_offered_hint">Bunlar hamısı müəssisəniz tərəfindən hazırlanmış tətbiqlərdir.</string>
+    <string name="vending_overview_row_action_install">Quraşdırın</string>
+    <string name="vending_overview_row_action_uninstall">Sistemdən silin</string>
+    <string name="vending_overview_row_action_update">Yeniləyin</string>
+    <string name="vending_overview_row_installed">Quraşdırılmış tətbiqlər</string>
+    <string name="vending_overview_row_update_available">Güncəlləmə əlçatandır</string>
+</resources>

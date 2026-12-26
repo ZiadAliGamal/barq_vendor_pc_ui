@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Qasshmëria</string>
+    <string name="all_apps_library_accessibility_short">Qasshmëria</string>
+    <string name="all_apps_library_audio">Muzikë dhe audio</string>
+    <string name="all_apps_library_audio_short">Muzika</string>
+    <string name="all_apps_library_edit">Redakto</string>
+    <string name="all_apps_library_edit_done">U krye</string>
+    <string name="all_apps_library_edit_hint">Mbaj një aplikacion dhe hidhe në një tjetër për të bërë një dosje</string>
+    <string name="all_apps_library_folder_hint">Tërhiq një aplikacion për ta nxjerrë nga kartela</string>
+    <string name="all_apps_library_games">Lojërat</string>
+    <string name="all_apps_library_games_short">Lojërat</string>
+    <string name="all_apps_library_images">Foto dhe imazhe</string>
+    <string name="all_apps_library_images_short">Fotografitë</string>
+    <string name="all_apps_library_linux">Aplikacionet për Linux</string>
+    <string name="all_apps_library_maps">Harta dhe navigim</string>
+    <string name="all_apps_library_mode_categories">Kategori</string>
+    <string name="all_apps_library_mode_tiles">Pllakat e cilësimeve të shpejta</string>
+    <string name="all_apps_library_news">Lajmet dhe leximi</string>
+    <string name="all_apps_library_news_short">Lajme</string>
+    <string name="all_apps_library_other">Tjetër</string>
+    <string name="all_apps_library_other_short">Tjetër</string>
+    <string name="all_apps_library_productivity">Produktiviteti dhe financimi</string>
+    <string name="all_apps_library_productivity_short">Produktivitet</string>
+    <string name="all_apps_library_recent">Shtuar kohët e fundit</string>
+    <string name="all_apps_library_recent_short">Të fundit</string>
+    <string name="all_apps_library_social">Rrjete sociale dhe komunikim</string>
+    <string name="all_apps_library_social_short">Sociale</string>
+    <string name="all_apps_library_stores">Dyqanet e aplikacioneve</string>
+    <string name="all_apps_library_stores_short">Dyqanet e aplikacioneve</string>
+    <string name="all_apps_library_system">Sistemi</string>
+    <string name="all_apps_library_system_short">Sistemi</string>
+    <string name="all_apps_library_utilities">Aplikacione utilitare</string>
+    <string name="all_apps_library_utilities_short">Aplikacione utilitare</string>
+    <string name="all_apps_library_video">Filma dhe video</string>
+    <string name="all_apps_search_files">Skedarët</string>
+    <string name="all_apps_search_settings">Cilësimet</string>
+    <string name="desktop_arrange_label">Paraqitur me emër</string>
+    <string name="desktop_change_wallpaper_label">Ndrysho imazhin e sfondit</string>
+    <string name="desktop_empty_trash_label">Boshatis koshin</string>
+    <string name="desktop_files_cut_label">Pri</string>
+    <string name="desktop_files_no_app">Asnjë aplikacion nuk e hap këtë skedar.</string>
+    <string name="desktop_files_open_with_label">Hap me</string>
+    <string name="desktop_files_show_in_files_label">Shfaq në skedarë</string>
+    <string name="desktop_grid_automatic">Automatike</string>
+    <string name="desktop_grid_columns_title">Kolonat e ikonave në desktop</string>
+    <string name="desktop_grid_rows_title">Rreshtat e ikonave në desktop</string>
+    <string name="desktop_icon_size_large">I madh</string>
+    <string name="desktop_icon_size_medium">Mesatar</string>
+    <string name="desktop_icon_size_small">I vogël</string>
+    <string name="desktop_icon_size_title">Madhësia e ikonës së desktopit</string>
+    <string name="desktop_paste_failed">Disa artikuj nuk mund të ishin ngjitur. Provo përsëri.</string>
+    <string name="desktop_paste_label">Ngjit</string>
+    <string name="drawer_default_view_title">Hap dritaren e aplikacionit në</string>
+    <string name="handoff_suggestion_label">%1$s në %2$s</string>
+    <string name="icon_edit_change_icon">Ndrysho ikonën</string>
+    <string name="icon_edit_image_failed">Nuk mund ta përdorte këtë imazh.</string>
+    <string name="icon_edit_label">Redakto</string>
+    <string name="icon_edit_name_hint">Emri</string>
+    <string name="icon_edit_pack_empty">Nuk u gjet asnjë ikonë.</string>
+    <string name="icon_edit_pack_search">Ikonat e kërkimit</string>
+    <string name="icon_edit_pick_title">Zgjidh ikonën</string>
+    <string name="icon_edit_reset">Rivendos</string>
+    <string name="icon_edit_save">Ruaj</string>
+    <string name="icon_edit_source_app">Ikona e aplikacionit</string>
+    <string name="icon_edit_source_gallery">Galeria ose skedarët</string>
+    <string name="icon_edit_title">Ndrysho aplikacionin</string>
+    <string name="icon_pack_system_default">Parazgjedhja e sistemit</string>
+    <string name="icon_pack_title">Paketa e ikonave</string>
+    <string name="manage_windows_icon_text">Hape dritaren %1$d</string>
+    <string name="minimize_app_taskbar">Minimizo</string>
+    <string name="move_to_new_desk_taskbar">Kalo te tavolina e re</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menyja e tejkalimit</string>
+    <string name="open_in_new_desk_taskbar">Hape në tavolinën e re</string>
+    <string name="overview_desk_drop_label">Desktop virtual %1$d</string>
+    <string name="pc_bar_menu_settings">Cilësimet e shiritit të punës</string>
+    <string name="pc_bar_menu_task_manager">Menaxheri i detyrave</string>
+    <string name="pc_hide_bar">Fshih shiritin e punës</string>
+    <string name="pc_phone_hub_away">Barq Connect: telefoni nuk është i lidhur</string>
+    <string name="pc_phone_hub_battery">Barq Connect: telefoni në %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: telefoni i lidhur</string>
+    <string name="pc_show_bar">Mbaj shiritin e detyrave të shfaqura</string>
+    <string name="pref_show_hotseat_qsb_summary">Në fund të ekranit të shtëpisë</string>
+    <string name="pref_show_hotseat_qsb_title">Shfaq shiritin e kërkimit</string>
+    <string name="remove_from_desktop_label">Hiq nga desktopi</string>
+    <string name="send_to_desktop_label">Dërgo te desktopi</string>
+    <string-array name="drawer_default_view_entries">
+        <item>E fundit e përdorur</item>
+        <item>Kategori</item>
+        <item>Pllakat e cilësimeve të shpejta</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

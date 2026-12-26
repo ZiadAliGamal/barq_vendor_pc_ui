@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Πρόχειρο</string>
+    <string name="back">Πίσω</string>
+    <string name="clear_all">Διαγραφή όλων</string>
+    <string name="copied">Αντιγραφή. Επικόλληση με το Ctrl+V.</string>
+    <string name="empty_hint">Αντιγραφή κειμένου ή εικόνας και εμφανίζεται εδώ.</string>
+    <string name="empty_title">Τίποτα δεν αντιγράφηκε ακόμα</string>
+    <string name="history_size">Μέγεθος του ιστορικού του πρόχειρου</string>
+    <string name="history_size_hint">Τα παλαιότερα στοιχεία αφαιρούνται όταν η ιστορία είναι πλήρης.</string>
+    <string name="history_size_items">%1$d στοιχεία</string>
+    <string name="image">Εικόνα</string>
+    <string name="panel_title">Πρόχειρο</string>
+    <string name="remove">Κατάργηση</string>
+    <string name="settings">Ρυθμίσεις</string>
+</resources>

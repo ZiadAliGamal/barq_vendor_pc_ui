@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download">Sækja</string>
+    <string name="download_error">Villa við niðurhal skráarinnar</string>
+    <string name="download_successful">Hlaða niður góðum árangri</string>
+    <string name="find_in_page">Finna á síðu</string>
+    <string name="open_with">Opna með…</string>
+    <string name="pdf_document">PDF-skjal</string>
+    <string name="print">Prenta</string>
+    <string name="share">Deila</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility">دەستپێڕاگەیشتن</string>
+    <string name="accessibility_settings">ڕێکخستنەکانی ئاسانکاریی دەستگەیشتن</string>
+    <string name="add_short">زیادکردن</string>
+    <string name="add_user">زیادکردنی بەکارهێنەر</string>
+    <string name="app_name">چوونەژوورەوە</string>
+    <string name="back">گەڕانەوە</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="choose_account">ئەژمارێک هەڵبژێره</string>
+    <string name="close">داخستن</string>
+    <string name="continue_sign_in">بەردەوامبوون</string>
+    <string name="delete_digit">سڕینەوە</string>
+    <string name="draw_pattern">نەخشەکەت بکێشە</string>
+    <string name="guest_name">میوان</string>
+    <string name="hide_password">شاردنەوەی تێپەڕەوشە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="new_user_name">بەکارهێنەری نوێ</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="other_users">بەکارهێنەرانی تر</string>
+    <string name="password">تێپەڕەوشە</string>
+    <string name="power">پێکردن/کوژاندنەوە</string>
+    <string name="remove">سڕینەوە</string>
+    <string name="remove_user_title">%1$s بسڕدرێتەوە؟</string>
+    <string name="restart">پێکردنەوە</string>
+    <string name="screen_reader">ڕوونمای خوێنەر</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="show_password">پیشاندانی تێپەڕەوشە</string>
+    <string name="sign_in">چوونەژوورەوە</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="unnamed_user">بەکارهێنەر</string>
+    <string name="wrong_password">تێپەڕەوشەی هەڵە. دووبارە هەوڵ بدەوە.</string>
+    <string name="wrong_pattern">شێوازی هەڵە. دووبارە هەوڵ بدەوە.</string>
+    <string name="wrong_pin">PINـی هەڵە. دووبارە هەوڵ بدەوە.</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Eksporto të gjitha ngjarjet nga një kalendar te një skedar .ics</string>
+    <string name="cal_export_calendar_title">Kalendari i eksportit</string>
+    <string name="cal_export_error">Nuk arriti të eksportojë ngjarjen</string>
+    <string name="cal_export_event_title">Ngjarja e eksportit</string>
+    <string name="cal_export_select_calendar_title">Zgjidh kalendarin për eksport</string>
+    <string name="cal_export_succ_msg">Eventi u eksportua me sukses</string>
+    <string name="cal_export_success">Eventi u eksportua me sukses</string>
+    <string name="color_picker_default_title">Zgjidh një ngjyrë:</string>
+    <string name="color_swatch_description">Ngjyra %1$d</string>
+    <string name="color_swatch_description_selected">Ngjyra %1$d e zgjedhur</string>
+    <string name="custom_reminder_label">Zakon…</string>
+    <string name="custom_reminder_title">Cakto kohën e përkujtimit</string>
+    <string name="event_status_canceled">Anuluar</string>
+    <string name="event_status_confirmed">Konfirmuar</string>
+    <string name="event_status_label">Statusi</string>
+    <string name="event_status_none">Nuk ka status</string>
+    <string name="event_status_tentative">Tentativa</string>
+    <string name="month_widget_description">Shfaq muajin aktual me treguesit e ngjarjes</string>
+    <string name="month_widget_label">Pamja e muajit të kalendarit</string>
+    <string name="mtrl_button_collapsed_content_description">Palosur</string>
+    <string name="mtrl_button_expanded_content_description">Zgjeruar</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menyja e tejkalimit</string>
+    <string name="nav_rail_collapsed_a11y_label">Palosur</string>
+    <string name="nav_rail_expanded_a11y_label">Zgjeruar</string>
+    <string name="preferences_staggered_display_summary">Shfaq mbi ngjarjet e zbehjes në një paraqitje të pjerrët</string>
+    <string name="preferences_staggered_display_title">Ekrani i ndezur</string>
+    <string name="preferences_view_switch_buttons">Shiko butonat në shiritin e veglave</string>
+    <string name="preferences_view_switch_buttons_summary">Kalo mes ditës, javës dhe muajit në një trokitje (muajt janë të shkurtuara në titull)</string>
+    <string name="reminder_after">%1$s pas</string>
+    <string name="reminder_alarm">Alarmi</string>
+    <string name="reminder_before">%1$s më parë</string>
+    <string name="reminder_email">Email-i</string>
+    <string name="reminder_email_suffix">si e-mail</string>
+    <string name="reminder_notification">Njoftime</string>
+    <string name="reminder_unit_days">Ditët</string>
+    <string name="reminder_unit_hours">orë</string>
+    <string name="reminder_unit_minutes">Minutat</string>
+    <string name="reminder_unit_weeks">javë</string>
+    <string name="week_start_locale_default">Defekti lokal</string>
+    <string name="week_widget_description">Shfaq javën aktuale me kohën dhe detajet e ngjarjes</string>
+    <string name="week_widget_label">Pamja e javës së kalendarit</string>
+    <string name="widget_configure_description">Zgjidh kalendarët ngjarjet e të cilëve duhet të shfaqen në këtë widget:</string>
+    <string name="widget_configure_title">Kalendari i widget-it</string>
+    <string name="widget_event_overflow">+%d të tjera</string>
+</resources>

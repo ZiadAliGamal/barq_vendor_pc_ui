@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Papan keratan</string>
+    <string name="back">Kembali</string>
+    <string name="clear_all">Kosongkan semua</string>
+    <string name="copied">Dikopi. Tampalkannya dengan Ctrl+V.</string>
+    <string name="empty_hint">Salin teks atau imej dan ia muncul di sini.</string>
+    <string name="empty_title">Tidak ada yang disalin lagi</string>
+    <string name="history_size">Saiz sejarah papan keratan</string>
+    <string name="history_size_hint">Item yang lebih tua dikeluarkan apabila sejarah penuh.</string>
+    <string name="history_size_items">%1$d item</string>
+    <string name="image">Imej</string>
+    <string name="panel_title">Papan keratan</string>
+    <string name="remove">Alih keluar</string>
+    <string name="settings">Tetapan</string>
+</resources>

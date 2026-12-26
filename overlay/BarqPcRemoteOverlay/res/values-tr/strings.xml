@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Erişim hakları</string>
+    <string name="action_back">Geri</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="action_disconnect">Bağlantıyı kes</string>
+    <string name="action_save">Kaydet</string>
+    <string name="app_name">Uzak masaüstü</string>
+    <string name="channel_connected">Uzak masaüstü bağlantıları</string>
+    <string name="channel_listening">Uzak masaüstü açık</string>
+    <string name="client_unknown">Bilinmeyen adres</string>
+    <string name="client_user">%1$s olarak</string>
+    <string name="clients_none">Kimse bağlı değil.</string>
+    <string name="clients_title">Şimdi bağlandı</string>
+    <string name="connect_no_network">Bu bilgisayar bir ağa bağlı değil.</string>
+    <string name="connect_text">Diğer bilgisayarda uzaktaki bir masaüstü uygulamasında şu adreslerden birini, ardından aşağıdaki kullanıcı ve şifreyi yazın.</string>
+    <string name="connect_title">Bağlanma yöntemi</string>
+    <string name="label_address">Adres</string>
+    <string name="label_password">Şifre</string>
+    <string name="label_password_again">Şifre tekrar</string>
+    <string name="label_port">Bağlantı Noktası</string>
+    <string name="label_user">Kullanıcı</string>
+    <string name="notification_connected">Birisi bu bilgisayarı uzaktan kullanıyor</string>
+    <string name="notification_no_network">Ağ bekleniyor</string>
+    <string name="notification_on">Uzak masaüstü açık</string>
+    <string name="notification_on_text">%1$s profiline bağlan</string>
+    <string name="password_not_set">Ayarlanmadı. Uzak masaüstünü açmak için bir tane ayarlayın.</string>
+    <string name="password_set">Ayarla</string>
+    <string name="password_text">En az %1$d karakter kullanın. Bu şifre ve adresi olan herkes bu bilgisayarı kullanabilir.</string>
+    <string name="password_title">Uzaktan erişim için şifre</string>
+    <string name="password_yours">Uzaktan erişim için ayarladığınız kişi</string>
+    <string name="status_connected">Birisi şimdi bağlı.</string>
+    <string name="status_failed">Açılamadı. Başka bir bağlantı noktası deneyin.</string>
+    <string name="status_listening">Açık. Bağlantı bekleniyor.</string>
+    <string name="status_off">Kapalı. Diğer bilgisayarlar bağlanamaz.</string>
+    <string name="status_starting">Açılıyor…</string>
+    <string name="switch_title">Uzak masaüstü</string>
+</resources>

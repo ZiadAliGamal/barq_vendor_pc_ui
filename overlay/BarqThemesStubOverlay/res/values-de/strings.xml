@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavendel</string>
+    <string name="fruit1_color_name">Gelbe und rote Zweifarbenpalette</string>
+    <string name="fruit2_color_name">Grüne und orangefarbene Farbpalette</string>
+    <string name="fruit3_color_name">Blaue und grüne Zweifarbenpalette</string>
+    <string name="fruit4_color_name">Hellviolette und blaue Zweifarbenpalette</string>
+    <string name="fruit5_color_name">Rosa und Indigo-Zweifarbenpalette</string>
+    <string name="red_color_name">Berry Rot</string>
+    <string name="wht_color_name">Nebel</string>
+</resources>

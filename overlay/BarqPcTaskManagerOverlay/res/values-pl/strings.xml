@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fact_driver">Sterownik</string>
+    <string name="fact_temperature">Temperatura</string>
+    <string name="gpu_load_not_reported">Nie zgłoszono przez urządzenie</string>
+</resources>

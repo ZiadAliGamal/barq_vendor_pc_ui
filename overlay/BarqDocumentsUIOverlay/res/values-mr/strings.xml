@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">डाऊनलोड करीत आहे...</string>
+    <string name="file_operation_rejected_m3">कृतीला सपोर्ट नाही</string>
+    <string name="menu_add_shortcut">लाँचर शॉर्टकट जोडा</string>
+    <string name="no_results_m3">कोणतेही जुळणारे परिणाम नाहीत</string>
+    <string name="sync_error_description_m3">सिंक करू शकत नाही</string>
+    <string name="synced_description_m3">सिंक केले</string>
+    <string name="upload_description_m3">सिंक करण्यासाठी उपलब्ध आहे</string>
+    <string name="uploading_description_m3">अपलोड करत आहे…</string>
+</resources>

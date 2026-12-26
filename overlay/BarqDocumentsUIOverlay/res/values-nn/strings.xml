@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_up_description">Gå opp</string>
+    <string name="abc_action_mode_done">Ferdig</string>
+    <string name="abc_capital_off">AV</string>
+    <string name="abc_capital_on">PÅ</string>
+    <string name="abc_menu_delete_shortcut_label">slett</string>
+    <string name="abc_menu_function_shortcut_label">Funksjon+</string>
+    <string name="abc_menu_space_shortcut_label">mellomrom</string>
+    <string name="abc_prepend_shortcut_label">Meny+</string>
+    <string name="abc_search_hint">Søk …</string>
+    <string name="abc_searchview_description_clear">Tøm søkefeltet</string>
+    <string name="abc_searchview_description_search">Søk</string>
+    <string name="abc_searchview_description_submit">Send inn søket</string>
+    <string name="abc_searchview_description_voice">Talesøk</string>
+    <string name="abc_toolbar_collapse_description">Gøym</string>
+    <string name="bottomsheet_action_collapse">Gøym</string>
+    <string name="bottomsheet_action_expand">Vis meir</string>
+    <string name="bottomsheet_action_expand_halfway">Utvid halvvegs</string>
+    <string name="bottomsheet_drag_handle_content_description">Dra-handtak</string>
+    <string name="button_open_trash">Open nettlesing</string>
+    <string name="character_counter_content_description">Teikn skrive inn %1$d av %2$d</string>
+    <string name="character_counter_overflowed_content_description">Figurgrense utvida %1$d av %2$d</string>
+    <string name="clear_text_end_icon_content_description">Slett tekst</string>
+    <string name="compress_failure_alert_title">{count, plural, =1 {Denne fila vart trykt:} other {Desse filene vart limt inn:}}</string>
+    <string name="copy_converted_warning_title">{count, plural, =1 {Denne fila vart konvertert til eit anna format:} other {Desse filene blir konverterte til eit anna format:}}</string>
+    <string name="copy_failure_alert_title">{count, plural, =1 {Denne fila vart kopiert:} other {Desse filene er ’kopierte:}}</string>
+    <string name="delete_failure_alert_title">{count, plural, =1 {Denne fila vart sletta:} other {Desse filene vart sletta:}}</string>
+    <string name="delete_forever_dialog_title">Slett til evig tid?</string>
+    <string name="delete_specific_file_in_progress">Sletting av “ {filename}</string>
+    <string name="downloading_description_m3">Last ned...</string>
+    <string name="empty_trash_banner_button">Tøm papirkorga</string>
+    <string name="empty_trash_banner_message">Element i avskrivinga i meir enn 30 dagar vert sletta automatisk</string>
+    <string name="empty_trash_dialog_action_button">Slett for godt</string>
+    <string name="empty_trash_dialog_message">Alle elementa i parentes vert sletta for alltid.</string>
+    <string name="empty_trash_dialog_title">Vil du tømma papirkorga?</string>
+    <string name="error_a11y_label">Feil: ugyldig</string>
+    <string name="error_icon_content_description">Feil</string>
+    <string name="exposed_dropdown_menu_content_description">Vis nedmenyen</string>
+    <string name="extract_failure_alert_title">{count, plural, =1 {Denne fila vart limt inn:} other {Desse filene vart skissert:}}</string>
+    <string name="file_open_in_trash_dialog_message">{count, plural, =1 {For å få tilgang til dette elementet, må du gjenopprette det eller dra det ut av batteriet} other {For å få tilgang til desse elementa, må du gjenopprette dei eller dra dei ut av batteriet}}</string>
+    <string name="file_open_in_trash_dialog_title">{count, plural, =1 {Elementet er i parentes} other {Element er i parentes}}</string>
+    <string name="file_operation_rejected_m3">Handlinga er ikkje støtta</string>
+    <string name="get_info_unknown_file_type">Ukjend</string>
+    <string name="handler_app_belongs_to">Denne fila er levert av</string>
+    <string name="handler_app_file_opens_with">Denne filtypen opnar med</string>
+    <string name="hidden_file_rename_warning">Filer med ... i byrjinga av namnet vert gøymde</string>
+    <string name="inspector_debug_metadata_section">Rå metadata: %1$s</string>
+    <string name="inspector_debug_section">Feilinformasjon (berre på)</string>
+    <string name="inspector_load_error">Filinformasjon kan ikkje lastast inn</string>
+    <string name="inspector_metadata_section">Mediedetaljar</string>
+    <string name="job_progress_panel_dismiss_all">Skjul alle</string>
+    <string name="m3_loading_indicator_content_description">Lastar inn</string>
+    <string name="manage_device">Administrering</string>
+    <string name="menu_permanently_delete">Slett for godt</string>
+    <string name="menu_refresh">Oppdater</string>
+    <string name="metadata_address">Posisjon</string>
+    <string name="metadata_altitude">Høgda</string>
+    <string name="metadata_aperture">Abonner</string>
+    <string name="metadata_camera">Kamera</string>
+    <string name="metadata_composer">Komponist</string>
+    <string name="metadata_coordinates">Fjernsyn</string>
+    <string name="metadata_date_time">Ta på</string>
+    <string name="metadata_dimensions">Dimensjonar</string>
+    <string name="metadata_duration">Varigheit</string>
+    <string name="metadata_focal_length">Brennlengd</string>
+    <string name="metadata_iso_speed_ratings">ISO tilsvarande</string>
+    <string name="metadata_shutter_speed">Skytefart</string>
+    <string name="move_failure_alert_title">{count, plural, =1 {Denne fila vart flytta:} other {Filene var ’ flytte:}}</string>
+    <string name="mtrl_checkbox_state_description_checked">merka av</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Justert kontrollert</string>
+    <string name="mtrl_checkbox_state_description_unchecked">ikkje merka av</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjern %1$s</string>
+    <string name="no_application_dialog_title">Ingen app funnen</string>
+    <string name="no_results_m3">Ingen eintydige resultat</string>
+    <string name="open_tree_dialog_message">Lèt tilgang på «%1$s».</string>
+    <string name="open_tree_dialog_title">Tillet %1$s for å få tilgang til mappe?</string>
+    <string name="option_hide_summary_column">Don’ show omtale kolonne</string>
+    <string name="option_show_summary_column">Vis skriftkolonn</string>
+    <string name="overwrite_file_confirmation_message">Ei fil med namnet «%1$s» finst allereie.</string>
+    <string name="overwrite_file_confirmation_positive_button">Erstatt</string>
+    <string name="overwrite_file_confirmation_title">Byt ut fil?</string>
+    <string name="password_toggle_content_description">Vis passord</string>
+    <string name="rename_invalid_character">Ugyldig teikn:</string>
+    <string name="restore_completed">Gjenopprette</string>
+    <string name="restore_failed">Kann’t gjenopprette</string>
+    <string name="restore_from_trash_failure_alert_title">{count, plural, =1 {Denne fila vart restaurert:} other {Desse filene vart opna igjen:}}</string>
+    <string name="restore_specific_file_in_progress">Gjenopprette “ {filename}</string>
+    <string name="search_results">Søkeresultat</string>
+    <string name="side_sheet_accessibility_pane_title">Sidekart</string>
+    <string name="sort_dimension_summary">Utgreiing</string>
+    <string name="summary_consent_cancel_button">Don - spør meg igjen</string>
+    <string name="summary_consent_ok_button">Slå på</string>
+    <string name="summary_consent_remind_later_button">Ikkje no</string>
+    <string name="sync_error_description_m3">Kann’t syn</string>
+    <string name="synced_description_m3">Synkronisert</string>
+    <string name="trash_completed">I undertøy</string>
+    <string name="trash_failed">Kann’liste</string>
+    <string name="trash_failure_alert_title">{count, plural, =1 {Denne fila er frå Wikimedia Commons:} other {Desse filene vart limt inn:}}</string>
+    <string name="trash_page_empty_title">Papirkorga er tom</string>
+    <string name="trash_specific_file_in_progress">{filename}”</string>
+    <string name="upload_description_m3">Tilgjengelig for å synkronisere</string>
+    <string name="uploading_description_m3">Laste opp...</string>
+    <string name="you_are_offline_banner_message">No er du offline. Nokre filer og funksjonar er ikkje tilgjengelege. Tilkopling til internett for full tilgang.</string>
+    <string name="zip_notification_title">Pakke filer</string>
+</resources>

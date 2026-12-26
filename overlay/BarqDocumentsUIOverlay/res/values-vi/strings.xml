@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Đang tải xuống...</string>
+    <string name="file_operation_rejected_m3">Thao tác không được hỗ trợ</string>
+    <string name="no_results_m3">Không có kết quả phù hợp</string>
+    <string name="sync_error_description_m3">Không thể đồng bộ hóa</string>
+    <string name="synced_description_m3">Đã đồng bộ hóa</string>
+    <string name="upload_description_m3">Có sẵn để đồng bộ hóa</string>
+    <string name="uploading_description_m3">Đang tải lên...</string>
+</resources>

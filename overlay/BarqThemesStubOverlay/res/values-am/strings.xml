@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ላቬንደር</string>
+    <string name="bundle1_color_name">ካርቦን</string>
+    <string name="bundle2_color_name">ወረቀት</string>
+    <string name="bundle3_color_name">ፀሐይ</string>
+    <string name="default_color_name">የቀድሞ</string>
+    <string name="fruit1_color_name">ብጫ እና ቀያይር</string>
+    <string name="fruit2_color_name">አረንጓዴ እና ብርቱካንማ ፓሌት</string>
+    <string name="fruit3_color_name">ሰማያዊ እና አረንጓዴ ባለ ሁለት ቀለም</string>
+    <string name="fruit4_color_name">የቀለም ሐምራዊ እና ሰማያዊ ባለ ሁለት ቀለም ፓሌት</string>
+    <string name="fruit5_color_name">ለስላሳ እና ሁለት ቀለም ያለው ፓሌት</string>
+    <string name="indigo_color_name">ሐምራዊ</string>
+    <string name="iris_color_name">አይሪስ</string>
+    <string name="jade_color_name">ጄድ</string>
+    <string name="moonstone_color_name">የጨረቃ ድንጋይ</string>
+    <string name="obsidian_color_name">ኦብሳይድ</string>
+    <string name="peony_color_name">ፒኦኒ</string>
+    <string name="red_color_name">ቤሪ ቀይ</string>
+    <string name="wht_color_name">ፎግ</string>
+</resources>

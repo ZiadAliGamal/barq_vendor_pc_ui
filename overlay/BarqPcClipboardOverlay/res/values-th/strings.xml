@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">คลิปบอร์ด</string>
+    <string name="back">กลับ</string>
+    <string name="clear_all">ล้างทั้งหมด</string>
+    <string name="copied">คัดลอกแล้ว วางด้วย Ctrl + V</string>
+    <string name="empty_hint">คัดลอกข้อความหรือรูปภาพและจะปรากฏที่นี่</string>
+    <string name="empty_title">ยังไม่มีการคัดลอก</string>
+    <string name="history_size">ขนาดของประวัติคลิปบอร์ด</string>
+    <string name="history_size_hint">รายการเก่าจะถูกลบออกเมื่อประวัติศาสตร์เต็ม</string>
+    <string name="history_size_items">%1$d รายการ</string>
+    <string name="image">ไฟล์รูปภาพ</string>
+    <string name="panel_title">คลิปบอร์ด</string>
+    <string name="remove">ลบ</string>
+    <string name="settings">การตั้งค่า</string>
+</resources>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Gogokoak</string>
+    <string name="album_photos">Argazkiak</string>
+    <string name="album_reels">Errealak</string>
+    <string name="album_trash">Zaborrontzia</string>
+    <string name="album_videos">Bideoak</string>
+    <string name="albums_title">Albumak</string>
+    <string name="app_name">Galeria</string>
+    <string name="app_permissions_toast">Erabiltzaileak ematen ez dituen baimenak.</string>
+    <string name="categories_title">Kategoriak</string>
+    <string name="double_tap_to_seek_enabled_description">Sakatu bikoitza bideoaren ezkerreko edo eskuineko aldean atzera edo aurrera saltatzeko</string>
+    <string name="double_tap_to_seek_enabled_title">Gaitu bi aldiz sakatzea</string>
+    <string name="double_tap_to_seek_seconds_description">Segundoak saltatuko dira bideoa bi aldiz jotzean</string>
+    <string name="double_tap_to_seek_seconds_title">Sakatu bikoitza saltoaren iraupena bilatzeko</string>
+    <string name="edge_tap_navigation_enable_title">Ertzak atxikitzeko nabigazioa</string>
+    <string name="edge_tap_navigation_enabled_description">Sakatu pantailaren ezkerreko edo eskuineko ertza euskarrien artean nabigatzeko</string>
+    <string name="file_action_add_to_favorites">Gehitu gogokoei</string>
+    <string name="file_action_delete_forever">Ezabatu betiko</string>
+    <string name="file_action_edit">Editatu</string>
+    <string name="file_action_empty_trash">Hustu zaborrontzia</string>
+    <string name="file_action_information">Informazioa</string>
+    <string name="file_action_move_to_trash">Eraman zaborrontzira</string>
+    <string name="file_action_remove_from_favorites">Kendu gogokoetatik</string>
+    <string name="file_action_restore_from_trash">Leheneratu zaborrontzitik</string>
+    <string name="file_action_share">Partekatu</string>
+    <string name="file_action_undo_action">Desegin</string>
+    <string name="file_action_use_as">Erabili honela</string>
+    <string name="general_header">Orokorrak</string>
+    <string name="hide_native_seek_buttons_description">Ezkutatu bideo-erreproduzitzailearen kontroletik birbideratze- eta birbideratze-botoiak</string>
+    <string name="hide_native_seek_buttons_title">Ezkutatu jatorrizko bilaketa-botoiak</string>
+    <string name="intent_action_not_supported">Ez da onartzen ekintza hori</string>
+    <string name="intent_media_not_found">Ez da aurkitu euskarria</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Ez dago sistema-birbideratzerik erabilgarri</string>
+    <string name="intent_wallpaper_cannot_be_changed">Ezin da aldatu horma-papera</string>
+    <string name="library_title">Liburutegia</string>
+    <string name="manage_media_permission_message">Irudiak eta bideoak hobeto kudeatzeko, utzi aplikazioari multimedia-fitxategiak kudeatzen</string>
+    <string name="manage_media_permission_title">Kudeatu multimedia-baimena</string>
+    <string name="media_info_add_description_hint">Gehitu deskribapena</string>
+    <string name="media_info_location_loading_placeholder">Kargatzen…</string>
+    <string name="media_info_location_open_with">Ikusi kokalekua honekin</string>
+    <string name="media_info_unknown">Ezezaguna</string>
+    <string name="media_info_write_description_failed">Ezin izan da aldatu multimediaren azalpena</string>
+    <string name="motion_photo_show_photo">Erakutsi argazkia</string>
+    <string name="motion_photo_show_video">Erakutsi bideoa</string>
+    <string name="no_media">Ez dago euskarririk</string>
+    <string name="pick_a_media">Hautatu multimedia bat</string>
+    <string name="pick_a_photo">Hautatu argazkia</string>
+    <string name="pick_a_video">Hautatu bideoa</string>
+    <string name="picker_done">Eginda</string>
+    <string name="reels_title">Errealak</string>
+    <string name="remember_video_playback_position_enabled_description">Gelditu den azken posizioko bideoak leheneratu</string>
+    <string name="remember_video_playback_position_enabled_title">Gogoratu erreprodukzioaren posizioa</string>
+    <string name="set_wallpaper">Ezarri horma-papera</string>
+    <string name="set_wallpaper_both">Etxeko eta blokeoko pantaila</string>
+    <string name="set_wallpaper_dialog_title">Ezarri horma-papera</string>
+    <string name="set_wallpaper_home_screen">Orri nagusia</string>
+    <string name="set_wallpaper_label">Horma-papera</string>
+    <string name="set_wallpaper_lock_screen">Pantaila blokeatua</string>
+    <string name="title_activity_settings">Ezarpenak</string>
+    <string name="video_header">Bideoa</string>
+    <string name="warning_bin_time_period">Fitxategiak 30 egun igaro ondoren ezabatuko dira.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d elementua</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Ziur zaude fitxategi hau betirako ezabatu nahi duzula?</item>
+        <item quantity="other">Ziur zaude %d fitxategiak betirako ezabatu nahi dituzula?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Fitxategia betiko ezabatu da</item>
+        <item quantity="other">%d fitxategi betiko ezabatu dira</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Ezin izan da behin betiko ezabatu</item>
+        <item quantity="other">Ezin izan dira betiko ezabatu %d fitxategiak</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ziur zaude fitxategi bat zakarrontzira botatzea nahi duzula?</item>
+        <item quantity="other">Ziur zaude %d fitxategiak zakarrontzira botatzea nahi dituzula?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Fitxategia zakarrontzira bota da</item>
+        <item quantity="other">%d fitxategiak zakarrontzira bota dira</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Ezin izan da fitxategia zakarrontzira bota</item>
+        <item quantity="other">Ezin izan dira %d fitxategiak zakarrontzira bota</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Ziur zaude fitxategi bat zakarrontzitik berreskuratu nahi duzula?</item>
+        <item quantity="other">Ziur zaude %d fitxategiak zakarrontzitik berreskuratu nahi dituzula?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Fitxategia zakarrontzitik berreskuratu da</item>
+        <item quantity="other">%d fitxategi berreskuratu dira zakarrontzitik</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Ezin izan da fitxategia zakarrontzitik berreskuratu</item>
+        <item quantity="other">Ezin izan dira %d fitxategiak zakarrontzitik berreskuratu</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d hautatu da</item>
+        <item quantity="other">%d hautatu da</item>
+    </plurals>
+</resources>

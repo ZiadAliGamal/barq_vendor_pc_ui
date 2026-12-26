@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analógový ciferník s veľkými číslami</string>
+    <string name="clock_bignum_name">Veľké čísla</string>
+    <string name="clock_calligraphy_description">Talianske serifové číslice</string>
+    <string name="clock_calligraphy_name">Kaligrafia</string>
+    <string name="clock_growth_description">Vysoké číslice s rezmi vzorkovnice</string>
+    <string name="clock_growth_name">Štýl vzorkovnice</string>
+    <string name="clock_inflate_description">Okrúhle číslice</string>
+    <string name="clock_inflate_name">Štýl balóna</string>
+    <string name="clock_metro_description">Čísla nakreslené ako tranzitné čiary</string>
+    <string name="clock_metro_name">Verejná doprava</string>
+    <string name="clock_numoverlap_description">Veľké farebné číslice v dvoch farbách</string>
+    <string name="clock_numoverlap_name">Prekrýva sa</string>
+    <string name="clock_weather_description">Čas s dátumom a počasím</string>
+    <string name="clock_weather_name">Počasie</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="double_tap_to_seek_enabled_description">ვიდეოის მარცხენა ან მარჯვენა გვერდი ორმაგად გადაადგილეთ ან წინ</string>
+    <string name="double_tap_to_seek_enabled_title">ძიებისთვის ორმაგად ჩართვა</string>
+    <string name="double_tap_to_seek_seconds_description">მიმდინარეობს, როცა ვიდეოს ორგანიზაციის აკრძალვა</string>
+    <string name="double_tap_to_seek_seconds_title">ორმაგად აკრძალვა გადასვლის დროის ძიებისთვის</string>
+    <string name="edge_tap_navigation_enable_title">ნავიგაცია, რომელიც ზემოთ ჩაკეტილის ნავიგაცია</string>
+    <string name="edge_tap_navigation_enabled_description">მედიის შორის ნავიგაციისთვის ეკრანის მარცხენა ან მარჯვენა მარჯვნივ შეეხეთ</string>
+    <string name="general_header">ზოგადი</string>
+    <string name="hide_native_seek_buttons_description">მიმდინარეობს ხელმისაწვდომი ღილაკების დამალვა ვიდეო-પ્layer-ის მართვის მართვის</string>
+    <string name="hide_native_seek_buttons_title">ღილაკების დამალვა საძიებო ღილაკები</string>
+    <string name="library_title">ბიბლიოთეკა</string>
+    <string name="motion_photo_show_photo">სურათის ჩვენება</string>
+    <string name="motion_photo_show_video">ვიდეოს ჩვენება</string>
+    <string name="remember_video_playback_position_enabled_description">ბოლო დაბლოკილი პოზიციიდან ვიდეოების გაგრძელება</string>
+    <string name="remember_video_playback_position_enabled_title">დაკვრას პოზიციის გახსნა</string>
+    <string name="title_activity_settings">პარამეტრები</string>
+    <string name="video_header">ვიდეო</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq વૉલપેપર</string>
+    <string name="aurora_ice">ઉત્તરી લાઈટ્સ, બરફ</string>
+    <string name="aurora_night">ઉત્તરી લાઈટ્સ, નાઇટ</string>
+    <string name="aurora_sea">ઉત્તરી લાઈટ્સ, સમુદ્ર</string>
+    <string name="bolt_day">વીજળીની ફ્લેશ, દિવસ</string>
+    <string name="bolt_night">લાઇટિંગનો ફ્લેશ, નાઇટ</string>
+    <string name="bolt_sky">વીજળીની ફ્લેશ, આકાશ</string>
+    <string name="calm_day">શાંત, દિવસ</string>
+    <string name="calm_night">શાંત, રાત</string>
+    <string name="calm_sky">શાંત, આકાશ</string>
+    <string name="folds_day">દિવસ</string>
+    <string name="folds_night">રાત્રિ</string>
+    <string name="folds_sea">સમુદ્ર</string>
+    <string name="folds_sunrise">સૂર્યોદય</string>
+    <string name="glass_day">ગ્લાસ, દિવસ</string>
+    <string name="glass_night">ગ્લાસ, નાઇટ</string>
+    <string name="glass_sky">ગ્લાસ, સ્કાય</string>
+    <string name="lines_day">રૂપરેખા, દિવસ</string>
+    <string name="lines_night">કોન્ટૂર લાઇન્સ, નાઇટ</string>
+    <string name="lines_sky">કોન્ટૂર લાઇન્સ, સ્કાય</string>
+    <string name="logo_day">લોગો, દિવસ</string>
+    <string name="logo_night">લોગો, નાઇટ</string>
+    <string name="set_1">વીજળી</string>
+    <string name="set_2">ઉત્તરી લાઈટ્સ</string>
+    <string name="set_3">કોન્ટૂર લાઇન્સ</string>
+    <string name="set_4">ગ્લાસની સામગ્રી</string>
+    <string name="set_5">ક્રિસ્ટલ સ્ટોન</string>
+    <string name="set_6">શાંતિ</string>
+    <string name="stone_day">ક્રિસ્ટલ, ડે</string>
+    <string name="stone_night">ક્રિસ્ટલ, નાઇટ</string>
+    <string name="stone_sky">ક્રિસ્ટલ, સ્કાય</string>
+</resources>

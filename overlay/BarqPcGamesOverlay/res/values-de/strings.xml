@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">App-Informationen</string>
+    <string name="action_key_mapper">Tastaturmapping für Spiele</string>
+    <string name="action_play">Wiedergabe</string>
+    <string name="action_uninstall">Deinstallieren</string>
+    <string name="app_name">Spiele</string>
+    <string name="cannot_open">%1$s konnte nicht geöffnet werden.</string>
+    <string name="channel_notices">Gespeicherte Aufnahmen</string>
+    <string name="channel_recording">Die letzten Momente werden aufgezeichnet</string>
+    <string name="empty_library">Noch keine Spiele. Hier werden Spiele angezeigt, die du im Play Store oder in einem Linux-Container installiert hast.</string>
+    <string name="empty_search">Kein Spiel entspricht \"%1$s\".</string>
+    <string name="hint_options">Optionen</string>
+    <string name="hint_search">Suche</string>
+    <string name="length_seconds">%1$d Sekunden</string>
+    <string name="replay_chip_off">Aufnahme der letzten deaktivierten Momente</string>
+    <string name="replay_chip_on">Aufnahme der letzten Momente</string>
+    <string name="replay_failed">Wiedergabe beendet. Schalte es noch einmal ein, um die Aufnahme fortzusetzen.</string>
+    <string name="replay_length">Dauer</string>
+    <string name="replay_length_capped">Der Speicher dieser Auflösung kann bis zu %1$s betragen, sodass die Wiedergabe %1$s bleibt.</string>
+    <string name="replay_length_custom">Andere Länge (1:30 oder 1,5)</string>
+    <string name="replay_length_min">Die kürzeste Wiederholung ist %1$d Sekunden.</string>
+    <string name="replay_length_wrong">Gib Minuten und Sekunden ein, etwa 1:30 oder Minuten, etwa 1,5.</string>
+    <string name="replay_max_length">Bei dieser Auflösung kann die Wiedergabe bis zu %1$s betragen.</string>
+    <string name="replay_no_encoder">Die Wiedergabe benötigt den Video-Encoder der Grafikkarte, den dieser PC nicht hat oder deaktiviert hat.</string>
+    <string name="replay_recording_text">Das letzte %1$s wird beibehalten.</string>
+    <string name="replay_recording_title">Aufnahme der letzten Momente ist aktiviert</string>
+    <string name="replay_resolution">Auflösung</string>
+    <string name="replay_restarted">Die Wiederholung begann mit den neuen Einstellungen.</string>
+    <string name="replay_save">Aufzeichnung speichern</string>
+    <string name="replay_save_failed">Die Wiedergabe konnte nicht gespeichert werden. Versuche es noch einmal.</string>
+    <string name="replay_saved">Wiedergabe in Filmen/Wiederholungen gespeichert.</string>
+    <string name="replay_status_off">Die Aufzeichnung der letzten Momente ist deaktiviert.</string>
+    <string name="replay_status_recording">Die Wiedergabe ist aktiviert. Speichere sie hier oder vor ihrer Benachrichtigung.</string>
+    <string name="replay_summary">Hält die letzten Momente des Bildschirms und des Tons bereit, um in Filmen/Wiederspielen zu speichern.</string>
+    <string name="replay_title">Aufzeichnung der letzten Momente</string>
+    <string name="replay_turn_off">Deaktivieren</string>
+    <string name="replay_turn_on">Aktivieren</string>
+    <string name="resolution_screen">Display</string>
+    <string name="search_hint">Spielname</string>
+    <string name="shelf_android">Android-Spiele</string>
+    <string name="shelf_linux">Linux-Spiele</string>
+</resources>

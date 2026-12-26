@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Prenos ...</string>
+    <string name="file_operation_rejected_m3">Dejanje ni podprto</string>
+    <string name="no_results_m3">Ni ustreznih rezultatov</string>
+    <string name="sync_error_description_m3">Ni bilo mogoče sinhronizirati</string>
+    <string name="synced_description_m3">Sinhronizirano</string>
+    <string name="upload_description_m3">Na voljo za sinhronizacijo</string>
+    <string name="uploading_description_m3">Nalaganje …</string>
+</resources>

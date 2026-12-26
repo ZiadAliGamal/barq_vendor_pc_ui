@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Prieigos teisės</string>
+    <string name="action_back">Atgal</string>
+    <string name="action_cancel">Atšaukti</string>
+    <string name="action_copy">Kopijuoti</string>
+    <string name="action_disconnect">Atjungti</string>
+    <string name="action_save">Išsaugoti</string>
+    <string name="app_name">Nuotolinis darbalaukis</string>
+    <string name="channel_connected">Nuotolinis darbalaukio ryšys</string>
+    <string name="channel_listening">Nuotolinis darbas įjungtas</string>
+    <string name="client_unknown">Nežinomas adresas</string>
+    <string name="client_user">Kaip „%1$s“</string>
+    <string name="clients_none">Niekas nėra prijungtas.</string>
+    <string name="clients_title">Prijungta dabar</string>
+    <string name="connect_no_network">Šis kompiuteris nėra prijungtas prie tinklo.</string>
+    <string name="connect_text">Nuotolinio darbalaukio programoje kitame kompiuteryje įveskite vieną iš šių adresų, tada toliau nurodykite vartotoją ir slaptažodį.</string>
+    <string name="connect_title">Kaip prisijungti</string>
+    <string name="label_address">Adresas</string>
+    <string name="label_password">Slaptažodis</string>
+    <string name="label_password_again">Slaptažodis dar kartą</string>
+    <string name="label_port">Prievadas</string>
+    <string name="label_user">Naudotojas</string>
+    <string name="notification_connected">Kažkas naudojasi šiuo kompiuteriu nuotoliniu būdu</string>
+    <string name="notification_no_network">Laukiama tinklo</string>
+    <string name="notification_on">Nuotolinis darbas įjungtas</string>
+    <string name="notification_on_text">Prisijungti prie %1$s</string>
+    <string name="password_not_set">Nenustatyta. Nustatykite vieną, kad įjungtumėte nuotolinį darbalaukį.</string>
+    <string name="password_set">Nustatyti</string>
+    <string name="password_text">Naudokite bent %1$d simbolius. Kiekvienas, turintis šį slaptažodį ir adresą, gali naudoti šį kompiuterį.</string>
+    <string name="password_title">Nuotolinės prieigos slaptažodis</string>
+    <string name="password_yours">Vienas, kurį nustatėte nuotolinei prieigai</string>
+    <string name="status_connected">Dabar kažkas prijungtas.</string>
+    <string name="status_failed">Nepavyko įjungti. Išbandykite kitą prievadą.</string>
+    <string name="status_listening">Įjungta. Laukiama ryšio.</string>
+    <string name="status_off">Ne. Kiti kompiuteriai negali prisijungti.</string>
+    <string name="status_starting">Įjungiama…</string>
+    <string name="switch_title">Nuotolinis darbalaukis</string>
+</resources>

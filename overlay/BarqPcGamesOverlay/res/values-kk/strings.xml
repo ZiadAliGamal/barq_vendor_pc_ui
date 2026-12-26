@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Қолданба ақпараты</string>
+    <string name="action_key_mapper">Ойындарға арналған пернетақта картасы</string>
+    <string name="action_play">Ойнату</string>
+    <string name="action_uninstall">Жою</string>
+    <string name="app_name">Ойындар</string>
+    <string name="cannot_open">%1$s ашылмады.</string>
+    <string name="channel_notices">Сақталған жазбалар</string>
+    <string name="channel_recording">Соңғы сәттерді жазу іске қосылды</string>
+    <string name="empty_library">ойындар әлі жоқ. Play Store дүкенінен немесе Linux контейнерінде орнатылған ойындар осында көрсетіледі.</string>
+    <string name="empty_search">\"%1$s\" ойыны ойнатылмады.</string>
+    <string name="hint_options">Опциялар</string>
+    <string name="hint_search">Іздеу</string>
+    <string name="length_minutes">%1$d мин</string>
+    <string name="length_seconds">%1$d секунд</string>
+    <string name="replay_chip_off">Соңғы сәттерді жазу</string>
+    <string name="replay_chip_on">Соңғы сәттерді жазу</string>
+    <string name="replay_failed">Қайта ойнату тоқтатылды. Жазуды жалғастыру үшін оны қайта қосыңыз.</string>
+    <string name="replay_length">Ұзақтығы</string>
+    <string name="replay_length_capped">Осы қаулыда жад %1$s-ге дейін еркін сақталады, сондықтан қалпына келтіру %1$s күйінде қалады.</string>
+    <string name="replay_length_custom">Басқа ұзындық (1:30 немесе 1,5)</string>
+    <string name="replay_length_min">Қысқарту уақыты %1$d секунд.</string>
+    <string name="replay_length_wrong">Түрту минуттары мен секундтары, мысалы, 1:30, немесе 1,5 минут.</string>
+    <string name="replay_max_length">Осы қаулыда төлем %1$s деңгейіне дейін созылуы мүмкін.</string>
+    <string name="replay_no_encoder">Қайта ойнату үшін графикалық картаның видео конвертері қажет, ол бұл компьютерде жоқ немесе өшірілмеген.</string>
+    <string name="replay_recording_text">Соңғы %1$s батырмасын басыңыз.</string>
+    <string name="replay_recording_title">Соңғы сәттерді жазу</string>
+    <string name="replay_resolution">Ажыратымдылық</string>
+    <string name="replay_restarted">Қалпына келтіру жаңа параметрлерден басталды.</string>
+    <string name="replay_save">Жазуды сақтау</string>
+    <string name="replay_save_failed">Қалпына келтіру мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="replay_saved">Негізгі / Лайфстайл / Техно / Кинотеатрларда қайта ойнау.</string>
+    <string name="replay_status_off">Соңғы сәттерді жазу аяқталды.</string>
+    <string name="replay_status_recording">Қайта ойнату жалғасуда. Оны осы жерден немесе хабарландырудан сақтаңыз.</string>
+    <string name="replay_summary">Экранның соңғы сәттерін және дыбысты сақтаңыз, фильмдерде / қайта ойнатуларда сақтауға дайын.</string>
+    <string name="replay_title">Соңғы сәттерді жазу</string>
+    <string name="replay_turn_off">Өшіру</string>
+    <string name="replay_turn_on">Қосылсын</string>
+    <string name="resolution_screen">Экран</string>
+    <string name="search_hint">Ойын атауы</string>
+    <string name="shelf_android">Android ойындары</string>
+    <string name="shelf_linux">Linux ойындары</string>
+</resources>

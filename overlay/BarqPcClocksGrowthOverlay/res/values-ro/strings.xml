@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Apelare analogică cu numere mari</string>
+    <string name="clock_bignum_name">Numere mari</string>
+    <string name="clock_calligraphy_description">Numere cu caractere serife</string>
+    <string name="clock_calligraphy_name">Caligrafie</string>
+    <string name="clock_growth_description">Cifre înalte cu tăieturi de șablon</string>
+    <string name="clock_growth_name">Stilul stencilului</string>
+    <string name="clock_inflate_description">Cifre care se suprapun</string>
+    <string name="clock_inflate_name">Stil balon</string>
+    <string name="clock_metro_description">Digituri trasate ca linii de tranzit</string>
+    <string name="clock_metro_name">Transport public</string>
+    <string name="clock_numoverlap_description">Mari cifre care se suprapun în două culori</string>
+    <string name="clock_numoverlap_name">Suprapunere</string>
+    <string name="clock_weather_description">Ora cu data și vremea</string>
+    <string name="clock_weather_name">Meteo</string>
+</resources>

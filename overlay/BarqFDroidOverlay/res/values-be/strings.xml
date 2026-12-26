@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apk_permissions_mismatch">Праграма мае нечаканы дазвол: %s</string>
+    <string name="collapse">Згарнуць</string>
+    <string name="expand">Разгарнуць</string>
+    <string name="export_log_error">Памылка захавання журнала</string>
+    <string name="export_log_success">Logcat паспяхова захаваны</string>
+    <string name="no_handler_app_generic">У вас няма даступных праграм, якія могуць справіцца з гэтым.</string>
+    <string name="pref_export_log_summary">Стварае файл з выхадам з часопіса, карысным для адладкі. Асцярожна, ён можа ўтрымліваць канфідэнцыйную інфармацыю!</string>
+    <string name="preferForeign">Аддавайце перавагу замежным люстэркам</string>
+    <string name="preferForeignSummary">Паспрабуйце люстэрка, якое знаходзіцца за межамі вашай краіны, напрыклад, калі знешняя абарона мацней.</string>
+    <string name="repo_archive_check">Праверка архіва</string>
+    <string name="repo_archive_unknown">Гэты рэпазітар, здаецца, не мае архіва.</string>
+    <string name="repo_basic_auth_title">Базавая аўтабіяграфія</string>
+    <string name="repo_confirm_delete_mirror_body">Вы можаце працягваць ўсталёўваць праграмы з гэтага рэпазітара з дапамогай іншых люстэркаў.</string>
+    <string name="repo_details_info_text">Рэпазітар з\'яўляецца крыніцай праграм. Люстэркі выкарыстоўваюцца для распаўсюджвання нагрузкі запампоўкі праграм на некалькіх серверах. Люстэркі, размешчаныя бліжэй да вас, могуць быць хутчэйшымі. Афіцыйныя люстэркі вызначаюцца ўладальнікам рэпазітара. Яны не могуць быць выдалены, толькі адключаныя. Вы можаце вызначыць дадатковыя прыстасаваныя люстэркі, дадаўшы іх гэтак жа, як звычайны рэпазітар.</string>
+    <string name="zxing_app_name">Сканер штрых-кода</string>
+    <string name="zxing_msg_camera_framework_bug">На жаль, Android-камера сутыкнулася з праблемай. Магчыма, спатрэбіцца перазапусціць прыладу.</string>
+    <string name="zxing_msg_default_status">Змесціце штрых-код ўнутры аглядальніка, каб сканіраваць яго.</string>
+</resources>

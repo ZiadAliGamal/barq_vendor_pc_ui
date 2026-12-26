@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_menu_space_shortcut_label">espaciu</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="copy_completed">Copióse</string>
+    <string name="downloading_description_m3">Descargando...</string>
+    <string name="empty_trash_banner_button">Balerar la papelera</string>
+    <string name="file_name_hint">Nome del ficheru</string>
+    <string name="file_open_in_trash_dialog_restore_action_button">Restaurar</string>
+    <string name="file_operation_rejected_m3">L\'aición nun ta sofitada</string>
+    <string name="get_info_unknown_file_type">Desconozse</string>
+    <string name="item_view_role_description">Tabulador</string>
+    <string name="job_progress_item_byte_progress">%1$s de %2$s</string>
+    <string name="job_progress_item_canceled">Encaboxáu</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
+    <string name="menu_move_to_trash">Tirar a la papelera</string>
+    <string name="menu_refresh">Anovar</string>
+    <string name="menu_restore_from_trash">Restaurar</string>
+    <string name="metadata_address">Llocalización</string>
+    <string name="metadata_camera">Cámara</string>
+    <string name="metadata_dimensions">Dimensiones</string>
+    <string name="metadata_duration">Duración</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Comprobación parcial</string>
+    <string name="new_archive_file_name_2">Archivu</string>
+    <string name="no_results_m3">Nun hai resultaos coincidentes</string>
+    <string name="overwrite_file_confirmation_positive_button">Sustituyir</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+    <string name="peek_metadata_date_modified">Data de modificación</string>
+    <string name="peek_metadata_header_title">Detalles</string>
+    <string name="root_trash">Papelera</string>
+    <string name="sort_dimension_summary">Descripción</string>
+    <string name="summary_consent_ok_button">Activar</string>
+    <string name="summary_consent_remind_later_button">Agora non</string>
+    <string name="sync_error_description_m3">Nun se pudo sincronizar</string>
+    <string name="synced_description_m3">Sincronizáu</string>
+    <string name="upload_description_m3">Disponible pa sincronizar</string>
+    <string name="uploading_description_m3">Cargando...</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pregled PDF-a</string>
+    <string name="download">Preuzmi</string>
+    <string name="download_error">Pogreška prilikom preuzimanja datoteke</string>
+    <string name="download_successful">Preuzmite uspješno</string>
+    <string name="find_in_page">Pronađite na stranici</string>
+    <string name="open_with">Otvori s…</string>
+    <string name="pdf_document">PDF dokument</string>
+    <string name="print">Ispiši</string>
+    <string name="share">Dijeli</string>
+</resources>

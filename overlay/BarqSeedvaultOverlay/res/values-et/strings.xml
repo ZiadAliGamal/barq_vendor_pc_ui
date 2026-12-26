@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_contributing_organizations_content">Cayxi Instituut CalyxOS NGI0 PET Fund by NLnet NGI0 Trust Fund by NLnet</string>
+    <string name="backup_app_check_error_has_snapshots">Leidsime %1$d varukoopiad, mõned neist on korrumpeerunud või neil on vigu. Allpool on varukoopiad, mida saab taastada.</string>
+    <string name="backup_app_check_error_only_broken_snapshots">Leidsime %1$d varukoopiad. Kuid kõik need olid rikutud. Käivitage edukas varundus ja proovige seejärel uuesti kontrollida.</string>
+    <string name="backup_app_check_success_intro">Leiti %1$d kataloogid ja %2$d%% nende andmetest (%3$s) kontrolliti edukalt:</string>
+    <string name="check_error_has_snapshots">Leidsime %1$d varukoopiad, mõned neist on rikutud või neil on vigu. Allpool on varukoopiad, mida saab (osaliselt) taastada.</string>
+    <string name="check_error_no_result">Üksikasjalike tulemusi ei leitud.. Kas viimasest kontrollist on möödunud palju aega? Proovi uuesti kontrollida.</string>
+    <string name="check_error_no_snapshots">Me ei leidnud varukoopiat. Loo esmalt varukoopia ja proovi seejärel uuesti kontrollida.</string>
+    <string name="check_error_only_broken_snapshots">Leidsime %1$d varukoopiad. Kuid kõik need olid rikutud. Käivitage edukas varundus ja proovige seejärel uuesti kontrollida.</string>
+    <string name="check_error_snapshot">Sellel varukoopial on mõned vead. Võimalik, et saad selle osaliselt taastada.</string>
+    <string name="check_files_error">Varukoopia andmed on rikutud. Fail ei taastu täielikult.</string>
+    <string name="check_files_text">\"%s\" sisaldab järgmisi faile:</string>
+    <string name="check_files_title">Failid selles varunduses</string>
+    <string name="check_success_intro">Leiti %1$d kataloogid ja %2$d%% nende andmetest (%3$s) kontrolliti edukalt:</string>
+    <string name="content_remove">Eemalda</string>
+    <string name="mtrl_button_collapsed_content_description">Ahendatud</string>
+    <string name="mtrl_button_expanded_content_description">Laiendatud</string>
+    <string name="mtrl_button_overflow_icon_content_description">Ületäitemenüü</string>
+    <string name="nav_back">Tagasi navigeerimine</string>
+    <string name="nav_rail_collapsed_a11y_label">Ahendatud</string>
+    <string name="nav_rail_expanded_a11y_label">Laiendatud</string>
+    <string name="notification_check_error_text">Lisateabe saamiseks puuduta. %1$s kontrolliti keskmise kiirusega %2$s.</string>
+    <string name="notification_check_error_title">Leitud failide varundamise vead</string>
+    <string name="notification_check_finished_text">%1$s kontrolliti edukalt keskmise kiirusega %2$s.</string>
+    <string name="restore_restore_set_apks">Sisaldab %1$d rakendusi (%2$s)</string>
+    <string name="restore_restore_set_apks_no_size">Sisaldab %1$d rakendusi</string>
+    <string name="restore_restore_set_apps">Kas %1$d-rakendustel on kasutajaandmed (%2$s)</string>
+    <string name="restore_restore_set_apps_no_size">Kas %1$d-rakendustel on kasutajaandmed</string>
+    <string name="select_files_button_restore">Valitud failide taastamine</string>
+    <string name="select_files_number_of_files">%1$d fail(id)</string>
+    <string name="select_files_title">Taastatavate failide läbivaatamine</string>
+    <string name="settings_backup_nothing_selected_text">Te pole valinud varundamiseks midagi. Lülitage esmalt sisse „Minu rakenduste varundamine“ või „Minu failide varundamine“.</string>
+    <string name="settings_backup_nothing_selected_title">Mitte midagi varundada</string>
+    <string name="snapshots_empty">Faili varukoopiaid ei leitud, kuid pole midagi, mida saaks taastada.</string>
+    <string name="snapshots_error">Viga laadimisel</string>
+    <string name="snapshots_title">Saadaolevad faili varukoopiad</string>
+    <string name="storage_round_sync_summary_prefix">RoundSynci kaugjuhtimispult:</string>
+</resources>

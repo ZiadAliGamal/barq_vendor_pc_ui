@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Hliðstæðum hring með stórum tölum</string>
+    <string name="clock_bignum_name">Stórar tölur</string>
+    <string name="clock_calligraphy_description">Ítölsk serif-tákn</string>
+    <string name="clock_calligraphy_name">Símritun</string>
+    <string name="clock_growth_description">Stórir tölustafir með stencil-skornum</string>
+    <string name="clock_growth_name">Stencil stíl</string>
+    <string name="clock_inflate_description">Kringlóttir klippilyklar</string>
+    <string name="clock_inflate_name">Stillanlegur stíll</string>
+    <string name="clock_metro_description">Stafir teiknaðir sem flutningslínur</string>
+    <string name="clock_metro_name">Almenningssamgöngur</string>
+    <string name="clock_numoverlap_description">Stórir klippilyklar í tveimur litum</string>
+    <string name="clock_numoverlap_name">Yfirstrikun</string>
+    <string name="clock_weather_description">Tími með dagsetningu og veðri</string>
+    <string name="clock_weather_name">Veður</string>
+</resources>

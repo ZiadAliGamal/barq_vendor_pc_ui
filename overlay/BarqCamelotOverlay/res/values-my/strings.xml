@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF ကြည့်ရှုရေး</string>
+    <string name="download">ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="download_error">ဖိုင်ကို ဒေါင်းလုဒ်လုပ်နေစဉ် အမှားဖြစ်သည်</string>
+    <string name="download_successful">ဒေါင်းလုဒ်လုပ်ပြီးပြီ</string>
+    <string name="find_in_page">စာမျက်နှာတွင် ရှာဖွေရန်</string>
+    <string name="open_with">ဖွင့်ရန်…</string>
+    <string name="pdf_document">PDF စာရွက်စာတမ်း</string>
+    <string name="print">ပုံနှိပ်ရန်</string>
+    <string name="share">မျှဝေရန်</string>
+</resources>

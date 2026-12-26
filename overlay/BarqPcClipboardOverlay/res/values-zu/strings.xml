@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ibhodi lokunamathisela</string>
+    <string name="back">Emuva</string>
+    <string name="clear_all">Sula konke</string>
+    <string name="copied">Kukopishiwe. Namathisela nge-Ctrl+V.</string>
+    <string name="empty_hint">Kopisha umbhalo noma isithombe futhi kuvele lapha.</string>
+    <string name="empty_title">Akukho okukopishiwe</string>
+    <string name="history_size">Usayizi womlando webhodi lokunamathisela</string>
+    <string name="history_size_hint">Izinto ezindala ziyasuswa uma umlando ugcwele.</string>
+    <string name="history_size_items">%1$d izinto</string>
+    <string name="image">Isithombe</string>
+    <string name="panel_title">Ibhodi lokunamathisela</string>
+    <string name="remove">Susa</string>
+    <string name="settings">Izilungiselelo</string>
+</resources>

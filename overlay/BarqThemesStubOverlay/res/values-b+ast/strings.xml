@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavanda</string>
+    <string name="fruit1_color_name">Paleta amarilla y vermella de dos colores</string>
+    <string name="fruit2_color_name">Paleta de dos colores verde y naranxa</string>
+    <string name="fruit3_color_name">Paleta azul y verde de dos colores</string>
+    <string name="fruit4_color_name">Paleta rosca y azul de dos colores</string>
+    <string name="fruit5_color_name">Paleta de dos colores rosa y indigo</string>
+    <string name="red_color_name">Berry vermellu</string>
+    <string name="wht_color_name">Boira</string>
+</resources>

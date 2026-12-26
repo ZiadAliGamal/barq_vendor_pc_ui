@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Cadran analogique avec de grands chiffres</string>
+    <string name="clock_bignum_name">Grands chiffres</string>
+    <string name="clock_calligraphy_description">Chiffres du serif italique</string>
+    <string name="clock_calligraphy_name">Calligraphie</string>
+    <string name="clock_growth_description">Chiffres volumineux avec des coupures de pochoir</string>
+    <string name="clock_growth_name">Style du stencil</string>
+    <string name="clock_inflate_description">Chiffres qui se chevauchent</string>
+    <string name="clock_inflate_name">Style de ballon</string>
+    <string name="clock_metro_description">Chiffres tirés en tant que lignes de transit</string>
+    <string name="clock_metro_name">Transports publics</string>
+    <string name="clock_numoverlap_description">Grands chiffres qui se chevauchent en deux couleurs</string>
+    <string name="clock_numoverlap_name">Superposition</string>
+    <string name="clock_weather_description">Heure avec la date et la météo</string>
+    <string name="clock_weather_name">Météo</string>
+</resources>

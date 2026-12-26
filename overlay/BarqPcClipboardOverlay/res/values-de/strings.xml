@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zwischenablage</string>
+    <string name="back">Zurück</string>
+    <string name="clear_all">Alle löschen</string>
+    <string name="copied">Kopiert. Mit Strg + V einfügen.</string>
+    <string name="empty_hint">Kopiere einen Text oder ein Bild und es wird hier angezeigt.</string>
+    <string name="empty_title">Noch nicht kopiert</string>
+    <string name="history_size">Größe des Verlaufs der Zwischenablage</string>
+    <string name="history_size_hint">Ältere Elemente werden entfernt, wenn der Verlauf vollständig ist.</string>
+    <string name="history_size_items">%1$d Elemente</string>
+    <string name="image">Bild</string>
+    <string name="panel_title">Zwischenablage</string>
+    <string name="remove">Entfernen</string>
+    <string name="settings">Einstellungen</string>
+</resources>

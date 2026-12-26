@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="family_management_input_pwd">Unesite lozinku</string>
+    <string name="fido_ble_connecting">Povezuje se sa uređajem…</string>
+    <string name="fido_ble_generating">Čeka se veza…</string>
+    <string name="fido_qr_code_body">Koristite telefon ili tablet da biste skenirali ovaj QR kôd i dovršili prijavljivanje</string>
+    <string name="fido_sign_in_selection_continue">da biste nastavili da koristite %1$s</string>
+    <string name="fido_sign_in_selection_description">Pristupni ključ</string>
+    <string name="fido_sign_in_selection_title">Izaberite nalog</string>
+    <string name="fido_transport_selection_hybrid">Koristi drugi uređaj</string>
+    <string name="pref_auth_allow_find_devices_summary">Kada je omogućen, uređaj može da odgovori na obaveštenja Pronađi moj uređaj sa Google-a (potrebno je da se objavi u oblaku).</string>
+    <string name="pref_auth_allow_find_devices_title">Dozvoli odgovor na Google pokretača uređaja</string>
+    <string name="pref_device_attestation_app_allow_requests_summary">Dozvolite aplikaciji da zatraži potvrdu o uređaju</string>
+    <string name="pref_device_attestation_app_allow_requests_title">Dozvolite zahteve</string>
+    <string name="pref_location_timeline_summary">Povremeno snimajte informacije o lokaciji i učinite ih dostupnim u hronologiji Google mapa.</string>
+    <string name="pref_location_timeline_title">Omogućite istoriju lokacija</string>
+    <string name="pref_location_timeline_upload_summary">Sinhronizacija istorije lokacija na Google serverima, tako da se može prikazati na drugim uređajima.</string>
+    <string name="pref_location_timeline_upload_title">Sinhronizacija na Google nalog</string>
+    <string name="prefcat_device_attestation_apps_title">Aplikacije koje koriste atestaciju uređaja</string>
+    <string name="prefcat_location_timeline_title">Vremenski okvir za Google mape</string>
+    <string name="service_name_device_attestation">Atestacija uređaja</string>
+</resources>

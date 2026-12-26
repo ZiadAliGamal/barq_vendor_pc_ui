@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">در حال بارگیری…</string>
+    <string name="file_operation_rejected_m3">اقدام پشتیبانی نمی شود</string>
+    <string name="no_results_m3">نتیجه منطبقی پیدا نشد</string>
+    <string name="sync_error_description_m3">همگام سازی نشد</string>
+    <string name="synced_description_m3">همگام سازی شده</string>
+    <string name="upload_description_m3">دردسترس برای همگام سازی</string>
+    <string name="uploading_description_m3">درحال بارگذاری…</string>
+</resources>

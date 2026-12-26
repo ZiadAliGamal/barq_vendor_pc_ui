@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">parentesia</string>
+    <string name="mtrl_button_collapsed_content_description">Tolestuta</string>
+    <string name="mtrl_button_expanded_content_description">Zabalduta</string>
+    <string name="mtrl_button_overflow_icon_content_description">Luzapen-menua</string>
+    <string name="nav_rail_collapsed_a11y_label">Tolestuta</string>
+    <string name="nav_rail_expanded_a11y_label">Zabalduta</string>
+</resources>

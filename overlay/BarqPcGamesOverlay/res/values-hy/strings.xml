@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Հավելվածի մասին</string>
+    <string name="action_key_mapper">Ստեղնաշարի հավելված</string>
+    <string name="action_play">Նվագարկել</string>
+    <string name="action_uninstall">Ապատեղադրել</string>
+    <string name="app_name">Խաղեր</string>
+    <string name="cannot_open">Չհաջողվեց բացել %1$s-ը:</string>
+    <string name="channel_notices">Պահված տեսանյութեր</string>
+    <string name="channel_recording">Վերջին պահերի նկարագրումն աշխատում է</string>
+    <string name="empty_library">Չհաջողվեց տեղադրել ձեզ Google Store-ից կամ Լինուքսի կոնտեյներից մեկում։</string>
+    <string name="empty_search">Համաժամացումը համընկնում է «%1$s» սարքի հետ։</string>
+    <string name="hint_options">Տարբերակներ</string>
+    <string name="hint_search">Որոնել</string>
+    <string name="length_minutes">%1$d րոպե</string>
+    <string name="length_seconds">%1$d վայրկյան</string>
+    <string name="replay_chip_off">Վերջին պահերի նկարագրում</string>
+    <string name="replay_chip_on">Վերջին պահերի նկարագրում</string>
+    <string name="replay_failed">Վերակայել։ Նորից միացրեք՝ տեսագրումը պահելու համար։</string>
+    <string name="replay_length">Աշխատասեղան</string>
+    <string name="replay_length_capped">Այս վերահասցեավորման ընթացքում հիշողության ազատությունը թույլ է տալիս վերահասցեավորել %1$s սարքը։</string>
+    <string name="replay_length_custom">Այլ երկարություն՝ 300 կամ 15</string>
+    <string name="replay_length_min">Ամենահեռավոր վերահասցեավորումը %1$d վայրկյան է:</string>
+    <string name="replay_length_wrong">Մուտքագրեք րոպեներ եւ վայրկյաններ, օրինակ՝ 1.30 կամ րոպե, օրինակ՝ 15:</string>
+    <string name="replay_max_length">Այս կարգավորումից հետո վերաբեռնումը կարող է շարունակվել մինչեւ %1$s։</string>
+    <string name="replay_no_encoder">Պահանջվում է հիշողության քարտի օպերատորը, որն այս PCC-ը չունի կամ անջատել է։</string>
+    <string name="replay_recording_text">Պահվում է %1$s հավելվածը:</string>
+    <string name="replay_recording_title">Վերջին պահերի նկարագրումը միացված է</string>
+    <string name="replay_resolution">Լուծաչափ</string>
+    <string name="replay_restarted">Նոր կարգավորումների միջոցով վերահասցեավորումը սկսվեց։</string>
+    <string name="replay_save">Պահել տեսագրությունը</string>
+    <string name="replay_save_failed">Չհաջողվեց պահել։ Նորից փորձեք։</string>
+    <string name="replay_saved">Վերականգնումը պահվեց Մոնտեգյուներում։</string>
+    <string name="replay_status_off">Վերջին պահերի նկարագրումը անջատված է:</string>
+    <string name="replay_status_recording">Պատասխանը միացված է։ Պահեք այն այստեղ կամ դրա ծանուցումից։</string>
+    <string name="replay_summary">Պահվում է է էկրանի եւ ձայնի վերջին պահը, պատրաստ է պահել Microsoft-ում։</string>
+    <string name="replay_title">Վերջին պահերի նկարագրում</string>
+    <string name="replay_turn_off">Անջատել</string>
+    <string name="replay_turn_on">Միացնել</string>
+    <string name="resolution_screen">Էկրան</string>
+    <string name="search_hint">Խաղային անվանում</string>
+    <string name="shelf_android">Android խաղեր</string>
+    <string name="shelf_linux">Լինուքսի խաղեր</string>
+    <string name="source_linux">Լինուքս, %1$s</string>
+</resources>

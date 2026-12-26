@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ਐਪ ਜਾਣਕਾਰੀ</string>
+    <string name="action_key_mapper">ਗੇਮਾਂ ਲਈ ਕੀ-ਬੋਰਡ ਮੈਪਿੰਗ</string>
+    <string name="action_play">ਪਲੇ ਕਰੋ</string>
+    <string name="action_uninstall">ਅਣਸਥਾਪਤ ਕਰੋ</string>
+    <string name="app_name">ਗੇਮਾਂ</string>
+    <string name="cannot_open">%1$s ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ।</string>
+    <string name="channel_notices">ਰੱਖਿਅਤ ਕੀਤੇ ਰਿਕਾਰਡਿੰਗ</string>
+    <string name="channel_recording">ਆਖਰੀ ਪਲਾਂ ਦੀ ਰਿਕਾਰਡਿੰਗ ਚੱਲ ਰਹੀ ਹੈ</string>
+    <string name="empty_library">ਹਾਲੇ ਕੋਈ ਗੇਮ ਨਹੀਂ। ਤੁਸੀਂ Play Store ਤੋਂ ਸਥਾਪਤ ਕਰਦੇ ਹੋ ਜਾਂ ਇੱਥੇ Linux ਕੰਟੇਨਰ ਵਿੱਚ ਦਿਖਾਏ ਜਾਂਦੇ ਹੋ।</string>
+    <string name="empty_search">ਕੋਈ ਖੇਡ \"%1$s\" ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ।</string>
+    <string name="hint_options">ਵਿਕਲਪ</string>
+    <string name="hint_search">ਖੋਜ</string>
+    <string name="length_minutes">%1$d ਮਿੰਟ</string>
+    <string name="length_seconds">%1$d ਸਕਿੰਟ</string>
+    <string name="replay_chip_off">ਪਿਛਲੇ ਪਲਾਂ ਦਾ ਰਿਕਾਰਡਿੰਗ ਕਰੋ</string>
+    <string name="replay_chip_on">ਪਿਛਲੇ ਪਲਾਂ ਦਾ ਰਿਕਾਰਡਿੰਗ</string>
+    <string name="replay_failed">ਰੀਪਲੇਟਿੰਗ ਬੰਦ ਕੀਤੀ ਗਈ। ਰਿਕਾਰਡਿੰਗ ਜਾਰੀ ਰੱਖਣ ਲਈ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰੋ।</string>
+    <string name="replay_length">ਅੰਤਰਾਲ</string>
+    <string name="replay_length_capped">ਇਸ ਰੈਜ਼ੋਲੇਸ਼ਨ \'ਤੇ ਮੁਫ਼ਤ ਮੈਮੋਰੀ %1$s \'ਤੇ ਪਹੁੰਚ ਕਰਦੀ ਹੈ, ਇਸਕਰਕੇ ਮੁੜ-ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ %1$s ਨੂੰ ਰੱਖਿਅਤ ਕੀਤਾ ਜਾਵੇਗਾ।</string>
+    <string name="replay_length_custom">ਹੋਰ ਲੰਬਾਈ (1.1 ਜਾਂ 1,5)</string>
+    <string name="replay_length_min">ਸਭ ਤੋਂ ਛੋਟੀ ਵਾਰ ਖੇਡ %1$d ਸਕਿੰਟ ਹੈ।</string>
+    <string name="replay_length_wrong">ਮਿੰਟ ਅਤੇ ਸਕਿੰਟ ਟਾਈਪ ਕਰੋ, ਜਿਵੇਂ ਕਿ 1.5 ਮਿੰਟ।</string>
+    <string name="replay_max_length">ਇਸ ਰੈਜ਼ੋਲੇਸ਼ਨ \'ਤੇ, ਦੁਬਾਰਾ ਖੇਡ %1$s \'ਤੇ ਰੱਖਿਅਤ ਹੋ ਸਕਦੀ ਹੈ।</string>
+    <string name="replay_no_encoder">ਗਰਾਫਿਕਸ ਕਾਰਡ ਦੇ ਵੀਡੀਓ ਇੰਕੋਡਰ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ PC ਵਿੱਚ ਨਹੀਂ ਹੈ ਜਾਂ ਬੰਦ ਹੈ।</string>
+    <string name="replay_recording_text">ਆਖਰੀ %1$s ਨੂੰ ਰੱਖਿਅਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।</string>
+    <string name="replay_recording_title">ਪਿਛਲੇ ਪਲਾਂ ਦੀ ਰਿਕਾਰਡਿੰਗ ਚਾਲੂ ਹੈ</string>
+    <string name="replay_resolution">ਰੈਜ਼ੋਲਿਊਸ਼ਨ</string>
+    <string name="replay_restarted">ਨਵੀਂਆਂ ਸੈਟਿੰਗਾਂ ਨਾਲ ਰੀ-प्ले ਕਰਨਾ ਸ਼ੁਰੂ ਕੀਤਾ ਗਿਆ।</string>
+    <string name="replay_save">ਰਿਕਾਰਡ ਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="replay_save_failed">ਰੀਪਲੇਟ ਨੂੰ ਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="replay_saved">ਫਿਲਮਾਂ/ਰੈਪਾਂ ਵਿੱਚ ਰੱਖਿਅਤ ਕੀਤੇ ਮੁੜ-ਚਲਾਓ।</string>
+    <string name="replay_status_off">ਪਿਛਲੇ ਪਲਾਂ ਦੀ ਰਿਕਾਰਡਿੰਗ ਬੰਦ ਹੈ।</string>
+    <string name="replay_status_recording">ਰੀਪਲੇਅ ਚਾਲੂ ਹੈ। ਇਸਨੂੰ ਇੱਥੇ ਤੋਂ ਜਾਂ ਇਸ ਦੀ ਸੂਚਨਾ ਤੋਂ ਰੱਖਿਅਤ ਕਰੋ।</string>
+    <string name="replay_summary">ਸਕ੍ਰੀਨ ਅਤੇ ਧੁਨੀ ਦੇ ਆਖ਼ਰੀ ਪਲਾਂ ਨੂੰ ਰੱਖਿਅਤ ਕਰਦੇ ਹਨ, ਫਿਲਮਾਂ/ਰੈਪਾਂ ਵਿੱਚ ਰੱਖਿਅਤ ਕਰਨ ਲਈ ਤਿਆਰ।</string>
+    <string name="replay_title">ਪਿਛਲੇ ਪਲਾਂ ਦਾ ਰਿਕਾਰਡਿੰਗ</string>
+    <string name="replay_turn_off">ਬੰਦ ਕਰੋ</string>
+    <string name="replay_turn_on">ਚਾਲੂ ਕਰੋ</string>
+    <string name="resolution_screen">ਸਕ੍ਰੀਨ</string>
+    <string name="search_hint">ਖੇਡ ਦਾ ਨਾਮ</string>
+    <string name="shelf_android">Android ਖੇਡਾਂ</string>
+    <string name="shelf_linux">Linux ਖੇਡਾਂ</string>
+    <string name="source_linux">ਲੀਨਕਸ, %1$s</string>
+</resources>

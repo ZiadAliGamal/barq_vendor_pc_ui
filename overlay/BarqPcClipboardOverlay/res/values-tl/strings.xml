@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Bumalik</string>
+    <string name="clear_all">I-clear lahat</string>
+    <string name="copied">I-copied. Paste ito gamit ang Ctrl+V.</string>
+    <string name="empty_hint">Kopyahin ang isang text o larawan at makikita rito.</string>
+    <string name="empty_title">Wala pang nakopya</string>
+    <string name="history_size">Laki ng history ng clipboard</string>
+    <string name="history_size_hint">Inaalis ang mga lumang item kapag puno na ang history.</string>
+    <string name="history_size_items">%1$d na item</string>
+    <string name="image">Larawan</string>
+    <string name="remove">Alisin</string>
+    <string name="settings">Mga Setting</string>
+</resources>

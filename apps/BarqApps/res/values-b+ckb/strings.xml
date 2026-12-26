@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ناوەندی ئەپەکان</string>
+    <string name="back">گەڕانەوە</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="close">داخستن</string>
+    <string name="compare_title">خێرایی سیستەمەکان</string>
+    <string name="compare_whole">ئەنجامی گشتی</string>
+    <string name="dark">تاریک</string>
+    <string name="failure_other">هەڵەیەک ڕوویدا. دووبارە هەوڵ بدەرەوە.</string>
+    <string name="fonts_title">فۆنتەکان</string>
+    <string name="install">دامەزراندن</string>
+    <string name="light">ڕووناک</string>
+    <string name="no_limit">بێ سنوور</string>
+    <string name="off">ناچالاکە</string>
+    <string name="part_there">دامەزراوە</string>
+    <string name="ready">ئامادەیە</string>
+    <string name="remove">سڕینەوە</string>
+    <string name="startup_search">گەڕان</string>
+    <string name="startup_title">ئەپەکانی دەستپێکردن</string>
+    <string name="stop">ڕاگرتن</string>
+    <string name="test_memory">بیرگە</string>
+    <string name="try_again">دووبارە هەوڵ بدەرەوە</string>
+    <string name="turn_on">چالاککردن</string>
+    <string name="update">نوێکردنەوە</string>
+    <string name="version">وەشانی %1$s</string>
+    <string name="windows_general">گشتی</string>
+    <string name="windows_language">زمان</string>
+    <string name="windows_look">ڕەنگەکان</string>
+    <string name="windows_sound">دەنگ</string>
+    <string name="windows_tasks">بەڕێوەبەری ئەرکەکان</string>
+    <string name="windows_title">بەرنامەکانی Windows</string>
+    <string name="works_sound">دەنگ</string>
+    <string name="digits_title">شێوەی ژمارەکان</string>
+    <string name="digits_summary">123 یان ژمارەکانی زمانەکەت</string>
+    <string name="digits_text">ژمارەکان لە سیستەم و ئەپەکانتدا چۆن دەردەکەون</string>
+    <string name="digits_note">هەندێک ئەپ، وەک یاری و لاپەڕەی وێب و پرۆگرامەکانی Windows و Ubuntu و Mac، خۆیان ژمارەکانیان دەکێشن و لەوانەیە پەیڕەوی ئەمە نەکەن.</string>
+</resources>

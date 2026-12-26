@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antitetherednet">टेदरेड नेटवर्क सेवाएं</string>
+    <string name="antitetherednetlist">यह ऐप्लिकेशन पूरी तरह से नेटवर्क सेवा के एक खास उदाहरण पर निर्भर करता है</string>
+    <string name="apk_permissions_mismatch">ऐप्लिकेशन ने अप्रत्याशित अनुमति दी है: %s</string>
+    <string name="auto_update_time">सबसे पहले अगला अपडेट: %s</string>
+    <string name="auto_update_time_past">शर्तें पूरी होने पर अगला अपडेट</string>
+    <string name="collapse">छोटा करें</string>
+    <string name="expand">बड़ा करें</string>
+    <string name="menu_share_apk">एपीके फ़ाइल शेयर करें</string>
+    <string name="no_handler_app_generic">आपके पास ऐसा कोई ऐप्लिकेशन नहीं है जो इसे संभाल सके.</string>
+    <string name="preferForeign">विदेशी मिरर पसंद करें</string>
+    <string name="preferForeignSummary">पहले अपने देश के बाहर स्थित दर्पण आज़माएं, उदाहरण के लिए, अगर विदेशी सुरक्षा मजबूत है.</string>
+    <string name="repo_and_mirror_add_both_info">जिस यूआरएल को आप जोड़ने की कोशिश कर रहे हैं (%s) वह नया रिपॉजिटरी का दर्पण है. मूल भंडार और दर्पण दोनों को जोड़ा जाएगा.</string>
+    <string name="repo_archive_check">संग्रह की जांच करें</string>
+    <string name="repo_archive_failed">मौजूदा समय में आर्काइव रेपो उपलब्ध नहीं है</string>
+    <string name="repo_archive_toggle">रिपॉजिटरी आर्काइव</string>
+    <string name="repo_archive_toggle_description">संग्रहित ऐप्लिकेशन और ऐप्लिकेशन के पुराने वर्शन दिखाएं</string>
+    <string name="repo_archive_unknown">इस रिपॉजिटरी में कोई संग्रह नहीं है.</string>
+    <string name="repo_basic_auth_edit">बदलाव करें</string>
+    <string name="repo_basic_auth_password">पासवर्ड:*</string>
+    <string name="repo_basic_auth_title">बेसिक ऑथ</string>
+    <string name="repo_basic_auth_username">उपयोगकर्ता नाम: %s</string>
+    <string name="repo_confirm_delete_mirror_body">दूसरे मिरर का इस्तेमाल करके, आप इस रिपॉजिटरी से ऐप्लिकेशन इंस्टॉल करना जारी रख सकते हैं.</string>
+    <string name="repo_confirm_delete_mirror_title">मिरर मिटाएं?</string>
+    <string name="repo_details_info_text">एक रिपॉजिटरी, ऐप्लिकेशन का स्रोत है. कई सर्वरों पर डाउनलोड किए गए ऐप्लिकेशन के लोड को वितरित करने के लिए मिरर का इस्तेमाल किया जाता है. आपके आस-पास के दर्पण तेजी से हो सकते हैं. आधिकारिक दर्पण को रिपॉजिटरी के मालिक ने परिभाषित किया है. उन्हें मिटाया नहीं जा सकता, सिर्फ़ अक्षम किया जा सकता है. आप उन्हें एक सामान्य भंडार की तरह जोड़कर अतिरिक्त कस्टम मिरर परिभाषित कर सकते हैं.</string>
+    <string name="repo_disable_warning">इस रिपॉजिटरी को डिसेबल करने से सभी ऐप्लिकेशन की \"पसंदीदा\" स्थिति मिट जाएगी.</string>
+    <string name="repo_disable_warning_button">बंद करें</string>
+    <string name="repo_error_adding_archive">आर्काइव रिपॉजिटरी को सीधे नहीं जोड़ा जा सकता. सूची में मौजूद रिपॉजिटरी पर टैप करें और वहां मौजूद आर्काइव को सक्षम करें.</string>
+    <string name="repo_last_update_check">रीपो अपडेट के लिए आखिरी बार जांचें: %s</string>
+    <string name="repo_last_update_index">आखिरी रेपो अपडेट: %s</string>
+    <string name="repo_list_info_text">एक रिपॉजिटरी, ऐप्लिकेशन का स्रोत है. यह सूची वर्तमान में जोड़े गए सभी रिपॉजिटरी दिखाती है. अक्षम रिपॉजिटरी का इस्तेमाल नहीं किया जा सकता. अगर कोई ऐप्लिकेशन एक से ज़्यादा रिपॉजिटरी में है, तो सूची में ज़्यादा रिपॉजिटरी अपने-आप पसंद की जाती है. आप उन्हें लंबे समय तक दबाकर और खींचकर रिपॉजिटरी को फिर से व्यवस्थित कर सकते हैं.</string>
+    <string name="repo_list_info_title">रिपॉजिटरी सूची</string>
+    <string name="repo_mirror_exists">इस दर्पण को पहले ही जोड़ा जा चुका है (%s).</string>
+    <string name="repo_preview_included_apps">ऐप्लिकेशन शामिल हैं:</string>
+    <string name="repositories_last_update">पिछली बार अपडेट किया गया: %s</string>
+    <string name="repositories_last_update_never">कभी नहीं</string>
+    <string name="share_mirror">मिरर शेयर करें</string>
+    <string name="show_repository_qr">क्यूआर कोड को रीस्टोर करें</string>
+    <string name="swap_bluetooth_permissions">कृपया ब्लूटूथ या आस-पास के डिवाइस की अनुमति दें!</string>
+    <string name="warning_no_compat_versions">चुनी गई रिपॉजिटरी में कोई संगत ऐप्लिकेशन वर्शन नहीं है. अपडेट प्राप्त करने के लिए, संगत संस्करणों के साथ एक रिपॉजिटरी पसंद करें.</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 ऐप्लिकेशन</item>
+        <item quantity="other">%d ऐप्लिकेशन</item>
+    </plurals>
+</resources>

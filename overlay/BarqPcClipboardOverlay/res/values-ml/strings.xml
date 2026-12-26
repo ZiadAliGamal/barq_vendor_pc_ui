@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ക്ലിപ്പ്ബോർഡ്</string>
+    <string name="back">മടങ്ങുക</string>
+    <string name="clear_all">എല്ലാം മായ്‌ക്കുക</string>
+    <string name="copied">പകർത്തി. Ctrl+V ഉപയോഗിച്ച് ഒട്ടിക്കുക.</string>
+    <string name="empty_hint">ഒരു വാചകമോ ചിത്രമോ പകർത്തുക, അത് ഇവിടെ കാണിക്കുന്നു.</string>
+    <string name="empty_title">ഒന്നും ഇതുവരെ പകർത്തിയിട്ടില്ല</string>
+    <string name="history_size">ക്ലിപ്പ്ബോർഡ് ചരിത്രത്തിന്റെ വലുപ്പം</string>
+    <string name="history_size_hint">ചരിത്രം നിറയുമ്പോൾ പഴയ വസ്തുക്കൾ നീക്കം ചെയ്യപ്പെടും.</string>
+    <string name="history_size_items">%1$d ഇനങ്ങൾ</string>
+    <string name="image">ഇമേജ്</string>
+    <string name="panel_title">ക്ലിപ്പ്ബോർഡ്</string>
+    <string name="remove">നീക്കംചെയ്യുക</string>
+    <string name="settings">ക്രമീകരണം</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pano</string>
+    <string name="back">Geri</string>
+    <string name="clear_all">Tümünü temizle</string>
+    <string name="copied">Kopyalandı. Ctrl+V ile yapıştırın.</string>
+    <string name="empty_hint">Bir metni veya görüntüyü kopyalar ve burada gösterilir.</string>
+    <string name="empty_title">Henüz kopyalanmamış</string>
+    <string name="history_size">Pano geçmişinin boyutu</string>
+    <string name="history_size_hint">Geçmiş doluyken eski öğeler kaldırılır.</string>
+    <string name="history_size_items">%1$d öğe</string>
+    <string name="image">Resim</string>
+    <string name="panel_title">Pano</string>
+    <string name="remove">Kaldır</string>
+    <string name="settings">Ayarlar</string>
+</resources>

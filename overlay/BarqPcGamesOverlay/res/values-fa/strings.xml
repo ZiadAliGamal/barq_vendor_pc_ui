@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">اطلاعات برنامه</string>
+    <string name="action_key_mapper">نقشه برداری صفحه کلید برای بازی ها</string>
+    <string name="action_play">پخش</string>
+    <string name="action_uninstall">حذف نصب</string>
+    <string name="app_name">بازی‌ها</string>
+    <string name="cannot_open">%1$s باز نشد.</string>
+    <string name="channel_notices">ضبط های ذخیره شده</string>
+    <string name="channel_recording">ضبط آخرین لحظات درحال اجرا است</string>
+    <string name="empty_library">هنوز بازی ای وجود ندارد. بازی هایی که از «فروشگاه Play» یا در کانتینر لینوکس نصب می کنید در اینجا نشان داده می شوند.</string>
+    <string name="empty_search">بازی با «%1$s» مطابقت ندارد.</string>
+    <string name="hint_options">گزینه‌ها</string>
+    <string name="hint_search">جستجو</string>
+    <string name="length_minutes">%1$d دقیقه</string>
+    <string name="length_seconds">%1$d ثانیه</string>
+    <string name="replay_chip_off">ضبط آخرین لحظات خاموش</string>
+    <string name="replay_chip_on">ضبط آخرین لحظات روشن</string>
+    <string name="replay_failed">پخش مجدد متوقف شد. برای ادامه ضبط، آن را دوباره روشن کنید.</string>
+    <string name="replay_length">مدت زمان</string>
+    <string name="replay_length_capped">حافظه آزاد در این وضوح اجازه می دهد تا %1$s، بنابراین بازسازی %1$s را نگه می دارد.</string>
+    <string name="replay_length_custom">طول دیگر (1:30 یا 1,5)</string>
+    <string name="replay_length_min">کوتاه ترین نقل قول %1$d ثانیه است.</string>
+    <string name="replay_length_wrong">دقیقه ها و ثانیه ها را تایپ کنید، مثلاً 1: 30، یا دقیقه ها، مثلاً 1,5.</string>
+    <string name="replay_max_length">با این وضوح، بازپروری می تواند تا %1$s حفظ شود.</string>
+    <string name="replay_no_encoder">بازپخش به مبدل ویدئویی کارت گرافیک نیاز دارد که این رایانه آن را ندارد یا خاموش کرده است.</string>
+    <string name="replay_recording_text">نگه داشتن %1$s آخر.</string>
+    <string name="replay_recording_title">ضبط آخرین لحظات روشن است</string>
+    <string name="replay_resolution">وضوح</string>
+    <string name="replay_restarted">بازسازی با تنظیمات جدید شروع شد.</string>
+    <string name="replay_save">ذخیره کردن ضبط</string>
+    <string name="replay_save_failed">بازسازی ذخیره نشد. دوباره امتحان کنید.</string>
+    <string name="replay_saved">پخش مجدد در «فیلم/بازپخش» ذخیره شد.</string>
+    <string name="replay_status_off">ضبط آخرین لحظات خاموش است.</string>
+    <string name="replay_status_recording">پخش مجدد روشن است. آن را از اینجا یا از اعلان آن ذخیره کنید.</string>
+    <string name="replay_summary">آخرین لحظات صفحه نمایش و صدا را نگه می دارد و آماده ذخیره در «فیلم/بازپخش» است.</string>
+    <string name="replay_title">ضبط آخرین لحظات</string>
+    <string name="replay_turn_off">خاموش کردن</string>
+    <string name="replay_turn_on">روشن شود</string>
+    <string name="resolution_screen">صفحه‌نمایش</string>
+    <string name="search_hint">نام بازی</string>
+    <string name="shelf_android">بازی های Android</string>
+    <string name="shelf_linux">بازی های لینوکس</string>
+    <string name="source_linux">لینوکس، %1$s</string>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">دسترس‌پذیری</string>
+    <string name="all_apps_library_accessibility_short">دسترس‌پذیری</string>
+    <string name="all_apps_library_audio">موسیقی و صوت</string>
+    <string name="all_apps_library_audio_short">موسیقی</string>
+    <string name="all_apps_library_edit">ویرایش</string>
+    <string name="all_apps_library_edit_done">تمام</string>
+    <string name="all_apps_library_edit_hint">برنامه ای را نگه دارید و آن را روی پوشه دیگری رها کنید</string>
+    <string name="all_apps_library_folder_hint">برای خارج کردن برنامه از پوشه، آن را بیرون بکشید</string>
+    <string name="all_apps_library_games">بازی‌ها</string>
+    <string name="all_apps_library_games_short">بازی‌ها</string>
+    <string name="all_apps_library_images">عکس و تصویر</string>
+    <string name="all_apps_library_images_short">تصاویر</string>
+    <string name="all_apps_library_internet">اینترنت</string>
+    <string name="all_apps_library_internet_short">اینترنت</string>
+    <string name="all_apps_library_linux">برنامه‌های Linux</string>
+    <string name="all_apps_library_maps">نقشه و پیمایش</string>
+    <string name="all_apps_library_maps_short">نقشه</string>
+    <string name="all_apps_library_mode_categories">دسته‌ها</string>
+    <string name="all_apps_library_mode_tiles">کاشی های تنظیمات سریع</string>
+    <string name="all_apps_library_news">اخبار و خواندن</string>
+    <string name="all_apps_library_news_short">اخبار</string>
+    <string name="all_apps_library_other">غیره</string>
+    <string name="all_apps_library_other_short">غیره</string>
+    <string name="all_apps_library_productivity">بهره وری و امور مالی</string>
+    <string name="all_apps_library_productivity_short">بهره‌وری</string>
+    <string name="all_apps_library_recent">اخیراً اضافه شده است</string>
+    <string name="all_apps_library_recent_short">اخیر</string>
+    <string name="all_apps_library_social">اجتماعی و ارتباطات</string>
+    <string name="all_apps_library_social_short">اجتماعی</string>
+    <string name="all_apps_library_stores">فروشگاه های برنامه</string>
+    <string name="all_apps_library_stores_short">فروشگاه های برنامه</string>
+    <string name="all_apps_library_system">سیستم</string>
+    <string name="all_apps_library_system_short">سیستم</string>
+    <string name="all_apps_library_utilities">کاروری‌ها</string>
+    <string name="all_apps_library_utilities_short">کاروری‌ها</string>
+    <string name="all_apps_library_video">فیلم و ویدیو</string>
+    <string name="all_apps_library_video_short">ویدیو</string>
+    <string name="all_apps_search_files">فایل‌ها</string>
+    <string name="all_apps_search_settings">تنظیمات</string>
+    <string name="desktop_arrange_label">تنظیم براساس نام</string>
+    <string name="desktop_change_wallpaper_label">تغییر کاغذدیواری</string>
+    <string name="desktop_empty_trash_label">خالی کردن حذف‌شده‌ها</string>
+    <string name="desktop_files_cut_label">برش</string>
+    <string name="desktop_files_no_app">هیچ برنامه ای این فایل را باز نمی کند.</string>
+    <string name="desktop_files_open_with_label">باز کردن با</string>
+    <string name="desktop_files_show_in_files_label">نمایش در فایل ها</string>
+    <string name="desktop_grid_automatic">خودکار</string>
+    <string name="desktop_grid_columns_title">ستون های نمادها در رومیزی</string>
+    <string name="desktop_grid_rows_title">ردیف های نمادها در رومیزی</string>
+    <string name="desktop_icon_size_large">بزرگ</string>
+    <string name="desktop_icon_size_medium">متوسط</string>
+    <string name="desktop_icon_size_small">کوچک</string>
+    <string name="desktop_icon_size_title">اندازه نماد رومیزی</string>
+    <string name="desktop_paste_failed">برخی موارد جای گذاری نشد. دوباره امتحان کنید.</string>
+    <string name="desktop_paste_label">جای‌گذاری</string>
+    <string name="drawer_default_view_title">باز کردن کشوی برنامه در</string>
+    <string name="handoff_suggestion_label">%1$s در %2$s</string>
+    <string name="icon_edit_change_icon">تغییر نماد</string>
+    <string name="icon_edit_image_failed">نمی توان از این تصویر استفاده کرد.</string>
+    <string name="icon_edit_label">ویرایش</string>
+    <string name="icon_edit_name_hint">نام</string>
+    <string name="icon_edit_pack_empty">نمادهایی پیدا نشد.</string>
+    <string name="icon_edit_pack_search">جستجوی نمادها</string>
+    <string name="icon_edit_pick_title">انتخاب نماد</string>
+    <string name="icon_edit_reset">بازنشانی</string>
+    <string name="icon_edit_save">ذخیره</string>
+    <string name="icon_edit_source_app">نماد برنامه</string>
+    <string name="icon_edit_source_gallery">گالری یا فایل ها</string>
+    <string name="icon_edit_title">ویرایش برنامه</string>
+    <string name="icon_pack_system_default">پیش‌فرض سیستم</string>
+    <string name="icon_pack_title">بسته نماد</string>
+    <string name="manage_windows_icon_text">باز کردن پنجره %1$d</string>
+    <string name="minimize_app_taskbar">کوچک کردن</string>
+    <string name="move_to_new_desk_taskbar">رفتن به میز کار جدید</string>
+    <string name="mtrl_button_overflow_icon_content_description">منو سرریز</string>
+    <string name="open_in_new_desk_taskbar">باز کردن در میز کار جدید</string>
+    <string name="overview_desk_drop_label">میز کار مجازی %1$d</string>
+    <string name="pc_bar_menu_settings">تنظیمات نوار وظیفه</string>
+    <string name="pc_bar_menu_task_manager">مدیر وظیفه</string>
+    <string name="pc_hide_bar">پنهان کردن نوار وظیفه</string>
+    <string name="pc_phone_hub_away">Barq Connect: تلفن متصل نیست</string>
+    <string name="pc_phone_hub_battery">Barq Connect: تلفن در %1$d٪</string>
+    <string name="pc_phone_hub_connected">Barq Connect: تلفن متصل است</string>
+    <string name="pc_show_bar">نگه داشتن نوار وظیفه نشان داده شده</string>
+    <string name="remove_from_desktop_label">برداشتن از میز کار</string>
+    <string name="send_to_desktop_label">ارسال به رومیزی</string>
+    <string-array name="drawer_default_view_entries">
+        <item>آخرین استفاده</item>
+        <item>دسته‌ها</item>
+        <item>کاشی های تنظیمات سریع</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

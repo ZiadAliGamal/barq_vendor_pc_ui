@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exit_button_label">Scarte</string>
+    <string name="in_progress">In cors</string>
+    <string name="indeterminate">Parzialmente controllato</string>
+    <string name="not_selected">No selezionât</string>
+    <string name="selected">Selezionât</string>
+    <string name="state_empty">Vueit</string>
+    <string name="switch_role">Passe a</string>
+</resources>

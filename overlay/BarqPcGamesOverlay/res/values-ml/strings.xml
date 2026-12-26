@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ആപ്പ് വിവരം</string>
+    <string name="action_key_mapper">ഗെയിമുകൾക്കുള്ള കീബോർഡ് മാപ്പിംഗ്</string>
+    <string name="action_play">പ്ലേ ചെയ്യുക</string>
+    <string name="action_uninstall">അൺഇൻസ്‌റ്റാൾ ചെയ്യുക</string>
+    <string name="app_name">ഗെയിമുകൾ</string>
+    <string name="cannot_open">%1$s തുറക്കാനായില്ല.</string>
+    <string name="channel_notices">റെക്കോർഡുചെയ് തു</string>
+    <string name="channel_recording">അവസാന നിമിഷങ്ങളുടെ റെക്കോർഡിംഗ് പ്രവർത്തിക്കുന്നു</string>
+    <string name="empty_library">ഗെയിമുകൾ ഇതുവരെയില്ല. നിങ്ങൾ പ്ലേ സ്റ്റോറിൽ നിന്നോ ഒരു ലിനക്സ് കണ്ടെയ്നറിൽ നിന്നോ ഇൻസ്റ്റാൾ ചെയ്യുന്ന ഗെയിമുകൾ ഇവിടെ കാണിക്കുന്നു.</string>
+    <string name="empty_search">\"%1$s\" എന്ന താളിലേക്കുള്ള കണ്ണികൾ</string>
+    <string name="hint_options">ഓപ്‌ഷനുകൾ</string>
+    <string name="hint_search">തിരയുക</string>
+    <string name="length_minutes">%1$d മി.</string>
+    <string name="length_seconds">%1$d സെക്കൻഡ്</string>
+    <string name="replay_chip_off">അവസാന നിമിഷങ്ങളുടെ റെക്കോർഡിംഗ് ഓഫ്</string>
+    <string name="replay_chip_on">അവസാന നിമിഷങ്ങളുടെ റെക്കോർഡിംഗ്</string>
+    <string name="replay_failed">വീണ്ടും പ്ലേ ചെയ്യുക. റെക്കോർഡിംഗ് തുടരാൻ അത് വീണ്ടും ഓണാക്കുക.</string>
+    <string name="replay_length">ദൈർഘ്യം</string>
+    <string name="replay_length_capped">ഈ റെസല്യൂഷനിൽ സൌജന്യ മെമ്മറി %1$s വരെ അനുവദിക്കുന്നു, അതിനാൽ റീപ്ലേ %1$s സൂക്ഷിക്കുന്നു.</string>
+    <string name="replay_length_custom">മറ്റ് ദൈർഘ്യം (1:30 അല്ലെങ്കിൽ 1.5)</string>
+    <string name="replay_length_min">ഏറ്റവും കുറഞ്ഞ റീപ്ലേ %1$d സെക്കൻഡ് ആണ്.</string>
+    <string name="replay_length_wrong">1:30 അല്ലെങ്കിൽ മിനിറ്റ് പോലുള്ള മിനിറ്റുകളും സെക്കൻഡുകളും ടൈപ്പ് ചെയ്യുക.</string>
+    <string name="replay_max_length">ഈ റെസല്യൂഷനിൽ, റീപ്ലേ %1$s വരെ തുടരാൻ കഴിയും.</string>
+    <string name="replay_no_encoder">ഈ പിസി ഓണാക്കുകയോ ഓഫാക്കുകയോ ചെയ്യാത്ത ഗ്രാഫിക്സ് കാർഡിന്റെ വീഡിയോ എൻകോഡർ റീപ്ലേയ്ക്ക് ആവശ്യമാണ്.</string>
+    <string name="replay_recording_text">അവസാന %1$s സൂക്ഷിക്കുക.</string>
+    <string name="replay_recording_title">അവസാന നിമിഷങ്ങളുടെ റെക്കോർഡിംഗ്</string>
+    <string name="replay_resolution">റെസല്യൂഷൻ</string>
+    <string name="replay_restarted">പുതിയ ക്രമീകരണങ്ങളോടെയാണ് റീപ്ലേ ആരംഭിച്ചത്.</string>
+    <string name="replay_save">റെക്കോർഡിംഗ് സംരക്ഷിക്കുക</string>
+    <string name="replay_save_failed">റീപ്ലേ സംരക്ഷിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="replay_saved">സിനിമകളിലും റീപ്ലേകളിലും സേവ് ചെയ് തു.</string>
+    <string name="replay_status_off">അവസാന നിമിഷങ്ങളുടെ റെക്കോഡിംഗ് അവസാനിച്ചു.</string>
+    <string name="replay_status_recording">റീപ്ലേ നടക്കുന്നു. ഇവിടെ നിന്നോ അതിന്റെ അറിയിപ്പിൽ നിന്നോ ഇത് സംരക്ഷിക്കുക.</string>
+    <string name="replay_summary">സ്ക്രീനിന്റെയും ശബ്ദത്തിന്റെയും അവസാന നിമിഷങ്ങൾ സൂക്ഷിക്കുക, സിനിമകളിലും റീപ്ലേകളിലും സംരക്ഷിക്കാൻ തയ്യാറാണ്.</string>
+    <string name="replay_title">അവസാന നിമിഷങ്ങളുടെ റെക്കോർഡിംഗ്</string>
+    <string name="replay_turn_off">ഓഫാക്കുക</string>
+    <string name="replay_turn_on">ഓണാക്കുക</string>
+    <string name="resolution_screen">സ്‌ക്രീൻ</string>
+    <string name="search_hint">കളിയുടെ പേര്</string>
+    <string name="shelf_android">Android ഗെയിമുകൾ</string>
+    <string name="shelf_linux">ലിനക്സ് ഗെയിമുകൾ</string>
+    <string name="source_linux">ലിനക്സ്, %1$s</string>
+</resources>

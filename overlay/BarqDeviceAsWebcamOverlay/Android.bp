@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqDeviceAsWebcamOverlay",
+    product_specific: true,
+}

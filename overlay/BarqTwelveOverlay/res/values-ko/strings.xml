@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_most_played_artists">가장 많이 연주된 아티스트</string>
+    <string name="activity_most_played_genres">가장 많이 재생된 장르</string>
+    <string name="ampache_compatible">호환</string>
+    <string name="local_network_permissions_toast">로컬 네트워크의 서버에 대한 액세스를 허용합니다.</string>
+    <string name="play_random_songs">무작위 노래 재생</string>
+</resources>

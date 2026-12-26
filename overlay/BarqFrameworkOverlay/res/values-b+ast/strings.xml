@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_autoclick_scroll">Desplazar</string>
+    <string name="accessibility_system_action_menu_label">Menú</string>
+    <string name="app_lock_edu_dialog_lockscreen_pin_name">Fixar</string>
+    <string name="app_lock_permission_review_continue_button">Siguir</string>
+    <string name="bg_user_sound_notification_button_mute">Desactivar el soníu</string>
+    <string name="bg_user_sound_notification_button_switch_user">Cambiar usuariu</string>
+    <string name="global_action_feedback">Comentarios</string>
+    <string name="global_action_unrestricted_lock">Bloquear</string>
+    <string name="hearing_device_status_connected">Conectóse</string>
+    <string name="hearing_device_status_disconnected">Desconectóse</string>
+    <string name="keyboard_shortcut_group_applications_email">Corréu electrónicu</string>
+    <string name="keyboard_shortcut_group_applications_music">Música</string>
+    <string name="mouse_keys_feature_name">Tecles del mur</string>
+    <string name="news_notification_channel_label">Noticies</string>
+    <string name="open_app_name">Abrir «%1$s»</string>
+    <string name="satellite_manual_selection_state_popup_cancel">Dir p\'atrás</string>
+    <string name="unnamed_user_name">Usuariu</string>
+    <string name="usb_apm_usb_plugged_in_when_locked_notification_silence_action_text">Silenciu</string>
+</resources>

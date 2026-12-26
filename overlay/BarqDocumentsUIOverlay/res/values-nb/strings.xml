@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Laster ned …</string>
+    <string name="file_operation_rejected_m3">Handlingen støttes ikke</string>
+    <string name="menu_add_shortcut">Legg til startstartsnarvei</string>
+    <string name="no_results_m3">Ingen treff</string>
+    <string name="sync_error_description_m3">Kunne ikke synkronisere</string>
+    <string name="synced_description_m3">Synkronisert</string>
+    <string name="upload_description_m3">Tilgjengelig for synkronisering</string>
+    <string name="uploading_description_m3">Laster opp …</string>
+</resources>

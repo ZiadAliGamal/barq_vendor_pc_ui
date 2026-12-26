@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">ਵਾਪਸ ਜਾਓ</string>
+    <string name="accessibility_close_overlay_box_description">ਪਿੱਛੇ</string>
+    <string name="clock_default_name">ਪੂਰਵ-ਨਿਰਧਾਰਿਤ</string>
+    <string name="dest_title">ਟਿਕਾਣਾ ਸਿਰਲੇਖ</string>
+    <string name="manage_windows_icon_text">ਵਿੰਡੋ %1$d ਖੋਲ੍ਹੋ</string>
+    <string name="mtrl_button_collapsed_content_description">ਸਮੇਟਿਆ ਗਿਆ</string>
+    <string name="mtrl_button_expanded_content_description">ਵਿਸਤਾਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ਓਵਰਫ਼ਲੋ ਮੀਨੂ</string>
+    <string name="nav_rail_collapsed_a11y_label">ਸਮੇਟਿਆ ਗਿਆ</string>
+    <string name="nav_rail_expanded_a11y_label">ਵਿਸਤਾਰ ਕੀਤਾ ਗਿਆ</string>
+</resources>

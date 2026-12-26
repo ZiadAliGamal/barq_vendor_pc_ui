@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Лавендер</string>
+    <string name="bundle1_color_name">Карбон</string>
+    <string name="bundle2_color_name">Цагаан</string>
+    <string name="bundle3_color_name">Сан</string>
+    <string name="default_color_name">Сонгодог</string>
+    <string name="fruit1_color_name">Шар болон улаан хоёр өнгөтэй өнгө</string>
+    <string name="fruit2_color_name">Нууцлал болон өнгөтэй хоёр өнгөтэй өнгөтгөл</string>
+    <string name="fruit3_color_name">Цэнэг болон өнгөтэй хоёр өнгөтэй өнгө</string>
+    <string name="fruit4_color_name">Цэвэр цэнэг болон цэнэглэсэн хоёр өнгөтэй өнгө</string>
+    <string name="fruit5_color_name">Давхар болон цэнэглэсэн хоёр өнгөтэй палитра</string>
+    <string name="indigo_color_name">Хөх нил ягаан</string>
+    <string name="iris_color_name">Ирис</string>
+    <string name="jade_color_name">Джейд</string>
+    <string name="lemongrass_color_name">Лемонgrass</string>
+    <string name="moonstone_color_name">Сүлжээний толгой</string>
+    <string name="obsidian_color_name">Обсидиан</string>
+    <string name="peony_color_name">Нууцлал</string>
+    <string name="porcelain_color_name">Порселайн</string>
+    <string name="red_color_name">Улаан улаан</string>
+    <string name="wht_color_name">Түгжээ</string>
+</resources>

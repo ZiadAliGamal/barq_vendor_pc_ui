@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ದೊಡ್ಡ ಸಂಖ್ಯೆಗಳೊಂದಿಗೆ ಅನಲಾಗ್ ಡಯಲ್</string>
+    <string name="clock_bignum_name">ದೊಡ್ಡ ಸಂಖ್ಯೆಗಳು</string>
+    <string name="clock_calligraphy_description">ಇಟಾಲಿಕ್ ಸೆರಿಫ್ ಅಂಕಿಗಳು</string>
+    <string name="clock_calligraphy_name">ಕ್ಯಾಲಿಗ್ರಫಿ</string>
+    <string name="clock_growth_description">ಕೊರೆಯಚ್ಚು ಕಡಿತಗಳೊಂದಿಗೆ ಎತ್ತರದ ಅಂಕೆಗಳು</string>
+    <string name="clock_growth_name">ಕೊರೆಯಚ್ಚು ಶೈಲಿ</string>
+    <string name="clock_inflate_description">ರೌಂಡ್ ಅತಿಕ್ರಮಿಸುವ ಅಂಕಿಗಳು</string>
+    <string name="clock_inflate_name">ಬಲೂನ್ ಶೈಲಿ</string>
+    <string name="clock_metro_description">ಟ್ರಾನ್ಸ್ ಪೋರ್ಟ್ ಲೈನ್ ಗಳಾಗಿ ಅಂಕಿಗಳನ್ನು ಎಳೆಯಲಾಗುತ್ತದೆ</string>
+    <string name="clock_metro_name">ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆ</string>
+    <string name="clock_numoverlap_description">ಎರಡು ಬಣ್ಣಗಳಲ್ಲಿ ದೊಡ್ಡ ಅತಿಕ್ರಮಿಸುವ ಅಂಕೆಗಳು</string>
+    <string name="clock_numoverlap_name">ಅತಿಕ್ರಮಿಸುವಿಕೆ</string>
+    <string name="clock_weather_description">ದಿನಾಂಕ ಮತ್ತು ಹವಾಮಾನದೊಂದಿಗೆ ಸಮಯ</string>
+    <string name="clock_weather_name">ಹವಾಮಾನ</string>
+</resources>

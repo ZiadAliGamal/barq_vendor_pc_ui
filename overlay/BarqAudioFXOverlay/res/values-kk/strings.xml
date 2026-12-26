@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Басс</string>
+    <string name="classical">Тұрақтылық</string>
+    <string name="custom">Арнаулы</string>
+    <string name="custom_n">Басқа %1$d</string>
+    <string name="dance">Би</string>
+    <string name="device_headset">Құлақаспап жинағы</string>
+    <string name="device_line_out">Желіні өшіру</string>
+    <string name="device_speaker">Үндеткіш</string>
+    <string name="devices">Құрылғылар</string>
+    <string name="effect_unavalable_for_speaker">Сөйлеу режимінің әсері жоқ.</string>
+    <string name="electronic">Электрондық</string>
+    <string name="flat">Талшық</string>
+    <string name="folk">Қазақ тілі</string>
+    <string name="heavy_metal">Ауыр металл</string>
+    <string name="jazz">Джульетта</string>
+    <string name="multimedia">Мультимедиа</string>
+    <string name="normal">Орташа</string>
+    <string name="picker_title">Музыкалық эффекттерді басқару тақтасы</string>
+    <string name="pop">Поп</string>
+    <string name="remove_custom_preset_warning_message">%1$s өшіргіңіз келетініне сенімдісіз бе?</string>
+    <string name="rename">Атын өзгерту</string>
+    <string name="reverb">Ревер</string>
+    <string name="rock">Рок</string>
+    <string name="small_speakers">Шағын спикерлер</string>
+    <string name="snack_bar_not_default">AudioFX әдепкі эффектілерді басқару тақтасы емес.</string>
+    <string name="snack_bar_not_default_not_now">Қазір емес</string>
+    <string name="snack_bar_not_default_set">Негізгі төлем қолданбасы етіп орнату</string>
+    <string name="virtualizer">Виртуализация</string>
+</resources>

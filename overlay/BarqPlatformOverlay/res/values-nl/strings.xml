@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_speed">Oplaadsnelheid</string>
+    <string name="charging_speed_fast">Snel</string>
+    <string name="charging_speed_slow">Langzaam</string>
+    <string name="charging_speed_super_fast">Supersnel</string>
+    <string name="keyhandler_name_input">Invoer</string>
+    <string name="keyhandler_name_settings">Instellingen</string>
+</resources>

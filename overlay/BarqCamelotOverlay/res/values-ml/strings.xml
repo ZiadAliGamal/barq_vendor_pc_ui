@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF വ്യൂവർ</string>
+    <string name="download">ഡൗൺലോഡ് ചെയ്യുക</string>
+    <string name="download_error">ഫയൽ ഡൗൺലോഡ് ചെയ്യുമ്പോൾ പിശക്</string>
+    <string name="download_successful">വിജയകരമായി ഡൗൺലോഡ് ചെയ്യുക</string>
+    <string name="find_in_page">പേജിൽ കണ്ടെത്തുക</string>
+    <string name="open_with">കൂടെ തുറക്കൂ…</string>
+    <string name="pdf_document">PDF പ്രമാണം</string>
+    <string name="print">പ്രിന്റുചെയ്യുക</string>
+    <string name="share">പങ്കിടുക</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Үлкен сандармен аналогтау</string>
+    <string name="clock_bignum_name">Үлкен сандар</string>
+    <string name="clock_calligraphy_description">Итальяндық серф сандары</string>
+    <string name="clock_growth_description">Стерникалық қысқартулар бар тырнақтарды көтеру</string>
+    <string name="clock_growth_name">Stencils стилі</string>
+    <string name="clock_inflate_description">Бүйірлік сызықтарды дөңгелектеу</string>
+    <string name="clock_inflate_name">Баллон стилі</string>
+    <string name="clock_metro_description">Транзиттік желілер ретінде алынған сандар</string>
+    <string name="clock_metro_name">Қоғамдық көлік</string>
+    <string name="clock_numoverlap_description">Екі түрлі түсті ұзын сызықтарды көбейту</string>
+    <string name="clock_numoverlap_name">Толықтыру</string>
+    <string name="clock_weather_description">Күнмен және ауамен</string>
+    <string name="clock_weather_name">Ауа райы</string>
+</resources>

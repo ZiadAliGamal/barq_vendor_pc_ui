@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ਬਾਸ</string>
+    <string name="classical">ਕਲਾਸਿਕ</string>
+    <string name="custom">ਵਿਉਂਂਤੀ</string>
+    <string name="custom_n">ਵਿਉਂਤਿਆ %1$d</string>
+    <string name="dance">ਡਾਂਸ</string>
+    <string name="device_headset">ਹੈੱਡਸੈੱਟ</string>
+    <string name="device_line_out">ਲਾਇਨ ਆਉਟ</string>
+    <string name="device_speaker">ਸਪੀਕਰ</string>
+    <string name="devices">ਡੀਵਾਈਸ</string>
+    <string name="effect_unavalable_for_speaker">ਸਪੀਕਰ ਮੋਡ ਲਈ ਪਰਭਾਵ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="electronic">ਇਲੈਕਟ੍ਰਾਨਿਕ</string>
+    <string name="flat">ਸਮਤਲ</string>
+    <string name="folk">ਫੋਕ</string>
+    <string name="heavy_metal">ਭਾਰੀ ਧਾਤ</string>
+    <string name="hip_hop">ਹਾਪ ਹੋਪ</string>
+    <string name="jazz">ਜੇਜ਼</string>
+    <string name="multimedia">ਮਲਟੀ-ਮੀਡਿਆ</string>
+    <string name="normal">ਸਧਾਰਨ</string>
+    <string name="picker_title">ਸੰਗੀਤ ਪਰਭਾਵ ਕੰਟਰੋਲ ਪੈਨਲ</string>
+    <string name="pop">ਪੋਪ</string>
+    <string name="remove_custom_preset_warning_message">ਕੀ ਤੁਸੀਂ %1$s ਨੂੰ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
+    <string name="rename">ਨਾਮ ਬਦਲੋ</string>
+    <string name="reverb">ਮੁੜ-ਵਰਕ ਕਰੋ</string>
+    <string name="rock">ਰੌਕ</string>
+    <string name="small_speakers">ਛੋਟਾ ਸਪੀਕਰ</string>
+    <string name="snack_bar_not_default">AudioFX ਤੁਹਾਡਾ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਪਰਭਾਵ ਕੰਟਰੋਲ ਪੈਨਲ ਨਹੀਂ ਹੈ।</string>
+    <string name="snack_bar_not_default_not_now">ਹਾਲੇ ਨਹੀਂ</string>
+    <string name="snack_bar_not_default_set">ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸੈੱਟ ਕਰੋ</string>
+    <string name="virtualizer">ਵੁਰਚੁਅਲਾਈਜ਼ਰ</string>
+</resources>

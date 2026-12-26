@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ആക് സസ് അവകാശങ്ങൾ</string>
+    <string name="action_back">മടങ്ങുക</string>
+    <string name="action_cancel">റദ്ദാക്കുക</string>
+    <string name="action_copy">പകര്‍ത്തുക</string>
+    <string name="action_disconnect">വിച്ഛേദിക്കുക</string>
+    <string name="action_save">സംരക്ഷിക്കുക</string>
+    <string name="app_name">റിമോട്ട് ഡെസ്‌ക്ടോപ്പ്</string>
+    <string name="channel_connected">റിമോട്ട് ഡെസ്ക്ടോപ്പ് കണക്ഷനുകൾ</string>
+    <string name="channel_listening">റിമോട്ട് ഡെസ്ക്ടോപ്പ് ഓൺ</string>
+    <string name="client_unknown">അപരിചിതമായ വിലാസം</string>
+    <string name="client_user">%1$s എന്ന നിലയിൽ</string>
+    <string name="clients_none">ആരും കണക്റ്റ് ചെയ്യുന്നില്ല.</string>
+    <string name="clients_title">ഇപ്പോൾ കണക്റ്റുചെയ് തു</string>
+    <string name="connect_no_network">ഈ കമ്പ്യൂട്ടർ ഒരു നെറ്റ് വർക്കുമായി ബന്ധിപ്പിച്ചിട്ടില്ല.</string>
+    <string name="connect_text">മറ്റൊരു കമ്പ്യൂട്ടറിലെ വിദൂര ഡെസ്ക്ടോപ്പ് ആപ്പിൽ, ഈ വിലാസങ്ങളിലൊന്ന് ടൈപ്പുചെയ്യുക, തുടർന്ന് താഴെയുള്ള ഉപയോക്താവും പാസ്വേഡും.</string>
+    <string name="connect_title">എങ്ങനെ കണക്റ്റ് ചെയ്യാം</string>
+    <string name="label_address">വിലാസം</string>
+    <string name="label_password">പാസ്‌വേഡ്</string>
+    <string name="label_password_again">പാസ് വേഡ് വീണ്ടും</string>
+    <string name="label_port">പോര്‍ട്ട്</string>
+    <string name="label_user">ഉപയോക്താവ്</string>
+    <string name="notification_connected">ആരെങ്കിലും ഈ കമ്പ്യൂട്ടർ വിദൂരമായി ഉപയോഗിക്കുന്നു</string>
+    <string name="notification_no_network">ഒരു നെറ്റ് വർക്കിനായി കാത്തിരിക്കുന്നു</string>
+    <string name="notification_on">റിമോട്ട് ഡെസ്ക്ടോപ്പ് ഓൺ</string>
+    <string name="notification_on_text">%1$s എന്നതിലേക്ക് കണക്റ്റുചെയ്യുക</string>
+    <string name="password_not_set">സജ്ജമാക്കിയിട്ടില്ല. റിമോട്ട് ഡെസ്ക്ടോപ്പ് ഓണാക്കാൻ ഒരെണ്ണം സജ്ജമാക്കുക.</string>
+    <string name="password_set">സജ്ജമാക്കുക</string>
+    <string name="password_text">കുറഞ്ഞത് %1$d പ്രതീകങ്ങൾ ഉപയോഗിക്കുക. ഈ പാസ് വേഡും വിലാസവും ഉള്ള ആർക്കും ഈ കമ്പ്യൂട്ടർ ഉപയോഗിക്കാം.</string>
+    <string name="password_title">റിമോട്ട് ആക് സസിനായി പാസ് വേഡ്</string>
+    <string name="password_yours">റിമോട്ട് ആക് സസ് ചെയ്യാൻ നിങ്ങൾ സജ്ജമാക്കിയത്</string>
+    <string name="status_connected">ആരോ ഇപ്പോൾ കണക്റ്റ് ചെയ്തിരിക്കുകയാണ്.</string>
+    <string name="status_failed">ഓണാക്കാനായില്ല. മറ്റൊരു പോർട്ട് ശ്രമിക്കുക.</string>
+    <string name="status_listening">ഒരു കണക്ഷനായി കാത്തിരിക്കുന്നു.</string>
+    <string name="status_off">ഓഫ്. മറ്റ് കമ്പ്യൂട്ടറുകൾക്ക് കണക്റ്റ് ചെയ്യാനാവില്ല.</string>
+    <string name="status_starting">… ഓണാക്കുന്നു</string>
+    <string name="switch_title">റിമോട്ട് ഡെസ്‌ക്ടോപ്പ്</string>
+</resources>

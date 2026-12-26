@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Дуудлага суулгасан</string>
+    <string name="current_tts_locale">Өгөгдмөл дуу</string>
+    <string name="engine_settings">eSpeak TTS тохиргоо</string>
+    <string name="error_message">Уучлах, eSpeak-г эхлүүлж чадсангүй.</string>
+    <string name="installing_voice_data">Дууны өгөгдлийг суулгаж байна…</string>
+    <string name="loading">Ачаалж байна, хүлээнэ үү…</string>
+    <string name="sample_text">Энэ нь %s-д ярьсан текстийн жишээ</string>
+    <string name="set_default_message">eSpeak-г таны өгөгдмөл текстийн дэлгэцээр тохиргоогүй байна.</string>
+    <string name="setting_default_pitch">Авиа тон</string>
+    <string name="setting_default_rate">Ярианы түвшин</string>
+    <string name="tts_settings">ТTS-н тохиргоо</string>
+    <string name="tts_settings_label">eSpeak TTS-н тохиргоо</string>
+    <string name="voice_data_failed_message">eSpeak Дууны өгөгдлийг суулгаж чадсангүй. SD картыг шалгана уу.</string>
+</resources>

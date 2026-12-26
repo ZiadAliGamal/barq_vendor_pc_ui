@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Γίνεται λήψη…</string>
+    <string name="file_operation_rejected_m3">Η ενέργεια δεν υποστηρίζεται</string>
+    <string name="no_results_m3">Δεν υπάρχουν αντίστοιχα αποτελέσματα</string>
+    <string name="sync_error_description_m3">Δεν ήταν δυνατή η συγχρονισμός</string>
+    <string name="synced_description_m3">Συγχρονισμός</string>
+    <string name="upload_description_m3">Διατίθεται για συγχρονισμό</string>
+    <string name="uploading_description_m3">Μεταφόρτωση…</string>
+</resources>

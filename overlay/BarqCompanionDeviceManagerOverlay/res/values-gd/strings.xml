@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_back">Air ais</string>
+    <string name="consent_cancel">Sguir dheth</string>
+    <string name="consent_yes">Ceadaich</string>
+    <string name="permission_microphone">Micreofon</string>
+    <string name="permission_notifications">Brathan</string>
+</resources>

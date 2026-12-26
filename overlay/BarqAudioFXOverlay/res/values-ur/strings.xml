@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">باس</string>
+    <string name="classical">کلاسیکی</string>
+    <string name="custom">حسب ضرورت</string>
+    <string name="custom_n">حسب ضرورت %1$d</string>
+    <string name="dance">رقص کریں</string>
+    <string name="device_headset">ہیڈ سیٹ</string>
+    <string name="device_line_out">لائن سے باہر نکلیں</string>
+    <string name="device_speaker">اسپیکر</string>
+    <string name="devices">آلات</string>
+    <string name="effect_unavalable_for_speaker">اسپیکر وضع کے لیے دستیاب نہیں ہے۔</string>
+    <string name="electronic">الیکٹرانک</string>
+    <string name="flat">فلیٹ</string>
+    <string name="folk">لوگ</string>
+    <string name="heavy_metal">ہیوی میٹل</string>
+    <string name="hip_hop">ہپ ہاپ</string>
+    <string name="jazz">جاز</string>
+    <string name="multimedia">کنفیگر</string>
+    <string name="normal">حسب معمول</string>
+    <string name="picker_title">موسیقی کے اثرات کنٹرول پینل</string>
+    <string name="pop">پاپ</string>
+    <string name="remove_custom_preset_warning_message">کیا آپ واقعی %1$s کو ہٹانا چاہتے ہیں؟</string>
+    <string name="rename">نام تبدیل کریں</string>
+    <string name="reverb">ریورس کریں</string>
+    <string name="rock">راک</string>
+    <string name="small_speakers">چھوٹے مقررین</string>
+    <string name="snack_bar_not_default">AudioFX آپ کا ڈیفالٹ ایفیکٹس کنٹرول پینل نہیں ہے۔</string>
+    <string name="snack_bar_not_default_not_now">ابھی نہیں</string>
+    <string name="snack_bar_not_default_set">ڈیفالٹ سیٹ کریں</string>
+    <string name="virtualizer">ورچوئلائزر</string>
+</resources>

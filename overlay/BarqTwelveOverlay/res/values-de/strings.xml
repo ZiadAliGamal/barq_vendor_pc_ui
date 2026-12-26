@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_most_played_artists">Meist gespielte Künstler</string>
+    <string name="activity_most_played_genres">Meist gespielte Genres</string>
+    <string name="local_network_permissions_toast">Zugriff auf Server im lokalen Netzwerk erlauben</string>
+</resources>

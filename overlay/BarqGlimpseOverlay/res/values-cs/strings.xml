@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="double_tap_to_seek_enabled_description">Dvojitým klepnutím na levou nebo pravou stranu videa přeskočíte dozadu nebo vpřed</string>
+    <string name="double_tap_to_seek_enabled_title">Povolit dvojité klepnutí</string>
+    <string name="double_tap_to_seek_seconds_description">Sekundy přeskočit při dvojitém nahrávání videa</string>
+    <string name="double_tap_to_seek_seconds_title">Dvojité klepnutí na dobu přeskočení</string>
+    <string name="edge_tap_navigation_enable_title">Hranatý klepnutí na navigaci</string>
+    <string name="edge_tap_navigation_enabled_description">Klepnutím na levý nebo pravý okraj obrazovky můžete procházet mezi médii</string>
+    <string name="general_header">Obecné</string>
+    <string name="hide_native_seek_buttons_description">Skrýt zpětná a rychlá tlačítka z ovládacích prvků přehrávače</string>
+    <string name="hide_native_seek_buttons_title">Skrýt tlačítka vyhledávání</string>
+    <string name="motion_photo_show_photo">Zobrazit fotografii</string>
+    <string name="motion_photo_show_video">Zobrazit video</string>
+    <string name="remember_video_playback_position_enabled_description">Obnovit videa z poslední polohy</string>
+    <string name="remember_video_playback_position_enabled_title">Zapamatovat pozici pro přehrávání</string>
+    <string name="title_activity_settings">Nastavení</string>
+</resources>

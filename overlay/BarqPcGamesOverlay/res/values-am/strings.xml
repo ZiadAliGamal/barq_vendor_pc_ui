@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">የመተግበሪያ መረጃ</string>
+    <string name="action_key_mapper">ለጨዋታዎች የቁልፍ ሰሌዳ ካርታ</string>
+    <string name="action_play">አጫውት</string>
+    <string name="action_uninstall">አራግፍ</string>
+    <string name="app_name">ጨዋታዎች</string>
+    <string name="cannot_open">%1$s ሊከፈት አልቻለም።</string>
+    <string name="channel_notices">የተቀመጡ ቅንብሮች</string>
+    <string name="channel_recording">የመጨረሻ ደቂቃዎችን መቅዳት እየሮጠ ነው</string>
+    <string name="empty_library">ምንም ጨዋታዎች ገና የሉም። ከPlay መደብር ወይም በLinux መያዣ ውስጥ የሚጫኑ ጨዋታዎች እዚህ ይውጡ።</string>
+    <string name="hint_options">አማራጮች</string>
+    <string name="hint_search">ፍለጋ</string>
+    <string name="length_minutes">%1$d ደቂቃ</string>
+    <string name="length_seconds">%1$d ሰከንዶች</string>
+    <string name="replay_chip_off">የመጨረሻ ደቂቃዎችን መቅዳት</string>
+    <string name="replay_chip_on">የመጨረሻ ደቂቃዎችን በመቅዳት ላይ</string>
+    <string name="replay_failed">ዳግም ይጫኑ። ለመቅዳት እንደገና ያብሩት።</string>
+    <string name="replay_length">ረዥም ጊዜ</string>
+    <string name="replay_length_capped">በዚህ ውሳኔ ላይ ያለው ማህደረ ትውስታ እስከ %1$s ድረስ ይፈቅዳል፥ ስለዚህ %1$sን ዳግም ያስቀምጣል።</string>
+    <string name="replay_length_custom">ሌላ ርዝመት (1:30 ወይም 1,5)</string>
+    <string name="replay_length_min">አጠር ያለ ዳሰሳ %1$d ሰከንዶች ነው።</string>
+    <string name="replay_length_wrong">እንደ 1: 30 ወይም እንደ 1,5 ደቂቃዎች ያሉ ደቂቃዎች እና ሰከንዶች።</string>
+    <string name="replay_max_length">በዚህ የአቋም ደረጃ ላይ ዳግም ማሳያው ወደ %1$s ሊደርስ ይችላል።</string>
+    <string name="replay_no_encoder">የግራፊክስ ካርድ ቪዲዮውን ዳግም ይጫኑ፣ ይህ ፒሲ አይኖረውም ወይም አጥፍቷል።</string>
+    <string name="replay_recording_text">የመጨረሻው %1$sን ይጠብቁ።</string>
+    <string name="replay_recording_title">የመጨረሻ ደቂቃዎችን መቅዳት በርቷል</string>
+    <string name="replay_resolution">ጥራት</string>
+    <string name="replay_restarted">ዳግም ማሳወቂያው በአዲስ ቅንብሮች ጀመረ።</string>
+    <string name="replay_save">ቀረጻውን አስቀምጥ</string>
+    <string name="replay_save_failed">ዳግም መዳረሻው ሊቆይ አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="replay_saved">በMovies/Relays ውስጥ እንደገና ይጫኑ።</string>
+    <string name="replay_status_off">የመጨረሻዎቹን ደቂቃዎች መቅዳት ጠፍቷል።</string>
+    <string name="replay_status_recording">ዳግም ጀምር። ከዚህ ወይም ማሳወቂያው ያስቀምጡት።</string>
+    <string name="replay_summary">በማያ ገጹ እና በድምፁ የመጨረሻ ደቂቃዎች ውስጥ ለማስቀመጥ ዝግጁ ነው።</string>
+    <string name="replay_title">የመጨረሻዎቹ ደቂቃዎችን መቅዳት</string>
+    <string name="replay_turn_off">አጥፋ</string>
+    <string name="replay_turn_on">አብራ</string>
+    <string name="resolution_screen">ማያ</string>
+    <string name="search_hint">የኤሌክትሮኒክ ስም</string>
+    <string name="shelf_android">የAndroid ጨዋታዎች</string>
+    <string name="shelf_linux">የLinux ጨዋታዎች</string>
+    <string name="source_linux">Linux፣ %1$s</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Հատուկ իրավունքներ</string>
+    <string name="action_back">Հետ</string>
+    <string name="action_cancel">Չեղարկել</string>
+    <string name="action_copy">Պատճենել</string>
+    <string name="action_disconnect">Անջատել</string>
+    <string name="action_save">Պահել</string>
+    <string name="app_name">Հեռավոր աշխատասեղան</string>
+    <string name="channel_connected">Հեռացնել աշխատասեղանի կապերը</string>
+    <string name="channel_listening">Հեռացնել աշխատասեղանը</string>
+    <string name="client_unknown">Անհայտ հասցե</string>
+    <string name="client_user">Որպես %1$s</string>
+    <string name="clients_none">Ոչ ոք միացված չէ:</string>
+    <string name="clients_title">Միացված է</string>
+    <string name="connect_no_network">Այս համակարգիչը կապակցված չէ ցանցին:</string>
+    <string name="connect_text">Մուտքագրեք մեկ այլ համակարգչի հավելված՝ այս հասցեներից մեկը, ապա օգտատիրոջը եւ գաղտնաբառը։</string>
+    <string name="connect_title">Ինչպես միանալ</string>
+    <string name="label_address">Հասցե</string>
+    <string name="label_password">Գաղտնաբառը</string>
+    <string name="label_password_again">Գաղտնաբառը նորից</string>
+    <string name="label_port">Միացք</string>
+    <string name="label_user">Օգտատեր</string>
+    <string name="notification_connected">Ինչ-որ մեկը միացված է այս համակարգչին</string>
+    <string name="notification_no_network">Սպասում է ցանցին</string>
+    <string name="notification_on">Հեռացնել աշխատասեղանը</string>
+    <string name="notification_on_text">Միանալ %1$s-ին</string>
+    <string name="password_not_set">Չի կարգավորվում։ Սեղմեք՝ հեռակա աշխատասեղանը միացնելու համար։</string>
+    <string name="password_set">Սահմանել</string>
+    <string name="password_text">Օգտագործեք առնվազն %1$d նիշ։ Այս գաղտնաբառը եւ հասցեն կարող են օգտագործել այս համակարգիչը։</string>
+    <string name="password_title">Գաղտնաբառի համար</string>
+    <string name="password_yours">Անցնել հեռարձակման թույլտվություն</string>
+    <string name="status_connected">Ինչ-որ մեկը միացված է:</string>
+    <string name="status_failed">Չհաջողվեց միանալ։ Փորձեք մեկ այլ նավիգացիա։</string>
+    <string name="status_listening">Սպասում է կապի համար։</string>
+    <string name="status_off">Չհաջողվեց միանալ այլ համակարգիչներին։</string>
+    <string name="status_starting">Միանում է…</string>
+    <string name="switch_title">Հեռավոր աշխատասեղան</string>
+</resources>

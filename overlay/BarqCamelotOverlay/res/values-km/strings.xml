@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">កម្មវិធី មើល PDF</string>
+    <string name="download">ទាញយក</string>
+    <string name="download_error">មាន បញ្ហា ខណៈពេល ទាញ យក ឯកសារ</string>
+    <string name="download_successful">ទាញយក ដោយ ជោគជ័យ</string>
+    <string name="find_in_page">ស្វែងរក នៅក្នុង ទំព័រ</string>
+    <string name="open_with">បើក ជាមួយ…</string>
+    <string name="pdf_document">ឯកសារ PDF</string>
+    <string name="print">បោះពុម្ព</string>
+    <string name="share">ចែក​រំលែក​</string>
+</resources>

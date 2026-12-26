@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">durdurun</string>
+    <string name="settingslib_action_label_resume">bərpa edin</string>
+    <string name="settingslib_illustration_content_description">Animasiya</string>
+</resources>

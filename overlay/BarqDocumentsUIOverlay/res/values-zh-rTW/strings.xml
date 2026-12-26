@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">正在下載...</string>
+    <string name="file_operation_rejected_m3">不支援的操作</string>
+    <string name="no_results_m3">找不到相符的結果</string>
+    <string name="sync_error_description_m3">無法同步</string>
+    <string name="synced_description_m3">已同步</string>
+    <string name="upload_description_m3">可用於同步</string>
+    <string name="uploading_description_m3">正在上傳…</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavendel</string>
+    <string name="bundle1_color_name">Süsinik</string>
+    <string name="bundle2_color_name">Paber</string>
+    <string name="bundle3_color_name">Päike</string>
+    <string name="default_color_name">Klassikaline</string>
+    <string name="fruit1_color_name">Kollane ja punane kahevärviline kaelakee</string>
+    <string name="fruit2_color_name">Roheline ja oranž kahevärviline kaelakee</string>
+    <string name="fruit3_color_name">Sinine ja roheline kahevärviline kaelakee</string>
+    <string name="fruit4_color_name">Hele lilla ja sinine kahevärviline kaelakee</string>
+    <string name="fruit5_color_name">Roosa ja indigo kahevärviline papp</string>
+    <string name="indigo_color_name">Indigosinine</string>
+    <string name="moonstone_color_name">Kuukivi</string>
+    <string name="red_color_name">Berry punane</string>
+    <string name="wht_color_name">Udu</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="archive">Tasg-lann</string>
+    <string name="button_archive">Tasg-lann</string>
+    <string name="button_cancel">Sguir dheth</string>
+    <string name="button_close">Dùin</string>
+    <string name="button_continue">Lean air adhart</string>
+    <string name="button_delete">Sguab às</string>
+    <string name="button_done">Deiseil</string>
+    <string name="button_install">Stàlaich</string>
+    <string name="button_open">Fosgail</string>
+    <string name="button_restore">Aisig</string>
+    <string name="button_retry">Feuch ris a-rithist</string>
+    <string name="button_settings">Roghainnean</string>
+    <string name="button_uninstall">Christchurch</string>
+    <string name="button_update">Ùraich</string>
+    <string name="close">Dùin</string>
+    <string name="lb_guidedaction_continue_title">Lean air adhart</string>
+    <string name="lb_guidedaction_finish_title">Crìochnaich</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="restore">Aisig</string>
+    <string name="title_installing">’Ga stàladh…</string>
+    <string name="title_updating">Ag ùrachadh…</string>
+    <string name="update">Ùraich</string>
+</resources>

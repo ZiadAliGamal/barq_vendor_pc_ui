@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ڈاؤن لوڈ ہو رہی ہے…</string>
+    <string name="file_operation_rejected_m3">کارروائی تعاون یافتہ نہیں ہے۔</string>
+    <string name="menu_add_shortcut">لانچر شارٹ کٹ شامل کریں</string>
+    <string name="no_results_m3">کوئی مماثل نتائج نہیں ہیں</string>
+    <string name="sync_error_description_m3">مطابقت پذیر نہیں ہو سکا</string>
+    <string name="synced_description_m3">مطابقت پذیر</string>
+    <string name="upload_description_m3">مطابقت پذیری کے لیے دستیاب ہے</string>
+    <string name="uploading_description_m3">اپ لوڈ ہو رہی ہے...</string>
+</resources>

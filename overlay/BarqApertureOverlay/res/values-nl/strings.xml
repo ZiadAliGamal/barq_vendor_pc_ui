@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_jpeg_with_raw_summary">JPEG uitzetten als RAW-opname is ingeschakeld</string>
+    <string name="disable_jpeg_with_raw_title">JPEG uitzetten met RAW</string>
+    <string name="enable_raw_image_capture_summary">RAW-opname aanzetten. Foto\'s kunnen niet worden opgeslagen als JPEG Ultra HDR als RAW-opname is ingeschakeld</string>
+    <string name="enable_raw_image_capture_title">RAW-opname aanzetten</string>
+    <string name="use_photo_jpeg_ultra_hdr_summary">Afbeeldingen opslaan als JPEG Ultra HDR indien beschikbaar om HDR-beelden te verbeteren</string>
+    <string name="use_photo_jpeg_ultra_hdr_title">Afbeeldingen opslaan als JPEG Ultra HDR</string>
+</resources>

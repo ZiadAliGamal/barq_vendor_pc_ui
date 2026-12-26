@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Шпалеры Barq</string>
+    <string name="aurora_ice">Паўночныя ліхтары, лёд</string>
+    <string name="aurora_night">Паўночныя агні, ноч</string>
+    <string name="aurora_sea">Паўночныя агні, мора</string>
+    <string name="bolt_day">Успышка маланкі, дзень</string>
+    <string name="bolt_night">Успышка маланкі, ноч</string>
+    <string name="bolt_sky">Успышка маланкі, неба</string>
+    <string name="calm_day">Супакойце, дзень</string>
+    <string name="calm_night">Супакойцеся, ноч</string>
+    <string name="calm_sky">Супакойцеся, неба</string>
+    <string name="folds_day">Дзень</string>
+    <string name="folds_night">Ноч</string>
+    <string name="folds_sea">мора</string>
+    <string name="folds_sunrise">ўзыходзячага</string>
+    <string name="glass_day">Шкло, дзень</string>
+    <string name="glass_night">Шкло, ноч</string>
+    <string name="glass_sky">Шкло, неба</string>
+    <string name="lines_day">Контурныя лініі, дзень</string>
+    <string name="lines_night">Контурныя лініі, ноч</string>
+    <string name="lines_sky">Контурныя лініі, неба</string>
+    <string name="logo_day">Лагатып, дзень</string>
+    <string name="logo_night">Лагатып, ноч</string>
+    <string name="set_1">Маланка</string>
+    <string name="set_2">Паўночныя ліхтары</string>
+    <string name="set_3">Контурныя лініі</string>
+    <string name="set_4">Шкляны матэрыял</string>
+    <string name="set_5">Крыштальны камень</string>
+    <string name="set_6">Спакой</string>
+    <string name="stone_day">Крышталь, дзень</string>
+    <string name="stone_night">Крышталь, ноч</string>
+    <string name="stone_sky">Крышталь, неба</string>
+</resources>

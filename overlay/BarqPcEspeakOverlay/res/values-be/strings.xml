@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Усталяваныя галасы</string>
+    <string name="current_tts_locale">Па змаўчанні голас</string>
+    <string name="engine_settings">Налады TTS eSpeak</string>
+    <string name="error_message">Выбачайце, eSpeak не ўдалося запусціць.</string>
+    <string name="installing_voice_data">Усталяванне галасавых даных…</string>
+    <string name="loading">Загрузка, калі ласка, пачакайце…</string>
+    <string name="sample_text">Гэта ўзор тэксту, які адлюстроўваецца ў %s</string>
+    <string name="set_default_message">eSpeak не ўстаноўлена ў якасці рухавіка для маўлення па змаўчанні.</string>
+    <string name="setting_default_pitch">Тон</string>
+    <string name="setting_default_rate">Хуткасць маўлення</string>
+    <string name="tts_settings">Агульныя налады TTS</string>
+    <string name="tts_settings_label">Налады TTS eSpeak</string>
+    <string name="voice_data_failed_message">eSpeak не ўдалося ўсталяваць галасавыя даныя. Праверце SD-карту.</string>
+</resources>

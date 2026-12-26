@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remove_custom_preset_warning_message">Kas olete kindel, et soovite eemaldada %1$s?</string>
+</resources>

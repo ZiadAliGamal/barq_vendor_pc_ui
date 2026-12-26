@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="in_progress">Pågår</string>
+    <string name="indeterminate">Justert kontrollert</string>
+    <string name="not_selected">Ikkje valt</string>
+    <string name="selected">Valt</string>
+    <string name="state_empty">Tomt</string>
+    <string name="state_off">Av</string>
+    <string name="state_on">På</string>
+    <string name="switch_role">Byt</string>
+    <string name="template_percent">%1$d prosent.</string>
+</resources>

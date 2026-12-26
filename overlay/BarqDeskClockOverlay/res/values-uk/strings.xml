@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bold_text_title">Сміливий текст годинника</string>
+    <string name="clock_color_title">Колір</string>
+    <string name="dialog_permissions_ask">Запитайте ще раз</string>
+    <string name="dialog_permissions_no_permission">Відмовлено в необхідних дозволих, увімкніть їх із додатка Налаштування</string>
+    <string name="dialog_permissions_post_notifications">Цей додаток спирається на сповіщення. Без них його не можна запускати!</string>
+    <string name="dialog_permissions_power_off_alarm">Без цього дозволу ваш пристрій не зможе живити себе, щоб стріляти сигналом</string>
+    <string name="dialog_permissions_settings">Налаштування</string>
+    <string name="dialog_permissions_title">Дозволи</string>
+    <string name="firing_alarms_timers_channel">Сповіщення й таймери</string>
+    <string name="more_options">Більше опцій</string>
+    <string name="night_mode_brightness_text_title">Яскравість</string>
+    <string name="night_mode_dnd_summary">Режим \"Не турбувати\"</string>
+    <string name="night_mode_dnd_title">Стежити за станом DND</string>
+    <string name="night_mode_enabled_title">Увімкнено</string>
+    <string name="screensaver_change_settings">Налаштування</string>
+    <string name="screensaver_change_settings_summary">Відкриває налаштування заставки годинника</string>
+    <string name="screensaver_daydream_settings">Виберіть або увімкніть резервну копію екрана</string>
+    <string name="screensaver_daydream_settings_summary">Відкриває налаштування головного екрана</string>
+    <string name="screensaver_preview">Попередній перегляд</string>
+    <string name="screensaver_preview_summary">Запускається засіб для збереження екрана</string>
+    <string name="screensaver_settings_title">Заставка</string>
+    <string name="selected">Вибрано</string>
+    <string name="show_ampm_title">Показувати показник AM/PM</string>
+    <string name="widget_choice_title">Вибрати стиль</string>
+    <string name="widget_name_solid">Закріплено</string>
+    <string name="widget_name_transparent">Відключено</string>
+    <string-array name="clock_color_entries">
+        <item>Білий</item>
+        <item>Червоний</item>
+        <item>Зелений</item>
+        <item>Синій</item>
+    </string-array>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Utklippstavle</string>
+    <string name="back">Tilbake</string>
+    <string name="clear_all">Tøm alt</string>
+    <string name="copied">Kopiert. Lim det med Ctrl + V.</string>
+    <string name="empty_hint">Kopier ein tekst eller eit bilete og dukkar opp her.</string>
+    <string name="empty_title">Ikkje kopiert enno</string>
+    <string name="history_size">Storleik på klavikordhistoria</string>
+    <string name="history_size_hint">Eldre gjenstandar vert fjerna når historia er full.</string>
+    <string name="history_size_items">%1$d element</string>
+    <string name="image">Bilete</string>
+    <string name="in_progress">Pågår</string>
+    <string name="indeterminate">Justert kontrollert</string>
+    <string name="not_selected">Ikkje valt</string>
+    <string name="panel_title">Utklippstavle</string>
+    <string name="remove">Fjern</string>
+    <string name="selected">Valt</string>
+    <string name="settings">Innstillingar</string>
+    <string name="state_empty">Tomt</string>
+    <string name="state_off">Av</string>
+    <string name="state_on">På</string>
+    <string name="switch_role">Byt</string>
+    <string name="template_percent">%1$d prosent.</string>
+</resources>

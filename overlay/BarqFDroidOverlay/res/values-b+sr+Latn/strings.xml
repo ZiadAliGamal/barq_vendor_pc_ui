@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_log_error">Ušteda greške logcat</string>
+    <string name="export_log_success">Logcat je uspešno sačuvan</string>
+    <string name="pref_export_log_summary">Kreira fajl sa izlazom logcata koristan za otklanjanje grešaka. Pažljivo, može da sadrži osetljive informacije!</string>
+    <string name="zxing_app_name">Skener barkodova</string>
+    <string name="zxing_msg_camera_framework_bug">Žao nam je, Android kamera je naišao na problem. Možda ćete morati da restartujete uređaj.</string>
+    <string name="zxing_msg_default_status">Postavite bar-kod u pravougaonik prikaza da biste ga skenirali.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antitetherednet">Shërbimet e rrjetit të tethered</string>
+    <string name="zxing_app_name">Skaneri i barkodit</string>
+    <string name="zxing_msg_camera_framework_bug">Më vjen keq, kamera Android hasi një problem. Mund të të duhet ta rifillosh pajisjen.</string>
+    <string name="zxing_msg_default_status">Vendos një ndërmjetës brenda drejtkëndëshit të shiquesit për ta skanuar atë.</string>
+</resources>

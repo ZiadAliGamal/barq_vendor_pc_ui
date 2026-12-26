@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">geri qayıdın</string>
+    <string name="accessibility_close_overlay_box_description">geri</string>
+    <string name="clock_default_name">İlkin</string>
+    <string name="dest_title">Təyinat başlığı</string>
+    <string name="manage_windows_icon_text">%1$d pəncərəsini açın</string>
+    <string name="mtrl_button_collapsed_content_description">Yığcamlaşdırıldı</string>
+    <string name="mtrl_button_expanded_content_description">Genişləndirildi</string>
+    <string name="mtrl_button_overflow_icon_content_description">Əlavə menyu</string>
+    <string name="nav_rail_collapsed_a11y_label">Yığcamlaşdırıldı</string>
+    <string name="nav_rail_expanded_a11y_label">Genişləndirildi</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">பின்செல்லும்</string>
+    <string name="accessibility_close_overlay_box_description">மூடும்</string>
+    <string name="clock_default_name">இயல்புநிலை</string>
+    <string name="dest_title">இலக்கு தலைப்பு</string>
+    <string name="manage_windows_icon_text">சாளரத்தை %1$d திற</string>
+    <string name="mtrl_button_collapsed_content_description">சுருக்கப்பட்டது</string>
+    <string name="mtrl_button_expanded_content_description">விரிவாக்கப்பட்டது</string>
+    <string name="mtrl_button_overflow_icon_content_description">கூடுதல் விருப்பங்கள்</string>
+    <string name="nav_rail_collapsed_a11y_label">சுருக்கப்பட்டது</string>
+    <string name="nav_rail_expanded_a11y_label">விரிவாக்கப்பட்டது</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exit_button_label">Escartar</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="screenshot_edit">Editar</string>
+    <string name="selected">Na seleición</string>
+    <string name="state_empty">Balero</string>
+    <string name="state_off">Desactivaes</string>
+    <string name="state_on">Sí</string>
+    <string name="switch_role">Cambiar</string>
+    <string name="tab">Tabulador</string>
+    <string name="whichEditApplicationLabel">Editar</string>
+    <string name="whichSendApplication">Compartir</string>
+    <string name="whichSendApplicationLabel">Compartir</string>
+    <string name="whichSendApplicationNamed">Compartir con «%1$s»</string>
+    <string name="whichSendToApplicationLabel">Unviar</string>
+    <string name="whichViewApplication">Abrir con</string>
+    <string name="whichViewApplicationLabel">Abrir</string>
+    <string name="whichViewApplicationNamed">Abrir con «%1$s»</string>
+</resources>

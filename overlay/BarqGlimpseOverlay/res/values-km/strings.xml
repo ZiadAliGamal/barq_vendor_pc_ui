@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">សំណព្វ</string>
+    <string name="album_photos">រូបថត</string>
+    <string name="album_reels">ឧបករណ៍</string>
+    <string name="album_trash">ធុង​សំរាម</string>
+    <string name="album_videos">វីដេអូ</string>
+    <string name="albums_title">អាល់ប៊ុម</string>
+    <string name="app_name">វិចិត្រសាល</string>
+    <string name="app_permissions_toast">មិន បាន អនុញ្ញាត សិទ្ធិ ដោយ អ្នក ប្រើ។</string>
+    <string name="categories_title">ប្រភេទ</string>
+    <string name="double_tap_to_seek_enabled_description">ចុច ទ្វេរ ផ្នែក ខាង ឆ្វេង ឬ ខាង ស្ដាំ នៃ វីដេអូ ដើម្បី រំលង ថយ ក្រោយ ឬ ទៅមុខ</string>
+    <string name="double_tap_to_seek_enabled_title">បើក ការចុច ទ្វេរ ដង ដើម្បី ស្វែងរក</string>
+    <string name="double_tap_to_seek_seconds_description">ទីពីរ ដើម្បី រំលង នៅពេលចុច វីដេអូពីរ</string>
+    <string name="double_tap_to_seek_seconds_title">ចុច ទ្វេរ ដង ដើម្បី ស្វែងរក ថិរវេលា រំលង</string>
+    <string name="edge_tap_navigation_enable_title">ការ រុករក រង្វង់</string>
+    <string name="edge_tap_navigation_enabled_description">ចុចទៅ ឆ្វេង ឬ គែម ខាង ស្ដាំ នៃអេក្រង់ ដើម្បី រុករក រវាង មេឌៀ</string>
+    <string name="file_action_add_to_favorites">បញ្ចូល ទៅ សំណព្វ</string>
+    <string name="file_action_delete_forever">លុបចោលរហូត</string>
+    <string name="file_action_edit">កែ</string>
+    <string name="file_action_empty_trash">សម្អាត​ធុង​សំរាម</string>
+    <string name="file_action_information">ព័ត៌មាន</string>
+    <string name="file_action_move_to_trash">ផ្លាស់ទី​ទៅ​ធុងសំរាម</string>
+    <string name="file_action_remove_from_favorites">ដក ចេញពី សំណព្វ</string>
+    <string name="file_action_restore_from_trash">ស្ដារពី​ធុងសំរាម</string>
+    <string name="file_action_share">ចែក​រំលែក​</string>
+    <string name="file_action_undo_action">មិនធ្វើវិញ</string>
+    <string name="file_action_use_as">ប្រើជា</string>
+    <string name="general_header">ទូទៅ</string>
+    <string name="hide_native_seek_buttons_description">លាក់ ប៊ូតុង បញ្ជូន រហ័ស និង លឿន ពី វត្ថុបញ្ជាកម្មវិធីចាក់ វីដេអូ</string>
+    <string name="hide_native_seek_buttons_title">លាក់ ប៊ូតុង ស្វែងរក ដើម</string>
+    <string name="intent_action_not_supported">មិនស្គាល់​សកម្មភាពនេះទេ។</string>
+    <string name="intent_media_not_found">រកមិនឃើញ មេឌៀ ទេ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">មិន មាន ការ ច្រឹប ប្រព័ន្ធទេ</string>
+    <string name="intent_wallpaper_cannot_be_changed">ផ្ទាំងរូបភាព មិនអាចប្ដូរ បានទេ</string>
+    <string name="library_title">បណ្ណាល័យ</string>
+    <string name="manage_media_permission_message">ដើម្បី គ្រប់គ្រង រូបភាព និង វីដេអូ របស់អ្នក សូម អនុញ្ញាតឱ្យកម្មវិធី គ្រប់គ្រង ឯកសារ មេឌៀ របស់ អ្នក</string>
+    <string name="manage_media_permission_title">អនុញ្ញាតការអនុញ្ញាត មេឌៀ</string>
+    <string name="media_info_add_description_hint">បញ្ចូល ការពណ៌នា</string>
+    <string name="media_info_location_loading_placeholder">កំពុង​ផ្ទុក...</string>
+    <string name="media_info_location_open_with">មើល ទីតាំង ដោយប្រើ</string>
+    <string name="media_info_unknown">មិន​ស្គាល់</string>
+    <string name="media_info_write_description_failed">បាន បរាជ័យ ក្នុង ការ ផ្លាស់ប្ដូរ សេចក្ដី ពណ៌នា អំពី មេឌៀ</string>
+    <string name="motion_photo_show_photo">បង្ហាញ រូបថត</string>
+    <string name="motion_photo_show_video">បង្ហាញ វីដេអូ</string>
+    <string name="no_media">គ្មាន មេឌៀ</string>
+    <string name="pick_a_media">ជ្រើសរើស មេឌៀ</string>
+    <string name="pick_a_photo">ជ្រើសរើស រូបថត</string>
+    <string name="pick_a_video">ជ្រើសរើស វីដេអូ</string>
+    <string name="picker_done">រួចរាល់</string>
+    <string name="reels_title">ឧបករណ៍</string>
+    <string name="remember_video_playback_position_enabled_description">បន្តវីដេអូពីទីតាំងដែលបានបញ្ឈប់ចុងក្រោយ</string>
+    <string name="remember_video_playback_position_enabled_title">ចងចាំ ទីតាំង ចាក់សារថ្មី</string>
+    <string name="set_wallpaper">កំណត់​ផ្ទាំង​រូបភាព</string>
+    <string name="set_wallpaper_both">ដើម និងចាក់សោអេក្រង់</string>
+    <string name="set_wallpaper_dialog_title">កំណត់​ផ្ទាំងរូបភាព​នៅលើ</string>
+    <string name="set_wallpaper_home_screen">អេក្រង់ដើម</string>
+    <string name="set_wallpaper_label">ផ្ទាំង​រូបភាព</string>
+    <string name="set_wallpaper_lock_screen">អេក្រង់ចាក់សោ</string>
+    <string name="title_activity_settings">ការ​កំណត់</string>
+    <string name="video_header">វីដេអូ</string>
+    <string name="warning_bin_time_period">ឯកសារ នឹង ត្រូវ បានលុប ជា អចិន្ត្រៃយ៍ បន្ទាប់ ពី 30 ថ្ងៃ។</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">ធាតុ %d</item>
+        <item quantity="other">ធាតុ %d</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">តើ អ្នក ពិត ជា ចង់លុប ឯកសារ នេះ ជា អចិន្ត្រៃយ៍ ឬ?</item>
+        <item quantity="other">តើ អ្នក ប្រាកដ ជា ចង់លុប ឯកសារ %d ឬ?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ឯកសារ បានលុបជា អចិន្ត្រៃយ៍</item>
+        <item quantity="other">ឯកសារ %d បាន លុប ជា អចិន្ត្រៃយ៍</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">មិន អាច លុប ឯកសារ បាន ជា អចិន្ត្រៃយ៍ បានទេ</item>
+        <item quantity="other">មិន អាច លុប ឯកសារ %d បាន ទេ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">តើអ្នកប្រាកដ ជា ចង់ផ្លាស់ទីឯកសារមួយទៅ ធុងសំរាមឬ?</item>
+        <item quantity="other">តើ អ្នក ប្រាកដ ជា ចង់ផ្លាស់ទី ឯកសារ %d ទៅ ធុង សំរាមឬ?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ឯកសារ បានផ្លាស់ទីទៅ ធុងសំរាម</item>
+        <item quantity="other">ឯកសារ %d បានផ្លាស់ទី ទៅ ធុងសំរាម</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">មិនអាចផ្លាស់ទីឯកសារទៅ ធុងសំរាម បានទេ</item>
+        <item quantity="other">មិនអាចផ្លាស់ទី ឯកសារ %d ទៅ ធុងសំរាម បានទេ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">តើ អ្នក ពិត ជា ចង់ ស្ដារ ឯកសារ មួយ ពី ធុង សំរាម ឬ?</item>
+        <item quantity="other">តើ អ្នក ពិត ជា ចង់ ស្ដារ ឯកសារ %d ពី ធុង សំរាម ឬ?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ឯកសារ បាន ស្ដារ ពី ធុង សំរាម</item>
+        <item quantity="other">ឯកសារ %d បាន ស្ដារពី ធុងសំរាម</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">មិន អាច ស្ដារ ឯកសារពី ធុងសំរាម បានទេ</item>
+        <item quantity="other">មិន អាច ស្ដារ ឯកសារ %d បាន ទេ ពី ធុង សំរាម</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">បាន​ជ្រើសរើស %d</item>
+        <item quantity="other">បាន​ជ្រើសរើស %d</item>
+    </plurals>
+</resources>

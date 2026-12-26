@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Ilova haqida</string>
+    <string name="action_key_mapper">O‘yinlar uchun saralash</string>
+    <string name="action_play">Ijro qilish</string>
+    <string name="action_uninstall">Oʻchirib tashlash</string>
+    <string name="app_name">Oʻyinlar</string>
+    <string name="cannot_open">%1$s ochilmadi.</string>
+    <string name="channel_notices">Saqlangan bildirishnomalar</string>
+    <string name="channel_recording">Oxirgi daqiqalar bekor qilindi</string>
+    <string name="empty_library">Oʻyinlar hali yoʻq. Play Store yoki Linux konteynerida oʻrnatilgan oʻyinlar bu yerda paydo boʻladi.</string>
+    <string name="empty_search">O‘yin o‘yinlari “%1$s” emas.</string>
+    <string name="hint_options">Parametrlar</string>
+    <string name="hint_search">Qidiruv</string>
+    <string name="length_minutes">%1$d daq</string>
+    <string name="length_seconds">%1$d soniya</string>
+    <string name="replay_chip_off">Oxirgi daqiqalar bekor qilindi</string>
+    <string name="replay_chip_on">So‘nggi daqiqalardagi o‘zgarishlar</string>
+    <string name="replay_failed">Qayta ishga tushirish toʻxtatildi. Yozib olishni davom ettirish uchun uni yana yoqing.</string>
+    <string name="replay_length">Faoliyat</string>
+    <string name="replay_length_capped">Ushbu qarorda bepul xotira %1$s gacha ruxsat beradi, shuning uchun u %1$sni saqlaydi.</string>
+    <string name="replay_length_custom">Boshqa uzunlik (1:30 yoki 1,5)</string>
+    <string name="replay_length_min">Eng qisqa masofa %1$d soniya.</string>
+    <string name="replay_length_wrong">Soatlar va sekundlar, masalan, 1:30, yoki 1,5 daqiqa.</string>
+    <string name="replay_max_length">Bu qarorda cheklov %1$s gacha saqlanishi mumkin.</string>
+    <string name="replay_no_encoder">Replay grafik kartaning video kalkulyatoriga muhtoj, bu kompyuterda yoʻq yoki oʻchirib qoʻyilgan.</string>
+    <string name="replay_recording_text">Oxirgi %1$s</string>
+    <string name="replay_recording_title">Oxirgi daqiqalar belgilandi</string>
+    <string name="replay_resolution">Aniqlik darajasi</string>
+    <string name="replay_restarted">Yangilanishlar yangi sozlamalar bilan boshlandi.</string>
+    <string name="replay_save">Yozuvni saqlash</string>
+    <string name="replay_save_failed">Ogohlantirish saqlanmadi. Qayta urining.</string>
+    <string name="replay_saved">Filmlar/Replaysda saqlansin.</string>
+    <string name="replay_status_off">Oxirgi daqiqalar bekor qilindi.</string>
+    <string name="replay_status_recording">Qayta ishlash boshlandi. Uni bu erdan yoki undan uzoqroq tuting.</string>
+    <string name="replay_summary">Ekran va ovozning oxirgi daqiqalarini saqlaydi, filmlar/Replaysda saqlashga tayyor.</string>
+    <string name="replay_title">So‘nggi daqiqalar</string>
+    <string name="replay_turn_off">Faolsizlantirish</string>
+    <string name="replay_turn_on">Yoqilsin</string>
+    <string name="resolution_screen">Ekran</string>
+    <string name="search_hint">Oʻyin nomi</string>
+    <string name="shelf_android">Android oʻyinlari</string>
+    <string name="shelf_linux">Linux oʻyinlari</string>
+</resources>

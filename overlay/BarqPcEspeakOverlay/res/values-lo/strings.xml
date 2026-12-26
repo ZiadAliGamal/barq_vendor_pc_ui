@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ຕິດຕັ້ງສຽງແລ້ວ</string>
+    <string name="current_tts_locale">ສຽງເລີ່ມຕົ້ນ</string>
+    <string name="engine_settings">eSpeak ການຕັ້ງຄ່າ TTS</string>
+    <string name="error_message">ອະນຸຍາດ, eSpeak ບໍ່ສາມາດເລີ່ມຕົ້ນ.</string>
+    <string name="installing_voice_data">ກໍາລັງຕິດຕັ້ງຂໍ້ມູນສຽງ…</string>
+    <string name="loading">ກໍາລັງໂຫຼດ, ກະລຸນາລໍ ຖ້າ…</string>
+    <string name="sample_text">ນີ້ແມ່ນຮູບແບບຂໍ້ຄວາມໃນ %s</string>
+    <string name="set_default_message">eSpeak ບໍ່ຖືກຕັ້ງຄ່າເປັນເຄື່ອງຂໍ້ຄວາມຄ່າເລີ່ມຕົ້ນຂອງທ່ານ.</string>
+    <string name="setting_default_pitch">ໂທນສຽງ</string>
+    <string name="setting_default_rate">ອັດຕາການເວົ້າ</string>
+    <string name="tts_settings">ການຕັ້ງຄ່າ TTS ທົ່ວໄປ</string>
+    <string name="tts_settings_label">eSpeak ການຕັ້ງຄ່າ TTS</string>
+    <string name="voice_data_failed_message">eSpeak ບໍ່ສາມາດຕິດຕັ້ງຂໍ້ມູນສຽງໄດ້. ກະລຸນາກວດສອບບັດ SD ຂອງທ່ານ.</string>
+</resources>

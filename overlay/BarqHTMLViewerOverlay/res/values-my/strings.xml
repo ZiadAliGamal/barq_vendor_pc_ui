@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">HTML ကြည့်ရှုသူ</string>
+    <string name="cannot_open_link">မည်သည့်အပလီကေးရှင်းမျှ ဤလင့်ခ်ဖွင့်၍မရပါ။</string>
+</resources>

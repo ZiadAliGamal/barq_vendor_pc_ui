@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ლავინდერი</string>
+    <string name="fruit1_color_name">შავი და წითელი ორ ფერის პალეტი</string>
+    <string name="fruit2_color_name">მწვანა და ნარინჯური ორ ფერის პალეტი</string>
+    <string name="fruit3_color_name">მუქი და მწვანე ორ ფერის პალეტი</string>
+    <string name="fruit4_color_name">შუქი და შუქი ორ ფერის პალეტი</string>
+    <string name="fruit5_color_name">ორი ფერის პალეტის ხაზი და ინდიგო</string>
+    <string name="indigo_color_name">მუქი ლურჯი</string>
+    <string name="iris_color_name">ირიუსი</string>
+    <string name="jade_color_name">ჯადი</string>
+    <string name="lemongrass_color_name">ლემონრასი</string>
+    <string name="moonstone_color_name">მუშაობის ხაზი</string>
+    <string name="obsidian_color_name">ऑბსიდიული</string>
+    <string name="peony_color_name">პიონი</string>
+    <string name="porcelain_color_name">პორცლაინი</string>
+    <string name="red_color_name">წითელი წითელი</string>
+    <string name="wht_color_name">მუქი</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF-läsare</string>
+    <string name="download">Hämta</string>
+    <string name="download_error">Fel vid nedladdning av filen</string>
+    <string name="download_successful">Nedladdningen lyckades</string>
+    <string name="find_in_page">Hitta på sidan</string>
+    <string name="open_with">Öppna med…</string>
+    <string name="pdf_document">PDF-dokument</string>
+    <string name="print">Skriv ut</string>
+    <string name="share">Dela</string>
+</resources>

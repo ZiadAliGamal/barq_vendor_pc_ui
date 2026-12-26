@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ક્લિપબોર્ડ</string>
+    <string name="back">પાછળ</string>
+    <string name="clear_all">બધું સાફ કરો</string>
+    <string name="copied">કૉપિ કરો. તેને Ctrl+V વડે પેસ્ટ કરો.</string>
+    <string name="empty_hint">ટેક્સ્ટ અથવા છબીની કૉપિ કરો અને તે અહીં દેખાય છે.</string>
+    <string name="empty_title">હજુ સુધી કંઈ કૉપિ કર્યું નથી</string>
+    <string name="history_size">ક્લિપબોર્ડ ઇતિહાસનું કદ</string>
+    <string name="history_size_hint">ઇતિહાસ પૂર્ણ થાય ત્યારે જૂની વસ્તુઓ દૂર કરવામાં આવે છે.</string>
+    <string name="history_size_items">%1$d આઇટમ</string>
+    <string name="image">છબી</string>
+    <string name="panel_title">ક્લિપબોર્ડ</string>
+    <string name="remove">કાઢી નાખો</string>
+    <string name="settings">સેટિંગ</string>
+</resources>

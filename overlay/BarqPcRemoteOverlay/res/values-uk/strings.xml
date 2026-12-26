@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Права доступу</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_copy">Копіювати</string>
+    <string name="action_disconnect">Від’єднатися</string>
+    <string name="action_save">Зберегти</string>
+    <string name="app_name">Віддалений робочий стіл</string>
+    <string name="channel_connected">Дистанційне з’єднання з робочим столом</string>
+    <string name="channel_listening">Віддалений робочий стіл увімкнено</string>
+    <string name="client_unknown">Невідома адреса</string>
+    <string name="client_user">Як %1$s</string>
+    <string name="clients_none">Ніхто не підключений.</string>
+    <string name="clients_title">Підключено зараз</string>
+    <string name="connect_no_network">Цей комп’ютер не підключено до мережі.</string>
+    <string name="connect_text">У віддаленому стаціонарному додатку на іншому комп’ютері введіть одну з цих адрес, а потім користувач і пароль нижче.</string>
+    <string name="connect_title">Як підключити</string>
+    <string name="label_address">Адреса</string>
+    <string name="label_password">Пароль</string>
+    <string name="label_password_again">Пароль ще раз</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Користувач</string>
+    <string name="notification_connected">Хтось використовує цей комп’ютер віддалено</string>
+    <string name="notification_no_network">Очікування мережі</string>
+    <string name="notification_on">Віддалений робочий стіл увімкнено</string>
+    <string name="notification_on_text">Під’єднатися до профілю %1$s</string>
+    <string name="password_not_set">Не налаштовано. Увімкнути віддалений робочий стіл.</string>
+    <string name="password_set">Застосувати</string>
+    <string name="password_text">Використовувати принаймні символи %1$d. Будь-хто з цим паролем і адресою може використовувати цей комп’ютер.</string>
+    <string name="password_title">Пароль для віддаленого доступу</string>
+    <string name="password_yours">Налаштований для віддаленого доступу</string>
+    <string name="status_connected">Хтось зараз підключено.</string>
+    <string name="status_failed">Не вдалося ввімкнути. Спробуйте інший порт.</string>
+    <string name="status_listening">Увімкнено. Очікування з’єднання.</string>
+    <string name="status_off">Вимкнено. Інші комп’ютери не можуть підключитися.</string>
+    <string name="status_starting">Увімкнення…</string>
+    <string name="switch_title">Віддалений робочий стіл</string>
+</resources>

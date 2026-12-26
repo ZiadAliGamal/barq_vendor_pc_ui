@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Starpliktuve</string>
+    <string name="back">Atpakaļ</string>
+    <string name="clear_all">Notīrīt visu</string>
+    <string name="copied">Kopēts. Ielīmējiet to ar Ctrl+V.</string>
+    <string name="empty_hint">Kopēt tekstu vai attēlu, un tas parādās šeit.</string>
+    <string name="empty_title">Vēl nav norādīts neviens paziņojums</string>
+    <string name="history_size">Starpliktuves vēstures lielums</string>
+    <string name="history_size_hint">Vecāki vienumi tiek noņemti, kad vēsture ir pilna.</string>
+    <string name="history_size_items">%1$d vienumi</string>
+    <string name="image">Attēls</string>
+    <string name="panel_title">Starpliktuve</string>
+    <string name="remove">Noņemt</string>
+    <string name="settings">Iestatījumi</string>
+</resources>

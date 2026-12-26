@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Tətbiq haqqında</string>
+    <string name="action_key_mapper">Oyunlar üçün klaviatura kalkulyatoru</string>
+    <string name="action_play">Oyun</string>
+    <string name="action_uninstall">Sistemdən silin</string>
+    <string name="app_name">Oyunlar</string>
+    <string name="cannot_open">%1$s açılmadı.</string>
+    <string name="channel_notices">Silinmiş arayışlar</string>
+    <string name="channel_recording">Son anların qeydə alınması davam edir</string>
+    <string name="empty_library">Hələ oyun yoxdur. Play Store-dan və ya Linux konteynerində quraşdırdığınız oyunlar burada göstərilir.</string>
+    <string name="empty_search">\"%1$s\" oyununda heç-heçə qeydə alınıb.</string>
+    <string name="hint_options">Seçimlər</string>
+    <string name="hint_search">Axtarın</string>
+    <string name="length_minutes">%1$d dəq</string>
+    <string name="length_seconds">%1$d saniyə</string>
+    <string name="replay_chip_off">Son anların qeydə alınması</string>
+    <string name="replay_chip_on">Son anların qeydə alınması</string>
+    <string name="replay_failed">Yenidən başladın. Qeydi davam etdirmək üçün yenidən çevirin.</string>
+    <string name="replay_length">Müddəti</string>
+    <string name="replay_length_capped">Bu qətnamədə sərbəst yaddaş %1$s-ə qədər imkan verir, buna görə remissiya %1$s saxlayır.</string>
+    <string name="replay_length_custom">Digər uzunluq (1:30 və ya 1,5)</string>
+    <string name="replay_length_min">Ən qısa ötürmə %1$d saniyədir.</string>
+    <string name="replay_length_wrong">1:30 və ya dəqiqə kimi dəqiqələr və saniyələr 1,5 kimi yazın.</string>
+    <string name="replay_max_length">Bu qətnamədə geri çəkilmə %1$s-ə qədər davam edə bilər.</string>
+    <string name="replay_no_encoder">Replay bu PC-nin olmadığı və ya söndürüldüyü qrafik kartının video kodlayıcısına ehtiyac duyur.</string>
+    <string name="replay_recording_text">Sonuncu %1$s saxlayın.</string>
+    <string name="replay_recording_title">Son anların qeydə alınması davam edir</string>
+    <string name="replay_resolution">Ayırdetmə dəqiqliyi</string>
+    <string name="replay_restarted">Reabilitasiya yeni parametrlərlə başladı.</string>
+    <string name="replay_save">Qeydi yadda saxlayın</string>
+    <string name="replay_save_failed">Reabilitasiya xilas edilə bilmədi. Yenidən cəhd edin.</string>
+    <string name="replay_saved">Filmlərdə/Replays-da bərpa edildi.</string>
+    <string name="replay_status_off">Son anların qeydə alınması dayandırılıb.</string>
+    <string name="replay_status_recording">Replay davam edir. Buradan və ya bildirişdən qoruyun.</string>
+    <string name="replay_summary">Ekranın son anlarını və səs-küyünü saxlayır, Film/Replay-da qənaət etməyə hazırdır.</string>
+    <string name="replay_title">Son anların qeydə alınması</string>
+    <string name="replay_turn_off">Deaktiv edin</string>
+    <string name="replay_turn_on">Aktiv edin</string>
+    <string name="resolution_screen">Ekran</string>
+    <string name="search_hint">Oyun adı</string>
+    <string name="shelf_android">Android oyunları</string>
+    <string name="shelf_linux">Linux oyunları</string>
+</resources>

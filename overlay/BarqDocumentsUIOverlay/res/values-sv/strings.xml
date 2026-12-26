@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Hämtar ...</string>
+    <string name="file_operation_rejected_m3">Åtgärden stöds inte</string>
+    <string name="no_results_m3">Det finns inga matchande resultat</string>
+    <string name="sync_error_description_m3">Det gick inte att synkronisera</string>
+    <string name="synced_description_m3">Synkroniserad</string>
+    <string name="upload_description_m3">Tillgänglig för synkronisering</string>
+    <string name="uploading_description_m3">Laddar upp …</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tapety Barq</string>
+    <string name="aurora_ice">Severné svetlá, ľad</string>
+    <string name="aurora_night">Severné svetlá, noc</string>
+    <string name="aurora_sea">Severné svetlá, more</string>
+    <string name="bolt_day">Flash blesku, deň</string>
+    <string name="bolt_night">Flash blesku, noc</string>
+    <string name="bolt_sky">Blesk blesku, obloha</string>
+    <string name="calm_day">Pokoj, deň</string>
+    <string name="calm_night">Pokoj, noc</string>
+    <string name="calm_sky">Pokoj, obloha</string>
+    <string name="folds_day">Deň</string>
+    <string name="folds_night">Noc</string>
+    <string name="folds_sea">More</string>
+    <string name="folds_sunrise">Východ slnka</string>
+    <string name="glass_day">Sklo, deň</string>
+    <string name="glass_night">Sklo, noc</string>
+    <string name="glass_sky">Sklo, obloha</string>
+    <string name="lines_day">Kontúrne čiary, deň</string>
+    <string name="lines_night">Kontúrne čiary, noc</string>
+    <string name="lines_sky">Kontúrne čiary, obloha</string>
+    <string name="logo_day">Logo, deň</string>
+    <string name="logo_night">Logo, noc</string>
+    <string name="set_1">Blesk</string>
+    <string name="set_2">Severné svetlá</string>
+    <string name="set_3">Kontúrne čiary</string>
+    <string name="set_4">Sklenený materiál</string>
+    <string name="set_5">Krištáľový kameň</string>
+    <string name="set_6">Pokoj</string>
+    <string name="stone_day">Krištáľ, deň</string>
+    <string name="stone_night">Krištáľ, noc</string>
+    <string name="stone_sky">Krištáľ, obloha</string>
+</resources>

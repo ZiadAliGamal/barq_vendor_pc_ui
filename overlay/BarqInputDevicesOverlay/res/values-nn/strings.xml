@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_game_controller_down_button">Ned-knappen</string>
+    <string name="default_game_controller_left_button">venstre knapp</string>
+    <string name="default_game_controller_right_button">Høgre knapp</string>
+    <string name="default_game_controller_up_button">Opp-knappen</string>
+    <string name="keyboard_layout_english_ca_label">Engelsk (Canada)</string>
+    <string name="keyboard_layout_japanese">Japansk</string>
+    <string name="keyboard_layout_slovak_qwerty">Slovakia, QWERTY-stil</string>
+    <string name="nintendo_game_controller_l_button">L-knappen</string>
+    <string name="nintendo_game_controller_r_button">R-knappen</string>
+    <string name="nintendo_game_controller_zl_button">ZL-knappen</string>
+    <string name="nintendo_game_controller_zr_button">ZR-knappen</string>
+    <string name="playstation_controller_circle_button">Sirkelknapp</string>
+    <string name="playstation_controller_cross_button">Kryss-knappen</string>
+    <string name="playstation_controller_square_button">Kvadratknappen</string>
+    <string name="playstation_controller_triangle_button">Juster knappen</string>
+    <string name="xbox_game_controller_lb_button">LB-knappen</string>
+    <string name="xbox_game_controller_lt_button">L-knappen</string>
+    <string name="xbox_game_controller_rb_button">RB-knappen</string>
+    <string name="xbox_game_controller_rt_button">R-knappen</string>
+</resources>

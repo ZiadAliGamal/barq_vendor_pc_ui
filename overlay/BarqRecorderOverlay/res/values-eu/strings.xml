@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm">Berretsi</string>
+    <string name="confirm_result_message">Azken diskoa erabili nahi duzu?</string>
+    <string name="confirm_result_title">Erabili grabazioa?</string>
+    <string name="delete_all">Ezabatu guztiak</string>
+    <string name="delete_all_message">Ziur zaude grabazio guztiak ezabatu nahi dituzula? Ezin da desaktibatu</string>
+    <string name="delete_all_title">Ezabatu guztiak</string>
+    <string name="delete_recording_message">Ziur zaude grabazioa ezabatu nahi duzula? Ezin da desaktibatu</string>
+    <string name="delete_selected">Ezabatu hautatutakoa</string>
+    <string name="delete_selected_message">Ziur zaude hautatutako grabazioak ezabatu nahi dituzula? Ezin da desaktibatu</string>
+    <string name="delete_selected_title">Ezabatu hautatutakoa</string>
+    <string name="dialog_permissions_location">Grabagailuak kokalekuaren baimena behar du diskoak automatikoki etiketatzeko, antolatzeko</string>
+    <string name="dialog_permissions_mic_notifications">Grabagailuak mikrofonoaren baimena behar du audio- eta jakinarazpen-baimena grabatzeko, grabazio-kontrolak erakusteko</string>
+    <string name="dialog_permissions_mic_phone_notifications">Grabagailuak mikrofonoaren baimena behar du audioa grabatzeko, dei egitean aplikazio hau saihesteko, eta grabazio-kontrolak erakusteko baimena</string>
+    <string name="dialog_permissions_notifications">Grabagailuak baimena behar du grabazio-kontrolak erakusteko</string>
+    <string name="dialog_permissions_phone_notifications">Grabagailuak telefono-egoerarako sarbidea behar du aplikazio hau grabatzeko baimena ez galtzeko, grabazio-kontrolak erakusteko</string>
+    <string name="discard">Baztertu</string>
+    <string name="list_edit_confirm">Aldatu</string>
+    <string name="list_edit_title">Editatu grabazioaren izena</string>
+    <string name="list_error_empty">Zure grabazio guztiak hemen erakutsiko dira</string>
+    <string name="list_item_menu">Ekintza gehiago</string>
+    <string name="list_title">Nire grabazioak</string>
+    <string name="pause">Pausatu</string>
+    <string name="record_again">Grabatu berriro</string>
+    <string name="rename">Aldatu izena</string>
+    <string name="resume">Berrekin</string>
+    <string name="settings_location_message">Etiketatu grabazioak uneko posizioarekin</string>
+    <string name="settings_quality_high">Grabatu kalitate handian</string>
+    <string name="settings_title">Ezarpenak</string>
+    <string name="share_selected">Partekatu hautatutakoa</string>
+    <string name="snack_permissions_no_permission_location">Kokalekuaren baimena ukatu da, gaitu Ezarpenak aplikaziotik zure grabazioak etiketatzeko</string>
+    <string name="sound_recording_title_paused">Pausatuta</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d hautatu da</item>
+        <item quantity="other">%d hautatu da</item>
+    </plurals>
+</resources>

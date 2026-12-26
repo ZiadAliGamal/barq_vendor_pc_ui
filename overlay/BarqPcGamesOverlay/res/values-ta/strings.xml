@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ஆப்ஸ் தகவல்</string>
+    <string name="action_key_mapper">கேம்களுக்கான கீபோர்டு கீபோர்டு</string>
+    <string name="action_play">இயக்கு</string>
+    <string name="action_uninstall">நிறுவல் நீக்கும்</string>
+    <string name="app_name">கேம்கள்</string>
+    <string name="cannot_open">%1$s திறக்க முடியவில்லை.</string>
+    <string name="channel_notices">சேமித்த பதிவேடுகள்</string>
+    <string name="channel_recording">கடைசி தருணங்களைப் பதிவு செய்தல் இயங்குகிறது</string>
+    <string name="empty_library">இன்னும் கேம்கள் இல்லை. பிளே ஸ்டோரிலிருந்து அல்லது லினக்ஸ் கன்டெய்னரில் நீங்கள் நிறுவும் கேம்கள் இங்கே காட்டப்பட்டுள்ளன.</string>
+    <string name="empty_search">விளையாட்டு இல்லை \"%1$s\".</string>
+    <string name="hint_options">விருப்பங்கள்</string>
+    <string name="hint_search">தேடும்</string>
+    <string name="length_minutes">%1$d நிமிடம்</string>
+    <string name="length_seconds">%1$d நொடி</string>
+    <string name="replay_chip_off">கடைசி தருணங்களைப் பதிவு செய்தல்</string>
+    <string name="replay_chip_on">கடைசி தருணங்களைப் பதிவு செய்தல்</string>
+    <string name="replay_failed">ரீப்ளே நிறுத்தப்பட்டது. தொடர்ந்து பதிவு செய்ய அதை மீண்டும் இயக்கு.</string>
+    <string name="replay_length">கால அளவு</string>
+    <string name="replay_length_capped">இந்த தீர்மானத்தில் உள்ள நினைவகம் %1$s வரை அனுமதிக்கிறது, எனவே ரீப்ளே %1$s ஐ வைத்திருக்கிறது.</string>
+    <string name="replay_length_custom">பிற நீளம் (1:30 அல்லது 1.5)</string>
+    <string name="replay_length_min">%1$d விநாடிகளில் மிகக் குறைந்த ரீப்ளே ஆகும்.</string>
+    <string name="replay_length_wrong">வகை நிமிடங்கள் மற்றும் வினாடிகள், 1:30, அல்லது நிமிடங்கள், 1,5 போன்றவை.</string>
+    <string name="replay_max_length">இந்த தீர்மானத்தில், %1$s வரை ரீப்ளே செய்யலாம்.</string>
+    <string name="replay_no_encoder">ரீப்ளேக்கு கிராபிக்ஸ் அட்டையின் வீடியோ என்க்டர் தேவை, இது பிசி இல்லை அல்லது அணைக்கப்படவில்லை.</string>
+    <string name="replay_recording_text">கடைசி %1$s யை வைத்திருங்கள்.</string>
+    <string name="replay_recording_title">கடைசி தருணங்களைப் பதிவு செய்தல்</string>
+    <string name="replay_resolution">தெளிவுத்திறன்</string>
+    <string name="replay_restarted">புதிய அமைப்புகளுடன் மறுவடிவமைப்பு தொடங்கியது.</string>
+    <string name="replay_save">பதிவைச் சேமி</string>
+    <string name="replay_save_failed">ரீப்ளேயைச் சேமிக்க முடியவில்லை. மீண்டும் முயலவும்.</string>
+    <string name="replay_saved">திரைப்படங்கள்/மறுவெளியீடுகளில் சேமிக்கப்பட்ட ரீப்ளே.</string>
+    <string name="replay_status_off">கடைசி நிமிடங்களைப் பதிவு செய்தல் முடக்கப்பட்டுள்ளது.</string>
+    <string name="replay_status_recording">ரீப்ளே செய்யப்படுகிறது. இங்கிருந்து அல்லது அதன் அறிவிப்பிலிருந்து சேமிக்கவும்.</string>
+    <string name="replay_summary">திரையின் கடைசி தருணங்களையும் ஒலியையும் வைத்திருக்கிறது, திரைப்படங்கள் / ரீப்ளேஸில் சேமிக்கத் தயாராக உள்ளது.</string>
+    <string name="replay_title">கடைசி தருணங்களைப் பதிவு செய்தல்</string>
+    <string name="replay_turn_off">ஆஃப் செய்</string>
+    <string name="replay_turn_on">ஆன் செய்</string>
+    <string name="resolution_screen">திரை</string>
+    <string name="search_hint">விளையாட்டுப் பெயர்</string>
+    <string name="shelf_android">அண்ட்ராய்டு விளையாட்டுகள்</string>
+    <string name="shelf_linux">லினக்ஸ் விளையாட்டுகள்</string>
+    <string name="source_linux">லினக்ஸ், %1$s</string>
+</resources>

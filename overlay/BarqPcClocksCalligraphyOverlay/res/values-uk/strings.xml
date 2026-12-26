@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Аналоговий набір з великими цифрами</string>
+    <string name="clock_bignum_name">Великі числа</string>
+    <string name="clock_calligraphy_description">Італійські цифри Serif</string>
+    <string name="clock_calligraphy_name">Каліграфія</string>
+    <string name="clock_growth_description">Високі цифри з розрізами трафаретів</string>
+    <string name="clock_growth_name">Стиль трафарету</string>
+    <string name="clock_inflate_description">Цифри з круглим перекриттям</string>
+    <string name="clock_inflate_name">Стиль кулі</string>
+    <string name="clock_metro_description">Цифри, намальовані як транзитні лінії</string>
+    <string name="clock_metro_name">Громадський транспорт</string>
+    <string name="clock_numoverlap_description">Великі цифри, що перетинаються в двох кольорах</string>
+    <string name="clock_numoverlap_name">Перекриття</string>
+    <string name="clock_weather_description">Час із датою й погодою</string>
+    <string name="clock_weather_name">Погода</string>
+</resources>

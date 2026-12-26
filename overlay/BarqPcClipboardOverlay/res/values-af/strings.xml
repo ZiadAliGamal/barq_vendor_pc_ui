@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Knipbord</string>
+    <string name="back">Terug</string>
+    <string name="clear_all">Vee alles uit</string>
+    <string name="copied">Kopieer. Plak dit met Ctrl+V.</string>
+    <string name="empty_hint">Kopieer \'n teks of \'n prent en dit verskyn hier.</string>
+    <string name="empty_title">Nog niks gekopieer nie</string>
+    <string name="history_size">Grootte van die knipbordgeskiedenis</string>
+    <string name="history_size_hint">Ouer items word verwyder wanneer die geskiedenis vol is.</string>
+    <string name="image">Prent</string>
+    <string name="panel_title">Knipbord</string>
+    <string name="remove">Verwyder</string>
+    <string name="settings">Instellings</string>
+</resources>

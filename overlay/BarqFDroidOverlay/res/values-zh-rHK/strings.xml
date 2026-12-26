@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antitetherednet">和特定網絡服務深度捆綁</string>
+    <string name="antitetherednetlist">此用用完全依賴某一網絡服務的特定實例</string>
+    <string name="apk_permissions_mismatch">Apk 有意料之外的權限：%s</string>
+    <string name="auto_update_time_past">條件滿足時進行下次更新</string>
+    <string name="collapse">摺疊</string>
+    <string name="expand">展開</string>
+    <string name="export_log_error">保存 logcat 出錯</string>
+    <string name="export_log_success">成功保存了 Logcat</string>
+    <string name="menu_share_apk">分享 APK 文件</string>
+    <string name="no_handler_app_generic">你沒有安裝可以處理這個的應用。</string>
+    <string name="pref_export_log_summary">創建對調試有幫助的 logcat 輸出文件。小心，它可能包含敏感信息！</string>
+    <string name="pref_export_log_title">調試日誌</string>
+    <string name="preferForeign">偏好海外鏡像</string>
+    <string name="preferForeignSummary">首先嚐試位於你所在國家之外的鏡像，如果海外保護更強。</string>
+    <string name="repo_archive_check">檢查存檔</string>
+    <string name="repo_archive_unknown">此存儲庫似乎沒有存檔。</string>
+    <string name="repo_basic_auth_edit">編輯</string>
+    <string name="repo_basic_auth_password">密碼：***</string>
+    <string name="repo_basic_auth_title">基本身份驗證</string>
+    <string name="repo_basic_auth_username">用户名：%s</string>
+    <string name="repo_confirm_delete_mirror_body">你可以使用其他鏡像繼續安裝來自此存儲庫的應用。</string>
+    <string name="repo_confirm_delete_mirror_title">刪除鏡像？</string>
+    <string name="repo_details_info_text">"存儲庫是應用源。\n\n      鏡像用於再多個服務器間分配應用下載的負荷。離你越近的鏡像可能速度越快。\n\n      官方鏡像由存儲庫所有者定義。它們無法被刪除，只能被停用。你可以自定義額外鏡像，像正常的存儲庫一樣添加它們。"</string>
+    <string name="repo_last_update_check">存儲庫上次更新檢查：%s</string>
+    <string name="repo_last_update_index">存儲庫上次更新：%s</string>
+    <string name="share_mirror">分享鏡像</string>
+    <string name="show_repository_qr">顯示存儲庫二維碼</string>
+    <string name="swap_bluetooth_permissions">請授予藍牙或附近設備權限！</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 個應用程序</item>
+        <item quantity="other">%d 個應用</item>
+    </plurals>
+</resources>

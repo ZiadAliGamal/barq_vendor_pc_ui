@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ባስ</string>
+    <string name="classical">የቅንጥያ</string>
+    <string name="custom">ብጁ</string>
+    <string name="custom_n">ብጁ %1$d</string>
+    <string name="dance">ድፋት</string>
+    <string name="device_headset">ጆሮ ማዳመጫ</string>
+    <string name="device_line_out">ወደ ውጭ ሂድ</string>
+    <string name="device_speaker">ድምፅ ማጉያ</string>
+    <string name="devices">መሣሪያዎች</string>
+    <string name="effect_unavalable_for_speaker">ኃይል ለተቃዋሚ ሁነታ አይገኝም።</string>
+    <string name="electronic">የኤሌክትሮኒክ</string>
+    <string name="flat">ጠፍቷል</string>
+    <string name="folk">ድምፅ አሞሌ</string>
+    <string name="heavy_metal">ጠቆር ያለ ብረት</string>
+    <string name="hip_hop">Hip hop</string>
+    <string name="jazz">ጃዝ</string>
+    <string name="multimedia">በርካታ ሚዲያ</string>
+    <string name="normal">መደበኛ</string>
+    <string name="pop">አሞሌ</string>
+    <string name="remove_custom_preset_warning_message">%1$sን ማስወገድ እንደሚፈልጉ እርግጠኛ ነዎት?</string>
+    <string name="rename">ዳግም ሰይም</string>
+    <string name="reverb">መነሻ</string>
+    <string name="rock">ሮክ</string>
+    <string name="small_speakers">ትናንሽ ተናጋሪዎች</string>
+    <string name="snack_bar_not_default">AudioFX የእርስዎ ነባሪ ተጽዕኖ ፓነል አይደለም።</string>
+    <string name="snack_bar_not_default_not_now">አሁን አይደለም</string>
+    <string name="snack_bar_not_default_set">ነባሪ አቀናብር</string>
+    <string name="virtualizer">ስክሪፕተር</string>
+</resources>

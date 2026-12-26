@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Altris opzions</string>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_activity_chooser_view_see_all">Viôt dut</string>
+    <string name="abc_activitychooserview_choose_application">Sielç une aplicazion</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="call_notification_answer_action">Rispuint</string>
+    <string name="call_notification_decline_action">Refude</string>
+    <string name="search_menu_title">Cîr</string>
+</resources>

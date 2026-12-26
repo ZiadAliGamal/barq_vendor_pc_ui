@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bundle2_color_name">Papel</string>
+    <string name="bundle3_color_name">Araw</string>
+    <string name="fruit1_color_name">Yellow at pulang two-color na paleta</string>
+    <string name="fruit2_color_name">Green at orange na two-color na paleta</string>
+    <string name="fruit3_color_name">Blue at berdeng dalawang-kulay na paleta</string>
+    <string name="fruit4_color_name">Light purple at blue two-color na paleta</string>
+    <string name="fruit5_color_name">Pink at indigo ang dalawang-kulay na paleta</string>
+    <string name="lemongrass_color_name">Mga Lemongras</string>
+    <string name="red_color_name">Berry pula</string>
+</resources>

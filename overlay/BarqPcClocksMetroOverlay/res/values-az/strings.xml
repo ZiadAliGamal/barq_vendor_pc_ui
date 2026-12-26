@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Böyük rəqəmlərlə analoq diaqramı</string>
+    <string name="clock_bignum_name">Böyük ədədlər</string>
+    <string name="clock_calligraphy_description">Ital serif rəqəmləri</string>
+    <string name="clock_calligraphy_name">Calliqrafiya</string>
+    <string name="clock_growth_description">Stenli kəsikləri olan rəqəmləri qaldırın</string>
+    <string name="clock_growth_name">Stencil üslubu</string>
+    <string name="clock_inflate_description">Sıralama rəqəmləri</string>
+    <string name="clock_inflate_name">Balloon üslubu</string>
+    <string name="clock_metro_description">Tranzit xətləri kimi çəkilib</string>
+    <string name="clock_metro_name">İctimai nəqliyyat</string>
+    <string name="clock_numoverlap_description">İki rəngdə böyük artan rəqəmlər</string>
+    <string name="clock_numoverlap_name">Overlaping</string>
+    <string name="clock_weather_description">Tarix və hava ilə vaxt</string>
+    <string name="clock_weather_name">Hava</string>
+</resources>

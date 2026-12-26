@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Kanselahin</string>
+    <string name="confirm">Kumpirmahin</string>
+    <string name="confirm_result_message">Gusto mo bang gamitin ang huling rekording?</string>
+    <string name="confirm_result_title">Gumamit ng recording?</string>
+    <string name="delete">I-delete</string>
+    <string name="delete_all">I-delete Lahat</string>
+    <string name="delete_all_message">Sigurado ka bang gusto mong i-delete ang lahat ng rekording?</string>
+    <string name="delete_all_title">I-delete Lahat</string>
+    <string name="delete_recording_message">Sigurado ka bang gusto mong i-delete ang rekording na ito? Hindi ito puwedeng i-delete</string>
+    <string name="delete_selected">I-delete ang napili</string>
+    <string name="delete_selected_message">Sigurado ka bang gusto mong i-delete ang mga napiling recording? Hindi ito puwedeng i-delete</string>
+    <string name="delete_selected_title">I-delete ang napili</string>
+    <string name="delete_title">Nagde-delete ng record</string>
+    <string name="dialog_permissions_ask">Magtanong ulit</string>
+    <string name="dialog_permissions_dismiss">I-dismiss</string>
+    <string name="dialog_permissions_location">Kailangan ng recording ang pahintulot sa lokasyon para awtomatikong ma-track ang iyong mga rekording para tulungan kang maorganisa ang mga ito</string>
+    <string name="dialog_permissions_mic">Kailangan ng recordinger ang pahintulot sa mikropono para i-record ang audio</string>
+    <string name="dialog_permissions_mic_notifications">Kailangan ng recording ang pahintulot sa mikropono para i-record ang pahintulot sa audio at notification para ipakita ang mga kontrol sa pagrerekord</string>
+    <string name="dialog_permissions_mic_phone">Kailangan ng recordinger ang pahintulot sa mikropono para i-record ang audio at status ng telepono para hindi ma-rekord ang app na ito habang tumatawag ka</string>
+    <string name="dialog_permissions_mic_phone_notifications">Kailangan ng Recorder ang pahintulot sa mikropono para i-record ang audio, pag-access sa status ng telepono para maiwasan ang pag-record ng app na ito habang tumatawag ka, at pahintulot ng mga notification para ipakita ang mga kontrol sa pag-rekord</string>
+    <string name="dialog_permissions_notifications">Kailangan ng recording ang pahintulot para maipakita ang mga kontrol sa pagrerekord</string>
+    <string name="dialog_permissions_phone">Kailangan ng taga-record ng status ng telepono para maiwasan ang pag-record ng app na ito habang tumatawag ka</string>
+    <string name="dialog_permissions_phone_notifications">Kailangan ng Recorder ang access ng status ng telepono para maiwasan ang pag-record ng app na ito habang tumatawag ka at nagbibigay ng pahintulot para ipakita ang mga kontrol sa pag-record</string>
+    <string name="dialog_permissions_title">Mga Permiso</string>
+    <string name="discard">I-discard</string>
+    <string name="list_edit_confirm">Palitan</string>
+    <string name="list_edit_title">I-edit ang pangalan ng pagrerekord</string>
+    <string name="list_error_empty">Lahat ng iyong rekording ay ipapalabas dito</string>
+    <string name="list_item_menu">Higit pang pagkilos</string>
+    <string name="list_title">Ang aking mga rekording</string>
+    <string name="main_sound_action">I-record ang tunog</string>
+    <string name="pause">I-pause</string>
+    <string name="play">I-play</string>
+    <string name="record_again">Mag-record ulit</string>
+    <string name="rename">Palitan ang pangalan</string>
+    <string name="resume">Ituloy</string>
+    <string name="settings_location_message">I-tog ang iyong mga recording gamit ang iyong kasalukuyang posisyon</string>
+    <string name="settings_quality_high">I-record sa mataas na kalidad</string>
+    <string name="settings_title">Mga Setting</string>
+    <string name="share">Ibahagi</string>
+    <string name="share_selected">Pumili ng partisipasyon</string>
+    <string name="snack_permissions_no_permission">Tinanggihan ang mga kinakailangang pahintulot, na pinapangyaring mag-umpisa ng pagrerekord ang mga ito mula sa Setting app</string>
+    <string name="snack_permissions_no_permission_location">Tinanggihan ang pahintulot sa lokasyon, na nagpangyari mula sa Settings app na i-track ang iyong mga recording</string>
+    <string name="sound_channel_desc">Ipagpatuloy ang notification kapag nagrerekord ng tunog at notification pagkatapos itong makumpleto</string>
+    <string name="sound_channel_title">Pagrerekord ng tunog</string>
+    <string name="sound_last_title">Huling rekord</string>
+    <string name="sound_notification_message">Haba ng Audio: %1$s</string>
+    <string name="sound_recording_title_paused">Naka-pause</string>
+    <string name="sound_recording_title_working">Nagre-record</string>
+    <string name="stop">Ihinto</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d ang napili</item>
+        <item quantity="other">%d ang napili</item>
+    </plurals>
+</resources>

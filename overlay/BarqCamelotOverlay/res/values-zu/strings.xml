@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Isibuki se-PDF</string>
+    <string name="download">Dawuniloda</string>
+    <string name="download_error">Iphutha ngenkathi udawuniloda ifayela</string>
+    <string name="download_successful">Ukudawuniloda kuphumelele</string>
+    <string name="find_in_page">Thola ekhasini</string>
+    <string name="open_with">Vula nge…</string>
+    <string name="pdf_document">Idokhumenti ye-PDF</string>
+    <string name="print">Phrinta</string>
+    <string name="share">Yabelana</string>
+</resources>

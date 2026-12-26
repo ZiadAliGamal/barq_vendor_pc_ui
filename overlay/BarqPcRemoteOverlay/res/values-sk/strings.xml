@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Práva prístupu</string>
+    <string name="action_back">Späť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_copy">Skopírovať</string>
+    <string name="action_disconnect">Odpojiť</string>
+    <string name="action_save">Uložiť</string>
+    <string name="app_name">Vzdialená plocha</string>
+    <string name="channel_connected">Pripojenie vzdialenej pracovnej plochy</string>
+    <string name="channel_listening">Vzdialená plocha je zapnutá</string>
+    <string name="client_unknown">Neznáme adresa</string>
+    <string name="client_user">Ako %1$s</string>
+    <string name="clients_none">Nikto nie je pripojený.</string>
+    <string name="clients_title">Pripojené</string>
+    <string name="connect_no_network">Tento počítač nie je pripojený k sieti.</string>
+    <string name="connect_text">V aplikácii vzdialenej pracovnej plochy v druhom počítači zadajte jednu z týchto adries a potom nižšie uvedený používateľ a heslo.</string>
+    <string name="connect_title">Ako sa pripojiť</string>
+    <string name="label_address">Adresa</string>
+    <string name="label_password">Heslo</string>
+    <string name="label_password_again">Heslo opäť</string>
+    <string name="label_user">Používateľ</string>
+    <string name="notification_connected">Niekto používa tento počítač na diaľku</string>
+    <string name="notification_no_network">Čaká sa na sieť</string>
+    <string name="notification_on">Vzdialená plocha je zapnutá</string>
+    <string name="notification_on_text">Pripojiť k profilu %1$s</string>
+    <string name="password_not_set">Nie je nastavený. Nastavte ho na zapnutie vzdialenej pracovnej plochy.</string>
+    <string name="password_set">Nastaviť</string>
+    <string name="password_text">Použite aspoň znaky %1$d. Každý s týmto heslom a adresou môže používať tento počítač.</string>
+    <string name="password_title">Heslo pre vzdialený prístup</string>
+    <string name="password_yours">Ten, ktorý nastavíte na vzdialený prístup</string>
+    <string name="status_connected">Niekto je teraz pripojený.</string>
+    <string name="status_failed">Nepodarilo sa zapnúť. Skúste iný port.</string>
+    <string name="status_listening">Čaká sa na pripojenie.</string>
+    <string name="status_off">Vypnuté. Ostatné počítače sa nemôžu pripojiť.</string>
+    <string name="status_starting">Zapína sa…</string>
+    <string name="switch_title">Vzdialená plocha</string>
+</resources>

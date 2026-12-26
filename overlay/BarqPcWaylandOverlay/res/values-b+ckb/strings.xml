@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_info_no_package">هیچ</string>
+    <string name="app_info_open">کردنەوە</string>
+    <string name="app_info_package">پاکێج</string>
+    <string name="app_info_uninstall">سڕینەوە</string>
+    <string name="app_info_version">وەشان</string>
+    <string name="apps_refresh">نوێکردنەوە</string>
+    <string name="not_responding_close">داخستنی بەرنامە</string>
+    <string name="not_responding_wait">چاوەڕوانبە</string>
+    <string name="open_with_title">کردنەوە لە ڕێگەی</string>
+    <string name="portal_access_deny">ڕەتکردنەوە</string>
+    <string name="portal_access_grant">ڕێگەدان</string>
+    <string name="remote_stop">ڕاگرتن</string>
+    <string name="screencast_share">هاوبەشکردن</string>
+    <string name="screencast_stop">ڕاگرتن</string>
+    <string name="shortcuts_close">داخستن</string>
+    <string name="shortcuts_remove">سڕینەوە</string>
+    <string name="uninstall_cancel">پاشگەزبوونەوە</string>
+    <string name="uninstall_confirm">سڕینەوە</string>
+</resources>

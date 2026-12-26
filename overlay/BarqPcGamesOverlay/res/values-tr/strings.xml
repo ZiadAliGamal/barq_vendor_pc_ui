@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Uygulama bilgileri</string>
+    <string name="action_key_mapper">Oyunlar için klavye fotoğrafçılığı</string>
+    <string name="action_play">Çal</string>
+    <string name="action_uninstall">Kaldır</string>
+    <string name="app_name">Oyunlar</string>
+    <string name="cannot_open">%1$s açılamadı.</string>
+    <string name="channel_notices">Kayıtlı kayıtlar</string>
+    <string name="channel_recording">Son zamanların kaydı çalışıyor</string>
+    <string name="empty_library">Henüz oyun yok. Play Store\'dan veya Linux kapsayıcısından yüklediğiniz oyunlar burada gösterilir.</string>
+    <string name="empty_search">Oyun \"%1$s\" ile eşleşmiyor.</string>
+    <string name="hint_options">Seçenekler</string>
+    <string name="hint_search">Ara</string>
+    <string name="length_minutes">%1$d dk.</string>
+    <string name="length_seconds">%1$d saniye</string>
+    <string name="replay_chip_off">Son dakikaların kaydı kapalı</string>
+    <string name="replay_chip_on">Son zamanların kaydı açık</string>
+    <string name="replay_failed">Yeniden oynatma durduruldu. Kaydı tutmak için tekrar açın.</string>
+    <string name="replay_length">Süre</string>
+    <string name="replay_length_capped">Bu çözünürlükteki bellek ücretsizdir. %1$s, bu nedenle tekrar oynatma %1$s tutar.</string>
+    <string name="replay_length_custom">Diğer uzunluk (1:30 veya 1,5)</string>
+    <string name="replay_length_min">En kısa yeniden oynatma süresi %1$d saniyedir.</string>
+    <string name="replay_length_wrong">1:30 gibi dakika ve saniye veya 1,5 gibi dakika yazın.</string>
+    <string name="replay_max_length">Bu çözünürlükte, tekrar oynatma %1$s seviyesine kadar devam edebilir.</string>
+    <string name="replay_no_encoder">Yeniden oynatma, bu PC\'nin sahip olmadığı veya devre dışı bıraktığı grafik kartının video kodlayıcısına ihtiyaç duyuyor.</string>
+    <string name="replay_recording_text">Son %1$s yerini alıyor.</string>
+    <string name="replay_recording_title">Son zamanların kaydı açık</string>
+    <string name="replay_resolution">Çözünürlük</string>
+    <string name="replay_restarted">Yeniden başlatma işlemi yeni ayarlarla başladı.</string>
+    <string name="replay_save">Kaydı kaydet</string>
+    <string name="replay_save_failed">Tekrar oynatılamadı. Tekrar deneyin.</string>
+    <string name="replay_saved">Filmler/Tekrar oynatılıyor.</string>
+    <string name="replay_status_off">Son zamanların kaydı kapalı.</string>
+    <string name="replay_status_recording">Tekrar oynatma açık. Buradan veya bildiriminden kaydedin.</string>
+    <string name="replay_summary">Ekrandaki son dakikaları ve sesi saklar, Filmler/Tekrar oynatır.</string>
+    <string name="replay_title">Son zamanların kaydı</string>
+    <string name="replay_turn_off">Kapat</string>
+    <string name="replay_turn_on">Etkinleştir</string>
+    <string name="resolution_screen">Ekran</string>
+    <string name="search_hint">Oyun adı</string>
+    <string name="shelf_android">Android oyunlar</string>
+    <string name="shelf_linux">Linux oyunları</string>
+</resources>

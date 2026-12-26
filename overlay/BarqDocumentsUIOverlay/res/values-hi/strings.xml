@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">डाउनलोड हो रहा है...</string>
+    <string name="file_operation_rejected_m3">यह कार्रवाई नहीं की जा सकती</string>
+    <string name="menu_add_shortcut">लांचर शॉर्टकट जोड़ें</string>
+    <string name="no_results_m3">कोई मिलता-जुलता नतीजा नहीं मिला</string>
+    <string name="sync_error_description_m3">सिंक नहीं किया जा सका</string>
+    <string name="synced_description_m3">सिंक किया गया</string>
+    <string name="upload_description_m3">सिंक करने के लिए उपलब्ध है</string>
+    <string name="uploading_description_m3">अपलोड हो रही है...</string>
+</resources>

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""The look of Barq OS for Windows programs: barq-look.py LIGHT.msstyles FOLDER
+"""The look of Barq OS for Windows programs: barq-look.py LIGHT.msstyles FOLDER [ACCENT]
 
 Buttons, fields, lists, menus, tabs and scroll bars of Windows programs are drawn from a "visual style": a file with a
 description and pictures. This makes two of them, barq.msstyles and barq-dark.msstyles, from the one that comes with what runs
 the programs: its description with the measures of every part, and new shapes and colors, those of Barq OS. Beside each goes a
-list of the colors that programs ask Windows for (barq.colors, barq-dark.colors).
+list of the colors that programs ask Windows for (barq.colors, barq-dark.colors). ACCENT is another color than the blue of
+Barq OS, as 2563eb.
 """
 import re
 import struct
@@ -245,7 +246,7 @@ def tabs(p):
         elif state in (2, 4):
             one.box(0, 0, 16, 28, 5, p['face'], p['line'])
             one.box(3, 0, 13, 2, 1, p['accent'])
-        elif p is DARK:
+        elif p['text'][0] > 128:  # in the dark
             # Their text is black, whatever the colors are.
             one.box(1, 2, 15, 26, 5, p['tab'])
     return strip(16, 21, 5, draw, p['face'])
@@ -586,12 +587,33 @@ def make(source, palette):
     return program_file(entries)
 
 
+def with_accent(palette, accent):
+    """The same shades around another color. In the dark it is lighter, to be seen as well."""
+    white, back = (255, 255, 255), palette['face'] if palette is DARK else (255, 255, 255)
+    main = mix(accent, white, 0.25) if palette is DARK else accent
+    # White letters need a color that is dark enough: 3:1 against it.
+    light = sum(part * (c / 255) ** 2.2 for part, c in zip((0.2126, 0.7152, 0.0722), main))
+    if light > 0.3:
+        main = tuple(c * (0.3 / light) ** (1 / 2.2) for c in main)
+    changed = {'accent': main, 'hover': mix(main, white, 0.16), 'pressed': mix(main, (0, 0, 0), 0.18), 'soft': mix(back, main, 0.12), 'softer': mix(back, main, 0.23)}
+    if palette is DARK:
+        changed |= {'soft': mix(back, main, 0.25), 'softer': mix(back, main, 0.42)}
+    else:
+        changed['tab-hover'] = changed['soft']
+    return palette | {name: tuple(round(c) for c in color) for name, color in changed.items()}
+
+
 def main():
     source, folder = resources(Path(sys.argv[1]).read_bytes()), Path(sys.argv[2])
+    accent = tuple(bytes.fromhex(sys.argv[3])) if len(sys.argv) > 3 and sys.argv[3] != '2563eb' else None
     folder.mkdir(parents=True, exist_ok=True)
     for name, palette in (('barq', LIGHT), ('barq-dark', DARK)):
-        (folder / f'{name}.msstyles').write_bytes(make(source, palette))
-        (folder / f'{name}.colors').write_text(system_colors(palette))
+        if accent:
+            palette = with_accent(palette, accent)
+        # Programs that run may have the old ones open.
+        for kind, data in ('msstyles', make(source, palette)), ('colors', system_colors(palette).encode()):
+            (folder / f'{name}.{kind}.new').write_bytes(data)
+            (folder / f'{name}.{kind}.new').replace(folder / f'{name}.{kind}')
 
 
 if __name__ == '__main__':

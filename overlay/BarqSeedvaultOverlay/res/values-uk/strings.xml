@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Згорнуто</string>
+    <string name="mtrl_button_expanded_content_description">Розгорнуто</string>
+    <string name="mtrl_button_overflow_icon_content_description">Додаткове меню</string>
+    <string name="nav_rail_collapsed_a11y_label">Згорнуто</string>
+    <string name="nav_rail_expanded_a11y_label">Розгорнуто</string>
+    <string name="settings_backup_nothing_selected_text">Ви нічого не вибрали для резервного копіювання. Спочатку увімкніть \"Резервувати мої додатки\" або \"Резервувати мої файли\".</string>
+    <string name="settings_backup_nothing_selected_title">Немає необхідності створювати резервні копії</string>
+</resources>

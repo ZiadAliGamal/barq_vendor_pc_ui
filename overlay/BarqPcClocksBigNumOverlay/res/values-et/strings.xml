@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analoogvalimine suurte numbritega</string>
+    <string name="clock_bignum_name">Suured numbrid</string>
+    <string name="clock_calligraphy_description">Itaalia serifi numbrid</string>
+    <string name="clock_calligraphy_name">Kalligraafia</string>
+    <string name="clock_growth_description">Kõrged numbrid, millel on šabloonid</string>
+    <string name="clock_growth_name">Stencili stiil</string>
+    <string name="clock_inflate_description">Ümmargused numbrinumbrid</string>
+    <string name="clock_inflate_name">Ballooni stiil</string>
+    <string name="clock_metro_description">Transiidiliinidena joonistatud numbrid</string>
+    <string name="clock_metro_name">Ühistransport</string>
+    <string name="clock_numoverlap_description">Suured numbrimärgid kahes värvitoonis</string>
+    <string name="clock_numoverlap_name">Kattuvus</string>
+    <string name="clock_weather_description">Aeg koos kuupäeva ja ilmaga</string>
+    <string name="clock_weather_name">Ilm</string>
+</resources>

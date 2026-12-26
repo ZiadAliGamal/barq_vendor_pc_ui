@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_speed">Laddningshastighet</string>
+    <string name="charging_speed_fast">Snabb</string>
+    <string name="charging_speed_slow">Långsam</string>
+    <string name="charging_speed_super_fast">Supersnabbt</string>
+    <string name="keyhandler_name_apps">Appar</string>
+    <string name="keyhandler_name_input">Indata</string>
+    <string name="keyhandler_name_settings">Inställningar</string>
+</resources>

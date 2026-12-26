@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Quyền truy cập</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_copy">Sao chép</string>
+    <string name="action_disconnect">Ngắt kết nối</string>
+    <string name="action_save">Lưu</string>
+    <string name="app_name">Máy tính từ xa</string>
+    <string name="channel_connected">Kết nối máy tính để bàn từ xa</string>
+    <string name="channel_listening">Máy tính để bàn từ xa đang bật</string>
+    <string name="client_unknown">Địa chỉ không xác định</string>
+    <string name="client_user">Như %1$s</string>
+    <string name="clients_none">Không ai được kết nối.</string>
+    <string name="clients_title">Đã kết nối ngay</string>
+    <string name="connect_no_network">Máy tính này không được kết nối với mạng.</string>
+    <string name="connect_text">Trong một ứng dụng máy tính để bàn từ xa trên máy tính khác, hãy nhập một trong những địa chỉ này, rồi nhập người dùng và mật khẩu bên dưới.</string>
+    <string name="connect_title">Cách kết nối</string>
+    <string name="label_address">Địa chỉ</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="label_password_again">Mật khẩu lại</string>
+    <string name="label_port">Cổng</string>
+    <string name="label_user">Người dùng</string>
+    <string name="notification_connected">Ai đó đang sử dụng máy tính này từ xa</string>
+    <string name="notification_no_network">Đang chờ một mạng</string>
+    <string name="notification_on">Máy tính để bàn từ xa đang bật</string>
+    <string name="notification_on_text">Kết nối với %1$s</string>
+    <string name="password_not_set">Không đặt. Đặt một để bật máy tính để bàn từ xa.</string>
+    <string name="password_set">Đặt</string>
+    <string name="password_text">Sử dụng ít nhất %1$d ký tự. Bất kỳ ai có mật khẩu này và địa chỉ có thể sử dụng máy tính này.</string>
+    <string name="password_title">Mật khẩu để truy cập từ xa</string>
+    <string name="password_yours">Người bạn đã đặt để truy cập từ xa</string>
+    <string name="status_connected">Hiện có người đã kết nối.</string>
+    <string name="status_failed">Không thể bật. Hãy thử một cổng khác.</string>
+    <string name="status_listening">Đang chờ kết nối.</string>
+    <string name="status_off">Tắt. Các máy tính khác không thể kết nối.</string>
+    <string name="status_starting">Đang bật…</string>
+    <string name="switch_title">Máy tính từ xa</string>
+</resources>

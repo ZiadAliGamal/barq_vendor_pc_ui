@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqShellOverlay",
+    product_specific: true,
+}

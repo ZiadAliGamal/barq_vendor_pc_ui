@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="date_picker_day_of_week_typeface">산세리프</string>
+    <string name="date_picker_day_typeface">산세리프</string>
+    <string name="date_picker_month_typeface">산세리프</string>
+    <string name="radial_numbers_typeface">산세리프</string>
+    <string name="sans_serif">산세리프</string>
+    <string-array name="theming_defaults">
+        <item>※|VIBRANT|#2E90F1</item>
+    </string-array>
+</resources>

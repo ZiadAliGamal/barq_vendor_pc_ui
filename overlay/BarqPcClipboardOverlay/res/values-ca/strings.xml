@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Porta-retalls</string>
+    <string name="back">Enrere</string>
+    <string name="clear_all">Esborra-ho tot</string>
+    <string name="copied">Copiat. Enganxa-ho amb Ctrl+V.</string>
+    <string name="empty_hint">Copia un text o una imatge i apareix aquí.</string>
+    <string name="empty_title">Encara no s\'ha copiat res</string>
+    <string name="history_size">Mida de l\'historial de tasques</string>
+    <string name="history_size_hint">Els elements més antics s\'eliminen quan l\'historial està ple.</string>
+    <string name="history_size_items">%1$d elements</string>
+    <string name="image">Imatge</string>
+    <string name="panel_title">Porta-retalls</string>
+    <string name="remove">Elimina</string>
+    <string name="settings">Configuració</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavanda</string>
+    <string name="bundle1_color_name">Ugljen</string>
+    <string name="bundle2_color_name">Papir</string>
+    <string name="bundle3_color_name">Sunce</string>
+    <string name="default_color_name">Klasična</string>
+    <string name="fruit1_color_name">Žuta i crvena paleta s dvije boje</string>
+    <string name="fruit2_color_name">Zelena i narančasta paleta s dvije boje</string>
+    <string name="fruit3_color_name">Plava i zelena paleta s dvije boje</string>
+    <string name="fruit4_color_name">Svijetlo ljubičasta i plava paleta s dvije boje</string>
+    <string name="fruit5_color_name">Ružičasta i indigo paleta s dvije boje</string>
+    <string name="indigo_color_name">Modroljubičasta</string>
+    <string name="lemongrass_color_name">Limunova trava</string>
+    <string name="moonstone_color_name">Mjesečev kamen</string>
+    <string name="porcelain_color_name">Porculanski</string>
+    <string name="red_color_name">Berry crvena</string>
+    <string name="wht_color_name">Magla</string>
+</resources>

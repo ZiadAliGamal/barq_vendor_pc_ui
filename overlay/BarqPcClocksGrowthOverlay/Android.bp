@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcClocksGrowthOverlay",
+    product_specific: true,
+}

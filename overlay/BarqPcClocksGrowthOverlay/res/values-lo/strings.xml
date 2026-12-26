@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ໂທລະສັບອັນລາໂຄບດ້ວຍເລກເຂົ້າເຖິງ</string>
+    <string name="clock_bignum_name">ຈໍານວນເກົ່າ</string>
+    <string name="clock_calligraphy_description">ລາຍລະອຽດເຊີຟິກ</string>
+    <string name="clock_calligraphy_name">ຮູບແບບແບບ</string>
+    <string name="clock_growth_description">ລາຍລະອຽດແລ້ວດ້ວຍການປັດຈຸບັນເຊີນ</string>
+    <string name="clock_growth_name">ຮູບແບບຮູບແບບ</string>
+    <string name="clock_inflate_description">ລາຍລະອຽດທີ່ກໍານົດລັອກ</string>
+    <string name="clock_inflate_name">ຮູບແບບບລອນ</string>
+    <string name="clock_metro_description">ຮູບແບບເປັນທາງທາງຂໍ້ມູນ</string>
+    <string name="clock_metro_name">ການນໍາທາງທາງທັງຫມົດ</string>
+    <string name="clock_numoverlap_description">ບັນທຶກເລກທີ່ສູງໃນสอง ສີ</string>
+    <string name="clock_numoverlap_name">ບັນທຶກແລ້ວ</string>
+    <string name="clock_weather_description">ເວລາກ່ຽວກັບວັນທີ ແລະ ວັນດີເວລາ</string>
+    <string name="clock_weather_name">ສະພາບອາກາດ</string>
+</resources>

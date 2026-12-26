@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">I-Lavender</string>
+    <string name="bundle2_color_name">Iphepha</string>
+    <string name="bundle3_color_name">Ilanga</string>
+    <string name="default_color_name">Isigaba</string>
+    <string name="fruit1_color_name">Okuphuzi nokubomvu</string>
+    <string name="fruit2_color_name">Luhlaza ne-orenji</string>
+    <string name="fruit3_color_name">Okuluhlaza okwesibhakabhaka nokuluhlaza okotshani</string>
+    <string name="fruit4_color_name">Okunombala okhanyayo noluhlaza okwesibhakabhaka</string>
+    <string name="fruit5_color_name">I-Pink ne-indigo inemibala emibili</string>
+    <string name="indigo_color_name">Oku-Indigo</string>
+    <string name="jade_color_name">I-Jade</string>
+    <string name="lemongrass_color_name">I-lemongras</string>
+    <string name="moonstone_color_name">I-Moonstone</string>
+    <string name="obsidian_color_name">I-Obsidian</string>
+    <string name="peony_color_name">I-Peon</string>
+    <string name="porcelain_color_name">I-Portelain</string>
+    <string name="red_color_name">Okubomvu</string>
+    <string name="wht_color_name">Inkungu</string>
+</resources>

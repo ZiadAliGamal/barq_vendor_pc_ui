@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_bluetooth_device_battery">%1$s: %2$s di batteria</string>
+    <string name="accessibility_clipboard_history">Cronologia appunti</string>
+    <string name="accessibility_linux_tray_overflow">Altre icone del vassoio</string>
+    <string name="clock_default_name">Predefinito</string>
+    <string name="global_action_switch_user">Cambia utente</string>
+    <string name="group_system_access_clipboard_history">Visualizza cronologia appunti</string>
+    <string name="group_system_open_game_hub">Apri giochi</string>
+    <string name="group_system_save_game_replay">Salva la riproduzione del gioco</string>
+    <string name="handle_menu_always_on_top_text">Sempre sopra</string>
+    <string name="handle_menu_new_desk_text">Spostati alla nuova scrivania</string>
+    <string name="manage_windows_icon_text">Apri finestra %1$d</string>
+    <string name="pc_media_open_app">Apri %1$s</string>
+    <string name="pc_media_output_headphones">Cuffie audio</string>
+    <string name="pc_media_output_speakers">Parlanti</string>
+    <string name="pc_media_queue">Metti in coda</string>
+    <string name="pc_media_queue_less">Mostra meno coda</string>
+    <string name="pc_media_queue_more">Mostra altro della coda</string>
+    <string name="pc_media_show_session">Mostra %1$s</string>
+    <string name="pc_media_shuffle">Mischia</string>
+    <string name="phone_hub_answer">Rispondi</string>
+    <string name="phone_hub_call_ringing">Chiamata da %1$s</string>
+    <string name="phone_hub_call_talking">In una chiamata con %1$s</string>
+    <string name="phone_hub_connecting">Connessione a Barq Connect in corso…</string>
+    <string name="phone_hub_decline">Rifiuta</string>
+    <string name="phone_hub_disconnected">Nessuna connessione</string>
+    <string name="phone_hub_disconnected_hint">Apri Barq Connect sul telefono, sulla stessa rete di questo computer.</string>
+    <string name="phone_hub_dismiss">Ignora</string>
+    <string name="phone_hub_hang_up">Chiudi</string>
+    <string name="phone_hub_install_text">Installa Barq Connect sul telefono e aprilo sulla stessa rete.</string>
+    <string name="phone_hub_install_title">Connetti il telefono</string>
+    <string name="phone_hub_messages">Messaggi</string>
+    <string name="phone_hub_messages_all">Mostra tutto</string>
+    <string name="phone_hub_next">Avanti</string>
+    <string name="phone_hub_notifications">Notifiche</string>
+    <string name="phone_hub_open_link">Apri l\'ultimo link</string>
+    <string name="phone_hub_pause">Metti in pausa</string>
+    <string name="phone_hub_photos">Foto recenti</string>
+    <string name="phone_hub_play">Riproduci</string>
+    <string name="phone_hub_previous">Indietro</string>
+    <string name="phone_hub_qr_description">Codice QR per installare Barq Connect sul telefono</string>
+    <string name="phone_hub_reply">Rispondi</string>
+    <string name="phone_hub_reply_hint">Scrivi una risposta</string>
+    <string name="phone_hub_ring">Fai suonare il telefono</string>
+    <string name="phone_hub_save_photo">Salva</string>
+    <string name="phone_hub_send">Invia</string>
+    <string name="phone_hub_send_clipboard">Invia testo copiato</string>
+    <string name="phone_hub_send_files">Invia file</string>
+    <string name="phone_hub_settings">Impostazioni</string>
+    <string name="phone_hub_silence">Silenzia</string>
+    <string name="quick_settings_ime_label">Tastiera</string>
+    <string name="quick_settings_pc_mobile_mode_label">Modalità telefono</string>
+    <string name="quick_settings_pc_mobile_mode_this_pc">Questo PC</string>
+    <string name="quick_settings_pc_tablet_mode_label">Modalità tablet</string>
+    <string name="settingslib_action_label_pause">metti in pausa</string>
+    <string name="settingslib_action_label_resume">riprendi</string>
+    <string name="settingslib_illustration_content_description">Animazione</string>
+    <string name="status_bar_calendar_all_day_event">%1$s, tutto il giorno</string>
+    <string name="status_bar_calendar_no_events">Nessun evento in arrivo</string>
+    <string name="status_bar_calendar_open">Apri calendario</string>
+    <string name="status_bar_calendar_untitled_event">(Senza titolo)</string>
+    <string name="system_desktop_mode_toggle_always_on_top_window">Mantieni sempre la finestra in alto</string>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one">da ^1</item>
+        <item quantity="other">da altri ^1 + ^2</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="one">che contiene \"^1\"</item>
+        <item quantity="other">che contiene altre ^1 +^2</item>
+    </plurals>
+    <plurals name="pc_media_sessions">
+        <item quantity="one">%1$s · %2$d sessione</item>
+        <item quantity="other">%1$s · %2$d sessioni</item>
+    </plurals>
+</resources>

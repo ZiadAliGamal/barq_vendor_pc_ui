@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">kurung</string>
+    <string name="mtrl_button_collapsed_content_description">Diciutkan</string>
+    <string name="mtrl_button_expanded_content_description">Diluaskan</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu tambahan</string>
+    <string name="nav_rail_collapsed_a11y_label">Diciutkan</string>
+    <string name="nav_rail_expanded_a11y_label">Diluaskan</string>
+</resources>

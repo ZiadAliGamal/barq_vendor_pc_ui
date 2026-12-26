@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Ferdig</string>
+    <string name="abc_capital_off">AV</string>
+    <string name="abc_capital_on">PÅ</string>
+    <string name="abc_search_hint">Søk …</string>
+    <string name="abc_searchview_description_clear">Tøm søkefeltet</string>
+    <string name="abc_searchview_description_search">Søk</string>
+    <string name="abc_searchview_description_submit">Send inn søket</string>
+    <string name="abc_searchview_description_voice">Talesøk</string>
+    <string name="abc_toolbar_collapse_description">Gøym</string>
+    <string name="bottomsheet_drag_handle_content_description">Dra-handtak</string>
+    <string name="error_a11y_label">Feil: ugyldig</string>
+    <string name="m3_loading_indicator_content_description">Lastar inn</string>
+    <string name="password_toggle_content_description">Vis passord</string>
+</resources>

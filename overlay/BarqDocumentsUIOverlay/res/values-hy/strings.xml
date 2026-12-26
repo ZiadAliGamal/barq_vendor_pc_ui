@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Ներբեռնում…</string>
+    <string name="file_operation_rejected_m3">Գործողությունը չի աջակցվում։</string>
+    <string name="menu_add_shortcut">Ավելացնել դյուրանցում</string>
+    <string name="no_results_m3">Համապատասխանող արդյունքներ չկան</string>
+    <string name="sync_error_description_m3">Չհաջողվեց համաժամացնել</string>
+    <string name="synced_description_m3">Համաժամացում</string>
+    <string name="upload_description_m3">Հասանելի է համաժամացնել</string>
+    <string name="uploading_description_m3">Վերբեռնում...</string>
+</resources>

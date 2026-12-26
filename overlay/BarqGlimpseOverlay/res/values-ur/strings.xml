@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">پسندیدہ</string>
+    <string name="album_photos">تصاویر</string>
+    <string name="album_reels">ریلز</string>
+    <string name="album_trash">کوڑے دان</string>
+    <string name="album_videos">ویڈیوز</string>
+    <string name="albums_title">البمز</string>
+    <string name="app_name">گیلری</string>
+    <string name="app_permissions_toast">صارف کی جانب سے اجازت نہیں ہے۔</string>
+    <string name="categories_title">زمرے</string>
+    <string name="double_tap_to_seek_enabled_description">پیچھے یا آگے چھوڑنے کے لیے ویڈیو کے بائیں یا دائیں طرف دو بار تھپتھپائیں</string>
+    <string name="double_tap_to_seek_enabled_title">تلاش کرنے کے لیے دو بار تھپتھپائیں</string>
+    <string name="double_tap_to_seek_seconds_description">ویڈیو کو دو بار ٹیپ کرنے پر چھوڑنے کے لیے سیکنڈز</string>
+    <string name="double_tap_to_seek_seconds_title">سکائپ کا دورانیہ حاصل کرنے کے لیے دو بار تھپتھپائیں</string>
+    <string name="edge_tap_navigation_enable_title">ایج ٹیپ نیویگیشن</string>
+    <string name="edge_tap_navigation_enabled_description">میڈیا کے درمیان نیویگیٹ کرنے کے لیے اسکرین کے بائیں یا دائیں کنارے پر تھپتھپائیں</string>
+    <string name="file_action_add_to_favorites">پسندیدہ میں شامل کریں</string>
+    <string name="file_action_delete_forever">ہمیشہ کے لیے حذف کریں</string>
+    <string name="file_action_edit">ترمیم کریں</string>
+    <string name="file_action_empty_trash">کوڑے دان خالی کریں</string>
+    <string name="file_action_information">معلومات</string>
+    <string name="file_action_move_to_trash">کوڑے دان میں منتقل کریں</string>
+    <string name="file_action_remove_from_favorites">پسندیدہ سے ہٹائیں</string>
+    <string name="file_action_restore_from_trash">کوڑے دان سے بحال کریں</string>
+    <string name="file_action_share">اشتراک کریں</string>
+    <string name="file_action_undo_action">کالعدم کریں</string>
+    <string name="file_action_use_as">بطور استعمال کریں</string>
+    <string name="general_header">عمومی</string>
+    <string name="hide_native_seek_buttons_description">ویڈیو پلیئر کنٹرولز سے rewind اور تیزی سے آگے والے بٹنز چھپائیں</string>
+    <string name="hide_native_seek_buttons_title">مقامی تلاش کے بٹنز چھپائیں</string>
+    <string name="intent_action_not_supported">کارروائی تعاون یافتہ نہیں ہے۔</string>
+    <string name="intent_media_not_found">میڈیا نہیں ملا</string>
+    <string name="intent_no_system_wallpaper_cropper_available">کوئی سسٹم فصلیں دستیاب نہیں ہیں</string>
+    <string name="intent_wallpaper_cannot_be_changed">وال پیپر تبدیل نہیں کیا جا سکتا</string>
+    <string name="library_title">لائبریری</string>
+    <string name="manage_media_permission_message">اپنی تصاویر اور ویڈیوز کا بہتر نظم کرنے کے لیے، ایپ کو اپنی میڈیا فائلز کا نظم کرنے کی اجازت دیں</string>
+    <string name="manage_media_permission_title">میڈیا کی اجازت کا نظم کریں</string>
+    <string name="media_info_add_description_hint">تفصیل شامل کریں</string>
+    <string name="media_info_location_loading_placeholder">لوڈ ہو رہا ہے…</string>
+    <string name="media_info_location_open_with">اس کے ساتھ مقام دیکھیں</string>
+    <string name="media_info_unknown">نامعلوم</string>
+    <string name="media_info_write_description_failed">میڈیا کی تفصیل تبدیل کرنے میں ناکام</string>
+    <string name="motion_photo_show_photo">تصویر دکھائیں</string>
+    <string name="motion_photo_show_video">ویڈیو دکھائیں</string>
+    <string name="no_media">کوئی میڈیا نہیں</string>
+    <string name="pick_a_media">میڈیا منتخب کریں</string>
+    <string name="pick_a_photo">ایک تصویر منتخب کریں</string>
+    <string name="pick_a_video">ایک ویڈیو منتخب کریں</string>
+    <string name="picker_done">ہو گیا</string>
+    <string name="reels_title">ریلز</string>
+    <string name="remember_video_playback_position_enabled_description">آخری اسٹاپ کی پوزیشن سے ویڈیوز کو ری اسٹارٹ کریں</string>
+    <string name="remember_video_playback_position_enabled_title">پلے بیک کی پوزیشن یاد رکھیں</string>
+    <string name="set_wallpaper">وال پیپر سیٹ کریں</string>
+    <string name="set_wallpaper_both">ہوم اور مقفل اسکرین</string>
+    <string name="set_wallpaper_dialog_title">اس پر وال پیپر سیٹ کریں</string>
+    <string name="set_wallpaper_home_screen">ہوم اسکرین</string>
+    <string name="set_wallpaper_label">وال پیپر</string>
+    <string name="set_wallpaper_lock_screen">مقفل اسکرین</string>
+    <string name="title_activity_settings">ترتیبات</string>
+    <string name="video_header">ویڈیو</string>
+    <string name="warning_bin_time_period">فائلز کو 30 دن کے بعد مستقل طور پر حذف کر دیا جائے گا۔</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d آئٹم</item>
+        <item quantity="other">%d آئٹمز</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">کیا آپ واقعی اس فائل کو مستقل طور پر حذف کرنا چاہتے ہیں؟</item>
+        <item quantity="other">کیا آپ واقعی %d فائلز کو مستقل طور پر حذف کرنا چاہتے ہیں؟</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">فائل مستقل طور پر حذف ہو گئی</item>
+        <item quantity="other">%d فائلز مستقل طور پر حذف ہو گئیں</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">فائل کو مستقل طور پر حذف نہیں کیا جا سکا</item>
+        <item quantity="other">%d فائلز کو مستقل طور پر حذف نہیں کیا جا سکا</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">کیا آپ واقعی ایک فائل کو کوڑے دان میں منتقل کرنا چاہتے ہیں؟</item>
+        <item quantity="other">کیا آپ واقعی %d فائلز کو کوڑے دان میں منتقل کرنا چاہتے ہیں؟</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">فائل کوڑے دان میں منتقل ہو گئی</item>
+        <item quantity="other">%d فائلز کوڑے دان میں منتقل ہو گئیں</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">فائل کو کوڑے دان میں منتقل نہیں کیا جا سکا</item>
+        <item quantity="other">%d فائلز کو کوڑے دان میں منتقل نہیں کیا جا سکا</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">کیا آپ واقعی کوڑے دان سے ایک فائل بحال کرنا چاہتے ہیں؟</item>
+        <item quantity="other">کیا آپ واقعی کوڑے دان سے %d فائلز کو بحال کرنا چاہتے ہیں؟</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">فائل کوڑے دان سے بحال ہو گئی</item>
+        <item quantity="other">%d فائلز کوڑے دان سے بحال ہو گئیں</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">فائل کوڑے دان سے بحال نہیں ہو سکی</item>
+        <item quantity="other">%d فائلز کوڑے دان سے بحال نہیں ہو سکیں</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">‫%d کو منتخب کیا گیا</item>
+        <item quantity="other">‫%d کو منتخب کیا گیا</item>
+    </plurals>
+</resources>

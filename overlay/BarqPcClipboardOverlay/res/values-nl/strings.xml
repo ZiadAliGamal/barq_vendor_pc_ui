@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klembord</string>
+    <string name="back">Terug</string>
+    <string name="clear_all">Alles wissen</string>
+    <string name="copied">Gekopieerd. Plakken met Ctrl+V.</string>
+    <string name="empty_hint">Een tekst of een afbeelding kopiëren en deze wordt hier getoond.</string>
+    <string name="empty_title">Nog niets gekopieerd</string>
+    <string name="history_size">Grootte van de klembordgeschiedenis</string>
+    <string name="history_size_hint">Oudere items worden verwijderd als de geschiedenis vol is.</string>
+    <string name="image">Afbeelding</string>
+    <string name="panel_title">Klembord</string>
+    <string name="remove">Verwijderen</string>
+    <string name="settings">Instellingen</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Endirilir...</string>
+    <string name="file_operation_rejected_m3">Əməliyyat dəstəklənmir</string>
+    <string name="no_results_m3">Uyğun gələn nəticə yoxdur</string>
+    <string name="sync_error_description_m3">Sinxronlaşdıra bilmədi</string>
+    <string name="synced_description_m3">Sinxronlaşdırılmış</string>
+    <string name="upload_description_m3">Sinxronlaşdırmaq üçün mövcuddur</string>
+    <string name="uploading_description_m3">Yüklənir...</string>
+</resources>

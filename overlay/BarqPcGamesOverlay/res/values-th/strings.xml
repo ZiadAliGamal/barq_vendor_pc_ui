@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ข้อมูลแอป</string>
+    <string name="action_key_mapper">แป้นพิมพ์ลัดสําหรับเกม</string>
+    <string name="action_play">เล่น</string>
+    <string name="action_uninstall">ถอนการติดตั้ง</string>
+    <string name="app_name">เกม</string>
+    <string name="cannot_open">เปิด %1$s ไม่ได้</string>
+    <string name="channel_notices">บันทึกการบันทึกแล้ว</string>
+    <string name="channel_recording">กําลังบันทึกช่วงเวลาสุดท้าย</string>
+    <string name="empty_library">ยังไม่มีเกม เกมที่คุณติดตั้งจาก Play Store หรือในภาชนะ Linux แสดงที่นี่</string>
+    <string name="empty_search">ไม่มีเกมที่ตรงกับ \"%1$s\"</string>
+    <string name="hint_options">ตัวเลือก</string>
+    <string name="hint_search">ค้นหา</string>
+    <string name="length_minutes">%1$d นาที</string>
+    <string name="length_seconds">%1$d วินาที</string>
+    <string name="replay_chip_off">การบันทึกช่วงเวลาสุดท้ายปิด</string>
+    <string name="replay_chip_on">การบันทึกช่วงเวลาสุดท้ายใน</string>
+    <string name="replay_failed">หยุดเล่นซ้ําแล้ว เปิดอีกครั้งเพื่อบันทึกต่อไป</string>
+    <string name="replay_length">ระยะเวลา</string>
+    <string name="replay_length_capped">หน่วยความจําฟรีที่ความละเอียดนี้อนุญาตให้ %1$s ได้สูงสุดดังนั้นการเล่นซ้ําจึงเก็บ %1$s ไว้</string>
+    <string name="replay_length_custom">ความยาวอื่นๆ (1:30 หรือ 1,5)</string>
+    <string name="replay_length_min">การเล่นซ้ําที่เร็วที่สุดคือ %1$d วินาที</string>
+    <string name="replay_length_wrong">พิมพ์นาทีและวินาที เช่น 1:30 หรือนาที เช่น 1,5</string>
+    <string name="replay_max_length">ที่ความละเอียดนี้ การเล่นซ้ําสามารถทําได้ถึง %1$s</string>
+    <string name="replay_no_encoder">การเล่นซ้ําต้องใช้การเข้ารหัสวิดีโอของการ์ดกราฟิกซึ่งพีซีเครื่องนี้ไม่มีหรือปิดอยู่</string>
+    <string name="replay_recording_text">กําลังเก็บ %1$s ล่าสุด</string>
+    <string name="replay_recording_title">การบันทึกช่วงเวลาสุดท้ายเปิดอยู่</string>
+    <string name="replay_resolution">ความละเอียด</string>
+    <string name="replay_restarted">การเล่นซ้ําเริ่มต้นด้วยการตั้งค่าใหม่</string>
+    <string name="replay_save">บันทึกการบันทึก</string>
+    <string name="replay_save_failed">บันทึกการเล่นซ้ําไม่ได้ โปรดลองอีกครั้ง</string>
+    <string name="replay_saved">บันทึกการเล่นซ้ําในภาพยนตร์/รีเพลย์แล้ว</string>
+    <string name="replay_status_off">การบันทึกช่วงเวลาสุดท้ายปิดอยู่</string>
+    <string name="replay_status_recording">เปิดการเล่นซ้ําแล้ว บันทึกที่นี่หรือจากการแจ้งเตือน</string>
+    <string name="replay_summary">เก็บช่วงเวลาสุดท้ายของหน้าจอและเสียงไว้ พร้อมบันทึกในภาพยนตร์/รีเพลย์</string>
+    <string name="replay_title">การบันทึกช่วงเวลาสุดท้าย</string>
+    <string name="replay_turn_off">ปิด</string>
+    <string name="replay_turn_on">เปิด</string>
+    <string name="resolution_screen">หน้าจอ</string>
+    <string name="search_hint">ชื่อเกม</string>
+    <string name="shelf_android">เกม Android</string>
+    <string name="shelf_linux">เกม Linux</string>
+    <string name="source_linux">ลินุกซ์ %1$s</string>
+</resources>

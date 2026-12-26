@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">လက်ဗွေ</string>
+    <string name="bundle1_color_name">ကာဗွန်</string>
+    <string name="bundle2_color_name">စာရွက်</string>
+    <string name="default_color_name">ဂန္ထဝင်</string>
+    <string name="fruit1_color_name">အနီရောင်နှင့် အနီရောင် အရောင်</string>
+    <string name="fruit2_color_name">အစိမ်းနှင့် 橙အရောင် ၂ အရောင်</string>
+    <string name="fruit3_color_name">အပြာရောင်နှင့် အစိမ်းအရောင် ၂ အရောင်</string>
+    <string name="fruit4_color_name">တောက်ပမှု၊ အပြာရောင် ၂ အရောင်</string>
+    <string name="fruit5_color_name">အဖြူရောင်နှင့် အနီရောင် အရောင်နှစ်ခု</string>
+    <string name="indigo_color_name">မဲနယ်ရောင်</string>
+    <string name="iris_color_name">အီ ရိ စ်</string>
+    <string name="jade_color_name">ဂျက်</string>
+    <string name="moonstone_color_name">လဆန်းကျောက်</string>
+    <string name="peony_color_name">ပင်နီ</string>
+    <string name="porcelain_color_name">ပါကီယံ</string>
+    <string name="red_color_name">အနီရောင်</string>
+    <string name="wht_color_name">ဖျောက်ခြင်း</string>
+</resources>

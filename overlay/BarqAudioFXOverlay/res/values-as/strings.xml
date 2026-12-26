@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">বাছ</string>
+    <string name="custom_n">কাষ্টম %1$d</string>
+    <string name="device_line_out">শাৰীৰ বাহিৰত</string>
+    <string name="devices">ডিভাইচ</string>
+    <string name="multimedia">মাল্টিমিডিয়া</string>
+    <string name="picker_title">মিউজিক প্ৰভাৱ নিয়ন্ত্ৰণৰ পেনেল</string>
+    <string name="remove_custom_preset_warning_message">আপুনি %1$s আঁতৰাবলৈ নিশ্চিতনে?</string>
+    <string name="rename">নতুন নাম দিয়ক</string>
+    <string name="snack_bar_not_default">AudioFXএ আপোনাৰ ডিফ’ল্ট ইফেক্ট নিয়ন্ত্ৰণৰ পেনেল নহয়।</string>
+    <string name="snack_bar_not_default_not_now">এতিয়া নহয়</string>
+    <string name="snack_bar_not_default_set">ডিফ’ল্ট ছেট কৰক</string>
+    <string name="virtualizer">ভাৰ্ছুৱেলাইজাৰ</string>
+</resources>

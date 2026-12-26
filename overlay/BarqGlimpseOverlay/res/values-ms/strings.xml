@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Kegemaran</string>
+    <string name="album_photos">Foto</string>
+    <string name="album_reels">Gelung</string>
+    <string name="album_trash">Sampah</string>
+    <string name="album_videos">Video</string>
+    <string name="albums_title">Album</string>
+    <string name="app_name">Galeri</string>
+    <string name="app_permissions_toast">Kebenaran yang tidak diberikan oleh pengguna.</string>
+    <string name="categories_title">Kategori</string>
+    <string name="double_tap_to_seek_enabled_description">Ketik dua kali sisi kiri atau kanan video untuk melangkau ke belakang atau ke hadapan</string>
+    <string name="double_tap_to_seek_enabled_title">Dayakan dwiketik untuk mencari</string>
+    <string name="double_tap_to_seek_seconds_description">Detik untuk melangkau apabila dwiketik video</string>
+    <string name="double_tap_to_seek_seconds_title">Ketik dua kali untuk mendapatkan tempoh lompat</string>
+    <string name="edge_tap_navigation_enable_title">Navigasi ketik tepi</string>
+    <string name="edge_tap_navigation_enabled_description">Ketik sebelah kiri atau kanan skrin untuk menavigasi antara media</string>
+    <string name="file_action_add_to_favorites">Tambahkan ke kegemaran</string>
+    <string name="file_action_delete_forever">Padam selamanya</string>
+    <string name="file_action_empty_trash">Kosongkan sampah</string>
+    <string name="file_action_information">Maklumat</string>
+    <string name="file_action_move_to_trash">Alihkan kepada sampah</string>
+    <string name="file_action_remove_from_favorites">Alih keluar daripada kegemaran</string>
+    <string name="file_action_restore_from_trash">Pulihkan daripada sampah</string>
+    <string name="file_action_share">Kongsi</string>
+    <string name="file_action_undo_action">Buat asal</string>
+    <string name="file_action_use_as">Gunakan sebagai</string>
+    <string name="general_header">Umum</string>
+    <string name="hide_native_seek_buttons_description">Sembunyikan butang mundur dan pantas ke hadapan daripada kawalan pemain video</string>
+    <string name="hide_native_seek_buttons_title">Sembunyikan butang carian asli</string>
+    <string name="intent_action_not_supported">Tindakan tidak disokong</string>
+    <string name="intent_media_not_found">Media tidak ditemukan</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Tiada tanaman sistem yang tersedia</string>
+    <string name="intent_wallpaper_cannot_be_changed">Wallpaper tidak boleh diubah</string>
+    <string name="library_title">Pustaka</string>
+    <string name="manage_media_permission_message">Untuk menguruskan imej dan video anda dengan lebih baik, benarkan apl menguruskan fail media anda</string>
+    <string name="manage_media_permission_title">Urus kebenaran media</string>
+    <string name="media_info_add_description_hint">Tambah perihalan</string>
+    <string name="media_info_location_loading_placeholder">Memuatkan…</string>
+    <string name="media_info_location_open_with">Lihat lokasi dengan</string>
+    <string name="media_info_unknown">Tidak diketahui</string>
+    <string name="media_info_write_description_failed">Gagal mengubah deskripsi media</string>
+    <string name="motion_photo_show_photo">Tampilkan foto</string>
+    <string name="motion_photo_show_video">Paparkan video</string>
+    <string name="no_media">Tiada media</string>
+    <string name="pick_a_media">Pilih media</string>
+    <string name="pick_a_photo">Pilih foto</string>
+    <string name="pick_a_video">Pilih video</string>
+    <string name="picker_done">Selesai</string>
+    <string name="reels_title">Gelung</string>
+    <string name="remember_video_playback_position_enabled_description">Sambung semula video daripada kedudukan hentian terakhir</string>
+    <string name="remember_video_playback_position_enabled_title">Ingat kedudukan main balik</string>
+    <string name="set_wallpaper">Tetapkan hiasan latar</string>
+    <string name="set_wallpaper_both">Skrin Utama dan Kunci</string>
+    <string name="set_wallpaper_dialog_title">Tetapkan hiasan latar</string>
+    <string name="set_wallpaper_home_screen">Skrin utama</string>
+    <string name="set_wallpaper_label">Hiasan latar</string>
+    <string name="set_wallpaper_lock_screen">Kunci skrin</string>
+    <string name="title_activity_settings">Tetapan</string>
+    <string name="warning_bin_time_period">Fail akan dipadamkan secara kekal selepas 30 hari.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Adakah anda pasti mahu memadamkan fail ini secara kekal?</item>
+        <item quantity="other">Adakah anda pasti anda mahu memadamkan fail %d secara kekal?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Fail dipadamkan secara kekal</item>
+        <item quantity="other">%d fail dipadamkan secara kekal</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Fail tidak dapat dipadamkan secara kekal</item>
+        <item quantity="other">Fail %d tidak dapat dipadamkan secara kekal</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Apakah Anda yakin ingin memindahkan satu file ke sampah?</item>
+        <item quantity="other">Apakah Anda yakin ingin memindahkan berkas %d ke sampah?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Fail dipindahkan kepada sampah</item>
+        <item quantity="other">%d fail dipindahkan kepada sampah</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Fail tidak boleh dipindahkan kepada sampah</item>
+        <item quantity="other">%d fail tidak dapat dipindahkan kepada sampah</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Adakah anda pasti anda mahu memulihkan satu fail daripada sampah?</item>
+        <item quantity="other">Adakah anda pasti anda mahu memulihkan fail %d daripada sampah?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Fail dipulihkan daripada sampah</item>
+        <item quantity="other">%d fail dipulihkan daripada sampah</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Fail tidak dapat dipulihkan daripada sampah</item>
+        <item quantity="other">Fail %d tidak dapat dipulihkan daripada sampah</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d dipilih</item>
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+</resources>

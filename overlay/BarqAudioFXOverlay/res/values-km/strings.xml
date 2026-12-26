@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">បាស</string>
+    <string name="classical">ក្លាស</string>
+    <string name="custom">តាម​តម្រូវ​ការ</string>
+    <string name="custom_n">%1$d ផ្ទាល់ខ្លួន</string>
+    <string name="dance">បង្កើន ល្បឿន</string>
+    <string name="device_headset">កាស</string>
+    <string name="device_line_out">ចេញ</string>
+    <string name="device_speaker">អូប៉ាល័រ</string>
+    <string name="devices">ឧបករណ៍</string>
+    <string name="effect_unavalable_for_speaker">មិនអាចប្រើ បែបផែន សម្រាប់ មុខងារ ធុងបាស បានទេ។</string>
+    <string name="electronic">អេឡិចត្រូនិក</string>
+    <string name="flat">រាបស្មើ</string>
+    <string name="folk">ប្រជាប្រិយ</string>
+    <string name="heavy_metal">លោហ ខ្លាំង</string>
+    <string name="hip_hop">ហាយហ្វាយ</string>
+    <string name="jazz">▁receiveប៉ត</string>
+    <string name="multimedia">ពហុមេឌៀ</string>
+    <string name="normal">ធម្មតា</string>
+    <string name="picker_title">ផ្ទាំង គ្រប់គ្រង បែបផែន តន្ត្រី</string>
+    <string name="remove_custom_preset_warning_message">តើ អ្នក ប្រាកដ ជា ចង់ ដក %1$s ចេញឬ?</string>
+    <string name="rename">ប្ដូរឈ្មោះ</string>
+    <string name="reverb">អក្សរស្ទាប</string>
+    <string name="rock">រ៉ុក</string>
+    <string name="small_speakers">ធុងបាសតូច</string>
+    <string name="snack_bar_not_default">AudioFX មិន មែន ជាផ្ទាំង គ្រប់គ្រង បែបផែន លំនាំដើម របស់អ្នក។</string>
+    <string name="snack_bar_not_default_not_now">កុំទាន់</string>
+    <string name="snack_bar_not_default_set">កំណត់​លំនាំដើម</string>
+    <string name="virtualizer">ឧបករណ៍ ធ្វើ អក្សរ និម្មិត</string>
+</resources>

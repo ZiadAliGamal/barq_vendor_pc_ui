@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">ערך בוליאני.</string>
+    <string name="any_int_type_description">ערך שלם.</string>
+    <string name="any_string_type_description">ערך מחרוזת.</string>
+    <string name="display_id_type_description">מזהה תצוגת מערכת (יכול להיות פנימי או חיצוני בהתבסס על תצורה).</string>
+    <string name="installed_package_name_type_description">כל חבילה מותקנת במכשיר.</string>
+    <string name="int_in_range_type_description_between">שלם בטווח נתון [%1$d, %2$d], עם שלב %3$d.</string>
+    <string name="int_in_range_type_description_from">שלם גדול או שווה ל-%1$d, עם שלב %2$d.</string>
+    <string name="int_in_range_type_description_to">שלם פחות או שווה ל-%1$d, עם שלב %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">מכווץ</string>
+    <string name="mtrl_button_expanded_content_description">מורחב</string>
+    <string name="mtrl_button_overflow_icon_content_description">אפשרויות נוספות</string>
+    <string name="nav_rail_collapsed_a11y_label">מכווץ</string>
+    <string name="nav_rail_expanded_a11y_label">מורחב</string>
+    <string name="settingslib_action_label_pause">השהיה</string>
+    <string name="settingslib_action_label_resume">המשך</string>
+    <string name="settingslib_illustration_content_description">אנימציה</string>
+    <string name="sim_slot_id_type_description">מזהה חריץ תקף של SIM.</string>
+    <string name="subscription_id_type_description">מזהה מנוי חוקי.</string>
+    <string name="time_duration_type_description">משך זמן מיוצג שלם עם הדיוק של שניות.</string>
+    <string name="time_of_day_type_description">שעה ביום מוגדרת על ידי פורמט 24 השעות HH:mm.</string>
+    <string name="wifi_ssid_type_description">SSD של רשת Wi-Fi.</string>
+</resources>

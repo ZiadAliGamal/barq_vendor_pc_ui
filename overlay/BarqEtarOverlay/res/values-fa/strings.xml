@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">انتخاب کردن رنگ</string>
+    <string name="color_swatch_description">رنگ %1$d</string>
+    <string name="color_swatch_description_selected">رنگ %1$d انتخاب شد</string>
+    <string name="mtrl_button_collapsed_content_description">جمع شد</string>
+    <string name="mtrl_button_expanded_content_description">ازهم باز شد</string>
+    <string name="mtrl_button_overflow_icon_content_description">منو سرریز</string>
+    <string name="nav_rail_collapsed_a11y_label">جمع شد</string>
+    <string name="nav_rail_expanded_a11y_label">ازهم باز شد</string>
+</resources>

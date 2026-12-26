@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analog oppringing med store tall</string>
+    <string name="clock_bignum_name">Store tall</string>
+    <string name="clock_calligraphy_description">Italiske seriffigurer</string>
+    <string name="clock_calligraphy_name">Kalligrafi</string>
+    <string name="clock_growth_description">Høye sifre med sjablongkutt</string>
+    <string name="clock_growth_name">sjablongstil</string>
+    <string name="clock_inflate_description">Rundoverlappingsfigurer</string>
+    <string name="clock_inflate_name">Ballongstil</string>
+    <string name="clock_metro_description">Tall trukket som transittlinjer</string>
+    <string name="clock_metro_name">Offentlig transport</string>
+    <string name="clock_numoverlap_description">Store overlappende sifre i to farger</string>
+    <string name="clock_numoverlap_name">Overlappende</string>
+    <string name="clock_weather_description">Tid med dato og vær</string>
+    <string name="clock_weather_name">Vær</string>
+</resources>

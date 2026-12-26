@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zxing_app_name">Svītrkodu skeneris</string>
+    <string name="zxing_msg_camera_framework_bug">Diemžēl Android kamerai radās problēma. Iespējams, būs jārestartē ierīce.</string>
+    <string name="zxing_msg_default_status">Novietojiet svītrkodu skata meklētāju, lai to skenētu.</string>
+</resources>

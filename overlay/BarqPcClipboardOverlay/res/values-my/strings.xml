@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ကလစ်ဘုတ်</string>
+    <string name="back">နောက်သို့</string>
+    <string name="clear_all">အားလုံး ဖယ်ရှားရန်</string>
+    <string name="copied">မိတ္တူကူးသည်။ Ctrl+V ဖြင့် ပွားပါ။</string>
+    <string name="empty_hint">စာသား (သို့)ပုံကို မိတ္တူကူးပြီး ဤနေရာတွင် ပြထားသည်။</string>
+    <string name="empty_title">ကူးယူမထားပါ</string>
+    <string name="history_size">ကလစ်ဘုတ်မှတ်တမ်း၏အရွယ်အစား</string>
+    <string name="history_size_hint">၎င်း၏ သမိုင်းဝင်ချိန်တွင် အသက်ကြီးသည့် အရာများကို ဖယ်ရှားထားသည်။</string>
+    <string name="history_size_items">%1$d ခု</string>
+    <string name="image">ပုံ</string>
+    <string name="panel_title">ကလစ်ဘုတ်</string>
+    <string name="remove">ဖယ်ရှားရန်</string>
+    <string name="settings">ဆက်တင်များ</string>
+</resources>

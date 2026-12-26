@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exit_button_label">Leig seachad</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="screenshot_edit">Deasaich</string>
+    <string name="selected">_Tagh</string>
+    <string name="state_empty">Falamh</string>
+    <string name="state_off">Dheth</string>
+    <string name="state_on">Air</string>
+    <string name="switch_role">Gearr leum</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+    <string name="whichEditApplicationLabel">Deasaich</string>
+    <string name="whichSendApplication">Co-roinn</string>
+    <string name="whichSendApplicationLabel">Co-roinn</string>
+    <string name="whichSendApplicationNamed">Co-roinn le %1$s</string>
+    <string name="whichSendToApplicationLabel">Cuir</string>
+    <string name="whichViewApplication">Fosgail le</string>
+    <string name="whichViewApplicationLabel">Fosgail</string>
+    <string name="whichViewApplicationNamed">Fosgail le %1$s</string>
+</resources>

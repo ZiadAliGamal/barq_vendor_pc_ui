@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqFDroidOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Буфер обміну</string>
+    <string name="back">Назад</string>
+    <string name="clear_all">Очистити все</string>
+    <string name="copied">Скопіювали. Вставте його в Ctrl+V.</string>
+    <string name="empty_hint">Скопіюйте текст або зображення, і воно з’явиться тут.</string>
+    <string name="empty_title">Нічого ще не скопійовано</string>
+    <string name="history_size">Розмір історії буфера обміну</string>
+    <string name="history_size_hint">Старі предмети видаляються, коли історія заповнена.</string>
+    <string name="history_size_items">%1$d елемента</string>
+    <string name="image">Зображення</string>
+    <string name="panel_title">Буфер обміну</string>
+    <string name="remove">Вилучити</string>
+    <string name="settings">Налаштування</string>
+</resources>

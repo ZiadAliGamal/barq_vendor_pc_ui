@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">ยกเลิก</string>
+    <string name="charging_control_notification_channel">การควบคุมการชาร์จ</string>
+    <string name="charging_control_notification_content_limit">แบตเตอรี่จะชาร์จเป็น %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">แบตเตอรี่จะชาร์จเป็น %1$d%%</string>
+    <string name="charging_control_notification_content_target">แบตเตอรี่จะชาร์จเต็มที่ %1$s</string>
+    <string name="charging_control_notification_content_target_reached">แบตเตอรี่ชาร์จอยู่</string>
+    <string name="charging_control_notification_title">การควบคุมการชาร์จ</string>
+    <string name="charging_speed">ความเร็วในการชาร์จ</string>
+    <string name="charging_speed_fast">เร็ว</string>
+    <string name="charging_speed_slow">ช้า</string>
+    <string name="charging_speed_super_fast">เร็วสุด</string>
+    <string name="keyhandler_name_apps">แอปพลิเคชัน</string>
+    <string name="keyhandler_name_input">อินพุต</string>
+    <string name="keyhandler_name_settings">การตั้งค่า</string>
+</resources>

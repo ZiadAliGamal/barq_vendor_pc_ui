@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Prawa dostępu</string>
+    <string name="action_back">Wstecz</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_copy">Kopiuj</string>
+    <string name="action_disconnect">Rozłącz</string>
+    <string name="action_save">Zapisz</string>
+    <string name="app_name">Pulpit zdalny</string>
+    <string name="channel_connected">Połączenia z odległym pulpitem</string>
+    <string name="channel_listening">Pulpit zdalny jest włączony</string>
+    <string name="client_unknown">Nieznany adres</string>
+    <string name="client_user">Jak %1$s</string>
+    <string name="clients_none">Nikt nie jest połączony.</string>
+    <string name="clients_title">Połączono teraz</string>
+    <string name="connect_no_network">Ten komputer nie jest połączony z siecią.</string>
+    <string name="connect_text">W aplikacji na zdalnym pulpicie na drugim komputerze wpisz jeden z tych adresów, a następnie użytkownik i hasło poniżej.</string>
+    <string name="connect_title">Jak się połączyć</string>
+    <string name="label_address">Adres</string>
+    <string name="label_password">Hasło</string>
+    <string name="label_password_again">Hasło znowu</string>
+    <string name="label_user">Użytkownik</string>
+    <string name="notification_connected">Ktoś używa tego komputera zdalnie</string>
+    <string name="notification_no_network">Czekam na sieć</string>
+    <string name="notification_on">Pulpit zdalny jest włączony</string>
+    <string name="notification_on_text">Połącz z: %1$s</string>
+    <string name="password_not_set">Nie ustawiono. Ustaw jeden, aby włączyć zdalny pulpit.</string>
+    <string name="password_set">Ustaw</string>
+    <string name="password_text">Używaj co najmniej %1$d znaków. Każdy, kto ma to hasło i adres, może używać tego komputera.</string>
+    <string name="password_title">Hasło do zdalnego dostępu</string>
+    <string name="password_yours">Tej, którą ustawiłeś do zdalnego dostępu</string>
+    <string name="status_connected">Ktoś jest teraz połączony.</string>
+    <string name="status_failed">Nie udało się włączyć. Użyj innego portu.</string>
+    <string name="status_listening">Czekam na połączenie.</string>
+    <string name="status_off">Wyłączono. Inne komputery nie mogą się połączyć.</string>
+    <string name="status_starting">Włączam…</string>
+    <string name="switch_title">Pulpit zdalny</string>
+</resources>

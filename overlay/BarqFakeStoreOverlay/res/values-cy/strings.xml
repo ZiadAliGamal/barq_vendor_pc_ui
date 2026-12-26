@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Rhagor o ddewisiadau</string>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="app_install_permission_allowed">Caniatáu</string>
+    <string name="app_install_refuse_permission_remind_sub">Gallwch addasu\'r caniatadau statws dyblyg ar unrhyw adeg yn microG Service Gosodiadau.</string>
+    <string name="call_notification_answer_action">Ateb</string>
+    <string name="call_notification_answer_video_action">Fideo</string>
+    <string name="call_notification_decline_action">Gwrthod</string>
+    <string name="default_error_message">Mewnbwn annilys</string>
+    <string name="default_popup_window_title">Ffenestr Pop-Up</string>
+    <string name="download_notification_tips">Wrthi\'n lawrlwytho</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="list_item_see_all">Gweld y cwbl</string>
+    <string name="list_no_item_none">Dim</string>
+    <string name="mtrl_picker_cancel">Diddymu</string>
+    <string name="mtrl_picker_save">Cadw</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="not_set">Heb ei osod</string>
+    <string name="off">I ffwrdd</string>
+    <string name="on">Ymlaen</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="search_menu_title">Chwilio</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="switch_role">Newid</string>
+    <string name="vending_overview_row_action_install">Gosod</string>
+    <string name="vending_overview_row_action_uninstall">Dadosod</string>
+    <string name="vending_overview_row_action_update">Diweddaru</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Notiek lejupielāde...</string>
+    <string name="file_operation_rejected_m3">Darbība netiek atbalstīta</string>
+    <string name="menu_add_shortcut">Pievienot palaišanas saīsni</string>
+    <string name="no_results_m3">Nav atbilstošu rezultātu.</string>
+    <string name="sync_error_description_m3">Neizdevās sinhronizēt</string>
+    <string name="synced_description_m3">Sinhronizēts</string>
+    <string name="upload_description_m3">Pieejams sinhronizēšanai</string>
+    <string name="uploading_description_m3">Notiek augšupielāde...</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Exportovať všetky udalosti z kalendára do súboru .ics</string>
+    <string name="cal_export_calendar_title">Exportovať kalendár</string>
+    <string name="cal_export_error">Nepodarilo sa exportovať udalosť</string>
+    <string name="cal_export_select_calendar_title">Výber kalendára na export</string>
+    <string name="cal_export_success">Udalosť bola úspešne exportovaná: {1}</string>
+    <string name="color_picker_default_title">Vybrať farbu</string>
+    <string name="color_swatch_description">Farba %1$d</string>
+    <string name="color_swatch_description_selected">Farba %1$d bola vybraná</string>
+    <string name="custom_reminder_label">Vlastné…</string>
+    <string name="custom_reminder_title">Nastaviť čas pripomenutia</string>
+    <string name="event_status_canceled">Zrušené</string>
+    <string name="event_status_confirmed">Potvrdené</string>
+    <string name="event_status_label">Stav</string>
+    <string name="event_status_none">Bez statusu</string>
+    <string name="event_status_tentative">Predbežný</string>
+    <string name="month_widget_description">Zobrazí aktuálny mesiac s ukazovateľmi udalostí</string>
+    <string name="month_widget_label">Kalendár Mesiac Zobraziť</string>
+    <string name="mtrl_button_collapsed_content_description">Zbalené</string>
+    <string name="mtrl_button_expanded_content_description">Rozbalené</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozšírená ponuka</string>
+    <string name="nav_rail_collapsed_a11y_label">Zbalené</string>
+    <string name="nav_rail_expanded_a11y_label">Rozbalené</string>
+    <string name="preferences_staggered_display_summary">Zobrazovať udalosti zobrazenia v rozloženom rozložení</string>
+    <string name="preferences_staggered_display_title">Stáfikovaný displej</string>
+    <string name="preferences_view_switch_buttons">Zobraziť tlačidlá na paneli</string>
+    <string name="preferences_view_switch_buttons_summary">Prepnúť medzi zobrazeniami dňa, týždňa a mesiaca v jednom klepnutí (mesiace sú skrátené v názve)</string>
+    <string name="reminder_after">%1$s po</string>
+    <string name="reminder_alarm">Budík</string>
+    <string name="reminder_before">%1$s predtým</string>
+    <string name="reminder_email">E‑mail</string>
+    <string name="reminder_email_suffix">ako e-mail</string>
+    <string name="reminder_notification">Upozornenie</string>
+    <string name="reminder_unit_days">Dni</string>
+    <string name="reminder_unit_hours">hodiny</string>
+    <string name="reminder_unit_minutes">Minúty</string>
+    <string name="reminder_unit_weeks">týždne</string>
+    <string name="week_start_locale_default">Lokálne predvolené</string>
+    <string name="week_widget_description">Zobrazí aktuálny týždeň s časmi a detailmi udalosti</string>
+    <string name="week_widget_label">Kalendár týždeň Zobraziť</string>
+    <string name="widget_configure_description">Vyberte kalendáre, ktorých udalosti by sa mali zobrazovať v tomto widgete:</string>
+    <string name="widget_configure_title">Kalendáre widgetov</string>
+    <string name="widget_event_overflow">+ ďalšie (%d)</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ডাউনলোড হচ্ছে...</string>
+    <string name="file_operation_rejected_m3">অ্যাকশন কাজ করে না।</string>
+    <string name="menu_add_shortcut">লঞ্চার শর্টকাট যোগ করুন</string>
+    <string name="no_results_m3">কোনও ফলাফল মিলছে না</string>
+    <string name="sync_error_description_m3">সিঙ্ক করা যায়নি</string>
+    <string name="synced_description_m3">সিঙ্ক করা হয়েছে</string>
+    <string name="upload_description_m3">সিঙ্ক করার জন্য উপলব্ধ</string>
+    <string name="uploading_description_m3">আপলোড হচ্ছে…</string>
+</resources>

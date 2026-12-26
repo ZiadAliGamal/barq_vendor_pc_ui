@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_jpeg_with_raw_summary">RAW resim çekimi etkin olduğunda JPEG\'i devre dışı bırak</string>
+    <string name="disable_jpeg_with_raw_title">JPEG\'i RAW ile devre dışı bırak</string>
+    <string name="enable_raw_image_capture_summary">RAW görüntü yakalama özelliğini etkinleştirin. RAW görüntüsü etkinken fotoğraflar JPEG Ultra HDR olarak depolanamıyor</string>
+    <string name="enable_raw_image_capture_title">RAW resim çekmeyi etkinleştir</string>
+    <string name="use_photo_jpeg_ultra_hdr_summary">HDR resimlerini iyileştirmek için resimleri JPEG Ultra HDR olarak kaydedin</string>
+    <string name="use_photo_jpeg_ultra_hdr_title">Görüntüleri JPEG Ultra HDR olarak kaydet</string>
+</resources>

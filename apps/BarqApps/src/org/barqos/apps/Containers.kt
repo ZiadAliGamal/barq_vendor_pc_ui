@@ -17,7 +17,7 @@ import org.barqos.apps.core.LineReader
 import org.json.JSONArray
 import org.json.JSONObject
 
-data class Container(val name: String, val distro: String, val release: String, val user: String, val isOwnHome: Boolean) {
+data class Container(val name: String, val distro: String, val release: String, val user: String, val isOwnHome: Boolean, val isRunning: Boolean = false) {
     /** Where the person's files are inside. */
     val home get() = if (isOwnHome) "/mnt/android" else "/home/$user"
 }
@@ -121,7 +121,8 @@ object Containers {
     }
 
     private fun containerOf(json: JSONObject) =
-        Container(json.getString("name"), json.optString("distro"), json.optString("release"), json.optString("user", "user"), json.optBoolean("own_home"))
+        Container(json.getString("name"), json.optString("distro"), json.optString("release"), json.optString("user", "user"), json.optBoolean("own_home"),
+            json.optString("state") == "running")
 
     /** The name servers for the container, and the VPN that it may follow (the Terminal's NetworkInfo). */
     private fun network(context: Context): Map<String, Any?> {

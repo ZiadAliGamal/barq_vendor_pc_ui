@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF दर्शक</string>
+    <string name="download">डाउनलोड करा</string>
+    <string name="download_error">फाइल डाउनलोड करतेवेळी त्रुटी</string>
+    <string name="download_successful">यशस्वी डाउनलोड करा</string>
+    <string name="find_in_page">पृष्ठावर शोधा</string>
+    <string name="open_with">सह उघडा…</string>
+    <string name="pdf_document">पीडीएफ दस्तऐवज</string>
+    <string name="print">प्रिंट करा</string>
+    <string name="share">शेअर करा</string>
+</resources>

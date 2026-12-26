@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کاغذدیواری‌های Barq</string>
+    <string name="aurora_ice">چراغ های شمالی، یخ</string>
+    <string name="aurora_night">چراغ های شمالی، شب</string>
+    <string name="aurora_sea">چراغ های شمالی، دریا</string>
+    <string name="bolt_day">چشمک رعد و برق، روز</string>
+    <string name="bolt_night">درخشش رعد و برق، شب</string>
+    <string name="bolt_sky">چشمک رعد و برق، آسمان</string>
+    <string name="calm_day">آرام، روز</string>
+    <string name="calm_night">آرام، شب</string>
+    <string name="calm_sky">آرام، آسمان</string>
+    <string name="folds_day">روز</string>
+    <string name="folds_night">شب</string>
+    <string name="folds_sea">دریا</string>
+    <string name="folds_sunrise">طلوع خورشید</string>
+    <string name="glass_day">شیشه، روز</string>
+    <string name="glass_night">شیشه ای، شب</string>
+    <string name="glass_sky">شیشه، آسمان</string>
+    <string name="lines_day">خطوط کانتور، روز</string>
+    <string name="lines_night">خطوط کانتور، شب</string>
+    <string name="lines_sky">خطوط کانتور، آسمان</string>
+    <string name="logo_day">لوگو، روز</string>
+    <string name="logo_night">لوگو، شب</string>
+    <string name="set_1">آذرخش</string>
+    <string name="set_2">چراغ های شمالی</string>
+    <string name="set_3">خطوط کانتور</string>
+    <string name="set_4">مواد شیشه ای</string>
+    <string name="set_5">سنگ کریستالی</string>
+    <string name="set_6">آرامش</string>
+    <string name="stone_day">کریستالی، روز</string>
+    <string name="stone_night">بلور، شب</string>
+    <string name="stone_sky">بلور، آسمان</string>
+</resources>

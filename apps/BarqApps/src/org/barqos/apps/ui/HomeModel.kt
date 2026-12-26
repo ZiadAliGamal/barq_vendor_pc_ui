@@ -17,6 +17,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.barqos.apps.Container
 import org.barqos.apps.Containers
+import org.barqos.apps.FontsActivity
 import org.barqos.apps.Found
 import org.barqos.apps.Google
 import org.barqos.apps.Part
@@ -26,6 +27,7 @@ import org.barqos.apps.R
 import org.barqos.apps.Setup
 import org.barqos.apps.SetupFailure
 import org.barqos.apps.SetupService
+import org.barqos.apps.SpeedActivity
 import org.barqos.apps.State
 import org.barqos.apps.WindowsActivity
 
@@ -136,6 +138,10 @@ class HomeModel(private val app: Application) : AndroidViewModel(app) {
     fun openTerminal() = onOpenTerminal()
 
     fun openWindowsPage() = open(Intent(app, WindowsActivity::class.java))
+
+    fun openFontsPage() = open(Intent(app, FontsActivity::class.java))
+
+    fun openSpeedPage() = open(Intent(app, SpeedActivity::class.java))
 
     // ---- Google Play ----
 

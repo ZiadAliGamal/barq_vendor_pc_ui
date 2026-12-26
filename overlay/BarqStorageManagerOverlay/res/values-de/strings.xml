@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Boolescher Wert.</string>
+    <string name="any_int_type_description">Ganzzahl.</string>
+    <string name="any_string_type_description">Ein String-Wert</string>
+    <string name="display_id_type_description">Eine Systemdisplay-Kennung (kann auf Grundlage der Konfiguration intern oder extern sein).</string>
+    <string name="installed_package_name_type_description">Jedes Paket auf dem Gerät installiert.</string>
+    <string name="int_in_range_type_description_between">Eine ganze Zahl in einem bestimmten Bereich [%1$d, %2$d], mit Schritt %3$d.</string>
+    <string name="int_in_range_type_description_from">Mit Schritt %2$d ist eine ganze Zahl größer oder gleich %1$d.</string>
+    <string name="int_in_range_type_description_to">Mit Schritt %2$d ist eine ganze Zahl kleiner oder gleich %1$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Minimiert</string>
+    <string name="mtrl_button_expanded_content_description">Maximiert</string>
+    <string name="mtrl_button_overflow_icon_content_description">Dreipunkt-Menü</string>
+    <string name="nav_rail_collapsed_a11y_label">Minimiert</string>
+    <string name="nav_rail_expanded_a11y_label">Maximiert</string>
+    <string name="settingslib_action_label_pause">Pausieren</string>
+    <string name="settingslib_action_label_resume">Fortsetzen</string>
+    <string name="sim_slot_id_type_description">Eine gültige SIM-Slot-ID.</string>
+    <string name="subscription_id_type_description">Eine gültige Abo-ID.</string>
+    <string name="time_duration_type_description">Eine Zeitdauer, die in Ganzzahl mit der Präzision von Sekunden dargestellt wird.</string>
+    <string name="time_of_day_type_description">Eine Tageszeit, die durch das 24-Stunden-Format HH:mm festgelegt wird.</string>
+    <string name="wifi_ssid_type_description">Die SSID eines WLANs.</string>
+</resources>

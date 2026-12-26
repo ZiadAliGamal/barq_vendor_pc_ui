@@ -4,6 +4,7 @@ import android.text.format.Formatter
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -28,7 +29,9 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Laptop
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Shop
+import androidx.compose.material.icons.rounded.Speed
 import androidx.compose.material.icons.rounded.Terminal
+import androidx.compose.material.icons.rounded.TextFields
 import androidx.compose.material.icons.rounded.Window
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -56,6 +59,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -81,6 +85,12 @@ fun Home(model: HomeModel) {
                 PartCard(Part.UBUNTU, Icons.Rounded.Terminal, R.string.ubuntu_title, R.string.ubuntu_about, R.string.ubuntu_size, states, model) { Ubuntu(model) }
                 PartCard(Part.WINDOWS, Icons.Rounded.Window, R.string.windows_title, R.string.windows_about, R.string.windows_size, states, model) { Windows(model) }
                 PartCard(Part.MAC, Icons.Rounded.Laptop, R.string.mac_title, R.string.mac_about, R.string.mac_size, states, model) { Mac(model) }
+                Surface(Modifier.fillMaxWidth(), RoundedCornerShape(28.dp), MaterialTheme.colorScheme.surfaceContainerLow) {
+                    Column(Modifier.padding(vertical = 12.dp)) {
+                        PageRow(Icons.Rounded.Speed, R.string.compare_title, R.string.compare_summary) { model.openSpeedPage() }
+                        if (states.getValue(Part.UBUNTU).isUsable) PageRow(Icons.Rounded.TextFields, R.string.fonts_title, R.string.fonts_summary) { model.openFontsPage() }
+                    }
+                }
                 if (states.getValue(Part.UBUNTU).isUsable) Remove(model)
             }
         }
@@ -118,6 +128,23 @@ private fun PartCard(part: Part, icon: ImageVector, title: Int, about: Int, size
                 }
                 State.On -> content()
             }
+        }
+    }
+}
+
+/** A page of its own. */
+@Composable
+private fun PageRow(icon: ImageVector, title: Int, about: Int, onOpen: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onOpen).padding(horizontal = 24.dp, vertical = 12.dp),
+        Arrangement.spacedBy(16.dp), Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(48.dp).background(MaterialTheme.colorScheme.secondaryContainer, CircleShape), Alignment.Center) {
+            Icon(icon, null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
+        }
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(title), style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(about), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
         }
     }
 }

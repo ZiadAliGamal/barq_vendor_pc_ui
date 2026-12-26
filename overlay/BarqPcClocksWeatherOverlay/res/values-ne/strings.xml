@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ठूलो संख्याको साथ एनालग डायल</string>
+    <string name="clock_bignum_name">ठूलो सङ्ख्या</string>
+    <string name="clock_calligraphy_description">इटालिक सेरिफ सङ्केत</string>
+    <string name="clock_calligraphy_name">क्यालिग्राफी</string>
+    <string name="clock_growth_description">स्टेन्सिल कट्ससँग टगल गर्नुहोस्</string>
+    <string name="clock_growth_name">स्टेन्सिल शैली</string>
+    <string name="clock_inflate_description">अल्ट्रासाउन्डमा राउन्ड गर्नुहोस्</string>
+    <string name="clock_inflate_name">बेलुनको शैली</string>
+    <string name="clock_metro_description">ट्रान्जिट लाइनको रूपमा कोरिएका अङ्कहरू</string>
+    <string name="clock_metro_name">सार्वजनिक यातायात</string>
+    <string name="clock_numoverlap_description">दुई रङमा ट्रान्स्फर गरिएका रङ्गहरूभन्दा ठूलो</string>
+    <string name="clock_numoverlap_name">रद्द गरिएको भन्दा</string>
+    <string name="clock_weather_description">तिथि र मौसम</string>
+    <string name="clock_weather_name">मौसम</string>
+</resources>

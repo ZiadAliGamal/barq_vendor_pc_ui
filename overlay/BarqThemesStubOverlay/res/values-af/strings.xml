@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Horlosie</string>
+    <string name="bundle1_color_name">Koolstof</string>
+    <string name="bundle2_color_name">Papier</string>
+    <string name="bundle3_color_name">Son</string>
+    <string name="default_color_name">Klassiek</string>
+    <string name="fruit1_color_name">Geel en rooi tweekleurpalet</string>
+    <string name="fruit2_color_name">Groen en oranje tweekleurpalet</string>
+    <string name="fruit3_color_name">Blou en groen tweekleurpalet</string>
+    <string name="fruit4_color_name">Ligte pers en blou tweekleurpalet</string>
+    <string name="fruit5_color_name">Pienk en Indigo tweekleurpalet</string>
+    <string name="porcelain_color_name">Porselein</string>
+    <string name="red_color_name">Berry rooi</string>
+    <string name="wht_color_name">Ontfout</string>
+</resources>

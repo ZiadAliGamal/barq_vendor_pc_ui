@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">অ্যাপের তথ্য</string>
+    <string name="action_key_mapper">গেমগুলির জন্য কীবোর্ড ম্যাপিং</string>
+    <string name="action_play">প্লে করুন</string>
+    <string name="action_uninstall">আনইনস্টল করুন</string>
+    <string name="app_name">গেম</string>
+    <string name="cannot_open">%1$s খোলা যায়নি।</string>
+    <string name="channel_notices">সেভ করা রেকর্ডিং</string>
+    <string name="channel_recording">শেষ মুহূর্তের রেকর্ডিং চলছে</string>
+    <string name="empty_library">এখনও কোনও গেম নেই। আপনি প্লে স্টোর থেকে বা লিনাক্স কন্টেনারে ইনস্টল করা গেমগুলি এখানে দেখুন।</string>
+    <string name="empty_search">কোনও খেলা \"%1$s\" এর সাথে মেলে না।</string>
+    <string name="hint_options">বিকল্প</string>
+    <string name="hint_search">সার্চ করুন</string>
+    <string name="length_minutes">%1$d মিনিট</string>
+    <string name="length_seconds">%1$d সেকেন্ড</string>
+    <string name="replay_chip_off">শেষ মুহূর্তের রেকর্ডিং বন্ধ</string>
+    <string name="replay_chip_on">শেষ মুহূর্তের রেকর্ড</string>
+    <string name="replay_failed">পুনরায় চালু করুন। রেকর্ডিং চালিয়ে যেতে আবার চালু করুন।</string>
+    <string name="replay_length">সময়কাল</string>
+    <string name="replay_length_capped">এই রেজোলিউশনে বিনামূল্যে মেমরি %1$s পর্যন্ত অনুমতি দেয়, তাই %1$sটি রিসেট করা থাকে।</string>
+    <string name="replay_length_custom">অন্যান্য দৈর্ঘ্য (1:30 বা 1,5)</string>
+    <string name="replay_length_min">সবচেয়ে ছোট %1$d সেকেন্ড।</string>
+    <string name="replay_length_wrong">১.৩০ মিনিট বা ১.৫ মিনিটের মতো মিনিট ও সেকেন্ড টাইপ করুন।</string>
+    <string name="replay_max_length">এই রেজোলিউশনে, পুনঃসূচনা %1$s পর্যন্ত রাখতে পারে।</string>
+    <string name="replay_no_encoder">গ্রাফিক্স কার্ডের ভিডিও এনকোডার দরকার, যা এই পিসিতে নেই বা বন্ধ নেই।</string>
+    <string name="replay_recording_text">শেষ %1$s রাখুন।</string>
+    <string name="replay_recording_title">শেষ মুহূর্তের রেকর্ডিং চলছে</string>
+    <string name="replay_resolution">রেজোলিউশন</string>
+    <string name="replay_restarted">নতুন সেটিংস দিয়ে শুরু করা হয়েছে।</string>
+    <string name="replay_save">রেকর্ডিং সেভ করুন</string>
+    <string name="replay_save_failed">পুনরুদ্ধার করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="replay_saved">মুভি/রিপ্লেসে সেভ করুন।</string>
+    <string name="replay_status_off">শেষ মুহূর্তের রেকর্ডিং বন্ধ রয়েছে।</string>
+    <string name="replay_status_recording">Replay চালু আছে। এখান থেকে বা তার বিজ্ঞপ্তি থেকে এটি সেভ করুন।</string>
+    <string name="replay_summary">স্ক্রিন এবং সাউন্ডের শেষ মুহুর্তগুলি রাখে, চলচ্চিত্র / রিপ্লেতে সেভ করার জন্য প্রস্তুত।</string>
+    <string name="replay_title">শেষ মুহূর্তের রেকর্ডিং</string>
+    <string name="replay_turn_off">বন্ধ করুন</string>
+    <string name="replay_turn_on">চালু করুন</string>
+    <string name="resolution_screen">স্ক্রিন</string>
+    <string name="search_hint">খেলার নাম</string>
+    <string name="shelf_android">অ্যান্ড্রয়েড গেম</string>
+    <string name="shelf_linux">লিনাক্স গেম</string>
+    <string name="source_linux">লিনাক্স, %1$s</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Panggilan Analog dengan angka besar</string>
+    <string name="clock_bignum_name">Jumlah besar</string>
+    <string name="clock_calligraphy_description">Angka serif miring</string>
+    <string name="clock_calligraphy_name">Kaligrafi</string>
+    <string name="clock_growth_description">Angka tinggi dengan potongan stensil</string>
+    <string name="clock_growth_name">Gaya stensil</string>
+    <string name="clock_inflate_description">Mengelilingi digit</string>
+    <string name="clock_inflate_name">Gaya balon</string>
+    <string name="clock_metro_description">Digit digambar sebagai baris transit</string>
+    <string name="clock_metro_name">Transportasi umum</string>
+    <string name="clock_numoverlap_description">Angka yang tumpang tindih besar dalam dua warna</string>
+    <string name="clock_numoverlap_name">Overlapping</string>
+    <string name="clock_weather_description">Waktu dengan tanggal dan cuaca</string>
+    <string name="clock_weather_name">Cuaca</string>
+</resources>

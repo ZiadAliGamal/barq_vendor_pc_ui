@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_refuse_permission_remind_sub">Anda boleh mengubah suai kebenaran status kebenaran pada bila-bila masa dalam Tetapan Perkhidmatan microG.</string>
+    <string name="app_name">Kompatibilitas microG</string>
+    <string name="billing_permission_label">Perkhidmatan pengebilan Google Play</string>
+    <string name="error_network">Tidak disambungkan ke internet. Sila pastikan Wi-Fi atau rangkaian mudah alih dihidupkan dan cuba lagi.</string>
+    <string name="error_passwd">Kata laluan yang anda masukkan tidak betul.</string>
+    <string name="error_unknown">Ralat yang tidak diketahui, sila keluar dan cuba lagi.</string>
+    <string name="installer_notification_channel_description">Menunjukkan kemajuan pemasangan apl dan komponen, kejayaan dan mesej kegagalan.</string>
+    <string name="installer_notification_channel_name">Pemasangan apl dan komponen</string>
+    <string name="pay_disabled">Bayar pada masa ini tidak mungkin</string>
+    <string name="tips_more_details">Ketahui lebih lanjut</string>
+    <string name="toast_installed">Sambungan microG tidak boleh digunakan tanpa syarat. Tetapan Perkhidmatan microG yang dibuka sebaliknya.</string>
+    <string name="toast_not_installed">Pematuhan microG tidak boleh digunakan tanpa izin. Sila pasang Perkhidmatan microG untuk menggunakan microG.</string>
+    <string name="vending_activity_name">Kedai apl kerja</string>
+    <string name="vending_overview_enterprise_no_apps_available">Tiada apl telah disediakan oleh pentadbir anda.</string>
+    <string name="vending_overview_enterprise_no_apps_available_wait">Ia mungkin mengambil masa beberapa jam selepas menyediakan profil kerja anda sebelum apl bersedia untuk dimuat turun.</string>
+    <string name="vending_overview_enterprise_row_mandatory_hint">Pentadbir anda memerlukan apl ini dipasang dalam profil anda yang diuruskan.</string>
+    <string name="vending_overview_enterprise_row_mandatory_missing_hint">Peranti anda hilang apl mandatori yang dipilih oleh pentadbir anda.</string>
+    <string name="vending_overview_enterprise_row_offered">Apl yang tersedia</string>
+    <string name="vending_overview_enterprise_row_offered_hint">Ini adalah semua apl yang disediakan oleh syarikat anda.</string>
+    <string name="vending_overview_row_installed">Apl yang dipasang</string>
+    <string name="vending_overview_row_update_available">Kemaskinian tersedia</string>
+</resources>

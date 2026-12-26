@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Перегляд PDF</string>
+    <string name="download">Завантажити</string>
+    <string name="download_error">Помилка під час завантаження файлу</string>
+    <string name="download_successful">Завантажувати успішно</string>
+    <string name="find_in_page">Знайти на сторінці</string>
+    <string name="open_with">Відкрити з…</string>
+    <string name="pdf_document">Документ PDF</string>
+    <string name="print">Друк</string>
+    <string name="share">Надіслати</string>
+</resources>

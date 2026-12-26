@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بریده‌دان</string>
+    <string name="back">برگشتن</string>
+    <string name="clear_all">پاک کردن همه</string>
+    <string name="copied">کپی شد. آن را با Ctrl+V جای گذاری کنید.</string>
+    <string name="empty_hint">نوشتاری یا تصویری را کپی کنید و در اینجا نشان داده می شود.</string>
+    <string name="empty_title">هنوز چیزی کپی نشده است</string>
+    <string name="history_size">اندازه سابقه بریده دان</string>
+    <string name="history_size_hint">موارد قدیمی تر وقتی که سابقه پر است برداشته می شود.</string>
+    <string name="history_size_items">%1$d مورد</string>
+    <string name="image">تصویر</string>
+    <string name="panel_title">بریده‌دان</string>
+    <string name="remove">برداشتن</string>
+    <string name="settings">تنظیمات</string>
+</resources>

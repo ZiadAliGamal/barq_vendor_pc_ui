@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessory_popup_battery_low">电量不足</string>
+    <string name="accessory_popup_bluetooth_disabled">点击即可打开蓝牙</string>
+    <string name="accessory_popup_charging">充电中</string>
+    <string name="accessory_popup_connected">已连接</string>
+    <string name="accessory_popup_connecting">正在连接...</string>
+    <string name="accessory_popup_fully_charged">充电完成</string>
+    <string name="accessory_popup_pairing_failed">无法连接 □ 轻按即可重试</string>
+    <string name="clock_default_name">缺省</string>
+    <string name="group_system_open_game_hub">打开游戏</string>
+    <string name="group_system_save_game_replay">保存游戏回放</string>
+    <string name="manage_windows_icon_text">打开窗口“%1$d”</string>
+    <string name="settingslib_action_label_pause">暂停</string>
+    <string name="settingslib_action_label_resume">继续</string>
+    <string name="settingslib_illustration_content_description">动画</string>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one">来自「% 1」</item>
+        <item quantity="other">来自「%2」</item>
+    </plurals>
+</resources>

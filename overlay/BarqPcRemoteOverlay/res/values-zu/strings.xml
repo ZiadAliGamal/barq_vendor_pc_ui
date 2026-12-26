@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Finyelela kumalungelo</string>
+    <string name="action_back">Emuva</string>
+    <string name="action_cancel">Khansela</string>
+    <string name="action_copy">Kopisha</string>
+    <string name="action_disconnect">Nqamula</string>
+    <string name="action_save">Londoloza</string>
+    <string name="app_name">Ideskithophu yerimothi</string>
+    <string name="channel_connected">Uxhumo lwe-desktop ekude</string>
+    <string name="channel_listening">I-desktop ekude ivuliwe</string>
+    <string name="client_unknown">Ikheli elingaziwa</string>
+    <string name="client_user">Njenge-%1$s</string>
+    <string name="clients_none">Akekho oxhunyiwe.</string>
+    <string name="clients_title">Ixhunyiwe manje</string>
+    <string name="connect_no_network">Le computer ayixhunyiwe kunethiwekhi.</string>
+    <string name="connect_text">Ku-app yedesktop ekude kwenye ikhompyutha, thayipha enye yala makheli, bese kuba umsebenzisi nephasiwedi ngezansi.</string>
+    <string name="connect_title">Indlela yokuxhuma</string>
+    <string name="label_address">Ikheli</string>
+    <string name="label_password">Iphasiwedi</string>
+    <string name="label_password_again">Iphasiwedi futhi</string>
+    <string name="label_port">Imbobo</string>
+    <string name="label_user">Umsebenzisi</string>
+    <string name="notification_connected">Umuntu othile usebenzisa le khompyutha kude</string>
+    <string name="notification_no_network">Ilinde inethiwekhi</string>
+    <string name="notification_on">I-desktop ekude ivuliwe</string>
+    <string name="notification_on_text">Xhuma ku-%1$s</string>
+    <string name="password_not_set">Awusethiwe. Setha umuntu ukuze uvule i-desktop ekude.</string>
+    <string name="password_set">Hlela</string>
+    <string name="password_text">Sebenzisa okungenani izinhlamvu ezingu-%1$d. Noma ubani onephasiwedi nekheli angasebenzisa le computer.</string>
+    <string name="password_title">Iphasiwedi yokufinyelela okukude</string>
+    <string name="password_yours">Lena oyihlelele ukufinyelela ekude</string>
+    <string name="status_connected">Othile uxhunyiwe manje.</string>
+    <string name="status_failed">Ayikwazanga ukuvula. Zama elinye itheku.</string>
+    <string name="status_listening">Kuvuliwe. Ilinde ukuxhumeka.</string>
+    <string name="status_off">Kuvaliwe. Amanye amakhompyutha awakwazi ukuxhuma.</string>
+    <string name="status_starting">Iyavula</string>
+    <string name="switch_title">Ideskithophu yerimothi</string>
+</resources>

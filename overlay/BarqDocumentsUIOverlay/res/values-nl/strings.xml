@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Bezig met downloaden...</string>
+    <string name="file_operation_rejected_m3">Actie niet ondersteund</string>
+    <string name="no_results_m3">Geen overeenkomende resultaten</string>
+    <string name="sync_error_description_m3">Kan niet synchroniseren</string>
+    <string name="synced_description_m3">Gesynchroniseerd</string>
+    <string name="upload_description_m3">Beschikbaar om te synchroniseren</string>
+    <string name="uploading_description_m3">Uploaden...</string>
+</resources>

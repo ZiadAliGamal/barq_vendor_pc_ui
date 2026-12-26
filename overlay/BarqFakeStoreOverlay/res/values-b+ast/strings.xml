@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Más opciones</string>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_menu_space_shortcut_label">espaciu</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="app_install_permission_allowed">Permitir</string>
+    <string name="app_install_refuse_permission_remind_sub">Puedes modificar los permisos d\'estáu d\'autorización en cualquier momentu de la configuración microG Service.</string>
+    <string name="call_notification_answer_action">Contestar</string>
+    <string name="call_notification_answer_video_action">Videu</string>
+    <string name="call_notification_decline_action">Refugar</string>
+    <string name="default_error_message">Entrada non válida</string>
+    <string name="default_popup_window_title">Ventana emergente</string>
+    <string name="download_notification_tips">Baxando…</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="item_view_role_description">Tabulador</string>
+    <string name="mtrl_picker_cancel">Encaboxar</string>
+    <string name="mtrl_picker_save">Guardar</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="not_set">Non activau</string>
+    <string name="off">Desactivaes</string>
+    <string name="on">Sí</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+    <string name="search_menu_title">Buscar</string>
+    <string name="selected">Na seleición</string>
+    <string name="switch_role">Cambiar</string>
+    <string name="tab">Tabulador</string>
+    <string name="vending_overview_row_action_install">Instalar</string>
+    <string name="vending_overview_row_action_uninstall">Desinstalar</string>
+    <string name="vending_overview_row_action_update">Anovar</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Allalaadimine ...</string>
+    <string name="file_operation_rejected_m3">Toimingut ei toetata</string>
+    <string name="menu_add_shortcut">Lisa käivitaja otsetee</string>
+    <string name="no_results_m3">Päringule vastavaid tulemusi pole</string>
+    <string name="sync_error_description_m3">Ei saa sünkroonida</string>
+    <string name="synced_description_m3">Sünkroonitud</string>
+    <string name="upload_description_m3">Sünkroonimiseks saadaval</string>
+    <string name="uploading_description_m3">Üleslaadimine …</string>
+</resources>

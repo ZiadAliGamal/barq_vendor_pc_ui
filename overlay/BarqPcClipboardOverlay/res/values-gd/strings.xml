@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stòr-bhòrd</string>
+    <string name="back">Air ais</string>
+    <string name="clear_all">Falamhaich na h-uile</string>
+    <string name="copied">Chaidh lethbhreac dheth a chur ann le Ctrl+V.</string>
+    <string name="empty_hint">Dèan lethbhreac dhen teacsa no dealbh is seall e suas an-seo.</string>
+    <string name="empty_title">Cha deach lethbhreac dheth a dhèanamh fhathast</string>
+    <string name="history_size">Meud eachdraidh nan stòr-bhòrd</string>
+    <string name="history_size_hint">Thèid nithean níos sine a thoirt air falbh nuair a bhios an eachdraidh shlàn.</string>
+    <string name="history_size_items">%1$d nì</string>
+    <string name="image">Dealbh</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="panel_title">Stòr-bhòrd</string>
+    <string name="remove">Thoir air falbh</string>
+    <string name="selected">_Tagh</string>
+    <string name="settings">Roghainnean</string>
+    <string name="state_empty">Falamh</string>
+    <string name="state_off">Dheth</string>
+    <string name="state_on">Air</string>
+    <string name="switch_role">Gearr leum</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+</resources>

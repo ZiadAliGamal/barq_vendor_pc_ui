@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">යෙදුම් තොරතුරු</string>
+    <string name="action_key_mapper">ක්රීඩා සඳහා යතුරු පුවරුව</string>
+    <string name="action_play">ධාවනය කරන්න</string>
+    <string name="action_uninstall">අස්ථාපනය කරන්න</string>
+    <string name="app_name">ක්‍රීඩා</string>
+    <string name="cannot_open">%1$s විවෘත කළ නොහැකි විය.</string>
+    <string name="channel_notices">සුරකින ලදි</string>
+    <string name="channel_recording">අවසන් මොහොත වාර්තා කිරීම ක් රියාත්මකයි</string>
+    <string name="empty_library">තවමත් ක්රීඩා නැත. ඔබ Play Store වෙතින් හෝ Linux රුවනයකි තුළ ස්ථාපනය කරන ලද ක්රීඩා මෙහි දැක්වේ.</string>
+    <string name="empty_search">කිසිදු ක්රීඩාවක් \"%1$s\" ට ගැලපේ.</string>
+    <string name="hint_options">විකල්ප</string>
+    <string name="hint_search">සෙවීම</string>
+    <string name="length_minutes">මිනි %1$d</string>
+    <string name="length_seconds">තත්පර %1$d</string>
+    <string name="replay_chip_off">අවසන් මොහොත සටහන් කිරීම</string>
+    <string name="replay_chip_on">අවසාන මොහොත සටහන් කිරීම</string>
+    <string name="replay_failed">නැවත කරන්න. පටිගත කිරීම දිගටම කරගෙන යාමට එය නැවත ක් රියාත්මක කරන්න.</string>
+    <string name="replay_length">කාල සීමාව</string>
+    <string name="replay_length_capped">මෙම විභේදනයේ මතකය %1$s දක්වා ඉඩ දෙයි, එබැවින් පුනරාවර්තනය %1$s තබා ගනී.</string>
+    <string name="replay_length_custom">වෙනත් දිග (1:30 හෝ 1,5)</string>
+    <string name="replay_length_min">%1$d තත්පර වේ.</string>
+    <string name="replay_length_wrong">මිනිත්තු සහ තත්පර 1:30 හෝ මිනිත්තු 1,5 වැනි ටයිප් කරන්න.</string>
+    <string name="replay_max_length">මෙම විභේදනයේදී, නැවත ආරෝපණය %1$s දක්වා පැවතිය හැක.</string>
+    <string name="replay_no_encoder">නැවත ධාවනයට ග් රැෆික් කාඩ්පතේ වීඩියෝ රෙකෝඩරය අවශ් ය වන අතර එය මෙම PC සතුව නැත හෝ ක් රියාවිරහිත කර ඇත.</string>
+    <string name="replay_recording_text">අන්තිම %1$s තබා ගන්න.</string>
+    <string name="replay_recording_title">අවසාන මොහොත සටහන් කිරීම</string>
+    <string name="replay_resolution">විභේදනය</string>
+    <string name="replay_restarted">නව සැකසුම් සමඟ ආරම්භ කරන ලදි.</string>
+    <string name="replay_save">පටිගත කිරීම සුරකින්න</string>
+    <string name="replay_save_failed">වට්ටෝරුව සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="replay_saved">Film/Replays තුළ සුරකින ලදි.</string>
+    <string name="replay_status_off">අන්තිම මොහොතවල් පටිගත කිරීම අවසන්.</string>
+    <string name="replay_status_recording">නැවත ධාවනය ක් රියාත්මකයි. එය මෙතැනින් හෝ එහි දැනුම්දීමෙන් සුරකින්න.</string>
+    <string name="replay_summary">තිරයේ අවසාන මොහොත සහ ශබ්දය තබා ගන්න, චිත් රපට/නැවත රඟ දැක්වීමට සූදානම්.</string>
+    <string name="replay_title">අවසාන මොහොත පටිගත කිරීම</string>
+    <string name="replay_turn_off">ක්‍රියාවිරහිත කරන්න</string>
+    <string name="replay_turn_on">ක්‍රියාත්මක කරන්න</string>
+    <string name="resolution_screen">තිරය</string>
+    <string name="search_hint">ක් රීඩා නාමය</string>
+    <string name="shelf_android">ඇන්ඩ්රොයිඩ් ක්රීඩා</string>
+    <string name="shelf_linux">ලිනක්ස් ක් රීඩා</string>
+    <string name="source_linux">ලිනක්ස්, %1$s</string>
+</resources>

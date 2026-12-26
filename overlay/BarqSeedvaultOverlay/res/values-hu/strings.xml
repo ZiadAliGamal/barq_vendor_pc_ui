@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="content_remove">Eltávolítás</string>
+    <string name="mtrl_button_collapsed_content_description">Összecsukva</string>
+    <string name="mtrl_button_expanded_content_description">Kibontva</string>
+    <string name="mtrl_button_overflow_icon_content_description">További elemeket tartalmazó menü</string>
+    <string name="nav_back">Vissza</string>
+    <string name="nav_rail_collapsed_a11y_label">Összecsukva</string>
+    <string name="nav_rail_expanded_a11y_label">Kibontva</string>
+    <string name="notification_finalizing_text">Biztonsági mentés véglegesítése…</string>
+    <string name="notification_pruning_blobs_title">Régi mentési adatok eltávolítása…</string>
+    <string name="restore_set_bad_decrypt">Nem sikerült a biztonsági mentések dekódolása. A jelenlegi helyreállítási kód valószínűleg nem az, amit a mentéshez használtak.</string>
+    <string name="restore_set_button_restart">Kezdés az elejétől</string>
+    <string name="restore_set_button_try_again">Újra</string>
+    <string name="settings_backup_nothing_selected_text">Nem választott ki semmit a biztonsági mentéshez. Először kapcsolja be a \"Backup az alkalmazásokat\" vagy a \"Backup a fájlokat\" gombot.</string>
+    <string name="settings_backup_nothing_selected_title">Nincs mentés</string>
+</resources>

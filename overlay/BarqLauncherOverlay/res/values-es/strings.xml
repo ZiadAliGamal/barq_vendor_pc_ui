@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Accesibilidad</string>
+    <string name="all_apps_library_accessibility_short">Accesibilidad</string>
+    <string name="all_apps_library_audio">Música y audio</string>
+    <string name="all_apps_library_audio_short">Música</string>
+    <string name="all_apps_library_edit">Editar</string>
+    <string name="all_apps_library_edit_done">Hecho</string>
+    <string name="all_apps_library_edit_hint">Mantén pulsada una aplicación y sueltala en otra para hacer una carpeta</string>
+    <string name="all_apps_library_folder_hint">Arrastra una aplicación para sacarlo de la carpeta</string>
+    <string name="all_apps_library_games">Juegos</string>
+    <string name="all_apps_library_games_short">Juegos</string>
+    <string name="all_apps_library_images">Fotos e imágenes</string>
+    <string name="all_apps_library_images_short">Fotos</string>
+    <string name="all_apps_library_linux">Aplicaciones de Linux</string>
+    <string name="all_apps_library_maps">Mapas y navegación</string>
+    <string name="all_apps_library_mode_categories">Categorías</string>
+    <string name="all_apps_library_mode_tiles">Azulejos de configuración rápida</string>
+    <string name="all_apps_library_news">Noticias y lectura</string>
+    <string name="all_apps_library_news_short">Noticias</string>
+    <string name="all_apps_library_other">Otro</string>
+    <string name="all_apps_library_other_short">Otro</string>
+    <string name="all_apps_library_productivity">Productividad y finanzas</string>
+    <string name="all_apps_library_productivity_short">Productividad</string>
+    <string name="all_apps_library_recent">Se ha añadido recientemente</string>
+    <string name="all_apps_library_recent_short">Reciente</string>
+    <string name="all_apps_library_social">Social y comunicación</string>
+    <string name="all_apps_library_stores">Tiendas de aplicaciones</string>
+    <string name="all_apps_library_stores_short">Tiendas de aplicaciones</string>
+    <string name="all_apps_library_system">Sistema</string>
+    <string name="all_apps_library_system_short">Sistema</string>
+    <string name="all_apps_library_utilities">Utilidades</string>
+    <string name="all_apps_library_utilities_short">Utilidades</string>
+    <string name="all_apps_library_video">Películas y vídeos</string>
+    <string name="all_apps_library_video_short">Vídeo</string>
+    <string name="all_apps_search_files">Archivos</string>
+    <string name="all_apps_search_settings">Ajustes</string>
+    <string name="desktop_arrange_label">Organizar por nombre</string>
+    <string name="desktop_change_wallpaper_label">Cambiar fondo de pantalla</string>
+    <string name="desktop_empty_trash_label">Vaciar papelera</string>
+    <string name="desktop_files_cut_label">Cortar</string>
+    <string name="desktop_files_no_app">Ninguna aplicación abre este archivo.</string>
+    <string name="desktop_files_open_with_label">Abrir con</string>
+    <string name="desktop_files_show_in_files_label">Mostrar en archivos</string>
+    <string name="desktop_grid_automatic">Automático</string>
+    <string name="desktop_grid_columns_title">Columnas de iconos en el escritorio</string>
+    <string name="desktop_grid_rows_title">Filas de iconos en el escritorio</string>
+    <string name="desktop_icon_size_large">Grande</string>
+    <string name="desktop_icon_size_medium">Normal</string>
+    <string name="desktop_icon_size_small">Pequeño</string>
+    <string name="desktop_icon_size_title">Tamaño del icono de escritorio</string>
+    <string name="desktop_paste_failed">No se han podido pegar algunos elementos. Vuelve a intentarlo.</string>
+    <string name="desktop_paste_label">Pegar</string>
+    <string name="drawer_default_view_title">Abrir el cajón de la aplicación</string>
+    <string name="handoff_suggestion_label">%1$s de %2$s</string>
+    <string name="icon_edit_change_icon">Cambiar icono</string>
+    <string name="icon_edit_image_failed">No se ha podido usar esta imagen.</string>
+    <string name="icon_edit_label">Editar</string>
+    <string name="icon_edit_name_hint">Nombre</string>
+    <string name="icon_edit_pack_empty">No se han encontrado iconos.</string>
+    <string name="icon_edit_pack_search">Buscar iconos</string>
+    <string name="icon_edit_pick_title">Elegir icono</string>
+    <string name="icon_edit_reset">Restablecer</string>
+    <string name="icon_edit_save">Guardar</string>
+    <string name="icon_edit_source_app">Icono de la aplicación</string>
+    <string name="icon_edit_source_gallery">Galería o archivos</string>
+    <string name="icon_edit_title">Editar la aplicación</string>
+    <string name="icon_pack_system_default">Predeterminado del sistema</string>
+    <string name="icon_pack_title">Pack de iconos</string>
+    <string name="manage_windows_icon_text">Abrir ventana %1$d</string>
+    <string name="minimize_app_taskbar">Minimizar</string>
+    <string name="move_to_new_desk_taskbar">Mover a nuevo escritorio</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menú adicional</string>
+    <string name="open_in_new_desk_taskbar">Abrir en un nuevo escritorio</string>
+    <string name="overview_desk_drop_label">Escritorio virtual %1$d</string>
+    <string name="pc_bar_menu_settings">Ajustes de la barra de tareas</string>
+    <string name="pc_bar_menu_task_manager">Administrador de tareas</string>
+    <string name="pc_hide_bar">Ocultar barra de tareas</string>
+    <string name="pc_phone_hub_away">Barq Connect: teléfono no conectado</string>
+    <string name="pc_phone_hub_battery">Barq Connect: teléfono al %1$d %%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: teléfono conectado</string>
+    <string name="pc_show_bar">Mantener la barra de tareas mostrada</string>
+    <string name="remove_from_desktop_label">Quitar del escritorio</string>
+    <string name="send_to_desktop_label">Enviar al escritorio</string>
+    <string-array name="drawer_default_view_entries">
+        <item>El último usado</item>
+        <item>Categorías</item>
+        <item>Azulejos de configuración rápida</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

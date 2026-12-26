@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_log_error">Virhe logcatin tallentamisessa</string>
+    <string name="export_log_success">Logcat tallennettu onnistuneesti</string>
+    <string name="pref_export_log_summary">Luo tiedoston, jonka logcat-lähtö on hyödyllinen virheenmääritykseen. Varo, se voi sisältää arkaluontoisia tietoja!</string>
+    <string name="pref_export_log_title">Virheloki</string>
+    <string name="repo_archive_check">Tarkista arkisto</string>
+    <string name="repo_archive_unknown">Tällä arkistolla ei näytä olevan arkistoa.</string>
+    <string name="repo_basic_auth_title">Peruskirja</string>
+    <string name="repo_confirm_delete_mirror_body">Voit jatkaa sovellusten asentamista tästä arkistosta muilla peileillä.</string>
+    <string name="repo_details_info_text">Arkisto on sovellusten lähde. Peilien avulla voidaan jakaa ladattuja sovelluksia useille palvelimille. Peilit lähempänä sinua voivat olla nopeampia. Viralliset peilit määrittelee arkiston omistaja. Niitä ei voi poistaa, vaan ne on poistettu käytöstä. Voit määrittää lisää mukautettuja peilejä lisäämällä ne aivan kuten tavallinen arkisto.</string>
+    <string name="repo_last_update_check">Viimeisin repopäivityksen tarkistus: %s</string>
+</resources>

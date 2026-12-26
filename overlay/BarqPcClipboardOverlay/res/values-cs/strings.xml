@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Schránka</string>
+    <string name="back">Zpět</string>
+    <string name="clear_all">Vymazat vše</string>
+    <string name="copied">Zkopírováno. Vložte ho Ctrl+V.</string>
+    <string name="empty_hint">Zkopírovat text nebo obrázek a zobrazí se tady.</string>
+    <string name="empty_title">Zatím nic nezkopírováno</string>
+    <string name="history_size">Velikost historie schránky</string>
+    <string name="history_size_hint">Starší položky jsou odstraněny, když je historie plná.</string>
+    <string name="history_size_items">%1$d položek</string>
+    <string name="image">Obrázek</string>
+    <string name="panel_title">Schránka</string>
+    <string name="remove">Odebrat</string>
+    <string name="settings">Nastavení</string>
+</resources>

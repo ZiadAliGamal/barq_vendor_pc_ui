@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lafant</string>
+    <string name="fruit1_color_name">Melyn a choch dau liw</string>
+    <string name="fruit2_color_name">Gwyrdd ac oren dau liw</string>
+    <string name="fruit3_color_name">Glas a gwyrdd dau liw</string>
+    <string name="fruit4_color_name">Golau porffor a glas dau liw</string>
+    <string name="fruit5_color_name">Pinc ac indigo dau liw</string>
+    <string name="rainbow_color_name_blue">Glas</string>
+    <string name="rainbow_color_name_yellow">Melyn</string>
+    <string name="red_color_name">Berry coch</string>
+    <string name="wht_color_name">Niwl</string>
+</resources>

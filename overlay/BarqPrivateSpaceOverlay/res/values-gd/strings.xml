@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="move_files_dialog_button_label_cancel">Sguir dheth</string>
+    <string name="move_files_dialog_button_label_copy">Dèan lethbhreac</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="private_space_activity_label">Cuir ris</string>
+    <string name="selected">_Tagh</string>
+    <string name="state_empty">Falamh</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+</resources>

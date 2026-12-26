@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Պատկերակներ</string>
+    <string name="classical">Պրոֆիլ</string>
+    <string name="custom">Հատուկ</string>
+    <string name="custom_n">Հատուկ %1$d</string>
+    <string name="dance">Չեղարկել</string>
+    <string name="device_headset">Ականջակալ</string>
+    <string name="device_line_out">Անջատել</string>
+    <string name="device_speaker">Բարձրախոս</string>
+    <string name="devices">Սարքեր</string>
+    <string name="effect_unavalable_for_speaker">Էկրանի ռեժիմը հասանելի չէ</string>
+    <string name="electronic">Էլեկտրական</string>
+    <string name="flat">Հեռարձակում</string>
+    <string name="folk">Հեռախոս</string>
+    <string name="heavy_metal">Մատնահետք</string>
+    <string name="hip_hop">Հիմնական էկրան</string>
+    <string name="multimedia">Մուլտիմեդիա</string>
+    <string name="normal">Սովորական</string>
+    <string name="picker_title">Երաժշտության էֆեկտներ</string>
+    <string name="pop">Պատճենել</string>
+    <string name="remove_custom_preset_warning_message">Իսկապե՞ս ուզում եք հեռացնել %1$s-ը:</string>
+    <string name="rename">Վերանվանել</string>
+    <string name="reverb">Վերագործարկել</string>
+    <string name="rock">Ռոումինգ</string>
+    <string name="small_speakers">Փոքր ելույթներ</string>
+    <string name="snack_bar_not_default">AudioFX հավելվածը ձեր կանխադրված ռեժիմը չէ։</string>
+    <string name="snack_bar_not_default_not_now">Ոչ հիմա</string>
+    <string name="snack_bar_not_default_set">Նշել որպես կանխադրված</string>
+    <string name="virtualizer">Վիջեթ</string>
+</resources>

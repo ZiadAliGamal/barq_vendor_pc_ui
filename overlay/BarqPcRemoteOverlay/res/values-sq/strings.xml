@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Të drejtat e qasjes</string>
+    <string name="action_back">Pas</string>
+    <string name="action_cancel">Anulo</string>
+    <string name="action_copy">Kopjo</string>
+    <string name="action_disconnect">Shkëput</string>
+    <string name="action_save">Ruaj</string>
+    <string name="app_name">Desktopi në distancë</string>
+    <string name="channel_connected">Lidhjet e desktopit në distancë</string>
+    <string name="channel_listening">Desktopi i largët është në dispozicion</string>
+    <string name="client_unknown">Adresa e panjohur</string>
+    <string name="client_user">Si %1$s</string>
+    <string name="clients_none">Askush nuk është i lidhur.</string>
+    <string name="clients_title">Lidhur tani</string>
+    <string name="connect_no_network">Ky kompjuter nuk është i lidhur me një rrjet.</string>
+    <string name="connect_text">Në një aplikacion desktop në distancë në kompjuterin tjetër, shkruani një nga këto adresa, pastaj përdoruesin dhe fjalëkalimin më poshtë.</string>
+    <string name="connect_title">Si të lidheni</string>
+    <string name="label_address">Adresa</string>
+    <string name="label_password">Fjalëkalimi</string>
+    <string name="label_password_again">Fjalëkalimi përsëri</string>
+    <string name="label_port">Porta</string>
+    <string name="label_user">Përdorues</string>
+    <string name="notification_connected">Dikush po e përdor këtë kompjuter në distancë</string>
+    <string name="notification_no_network">Duke pritur për një rrjet</string>
+    <string name="notification_on">Desktopi i largët është në dispozicion</string>
+    <string name="notification_on_text">Lidhu me %1$s</string>
+    <string name="password_not_set">Nuk është vendosur. Vendos një për të kthyer desktopin në distancë.</string>
+    <string name="password_set">Cakto</string>
+    <string name="password_text">Përdor të paktën %1$d karaktere. Kushdo me këtë fjalëkalim dhe adresën mund ta përdorë këtë kompjuter.</string>
+    <string name="password_title">Fjalëkalimi për qasje në distancë</string>
+    <string name="password_yours">Ai që vendos për qasje në distancë</string>
+    <string name="status_connected">Dikush është i lidhur tani.</string>
+    <string name="status_failed">Nuk mund të ndizej. Provo një port tjetër.</string>
+    <string name="status_listening">Në pritje të një lidhjeje.</string>
+    <string name="status_off">Fik. Kompjuterët e tjerë nuk mund të lidhen.</string>
+    <string name="status_starting">Po aktivizohet…</string>
+    <string name="switch_title">Desktopi në distancë</string>
+</resources>

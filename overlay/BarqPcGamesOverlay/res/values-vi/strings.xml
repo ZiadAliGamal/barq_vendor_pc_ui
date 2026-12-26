@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Thông tin ứng dụng</string>
+    <string name="action_key_mapper">Bản đồ bàn phím cho trò chơi</string>
+    <string name="action_play">Phát</string>
+    <string name="action_uninstall">Gỡ cài đặt</string>
+    <string name="app_name">Trò chơi</string>
+    <string name="cannot_open">Không thể mở %1$s.</string>
+    <string name="channel_notices">Đã lưu bản ghi</string>
+    <string name="channel_recording">Ghi lại những khoảnh khắc cuối cùng đang chạy</string>
+    <string name="empty_library">Chưa có trò chơi. Các trò chơi bạn cài đặt từ Cửa hàng Play hoặc trong vùng chứa Linux xuất hiện ở đây.</string>
+    <string name="empty_search">Không có trận đấu nào trong trò chơi \"%1$s\".</string>
+    <string name="hint_options">Tuỳ chọn</string>
+    <string name="hint_search">Tìm kiếm</string>
+    <string name="length_minutes">%1$d phút</string>
+    <string name="length_seconds">%1$d giây</string>
+    <string name="replay_chip_off">Ghi lại những khoảnh khắc gần đây nhất</string>
+    <string name="replay_chip_on">Ghi lại những khoảnh khắc gần đây nhất</string>
+    <string name="replay_failed">Đã dừng lại. Hãy bật lại để tiếp tục ghi âm.</string>
+    <string name="replay_length">Thời gian</string>
+    <string name="replay_length_capped">Bộ nhớ miễn phí ở độ phân giải này cho phép tối đa %1$s, do đó, bản phát lại vẫn giữ %1$s.</string>
+    <string name="replay_length_custom">Chiều dài khác (1:30 hoặc 1,5)</string>
+    <string name="replay_length_min">Lần lặp lại ngắn nhất là %1$d giây.</string>
+    <string name="replay_length_wrong">Nhập phút và giây, chẳng hạn như 1: 30 hoặc phút, chẳng hạn như 1,5.</string>
+    <string name="replay_max_length">Ở độ phân giải này, bản phát lại có thể theo dõi tối đa %1$s.</string>
+    <string name="replay_no_encoder">Cần có trình mã hóa video của card đồ họa mà máy tính này không có hoặc đã tắt.</string>
+    <string name="replay_recording_text">Giữ lại %1$s cuối cùng.</string>
+    <string name="replay_recording_title">Đang ghi những khoảnh khắc gần đây nhất</string>
+    <string name="replay_resolution">Độ phân giải</string>
+    <string name="replay_restarted">Quá trình phát lại bắt đầu bằng các chế độ cài đặt mới.</string>
+    <string name="replay_save">Lưu bản ghi</string>
+    <string name="replay_save_failed">Không thể lưu bản phát lại. Hãy thử lại.</string>
+    <string name="replay_saved">Đã lưu lại trong Movies/Replays.</string>
+    <string name="replay_status_off">Đã tắt tính năng ghi âm những khoảnh khắc cuối cùng.</string>
+    <string name="replay_status_recording">Đang bật tính năng chuyển tiếp. Lưu tính năng này từ đây hoặc từ thông báo của nó.</string>
+    <string name="replay_summary">Giữ những khoảnh khắc cuối cùng của màn hình và âm thanh, sẵn sàng lưu trong Movies/Replays.</string>
+    <string name="replay_title">Ghi âm những khoảnh khắc gần đây nhất</string>
+    <string name="replay_turn_off">Tắt</string>
+    <string name="replay_turn_on">Bật</string>
+    <string name="resolution_screen">Màn hình</string>
+    <string name="search_hint">Tên trò chơi</string>
+    <string name="shelf_android">Trò chơi Android</string>
+    <string name="shelf_linux">Trò chơi Linux</string>
+</resources>

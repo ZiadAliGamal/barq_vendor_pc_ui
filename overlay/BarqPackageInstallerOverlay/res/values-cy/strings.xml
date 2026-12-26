@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="button_archive">Archif</string>
+    <string name="button_cancel">Diddymu</string>
+    <string name="button_close">Cau</string>
+    <string name="button_continue">Parhau</string>
+    <string name="button_delete">Dileu</string>
+    <string name="button_done">Iawn</string>
+    <string name="button_install">Gosod</string>
+    <string name="button_open">Agor</string>
+    <string name="button_restore">Adfer</string>
+    <string name="button_retry">Ceisia Eto</string>
+    <string name="button_settings">Gosodiadau</string>
+    <string name="button_uninstall">Dadosod</string>
+    <string name="button_update">Diweddaru</string>
+    <string name="lb_guidedaction_continue_title">Parhau</string>
+    <string name="lb_guidedaction_finish_title">Gorffen</string>
+    <string name="m3_loading_indicator_content_description">Yn llwytho</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="title_installing">Yn gosod…</string>
+    <string name="title_updating">Diweddaru…</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq-achtergronden</string>
+    <string name="aurora_ice">Noorderlicht, ijs</string>
+    <string name="aurora_night">Noorderlicht, nacht</string>
+    <string name="aurora_sea">Noorderlicht, zee</string>
+    <string name="bolt_day">Bliksemflits, dag</string>
+    <string name="bolt_night">Bliksemflits, nacht</string>
+    <string name="bolt_sky">Bliksemflits, hemel</string>
+    <string name="calm_day">Rustig, dag</string>
+    <string name="calm_night">Rustig, nacht</string>
+    <string name="calm_sky">Kalmeer, hemel</string>
+    <string name="folds_day">Overdag</string>
+    <string name="folds_night">Nacht</string>
+    <string name="folds_sea">De zee</string>
+    <string name="folds_sunrise">Zonsopgang</string>
+    <string name="glass_day">Glas, dag</string>
+    <string name="glass_night">Glas, nacht</string>
+    <string name="glass_sky">Glas, hemel</string>
+    <string name="lines_day">Contourlijnen, dag</string>
+    <string name="lines_night">Contourlijnen, nacht</string>
+    <string name="lines_sky">Contourlijnen, hemel</string>
+    <string name="logo_day">Logo, dag</string>
+    <string name="logo_night">Logo, nacht</string>
+    <string name="set_1">Bliksem</string>
+    <string name="set_2">Noorderlicht</string>
+    <string name="set_3">Contourlijnen</string>
+    <string name="set_4">Glasmateriaal</string>
+    <string name="set_5">Kristalsteen</string>
+    <string name="set_6">Kalmte</string>
+    <string name="stone_day">Kristal, dag</string>
+    <string name="stone_night">Kristal, nacht</string>
+    <string name="stone_sky">Kristal, hemel</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ວໍເປເປີ Barq</string>
+    <string name="aurora_ice">ແຜງພາສາ, ແຕະ</string>
+    <string name="aurora_night">ແຜງພາສາ, ຄືນ</string>
+    <string name="aurora_sea">ແຜງພາສາ, ທາງ ທາງ</string>
+    <string name="bolt_day">ເປີດຫນ້າ, ມື້ນີ້</string>
+    <string name="bolt_night">ເປີດສັນຍານ, ຄືນ</string>
+    <string name="bolt_sky">ໄຟຟ້າ, ຟ້າອາກາດ</string>
+    <string name="calm_day">ສັນຍານ, ມື້</string>
+    <string name="calm_night">ສັນຍານ, ຄືນ</string>
+    <string name="calm_sky">ສັນຍານ, ຟ້າອາກອນ</string>
+    <string name="folds_day">ມື້</string>
+    <string name="folds_night">ຄືນ</string>
+    <string name="folds_sea">ທາງ ທາງ</string>
+    <string name="folds_sunrise">​ຕາ​ເວັນ​ຂຶ້ນ</string>
+    <string name="glass_day">ແຕະ, ມື້</string>
+    <string name="glass_night">ກາງ, ຄືນ</string>
+    <string name="glass_sky">ແຕະ, ຟ້າອາກາດ</string>
+    <string name="lines_day">ເຄື່ອງຂໍ້ມູນ, ມື້</string>
+    <string name="lines_night">ຮູບແບບຄວາມຕໍ່, ຄືນ</string>
+    <string name="lines_sky">ຮູບແບບທາງ, ຟ້າອາກອນ</string>
+    <string name="logo_day">Logo, ມື້</string>
+    <string name="logo_night">Logo, ຄືນ</string>
+    <string name="set_1">ສາຍຟ້າ</string>
+    <string name="set_2">ແສງເຕັມເຕີ</string>
+    <string name="set_3">ຮູບແບບທາງ</string>
+    <string name="set_4">ຮູບແບບສ່ວນຕົວ</string>
+    <string name="set_5">ຖີ້ກາກລີ</string>
+    <string name="set_6">ຄວາມເປັນໄຫວ</string>
+    <string name="stone_day">crustal, ມື້</string>
+    <string name="stone_night">Crystal, ຄືນ</string>
+    <string name="stone_sky">crustal, ຟ້າອາກອນ</string>
+</resources>

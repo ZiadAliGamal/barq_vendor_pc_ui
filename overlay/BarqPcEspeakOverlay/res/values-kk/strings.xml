@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Дауыстар орнатылды</string>
+    <string name="current_tts_locale">Төменгі дауыс</string>
+    <string name="engine_settings">eSpeak TTS параметрлері</string>
+    <string name="error_message">Кешіріңіз, eSpeak іске қосылмады.</string>
+    <string name="installing_voice_data">Дауыстық деректерді орнату…</string>
+    <string name="loading">Жүктеп алу, өтінемін…</string>
+    <string name="sample_text">Бұл %s тілінде қолданылатын мәтін үлгісі.</string>
+    <string name="set_default_message">eSpeak әдепкі мәтіндік-сөйлеу қозғалтқышы ретінде орнатылмайды.</string>
+    <string name="setting_default_pitch">Тон</string>
+    <string name="setting_default_rate">Сөйлеу жылдамдығы</string>
+    <string name="tts_settings">Жалпы TTS параметрлері</string>
+    <string name="tts_settings_label">eSpeak TTS параметрлері</string>
+    <string name="voice_data_failed_message">eSpeak дауыстық деректер орнатылмады. SD картасын тексеріңіз.</string>
+</resources>

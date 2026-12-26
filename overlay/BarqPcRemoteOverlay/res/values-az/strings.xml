@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Giriş hüquqları</string>
+    <string name="action_back">Geriyə</string>
+    <string name="action_cancel">Ləğv edin</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="action_disconnect">Əlaqəni kəsin</string>
+    <string name="action_save">Saxlayın</string>
+    <string name="app_name">Uzaq masaüstü</string>
+    <string name="channel_connected">Uzaqdan masa üstü bağlantılar</string>
+    <string name="channel_listening">Uzaqdan masa üstü</string>
+    <string name="client_unknown">Bilinməyən ünvan</string>
+    <string name="client_user">%1$s kimi</string>
+    <string name="clients_none">Heç kim bağlanmayıb.</string>
+    <string name="clients_title">İndi əlaqə saxlayın</string>
+    <string name="connect_no_network">Bu kompüter şəbəkəyə qoşulmayıb.</string>
+    <string name="connect_text">Digər kompüterdə uzaqdan masaüstü tətbiqdə bu ünvanlardan birini, sonra istifadəçi və parolu yazın.</string>
+    <string name="connect_title">Necə qoşulmaq olar</string>
+    <string name="label_address">Ünvan</string>
+    <string name="label_password">Şifrə</string>
+    <string name="label_password_again">Yenidən parol</string>
+    <string name="label_user">İstifadəçi</string>
+    <string name="notification_connected">Kimsə bu kompüterdən uzaqdan istifadə edir</string>
+    <string name="notification_no_network">Şəbəkəni gözləyin</string>
+    <string name="notification_on">Uzaqdan masa üstü</string>
+    <string name="notification_on_text">%1$s profilinə qoşulun</string>
+    <string name="password_not_set">Quraşdırmadı. Uzaqdan masa üstü çevirmək üçün birini təyin edin.</string>
+    <string name="password_set">Ayarlayın</string>
+    <string name="password_text">Ən azı %1$d simvoldan istifadə edin. Bu parol və ünvanı olan hər kəs bu kompüterdən istifadə edə bilər.</string>
+    <string name="password_title">Uzaqdan giriş üçün parol</string>
+    <string name="password_yours">Uzaqdan giriş üçün təyin etdiyiniz</string>
+    <string name="status_connected">İndi kimsə bağlanıb.</string>
+    <string name="status_failed">Davam edə bilmədi. Başqa portu sınayın.</string>
+    <string name="status_listening">Əlaqə gözləyin.</string>
+    <string name="status_off">Digər kompüterlər qoşula bilməz.</string>
+    <string name="status_starting">Aktiv edilir</string>
+    <string name="switch_title">Uzaq masaüstü</string>
+</resources>

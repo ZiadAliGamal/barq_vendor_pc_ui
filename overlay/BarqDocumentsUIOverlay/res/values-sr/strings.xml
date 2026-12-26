@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Преузимање...</string>
+    <string name="file_operation_rejected_m3">Радња није подржана</string>
+    <string name="menu_add_shortcut">Додај пречицу покретача</string>
+    <string name="no_results_m3">Нема подударних резултата</string>
+    <string name="sync_error_description_m3">Није успело да се синхронизује</string>
+    <string name="synced_description_m3">Синхронизовано</string>
+    <string name="upload_description_m3">Доступно за синхронизацију</string>
+    <string name="uploading_description_m3">Отпрема се...</string>
+</resources>

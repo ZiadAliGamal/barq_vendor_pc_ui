@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klippiborð</string>
+    <string name="back">Til baka</string>
+    <string name="clear_all">Hreinsa allt</string>
+    <string name="copied">Afritað. Límdu það með Ctrl+V.</string>
+    <string name="empty_hint">Afritaðu texta eða mynd og hún birtist hér.</string>
+    <string name="empty_title">Ekkert að gerast ennþá</string>
+    <string name="history_size">Stærð klemmuspjalds</string>
+    <string name="history_size_hint">Eldri hlutir eru fjarlægðir þegar sagan er full.</string>
+    <string name="history_size_items">%1$d atriði</string>
+    <string name="image">Mynd</string>
+    <string name="panel_title">Klippiborð</string>
+    <string name="remove">Fjarlægja</string>
+    <string name="settings">Stillingar</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq ୱାଲପେପର</string>
+    <string name="aurora_ice">ଉତ୍ତରୀ ଲାଇଟଗୁଡ଼ିକ, बर्फ</string>
+    <string name="aurora_night">ଉତ୍ତରୀ ଲାଇଟ, ଶୀଘ୍ର</string>
+    <string name="aurora_sea">ଉତ୍ତରୀ ଲାଇଟ, ସାହିName</string>
+    <string name="bolt_day">ଫ୍ଲାସ, ଦିନ</string>
+    <string name="bolt_night">ଲାଇସର ଫ୍ଲାସ, ଶୀଘ୍ର</string>
+    <string name="bolt_sky">ଲାଇସର ଫୋଲ୍ଡର, আকাশ</string>
+    <string name="calm_day">ଶୀଘ୍ର, ଦିନ</string>
+    <string name="calm_night">ଶୀଘ୍ର, ଶୀର୍ଷ</string>
+    <string name="calm_sky">"ଶୀଘ୍ର,  আকাশ"</string>
+    <string name="folds_day">ଦିନ</string>
+    <string name="folds_night">ରାତ୍ରି</string>
+    <string name="folds_sea">ସାଇନ</string>
+    <string name="folds_sunrise">ସୁନିଶ୍ଚିତ</string>
+    <string name="glass_day">କାସ, ଦିନ</string>
+    <string name="glass_night">କାସ, ଶୀର୍ଷ</string>
+    <string name="glass_sky">କାସ, ୱାର୍କ</string>
+    <string name="lines_day">ନାଟୁର ଲାଇଡଗୁଡ଼ିକ, ଦିନ</string>
+    <string name="lines_night">କନଟରର ଲାଇସଗୁଡ଼ିକ, रात</string>
+    <string name="lines_sky">କଣ୍ଟୋର ଲାଇସଗୁଡ଼ିକ, ଶୀର</string>
+    <string name="logo_day">لوگو, ଦିନ</string>
+    <string name="logo_night">لوگو, ଶୀର୍ଷ</string>
+    <string name="set_1">ବିଜୁଳି ମାରିବା</string>
+    <string name="set_2">ଉତ୍ତରୀ ଲାଇଟ</string>
+    <string name="set_3">କଣ୍ଟୋର ଲାଇଡଗୁଡ଼ିକ</string>
+    <string name="set_4">କାସ ମାଧ୍ୟମ</string>
+    <string name="set_5">କ୍ରିଷ୍ଟଲ ପୋଲ</string>
+    <string name="set_6">শান্তତା</string>
+    <string name="stone_day">କ୍ରିଷ୍ଟଲ, ଦିନ</string>
+    <string name="stone_night">କ୍ରିଷ୍ଟଲ, રાત</string>
+    <string name="stone_sky">କ୍ରିଷ୍ଟଲ, আকাশ</string>
+</resources>

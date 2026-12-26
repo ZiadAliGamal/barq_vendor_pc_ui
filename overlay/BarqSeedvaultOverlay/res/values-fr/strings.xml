@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Réduite</string>
+    <string name="mtrl_button_expanded_content_description">Développée</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu à développer</string>
+    <string name="nav_back">Revenir en arrière</string>
+    <string name="nav_rail_collapsed_a11y_label">Réduite</string>
+    <string name="nav_rail_expanded_a11y_label">Développée</string>
+    <string name="settings_backup_nothing_selected_text">Vous n\'avez rien sélectionné pour sauvegarder. Activez d\'abord \"Retourner mes applis\" ou \"Retourner mes fichiers\".</string>
+    <string name="settings_backup_nothing_selected_title">Rien à sauvegarder</string>
+</resources>

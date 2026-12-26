@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Atsisiunčiama...</string>
+    <string name="file_operation_rejected_m3">Veiksmas nepalaikomas</string>
+    <string name="menu_add_shortcut">Pridėti paleidimo spartųjį klavišą</string>
+    <string name="no_results_m3">Atitikusių rezultatų nerasta</string>
+    <string name="sync_error_description_m3">Nepavyko sinchronizuoti</string>
+    <string name="synced_description_m3">Sinchronizuota</string>
+    <string name="upload_description_m3">Galima sinchronizuoti</string>
+    <string name="uploading_description_m3">Įkeliama...</string>
+</resources>

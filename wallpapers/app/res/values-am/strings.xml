@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">የBarq የግድግዳ ወረቀቶች</string>
+    <string name="aurora_ice">ሰሜናዊ መብራቶች፣ በረዶ</string>
+    <string name="aurora_night">ሰሜናዊ መብራቶች፣ ምሽት</string>
+    <string name="aurora_sea">ሰሜናዊ መብራቶች፣ ባሕር</string>
+    <string name="bolt_day">የብርሃን ብልጭታ፣ ቀን</string>
+    <string name="bolt_night">የብርሃን ብልጭታ፣ ምሽት</string>
+    <string name="bolt_sky">የብርሃን ብልጭታ፣ ሰማይ</string>
+    <string name="calm_day">ጸጥታ፣ ቀን</string>
+    <string name="calm_night">ጸጥታ፣ ምሽት</string>
+    <string name="calm_sky">ጸጥታ፣ ሰማ</string>
+    <string name="folds_day">ቀን</string>
+    <string name="folds_night">ምሽት</string>
+    <string name="folds_sea">ባሕር</string>
+    <string name="glass_day">ለስላሳ፣ ቀን</string>
+    <string name="glass_night">መገለጫዎች፣ ምሽት</string>
+    <string name="glass_sky">ለስላሳ፣ ሰማ</string>
+    <string name="lines_day">መነሻዎች፣ ቀን</string>
+    <string name="lines_night">መነሻ ሰሌዳዎች፣ ምሽት</string>
+    <string name="lines_sky">ውቅያኖስ፣ ሰማይ</string>
+    <string name="logo_day">ሎጎ፣ ቀን</string>
+    <string name="logo_night">ሎጎ፣ ምሽት</string>
+    <string name="set_1">መብራት</string>
+    <string name="set_2">ሰሜናዊ መብራቶች</string>
+    <string name="set_3">መነሻዎች</string>
+    <string name="set_4">የቁልፍ ዕቃ</string>
+    <string name="set_5">የክርስቶስ ድንጋይ</string>
+    <string name="set_6">ጸጥታ</string>
+    <string name="stone_day">ክሪስታል፣ ቀን</string>
+    <string name="stone_night">ክሪስታል፣ ምሽት</string>
+    <string name="stone_sky">ክሪስታል፣ ሰማይ</string>
+</resources>

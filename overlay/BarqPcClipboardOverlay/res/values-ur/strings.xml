@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کلپ بورڈ</string>
+    <string name="back">پیچھے</string>
+    <string name="clear_all">سبھی کو صاف کریں</string>
+    <string name="copied">کاپی ہو گیا۔ اسے Ctrl+V کے ساتھ چسپاں کریں۔</string>
+    <string name="empty_hint">متن یا تصویر کاپی کریں اور یہ یہاں ظاہر ہوتا ہے۔</string>
+    <string name="empty_title">ابھی تک کچھ بھی کاپی نہیں ہوا</string>
+    <string name="history_size">کلپ بورڈ کی سرگزشت کا سائز</string>
+    <string name="history_size_hint">سرگزشت مکمل ہونے پر پرانے آئٹمز کو ہٹا دیا جاتا ہے۔</string>
+    <string name="history_size_items">%1$d آئٹمز</string>
+    <string name="image">تصویر</string>
+    <string name="panel_title">کلپ بورڈ</string>
+    <string name="remove">ہٹائیں</string>
+    <string name="settings">ترتیبات</string>
+</resources>

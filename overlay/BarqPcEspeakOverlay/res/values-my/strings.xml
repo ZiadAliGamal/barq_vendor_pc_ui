@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">အသံသွင်းထားသည်</string>
+    <string name="current_tts_locale">မူရင်းအသံ</string>
+    <string name="engine_settings">eSpeak TTS ဆက်တင်များ</string>
+    <string name="error_message">Sorry, eSpeak ကို စတင်၍မရပါ။</string>
+    <string name="installing_voice_data">အသံဒေတာထည့်နေသည်…</string>
+    <string name="loading">ဖွင့်ထားသည့်အတွက် စောင့်ပါ…</string>
+    <string name="sample_text">ဤအရာသည် %s တွင် ပြောထားသော စာသားနမူနာဖြစ်သည်</string>
+    <string name="set_default_message">eSpeak ကို သင့် မူရင်း စာသားဖြင့် စပရင်အဖြစ် သတ်မှတ်မထားပါ။</string>
+    <string name="setting_default_pitch">အသံအနိမ့်အမြင့်</string>
+    <string name="setting_default_rate">စကားပြောနှုန်း</string>
+    <string name="tts_settings">General TTS ဆက်တင်များ</string>
+    <string name="tts_settings_label">eSpeak TTS ဆက်တင်များ</string>
+    <string name="voice_data_failed_message">eSpeak သည် အသံဒေတာကို ထည့်သွင်း၍မရပါ။ သင့် SD ကတ်ကို စစ်ဆေးပါ။</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ឃ្លីបបត</string>
+    <string name="back">ថយក្រោយ</string>
+    <string name="clear_all">សម្អាត​ទាំងអស់</string>
+    <string name="copied">Copied។ បិទភ្ជាប់វា ដោយប្រើ CtrlV។</string>
+    <string name="empty_hint">ចម្លង អត្ថបទ ឬ រូបភាព និង វា បង្ហាញ នៅ ទីនេះ។</string>
+    <string name="empty_title">គ្មានអ្វីដែលបានចម្លង នៅឡើយទេ</string>
+    <string name="history_size">ទំហំ ប្រវត្តិ ក្ដារ តម្បៀត ខ្ទាស់</string>
+    <string name="history_size_hint">ធាតុ ចាស់ៗ ត្រូវបានដកចេញ នៅពេល ប្រវត្តិ ពេញ។</string>
+    <string name="history_size_items">ធាតុ %1$d</string>
+    <string name="image">រូបភាព</string>
+    <string name="panel_title">ឃ្លីបបត</string>
+    <string name="remove">លុប​ចេញ</string>
+    <string name="settings">ការ​កំណត់</string>
+</resources>

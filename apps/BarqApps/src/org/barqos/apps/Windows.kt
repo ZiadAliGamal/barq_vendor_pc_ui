@@ -1,8 +1,10 @@
 package org.barqos.apps
 
 import android.content.Context
+import android.content.Intent
 import android.content.res.Configuration
 import java.io.IOException
+import java.util.Locale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -52,6 +54,14 @@ object Windows {
 
     suspend fun installed(container: Container): List<WindowsProgram> = blocking { installedNow(container) }
 
+    /** The programs that asked Windows to start them with the computer, and whether they may. Blocks. */
+    fun starters(container: Container): Map<String, Boolean> = linesOf(container, "starters").mapNotNull { line -> fields(line, 2)?.let { it[0] to (it[1] == "yes") } }.toMap()
+
+    fun setStarter(container: Container, name: String, isOn: Boolean) = linesOf(container, "starter", name, if (isOn) "yes" else "no")
+
+    /** Starts those that may, as Windows does when a person signs in. Does not wait for them. */
+    fun begin(container: Container) = Containers.open(container.name, listOf(TOOL, "begin"))
+
     suspend fun set(container: Container, key: String, value: String) = blocking { setNow(container, key, value) }
 
     private fun setNow(container: Container, key: String, value: String) {
@@ -72,13 +82,47 @@ object Windows {
     /** Each opens its own window and is not waited for. */
     suspend fun open(container: Container, vararg words: String) = blocking { Containers.open(container.name, listOf(TOOL, *words)) }
 
-    /** What "same as the system" stands for: the scale of the screen, and whether the look is dark. Blocks. */
-    fun tellSystem(context: Context, container: Container) {
+    /** What "same as the system" stands for, as barq-windows has it. Blocks. */
+    fun tellSystem(context: Context, container: Container, look: SystemLook = SystemLook.of(context)) {
         val now = linesOf(container, "settings").associate { it.substringBefore('=') to it.substringAfter('=').trim() }
-        val scale = (context.resources.displayMetrics.densityDpi * 100 / 160).coerceIn(75, 400).toString()
-        val isDark = context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
-        val dark = if (isDark) "1" else "0"
-        if (now["system-scale"] != scale) setNow(container, "system-scale", scale)
-        if (now["system-dark"] != dark) setNow(container, "system-dark", dark)
+        val new = look.settings.filter { (key, value) -> now[key] != value }
+        if (new.isNotEmpty()) linesOf(container, "system", *new.map { (key, value) -> "$key=$value" }.toTypedArray())
+    }
+}
+
+/** What the programs in the container cannot see by themselves: the scale of the screen in percent, dark or light, the color that the person chose, and the shape of numbers. */
+data class SystemLook(val scale: Int, val isDark: Boolean, val accent: Int, val digits: String) {
+    val settings get() = mapOf(
+        "system-scale" to scale.toString(), "system-dark" to if (isDark) "1" else "0", "system-accent" to "%06x".format(Locale.ROOT, accent and 0xffffff), "system-digits" to digits,
+    )
+
+    companion object {
+        /** [news] comes from the part of the system that knows it first; this app may not have been told yet. */
+        fun of(context: Context, news: Intent? = null): SystemLook {
+            val configuration = context.resources.configuration
+            val isDark = configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
+            val density = news?.getIntExtra("density", 0)?.takeIf { it > 0 } ?: context.resources.displayMetrics.densityDpi
+            return SystemLook(
+                scale = (density * 100 / 160).coerceIn(75, 400),
+                isDark = news?.getBooleanExtra("dark", isDark) ?: isDark,
+                accent = news?.getIntExtra("accent", 0)?.takeIf { it != 0 } ?: context.getColor(android.R.color.system_accent1_600),
+                digits = Digits.chosen(Digits.language(context)),
+            )
+        }
+
+        /** To the Windows and Mac programs, when they are turned on and the container runs. When it starts they look for themselves. Blocks. */
+        fun tell(context: Context, look: SystemLook) {
+            val told = context.getSharedPreferences("look", Context.MODE_PRIVATE)
+            if (told.getString("told", null) == look.toString()) return
+            Setup.look(context)
+            val container = Setup.container()?.takeIf { it.isRunning } ?: return
+            if (Setup.states.value[Part.WINDOWS]?.isUsable == true) Windows.tellSystem(context, container, look)
+            if (Setup.states.value[Part.MAC]?.isUsable == true) tellMac(container, look)
+            told.edit().putString("told", look.toString()).apply()
+        }
+
+        /** Mac programs read it when they start. Blocks. */
+        fun tellMac(container: Container, look: SystemLook) =
+            Containers.run(container.name, listOf("barq-mac", "system") + look.settings.map { (key, value) -> "$key=$value" }) {}
     }
 }

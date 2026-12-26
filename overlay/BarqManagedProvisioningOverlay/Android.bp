@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqManagedProvisioningOverlay",
+    product_specific: true,
+}

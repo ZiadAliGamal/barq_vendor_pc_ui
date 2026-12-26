@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">بڑی تعداد کے ساتھ ینالاگ ڈائل</string>
+    <string name="clock_bignum_name">بڑی تعداد میں</string>
+    <string name="clock_calligraphy_description">اطالوی سیرف ہندسے</string>
+    <string name="clock_calligraphy_name">خطاطی</string>
+    <string name="clock_growth_description">اسٹینل کٹس کے ساتھ لمبے ہندسے</string>
+    <string name="clock_growth_name">اسٹینیکل اسٹائل</string>
+    <string name="clock_inflate_description">اوورلیپنگ ہندسے</string>
+    <string name="clock_inflate_name">ماڈیولر اسٹائل</string>
+    <string name="clock_metro_description">ٹرانزٹ لائنوں کے طور پر تیار کردہ ہندسے</string>
+    <string name="clock_metro_name">پبلک ٹرانسپورٹ</string>
+    <string name="clock_numoverlap_description">دو رنگوں میں بڑا اوورلوڈنگ ہندسے</string>
+    <string name="clock_numoverlap_name">اوورلیپنگ</string>
+    <string name="clock_weather_description">تاریخ اور موسم کے ساتھ وقت</string>
+    <string name="clock_weather_name">موسم</string>
+</resources>

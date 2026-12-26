@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Алмашуу буфери</string>
+    <string name="back">Артка</string>
+    <string name="clear_all">Баарын тазалоо</string>
+    <string name="copied">Күйгүзүлдү. Ctrl+V менен күйгүзүңүз.</string>
+    <string name="empty_hint">Текстти же сүрөттү көчүрүп, бул жерде көрүнөт.</string>
+    <string name="empty_title">Азырынча көчүрүлгөн жок</string>
+    <string name="history_size">Алмашуу таржымалынын өлчөмү</string>
+    <string name="history_size_hint">Таржымалды толтурууда жашырылган нерселер өчүрүлөт.</string>
+    <string name="history_size_items">%1$d нерсе</string>
+    <string name="image">Сүрөт</string>
+    <string name="panel_title">Алмашуу буфери</string>
+    <string name="remove">Өчүрүү</string>
+    <string name="settings">Параметрлер</string>
+</resources>

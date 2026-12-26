@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Sovellustiedot</string>
+    <string name="action_key_mapper">Näppäimistön tallennus pelejä varten</string>
+    <string name="action_play">Toista</string>
+    <string name="action_uninstall">Poista</string>
+    <string name="app_name">Pelit</string>
+    <string name="cannot_open">%1$s ei voitu avata.</string>
+    <string name="channel_notices">Tallennettuja tallenteita</string>
+    <string name="channel_recording">Viimeisten hetkien tallentaminen on käynnissä</string>
+    <string name="empty_library">Ei vielä pelejä. Play Storesta tai Linux-kontista asentamasi pelit näkyvät täällä.</string>
+    <string name="empty_search">Ei otteluita \"%1$s\".</string>
+    <string name="hint_options">Vaihtoehdot</string>
+    <string name="hint_search">Haku</string>
+    <string name="length_seconds">%1$d sekuntia</string>
+    <string name="replay_chip_off">Tallenna viimeiset hetket pois päältä</string>
+    <string name="replay_chip_on">Tallenna viimeiset hetket</string>
+    <string name="replay_failed">Toista pysäytettynä. Laita se uudelleen päälle, jotta se pysyy tallessa.</string>
+    <string name="replay_length">Kesto</string>
+    <string name="replay_length_capped">Tämän resoluution muisti voi olla enintään %1$s, joten toisto pysyy %1$s.</string>
+    <string name="replay_length_custom">Muu pituus (1:30 tai 1,5)</string>
+    <string name="replay_length_min">Pienin toisto on %1$d sekuntia.</string>
+    <string name="replay_length_wrong">Kirjoita minuutit ja sekuntia, kuten 1:30 tai minuutit, kuten 1,5.</string>
+    <string name="replay_max_length">Tässä resoluutiossa toisto voi olla enintään %1$s.</string>
+    <string name="replay_no_encoder">Toista tarvitsee näytönohjaimen videokooderin, jota tällä tietokoneella ei ole tai on sammutettu.</string>
+    <string name="replay_recording_text">Säilytetään viimeinen %1$s.</string>
+    <string name="replay_recording_title">Viimeiset hetket on tallennettu</string>
+    <string name="replay_resolution">Resoluutio</string>
+    <string name="replay_restarted">Toistaminen alkoi uusilla asetuksilla.</string>
+    <string name="replay_save">Tallenna tallennus</string>
+    <string name="replay_save_failed">Toistamista ei voitu tallentaa. Yritä uudelleen.</string>
+    <string name="replay_saved">Toista tallennettuna elokuviin/toistoihin.</string>
+    <string name="replay_status_off">Viimeisten hetkien tallentaminen on pois päältä.</string>
+    <string name="replay_status_recording">Toistaminen on päällä. Tallenna se täältä tai sen ilmoituksesta.</string>
+    <string name="replay_summary">Säilyttää näytön ja äänen viimeiset hetket, jotka on valmis tallentamaan elokuviin/toistoihin.</string>
+    <string name="replay_title">Viimeisten hetkien tallentaminen</string>
+    <string name="replay_turn_off">Poista käytöstä</string>
+    <string name="replay_turn_on">Laita päälle</string>
+    <string name="resolution_screen">Näyttö</string>
+    <string name="search_hint">Pelin nimi</string>
+    <string name="shelf_android">Android-pelit</string>
+    <string name="shelf_linux">Linux-pelit</string>
+</resources>

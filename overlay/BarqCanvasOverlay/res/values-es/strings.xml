@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_mode_tint">Color</string>
+    <string name="filter_noir">Foto en blanco y negro</string>
+    <string name="filter_punch">Colores vivos</string>
+</resources>

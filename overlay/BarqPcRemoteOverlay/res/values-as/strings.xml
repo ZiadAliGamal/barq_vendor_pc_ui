@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">এক্সেছৰ অধিকাৰ</string>
+    <string name="action_back">উভতি যাওক</string>
+    <string name="action_cancel">বাতিল কৰক</string>
+    <string name="action_copy">প্ৰতিলিপি কৰক</string>
+    <string name="action_disconnect">বিচ্ছিন্ন কৰক</string>
+    <string name="app_name">ৰিম’ট ডেস্কটপ</string>
+    <string name="channel_connected">দূৰবৰ্তী ডেস্কটপৰ সংযোগ</string>
+    <string name="channel_listening">দূৰবৰ্তী ডেস্কট\'প অন আছে</string>
+    <string name="client_unknown">অজ্ঞাত ঠিকনা</string>
+    <string name="client_user">%1$s হিচাপে</string>
+    <string name="clients_none">কোনো সংযোগ কৰা হোৱা নাই।</string>
+    <string name="clients_title">এতিয়া সংযোজিত</string>
+    <string name="connect_no_network">এই কমপিউটাৰটো এটা নেটৱাৰ্কৰ সৈতে সংযুক্ত নহয়।</string>
+    <string name="connect_text">অন্য কমপিউটাৰত এটা দূৰবৰ্তী ডেস্কট’প এপ্‌ত, এই ঠিকনাসমূহৰ এটা টাইপ কৰক, তাৰ পাছত ব্যৱহাৰকাৰী আৰু পাছৱৰ্ড তলত।</string>
+    <string name="connect_title">কেনেকৈ সংযোগ কৰিব পাৰি</string>
+    <string name="label_address">ঠিকনা</string>
+    <string name="label_password">পাছৱৰ্ড</string>
+    <string name="label_password_again">পাছৱৰ্ড পুনৰ</string>
+    <string name="label_port">পৰ্ট</string>
+    <string name="label_user">ব্যৱহাৰকাৰী</string>
+    <string name="notification_connected">এই কমপিউটাৰটো নেপথ্যভাৱে ব্যৱহাৰ কৰি থকা হৈছে</string>
+    <string name="notification_no_network">নেটৱৰ্কৰ বাবে অপেক্ষা কৰি থকা হৈছে</string>
+    <string name="notification_on">দূৰবৰ্তী ডেস্কট\'প অন আছে</string>
+    <string name="notification_on_text">%1$sৰ সৈতে সংযোগ কৰক</string>
+    <string name="password_not_set">ছেট কৰা হোৱা নাই। দূৰবৰ্তী ডেস্কট\'প অন কৰিবলৈ এটা ছেট কৰক।</string>
+    <string name="password_set">ছেট কৰক</string>
+    <string name="password_text">অন্তত %1$d বৰ্ণ ব্যৱহাৰ কৰক। এই পাছৱৰ্ড আৰু ঠিকনাটোৰ সৈতে থকা যিকোনো ব্যক্তিই এই কমপিউটাৰটো ব্যৱহাৰ কৰিব পাৰে।</string>
+    <string name="password_title">দূৰবৰ্তী এক্সেছৰ বাবে পাছৱৰ্ড</string>
+    <string name="password_yours">দূৰবৰ্তী এক্সেছৰ বাবে আপুনি ছেট কৰিছে</string>
+    <string name="status_connected">এই মুহূৰ্তে কোনোবাই সংযোগ কৰা হৈছে।</string>
+    <string name="status_failed">অন কৰিব পৰা নগ’ল। অন্য এটা পোৰ্টত চেষ্টা কৰক।</string>
+    <string name="status_listening">অন হৈ আছে। সংযোগৰ বাবে অপেক্ষা কৰি থকা হৈছে।</string>
+    <string name="status_off">অফ। অন্য কমপিউটাৰে সংযোগ কৰিব নোৱাৰে।</string>
+    <string name="status_starting">অন কৰি থকা হৈছে…</string>
+    <string name="switch_title">ৰিম’ট ডেস্কটপ</string>
+</resources>

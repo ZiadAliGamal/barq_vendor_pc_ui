@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">ପସନ୍ଦ</string>
+    <string name="album_photos">ଫଟୋଗୁଡ଼ିକ</string>
+    <string name="album_reels">ରିଲେସ</string>
+    <string name="album_trash">ଟ୍ରାସ</string>
+    <string name="album_videos">ଭିଡିଓ</string>
+    <string name="albums_title">ଆଲ୍ଲୋବନ</string>
+    <string name="app_name">ଗେଲେରି</string>
+    <string name="app_permissions_toast">ୟୁଜରଙ୍କ ଦ୍ୱାରା ଅନୁମତି ଦିଆଯାଇନାହିଁ।</string>
+    <string name="categories_title">ବର୍ଗ</string>
+    <string name="double_tap_to_seek_enabled_description">ପଛକୁ କିମ୍ବା ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଭିଡିଓର ବାମ କିମ୍ବା ଡାହାଣକୁ ଦୁଇଥର-ଟାପ କରନ୍ତୁ</string>
+    <string name="double_tap_to_seek_enabled_title">ସର୍ଚ୍ଚ କରିବା ପାଇଁ ଦୁଇଥର-ଟାପ ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="double_tap_to_seek_seconds_description">ଭିଡ଼ିଓକୁ ଦୁଇଥର-ଟାପ କରିବା ସମୟରେ ବାଦ ଦେବାକୁ ସେକଣ୍ଡ କରନ୍ତୁ</string>
+    <string name="double_tap_to_seek_seconds_title">ଅବଧିକୁ କାଢ଼ି ଦେବା ପାଇଁ ଦୁଇଥର-ଟାପ କରନ୍ତୁ</string>
+    <string name="edge_tap_navigation_enable_title">ଧାର ଟାପ ନାଭିଗେସନ</string>
+    <string name="edge_tap_navigation_enabled_description">ମିଡିଆ ମାଧ୍ୟମରେ ଷ୍ଟୋର କରିବା ପାଇଁ ସ୍କ୍ରିନର ବାମ କିମ୍ବା ଡାହାଣ ଧାରକୁ ଟାପ କରନ୍ତୁ</string>
+    <string name="file_action_add_to_favorites">ମନପସନ୍ଦଗୁଡ଼ିକରେ ଯୋଗ କରନ୍ତୁ</string>
+    <string name="file_action_delete_forever">ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରନ୍ତୁ</string>
+    <string name="file_action_edit">ଏଡିଟ କରନ୍ତୁ</string>
+    <string name="file_action_empty_trash">ଟ୍ରାସ ଖାଲି କରନ୍ତୁ</string>
+    <string name="file_action_information">ସୂଚନା</string>
+    <string name="file_action_move_to_trash">ଟ୍ରାସକୁ ମୁଭ କରନ୍ତୁ</string>
+    <string name="file_action_remove_from_favorites">ମନପସନ୍ଦରୁ କାଢ଼ି ଦିଅନ୍ତୁ</string>
+    <string name="file_action_restore_from_trash">ଟ୍ରାସରୁ ରିଷ୍ଟୋର୍ କରନ୍ତୁ</string>
+    <string name="file_action_share">ସେୟାର୍‍</string>
+    <string name="file_action_undo_action">ଅନଡୁ କରନ୍ତୁ</string>
+    <string name="file_action_use_as">ପରି ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="general_header">ସାଧାରଣ</string>
+    <string name="hide_native_seek_buttons_description">ଭିଡିଓ ଚାଳକ ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକରୁ ରିଭ୍ୟୁ ଓ ଫ୍ରେଜ-forward ବଟନଗୁଡ଼ିକୁ ଲୁଚାନ୍ତୁ</string>
+    <string name="hide_native_seek_buttons_title">ସ୍ଥାନୀୟ ସର୍ଚ୍ଚ ବଟନଗୁଡ଼ିକ ଲୁଚାନ୍ତୁ</string>
+    <string name="intent_action_not_supported">କାର୍ଯ୍ୟ ସମର୍ଥିତ ନୁହେଁ।</string>
+    <string name="intent_media_not_found">ମିଡିଆ ମିଳିଲା ନାହିଁ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">କୌଣସି ସିଷ୍ଟମ କ୍ରିପର ଉପଲବ୍ଧ ନାହିଁ</string>
+    <string name="intent_wallpaper_cannot_be_changed">ୱାଲପେପରକୁ ପରିବର୍ତ୍ତନ କରାଯାଇପାରିବ ନାହିଁ</string>
+    <string name="library_title">ଲାଇବ୍ରେରୀ</string>
+    <string name="manage_media_permission_message">ଆପଣଙ୍କ ଇମେଜ ଏବଂ ଭିଡିଓଗୁଡ଼ିକୁ ପରିଚାଳନା କରିବା ପାଇଁ, ଆପଣଙ୍କ ମିଡିଆ ଫାଇଲଗୁଡ଼ିକୁ ପରିଚାଳନା କରିବା ପାଇଁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="manage_media_permission_title">ମିଡିଆ ଅନୁମତି ପରିଚାଳନା କରନ୍ତୁ</string>
+    <string name="media_info_add_description_hint">ଏକ ବର୍ଣ୍ଣନା ଯୋଗ କରନ୍ତୁ</string>
+    <string name="media_info_location_loading_placeholder">ଲୋଡ୍ କରାଯାଉଛି…</string>
+    <string name="media_info_location_open_with">ମାଧ୍ୟମରେ ଅବସ୍ଥାନ ଦେଖନ୍ତୁ</string>
+    <string name="media_info_unknown">ଅଜଣା</string>
+    <string name="media_info_write_description_failed">ମିଡିଆ ବର୍ଣ୍ଣନା ପରିବର୍ତ୍ତନ କରିବାରେ ବିଫଳ ହୋଇଛି</string>
+    <string name="motion_photo_show_photo">ଫଟୋ ଦର୍ଶାନ୍ତୁ</string>
+    <string name="motion_photo_show_video">ଭିଡିଓ ଦର୍ଶାନ୍ତୁ</string>
+    <string name="no_media">ମିଡିଆ ନାହିଁ</string>
+    <string name="pick_a_media">ଏକ ମିଡିଆ ବାଛନ୍ତୁ</string>
+    <string name="pick_a_photo">ଏକ ଫଟୋ ନିଅନ୍ତୁ</string>
+    <string name="pick_a_video">ଏକ ଭିଡିଓ ବାଛନ୍ତୁ</string>
+    <string name="picker_done">ହୋଇଗଲା</string>
+    <string name="reels_title">ରିଲେସ</string>
+    <string name="remember_video_playback_position_enabled_description">ଗତ ଷ୍ଟୋର କରାଯାଇଥିବା ସ୍ଥାନରୁ ଭିଡିଓଗୁଡ଼ିକୁ ରିଷ୍ଟୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="remember_video_playback_position_enabled_title">પ્લେबैक ପେସନକୁ ସ୍ଥିର କରନ୍ତୁ</string>
+    <string name="set_wallpaper">ୱାଲପେପର ସେଟ କରନ୍ତୁ</string>
+    <string name="set_wallpaper_both">ହୋମ ଏବଂ ଲକ ସ୍କ୍ରିନ</string>
+    <string name="set_wallpaper_dialog_title">ଏଥିରେ ୱାଲପେପର ସେଟ କରନ୍ତୁ</string>
+    <string name="set_wallpaper_home_screen">ହୋମ ସ୍କ୍ରିନ</string>
+    <string name="set_wallpaper_label">ୱାଲପେପର</string>
+    <string name="set_wallpaper_lock_screen">ଲକ ସ୍କ୍ରିନ</string>
+    <string name="title_activity_settings">ସେଟିଂସ୍</string>
+    <string name="video_header">ଭିଡିଓ</string>
+    <string name="warning_bin_time_period">30 ଦିନ ପରେ ଫାଇଲଗୁଡ଼ିକ ସବୁଦିନ ପାଇଁ ଡିଲିଟ ହୋଇଯିବ।</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ଆଇଟମ</item>
+        <item quantity="other">%dଟି ଆଇଟମ୍‍</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ଏହି ଫାଇଲକୁ ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରିବାକୁ ଆପଣ ନିଶ୍ଚିତ କି?</item>
+        <item quantity="other">ଆପଣ ସବୁଦିନ ପାଇଁ %d ଫାଇଲକୁ ଡିଲିଟ କରିବାକୁ ଚାହୁଁଛନ୍ତି?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ଫାଇଲଟି ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରାଯାଇଛି</item>
+        <item quantity="other">%d ଫାଇଲଗୁଡ଼ିକ ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରାଯାଇଛି</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ଫାଇଲକୁ ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରାଯାଇପାରିବ ନାହିଁ</item>
+        <item quantity="other">%d ଫାଇଲଗୁଡ଼ିକୁ ସବୁଦିନ ପାଇଁ ଡିଲିଟ କରାଯାଇପାରିବ ନାହିଁ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">ଆପଣ ଏକ ଫାଇଲକୁ ଆବର୍ଜନା ପାତ୍ରକୁ ମୁଭ କରିବାକୁ ଚାହୁଁଛନ୍ତି?</item>
+        <item quantity="other">ଆପଣ ସୁନିଶ୍ଚିତ ଭାବେ %d ଫାଇଲଗୁଡ଼ିକୁ ଆବର୍ଜନା ପାତ୍ରକୁ ମୁଭ କରିବାକୁ ଚାହୁଁଛନ୍ତି?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ଫାଇଲ ଆବର୍ଜନା ପାତ୍ରକୁ ମୁଭ କରାଯାଇଛି</item>
+        <item quantity="other">%d ଫାଇଲଗୁଡ଼ିକୁ ଆବର୍ଜନା ପାତ୍ରକୁ ମୁଭ କରାଯାଇଛି</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ଫାଇଲକୁ ଆବର୍ଜନା ପାତ୍ରକୁ ଘୁର କରାଯାଇପାରିବ ନାହିଁ</item>
+        <item quantity="other">%d ଫାଇଲଗୁଡ଼ିକ ଆବର୍ଜନା ପାତ୍ରକୁ ମୁଭ କରିହେଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">ଆପଣ ଆବର୍ଜନା ପାତ୍ରରୁ ଏକ ଫାଇଲକୁ ରିଷ୍ଟୋର କରିବାକୁ ଚାହୁଁଛନ୍ତି?</item>
+        <item quantity="other">ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଆବର୍ଜନା ପାତ୍ରରୁ %d ଫାଇଲକୁ ରିଷ୍ଟୋର କରିବାକୁ ଚାହୁଁଛନ୍ତି?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ଆବର୍ଜନା ପାତ୍ରରୁ ଫାଇଲ ରିଷ୍ଟୋର କରାଯାଇଛି</item>
+        <item quantity="other">ଆବର୍ଜନା ପାତ୍ରରୁ %d ଫାଇଲ ରିଷ୍ଟୋର କରାଯାଇଛି</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ଆବର୍ଜନା ପାତ୍ରରୁ ଫାଇଲକୁ ରିଷ୍ଟୋର କରାଯାଇପାରିବ ନାହିଁ</item>
+        <item quantity="other">%d ଫାଇଲଗୁଡ଼ିକୁ ଆବର୍ଜନା ପାତ୍ରରୁ ରିଷ୍ଟୋର କରାଯାଇପାରିଲା ନାହିଁ</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ଚୟନ କରାଯାଇଛି</item>
+        <item quantity="other">%d ଚୟନ କରାଯାଇଛି</item>
+    </plurals>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">குரல்கள் நிறுவப்பட்டன</string>
+    <string name="current_tts_locale">இயல்புநிலைக் குரல்</string>
+    <string name="engine_settings">eSpeak TTS அமைப்புகள்</string>
+    <string name="error_message">மன்னிக்கவும், eSpeak தொடங்க முடியவில்லை</string>
+    <string name="installing_voice_data">குரல் தரவை நிறுவுகிறது…</string>
+    <string name="loading">ஏற்றுதல், காத்திருக்கவும்…</string>
+    <string name="sample_text">%s இல் பேசப்படும் உரையின் மாதிரி இது</string>
+    <string name="set_default_message">eSpeak உங்கள் இயல்புநிலை உரை-பேச்சு இயந்திரமாக அமைக்கப்படவில்லை.</string>
+    <string name="setting_default_pitch">ஒலித்திறன்</string>
+    <string name="setting_default_rate">பேச்சு வீதம்</string>
+    <string name="tts_settings">பொது TTS அமைப்புகள்</string>
+    <string name="tts_settings_label">eSpeak TTS அமைப்புகள்</string>
+    <string name="voice_data_failed_message">eSpeak குரல் தரவை நிறுவ முடியவில்லை. உங்கள் SD கார்டைச் சரிபார்க்கவும்.</string>
+</resources>

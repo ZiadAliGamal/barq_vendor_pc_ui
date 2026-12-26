@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">Аталық без</string>
+    <string name="mtrl_button_collapsed_content_description">Жиылды</string>
+    <string name="mtrl_button_expanded_content_description">Жайылды</string>
+    <string name="mtrl_button_overflow_icon_content_description">Қосымша мәзір</string>
+    <string name="nav_rail_collapsed_a11y_label">Жиылды</string>
+    <string name="nav_rail_expanded_a11y_label">Жайылды</string>
+</resources>

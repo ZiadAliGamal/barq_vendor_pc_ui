@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">נגישות</string>
+    <string name="all_apps_library_accessibility_short">נגישות</string>
+    <string name="all_apps_library_audio">מוזיקה ואודיו</string>
+    <string name="all_apps_library_audio_short">מוזיקה</string>
+    <string name="all_apps_library_edit">עריכה</string>
+    <string name="all_apps_library_edit_done">סיום</string>
+    <string name="all_apps_library_edit_hint">החזק אפליקציה ושחרר אותה על גבי תיקיה אחרת</string>
+    <string name="all_apps_library_folder_hint">גרור אפליקציה החוצה כדי להוציא אותה מהתיקייה</string>
+    <string name="all_apps_library_games">משחקים</string>
+    <string name="all_apps_library_games_short">משחקים</string>
+    <string name="all_apps_library_images">תמונות</string>
+    <string name="all_apps_library_images_short">תמונות</string>
+    <string name="all_apps_library_internet">אינטרנט</string>
+    <string name="all_apps_library_internet_short">אינטרנט</string>
+    <string name="all_apps_library_linux">אפליקציות Linux</string>
+    <string name="all_apps_library_maps">מפות וניווט</string>
+    <string name="all_apps_library_maps_short">מפות</string>
+    <string name="all_apps_library_mode_categories">קטגוריות</string>
+    <string name="all_apps_library_mode_tiles">אריחים של הגדרות מהירות</string>
+    <string name="all_apps_library_news">חדשות וקריאה</string>
+    <string name="all_apps_library_news_short">חדשות</string>
+    <string name="all_apps_library_other">אחר</string>
+    <string name="all_apps_library_other_short">אחר</string>
+    <string name="all_apps_library_productivity">פרודוקטיביות ופיננסים</string>
+    <string name="all_apps_library_productivity_short">פרודוקטיביות</string>
+    <string name="all_apps_library_recent">התווסף לאחרונה</string>
+    <string name="all_apps_library_recent_short">נוצרו לאחרונה</string>
+    <string name="all_apps_library_social">תקשורת ורשתות חברתיות</string>
+    <string name="all_apps_library_social_short">רשתות חברתיות</string>
+    <string name="all_apps_library_stores">חנויות אפליקציות</string>
+    <string name="all_apps_library_stores_short">חנויות אפליקציות</string>
+    <string name="all_apps_library_system">מערכת</string>
+    <string name="all_apps_library_system_short">מערכת</string>
+    <string name="all_apps_library_utilities">כלים שימושיים</string>
+    <string name="all_apps_library_utilities_short">כלים שימושיים</string>
+    <string name="all_apps_library_video">סרטים וסרטונים</string>
+    <string name="all_apps_library_video_short">וידאו</string>
+    <string name="all_apps_search_files">קבצים</string>
+    <string name="all_apps_search_settings">הגדרות</string>
+    <string name="desktop_arrange_label">סידור לפי שם</string>
+    <string name="desktop_change_wallpaper_label">שינוי טפט</string>
+    <string name="desktop_empty_trash_label">ריקון האשפה</string>
+    <string name="desktop_files_cut_label">חיתוך</string>
+    <string name="desktop_files_no_app">שום אפליקציה לא פותחת את הקובץ הזה.</string>
+    <string name="desktop_files_open_with_label">פתיחה באמצעות</string>
+    <string name="desktop_files_show_in_files_label">הצגת קבצים</string>
+    <string name="desktop_grid_automatic">אוטומטי</string>
+    <string name="desktop_grid_columns_title">עמודות של סמלים בשולחן העבודה</string>
+    <string name="desktop_grid_rows_title">שורות של סמלים בשולחן העבודה</string>
+    <string name="desktop_icon_size_large">גדול</string>
+    <string name="desktop_icon_size_medium">בינוני</string>
+    <string name="desktop_icon_size_small">קטן</string>
+    <string name="desktop_icon_size_title">גודל סמל שולחן העבודה</string>
+    <string name="desktop_paste_failed">לא ניתן להדביק פריטים מסוימים. אפשר לנסות שוב.</string>
+    <string name="desktop_paste_label">הדבקה</string>
+    <string name="drawer_default_view_title">פתיחת המגירה באפליקציה</string>
+    <string name="handoff_suggestion_label">%1$s ב-%2$s</string>
+    <string name="icon_edit_change_icon">שינוי סמל</string>
+    <string name="icon_edit_image_failed">לא ניתן להשתמש בתמונה הזו.</string>
+    <string name="icon_edit_label">עריכה</string>
+    <string name="icon_edit_name_hint">שם</string>
+    <string name="icon_edit_pack_empty">לא נמצאו סמלים.</string>
+    <string name="icon_edit_pack_search">חיפוש סמלים</string>
+    <string name="icon_edit_pick_title">בחירת סמל</string>
+    <string name="icon_edit_reset">איפוס</string>
+    <string name="icon_edit_save">שמירה</string>
+    <string name="icon_edit_source_app">סמל האפליקציה</string>
+    <string name="icon_edit_source_gallery">גלריה או קבצים</string>
+    <string name="icon_edit_title">עריכת האפליקציה</string>
+    <string name="icon_pack_system_default">ברירת המחדל של המערכת</string>
+    <string name="icon_pack_title">חבילת סמלים</string>
+    <string name="manage_windows_icon_text">פתיחת חלון %1$d</string>
+    <string name="minimize_app_taskbar">ברמה מינימלית</string>
+    <string name="move_to_new_desk_taskbar">מעבר אל שולחן עבודה חדש</string>
+    <string name="mtrl_button_overflow_icon_content_description">אפשרויות נוספות</string>
+    <string name="open_in_new_desk_taskbar">פתיחת שולחן עבודה חדש</string>
+    <string name="overview_desk_drop_label">שולחן עבודה וירטואלי %1$d</string>
+    <string name="pc_bar_menu_settings">הגדרות שורת המשימות</string>
+    <string name="pc_bar_menu_task_manager">מנהל המשימות</string>
+    <string name="pc_hide_bar">הסתרת שורת המשימות</string>
+    <string name="pc_phone_hub_away">Barq Connect: הטלפון לא מחובר</string>
+    <string name="pc_phone_hub_battery">Barq Connect: טלפון בכתובת %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: הטלפון מחובר</string>
+    <string name="pc_show_bar">הצגת שורת המשימות</string>
+    <string name="remove_from_desktop_label">הסרה משולחן העבודה</string>
+    <string name="send_to_desktop_label">שליחת לשולחן העבודה</string>
+    <string-array name="drawer_default_view_entries">
+        <item>האחרונה שהשתמשה</item>
+        <item>קטגוריות</item>
+        <item>אריחים של הגדרות מהירות</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

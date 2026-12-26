@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analogové číslo s velkými čísly</string>
+    <string name="clock_bignum_name">Velká čísla</string>
+    <string name="clock_calligraphy_description">Kurzové číslice</string>
+    <string name="clock_calligraphy_name">Kaligrafie</string>
+    <string name="clock_growth_description">Vysoké číslice s řezy šablon</string>
+    <string name="clock_growth_name">Styl stencí</string>
+    <string name="clock_inflate_description">Překrývající se číslice</string>
+    <string name="clock_inflate_name">Styl balónu</string>
+    <string name="clock_metro_description">Klávesy vykreslené jako tranzitní čáry</string>
+    <string name="clock_metro_name">Veřejná doprava</string>
+    <string name="clock_numoverlap_description">Velké překrývající se číslice ve dvou barvách</string>
+    <string name="clock_numoverlap_name">Přebalování</string>
+    <string name="clock_weather_description">Čas s datem a počasím</string>
+    <string name="clock_weather_name">Počasí</string>
+</resources>

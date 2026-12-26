@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Inapakua...</string>
+    <string name="file_operation_rejected_m3">Kitendo hakitumiki</string>
+    <string name="menu_add_shortcut">Ongeza njia ya mkato ya uzinduzi</string>
+    <string name="no_results_m3">Hakuna matokeo yanayolingana</string>
+    <string name="sync_error_description_m3">Imeshindwa kusawazisha</string>
+    <string name="synced_description_m3">Imewekwa</string>
+    <string name="upload_description_m3">Inapatikana kwa syntetisk</string>
+    <string name="uploading_description_m3">Inapakia...</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">გაცვლის ბუფერი</string>
+    <string name="back">უკან</string>
+    <string name="clear_all">ყველას გასუფთავება</string>
+    <string name="copied">კოპირებულია. დააყენეთ Ctrl+V-ით.</string>
+    <string name="empty_hint">ტექსტის ან სურათის კოპირება და აქ გამოჩნდება.</string>
+    <string name="empty_title">ჯერ კიდევ არაფერი კოპირებულია</string>
+    <string name="history_size">ბუფერის ისტორიის ზომა</string>
+    <string name="history_size_hint">ძველი ერთეულები ამოიშლება, როცა ისტორია სრული.</string>
+    <string name="history_size_items">%1$d ერთეული</string>
+    <string name="image">სურათი</string>
+    <string name="panel_title">გაცვლის ბუფერი</string>
+    <string name="remove">ამოშლა</string>
+    <string name="settings">პარამეტრები</string>
+</resources>

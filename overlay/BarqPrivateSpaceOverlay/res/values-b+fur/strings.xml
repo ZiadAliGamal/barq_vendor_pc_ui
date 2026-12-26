@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="in_progress">In cors</string>
+    <string name="indeterminate">Parzialmente controllato</string>
+    <string name="move_files_dialog_button_label_cancel">Anule</string>
+    <string name="move_files_dialog_button_label_copy">Copie</string>
+    <string name="not_selected">No selezionât</string>
+    <string name="private_space_activity_label">Zonte</string>
+    <string name="selected">Selezionât</string>
+    <string name="state_empty">Vueit</string>
+</resources>

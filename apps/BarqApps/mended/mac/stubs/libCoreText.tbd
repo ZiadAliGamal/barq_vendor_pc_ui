@@ -1,0 +1,10 @@
+--- !tapi-tbd
+tbd-version: 4
+targets: [ x86_64-macos ]
+install-name: '/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText'
+exports:
+  - targets: [ x86_64-macos ]
+    symbols: [ _CTFontCopyDefaultCascadeListForLanguages, _CTFontDescriptorCreateWithNameAndSize, _CTFontGetSize, _CTFontCopyAttribute,
+               _CTFontCopyDisplayName, _CTFontCopyPostScriptName, _CTFontCopyFamilyName, _kCTFontDisplayNameAttribute, _kCTFontNameAttribute,
+               _kCTFontFamilyNameAttribute ]
+...

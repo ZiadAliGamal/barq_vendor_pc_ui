@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Quay số tương tự với số lượng lớn</string>
+    <string name="clock_bignum_name">Số lượng lớn</string>
+    <string name="clock_calligraphy_description">Chữ số chữ nổi nghiêng</string>
+    <string name="clock_calligraphy_name">Địa chỉ cuộc gọi</string>
+    <string name="clock_growth_description">Chữ số cao với các vết cắt chữ nổi</string>
+    <string name="clock_growth_name">Kiểu chữ nổi</string>
+    <string name="clock_inflate_description">Chữ số tròn</string>
+    <string name="clock_inflate_name">Phong cách bóng bay</string>
+    <string name="clock_metro_description">Chữ số được vẽ dưới dạng đường truyền</string>
+    <string name="clock_metro_name">Vận chuyển công cộng</string>
+    <string name="clock_numoverlap_description">Chữ số lớn trong hai màu</string>
+    <string name="clock_numoverlap_name">Đã chồng chéo</string>
+    <string name="clock_weather_description">Thời gian với ngày và thời tiết</string>
+    <string name="clock_weather_name">Thời tiết</string>
+</resources>

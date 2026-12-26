@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clipfwrdd</string>
+    <string name="back">Nôl</string>
+    <string name="clear_all">Clirio’r cyfan</string>
+    <string name="copied">Wedi\'i gopïo. Gludo gyda Ctrl + V.</string>
+    <string name="empty_hint">Copïo testun neu ddelwedd ac mae\'n ymddangos yma.</string>
+    <string name="empty_title">Dim wedi\'i gopïo eto</string>
+    <string name="history_size">Maint yr hanes gramadegol</string>
+    <string name="history_size_hint">Mae eitemau hŷn yn cael eu tynnu pan fydd yr hanes yn llawn.</string>
+    <string name="history_size_items">%1$d eitem</string>
+    <string name="image">Delwedd</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="panel_title">Clipfwrdd</string>
+    <string name="remove">Tynnu</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="settings">Gosodiadau</string>
+    <string name="state_empty">Gwag</string>
+    <string name="state_off">I ffwrdd</string>
+    <string name="state_on">Ymlaen</string>
+    <string name="switch_role">Newid</string>
+</resources>

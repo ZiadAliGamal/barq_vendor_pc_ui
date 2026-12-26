@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">לוח העריכה</string>
+    <string name="back">חזרה</string>
+    <string name="clear_all">ניקוי הכול</string>
+    <string name="copied">הועתק. הדבק אותו עם Ctrl+V.</string>
+    <string name="empty_hint">העתקת טקסט או תמונה והיא מופיעה כאן.</string>
+    <string name="empty_title">שום דבר לא הועתק עדיין</string>
+    <string name="history_size">גודל היסטוריית הלוח</string>
+    <string name="history_size_hint">הפריטים הישנים מוסרים כשההיסטוריה מלאה.</string>
+    <string name="history_size_items">%1$d פריטים</string>
+    <string name="image">תמונה</string>
+    <string name="panel_title">לוח העריכה</string>
+    <string name="remove">הסרה</string>
+    <string name="settings">הגדרות</string>
+</resources>

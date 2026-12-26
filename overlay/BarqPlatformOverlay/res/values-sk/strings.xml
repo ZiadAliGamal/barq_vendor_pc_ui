@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">Zrušiť</string>
+    <string name="charging_control_notification_channel">Ovládanie nabíjania</string>
+    <string name="charging_control_notification_content_limit">Batéria bude nabitá na %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">Batéria je nabitá na %1$d%%</string>
+    <string name="charging_control_notification_content_target">Batéria bude plne nabitá na %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Batéria je nabitá</string>
+    <string name="charging_control_notification_title">Ovládanie nabíjania</string>
+    <string name="charging_speed">Rýchlosť nabíjania</string>
+    <string name="charging_speed_fast">Rýchla</string>
+    <string name="charging_speed_slow">Pomalá</string>
+    <string name="charging_speed_super_fast">Super rýchly</string>
+    <string name="keyhandler_name_apps">Aplikácie</string>
+    <string name="keyhandler_name_input">Vstup</string>
+    <string name="keyhandler_name_settings">Nastavenia</string>
+</resources>

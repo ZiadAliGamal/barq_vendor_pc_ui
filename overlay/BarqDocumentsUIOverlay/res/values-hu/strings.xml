@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Letöltés...</string>
+    <string name="file_operation_rejected_m3">Nem támogatott művelet</string>
+    <string name="no_results_m3">Nincs találat</string>
+    <string name="sync_error_description_m3">Nem sikerült szinkronizálni</string>
+    <string name="synced_description_m3">Szinkronizált</string>
+    <string name="upload_description_m3">Szinkronizálható</string>
+    <string name="uploading_description_m3">Feltöltés…</string>
+</resources>

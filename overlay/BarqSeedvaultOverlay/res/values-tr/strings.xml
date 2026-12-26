@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Daraltıldı</string>
+    <string name="mtrl_button_expanded_content_description">Genişletildi</string>
+    <string name="mtrl_button_overflow_icon_content_description">Taşma menüsü</string>
+    <string name="nav_rail_collapsed_a11y_label">Daraltıldı</string>
+    <string name="nav_rail_expanded_a11y_label">Genişletildi</string>
+    <string name="settings_backup_nothing_selected_text">Yedeklemek için hiçbir şey seçmediniz. Önce \"Uygulamalarımı yedekle\"yi veya \"Dosyalarımı yedekle\"yi etkinleştirin.</string>
+    <string name="settings_backup_nothing_selected_title">Yedeklenecek bir şey yok</string>
+</resources>

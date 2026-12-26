@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Izithombe zangemuva ze-Barq</string>
+    <string name="aurora_ice">Izibani zasenyakatho, iqhwa</string>
+    <string name="aurora_night">Izibani zasenyakatho, ebusuku</string>
+    <string name="aurora_sea">Izibani zasenyakatho, ulwandle</string>
+    <string name="bolt_day">Ukubaneka kokukhanya, usuku</string>
+    <string name="bolt_night">Ukukhanya kokukhanya, ebusuku</string>
+    <string name="bolt_sky">Ukubaneka kokukhanya, isibhakabhaka</string>
+    <string name="calm_day">Zolile, usuku</string>
+    <string name="calm_night">Okuzolile, ebusuku</string>
+    <string name="calm_sky">Ukuzola, isibhakabhaka</string>
+    <string name="folds_day">Usuku</string>
+    <string name="folds_night">Ubusuku</string>
+    <string name="folds_sea">Ulwandle</string>
+    <string name="folds_sunrise">Ukuphuma kwelanga</string>
+    <string name="glass_day">Glass, usuku</string>
+    <string name="glass_night">Glass, ebusuku</string>
+    <string name="glass_sky">Glass, isibhakabhaka</string>
+    <string name="lines_day">Imigqa yekholi, usuku</string>
+    <string name="lines_night">Imigqa ye-Contour, ebusuku</string>
+    <string name="lines_sky">Imigqa yekholi, isibhakabhaka</string>
+    <string name="logo_day">Ilogo, usuku</string>
+    <string name="logo_night">Ilogo, ebusuku</string>
+    <string name="set_1">Ukubaneka kokukhanya</string>
+    <string name="set_2">Izibani zasenyakatho</string>
+    <string name="set_3">Imigqa ye-Contour</string>
+    <string name="set_4">Izinto zeglasi</string>
+    <string name="set_5">Itshe leCrystal</string>
+    <string name="set_6">Ukuzola</string>
+    <string name="stone_day">Crystal, usuku</string>
+    <string name="stone_night">Crystal, ebusuku</string>
+    <string name="stone_sky">Crystal, isibhakabhaka</string>
+</resources>

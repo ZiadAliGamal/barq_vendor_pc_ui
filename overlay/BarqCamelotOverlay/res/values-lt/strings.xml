@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF peržiūros priemonė</string>
+    <string name="download">Atsisiųsti</string>
+    <string name="download_error">Klaida atsisiunčiant failą</string>
+    <string name="download_successful">Atsisiųsti sėkmingai</string>
+    <string name="find_in_page">Rasti puslapyje</string>
+    <string name="open_with">Atidaryti su…</string>
+    <string name="pdf_document">PDF dokumentas</string>
+    <string name="print">Spausdinti</string>
+    <string name="share">Bendrinti</string>
+</resources>

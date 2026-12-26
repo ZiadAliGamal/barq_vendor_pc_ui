@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Zwinięto</string>
+    <string name="mtrl_button_expanded_content_description">Rozwinięto</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozszerzone menu</string>
+    <string name="nav_back">Wstecz</string>
+    <string name="nav_rail_collapsed_a11y_label">Zwinięto</string>
+    <string name="nav_rail_expanded_a11y_label">Rozwinięto</string>
+    <string name="settings_backup_nothing_selected_text">Nie wybrano nic do kopii zapasowej. Najpierw włącz „Backup moje aplikacje” lub „Backup moje pliki”.</string>
+    <string name="settings_backup_nothing_selected_title">Brak kopii zapasowej</string>
+</resources>

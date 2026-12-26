@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Wybór analogowy z dużą liczbą</string>
+    <string name="clock_bignum_name">Duże liczby</string>
+    <string name="clock_calligraphy_description">Cyfry serifa</string>
+    <string name="clock_calligraphy_name">Kaligrafia</string>
+    <string name="clock_growth_description">Wysokie cyfry z wyciętymi szablonami</string>
+    <string name="clock_growth_name">Styl szablonu</string>
+    <string name="clock_inflate_description">Zaokrąglone cyfry</string>
+    <string name="clock_inflate_name">Styl balonu</string>
+    <string name="clock_metro_description">Cyfry narysowane jako linie tranzytowe</string>
+    <string name="clock_metro_name">Transport publiczny</string>
+    <string name="clock_numoverlap_description">Duże pokrywające się cyfry w dwóch kolorach</string>
+    <string name="clock_numoverlap_name">Overping</string>
+    <string name="clock_weather_description">Czas z godziną i pogodą</string>
+    <string name="clock_weather_name">Pogoda</string>
+</resources>

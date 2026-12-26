@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">વૉઇસ ઇન્સ્ટૉલ કર્યા</string>
+    <string name="current_tts_locale">ડિફૉલ્ટ વૉઇસ</string>
+    <string name="engine_settings">TTS સેટિંગને eSpeak કરો</string>
+    <string name="error_message">માફ કરશો, eSpeak શરૂ કરવામાં નિષ્ફળ ગયું.</string>
+    <string name="installing_voice_data">વૉઇસ ડેટા ઇન્સ્ટોલ કરી રહ્યાં છીએ…</string>
+    <string name="loading">પેકિંગ, કૃપા કરીને રાહ જુઓ…</string>
+    <string name="sample_text">%sમાં બોલાતી ટેક્સ્ટનો આ નમૂનો છે</string>
+    <string name="set_default_message">eSpeak તમારા ડિફૉલ્ટ ટેક્સ્ટ-ટુ-સ્પીકર એન્જિન તરીકે સેટ કરેલું નથી.</string>
+    <string name="setting_default_pitch">પિચ</string>
+    <string name="setting_default_rate">સ્પીચ રેટ</string>
+    <string name="tts_settings">સામાન્ય TTS સેટિંગ</string>
+    <string name="tts_settings_label">TTS સેટિંગને eSpeak કરો</string>
+    <string name="voice_data_failed_message">eSpeak વૉઇસ ડેટા ઇન્સ્ટોલ કરવામાં નિષ્ફળ ગયો. કૃપા કરીને તમારું SD કાર્ડ તપાસો.</string>
+</resources>

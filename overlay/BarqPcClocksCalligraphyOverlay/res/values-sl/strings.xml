@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analogni klic z velikimi številkami</string>
+    <string name="clock_bignum_name">Velike številke</string>
+    <string name="clock_calligraphy_description">Italijanske številke serifov</string>
+    <string name="clock_calligraphy_name">Kaligrafija</string>
+    <string name="clock_growth_description">Visoke številke z rezanimi šablonami</string>
+    <string name="clock_growth_name">Stil šablone</string>
+    <string name="clock_inflate_description">Okrogle številske številke</string>
+    <string name="clock_inflate_name">stilski slog</string>
+    <string name="clock_metro_description">Številke, narisane kot tranzitne črte</string>
+    <string name="clock_metro_name">Javni prevoz</string>
+    <string name="clock_numoverlap_description">Velike številske številke v dveh barvah</string>
+    <string name="clock_numoverlap_name">Prekrivanje</string>
+    <string name="clock_weather_description">Čas z datumom in vremenom</string>
+    <string name="clock_weather_name">Vreme</string>
+</resources>

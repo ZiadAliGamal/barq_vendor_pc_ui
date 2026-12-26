@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">উভতি যাওক</string>
+    <string name="accessibility_close_overlay_box_description">উভতি যাওক</string>
+    <string name="clock_default_name">ডিফল্ট</string>
+    <string name="dest_title">গন্তব্যৰ শিৰোনাম</string>
+    <string name="manage_windows_icon_text">ৱিণ্ড’ %1$d খোলক</string>
+    <string name="mtrl_button_overflow_icon_content_description">উপচি থোৱা মেনু</string>
+</resources>

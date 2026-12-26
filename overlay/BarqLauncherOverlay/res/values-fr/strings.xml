@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Accessibilité</string>
+    <string name="all_apps_library_accessibility_short">Accessibilité</string>
+    <string name="all_apps_library_audio">Musique et audio</string>
+    <string name="all_apps_library_audio_short">Musique</string>
+    <string name="all_apps_library_edit">Modifier</string>
+    <string name="all_apps_library_edit_done">OK</string>
+    <string name="all_apps_library_edit_hint">Maintenez une application et déposez-la sur une autre pour créer un dossier</string>
+    <string name="all_apps_library_folder_hint">Faites glisser une appli vers l\'extérieur pour la retirer du dossier</string>
+    <string name="all_apps_library_games">Jeux</string>
+    <string name="all_apps_library_games_short">Jeux</string>
+    <string name="all_apps_library_images">Photos et images</string>
+    <string name="all_apps_library_linux">Applications Linux</string>
+    <string name="all_apps_library_maps">Cartes et navigation</string>
+    <string name="all_apps_library_mode_categories">Catégories</string>
+    <string name="all_apps_library_mode_tiles">Tuiles de paramètres rapides</string>
+    <string name="all_apps_library_news">Actualités et lecture</string>
+    <string name="all_apps_library_news_short">Actualités</string>
+    <string name="all_apps_library_other">Autre</string>
+    <string name="all_apps_library_other_short">Autre</string>
+    <string name="all_apps_library_productivity">Productivité et financement</string>
+    <string name="all_apps_library_productivity_short">Productivité</string>
+    <string name="all_apps_library_recent">Récemment ajouté</string>
+    <string name="all_apps_library_recent_short">Récentes</string>
+    <string name="all_apps_library_social">Réseaux sociaux et communication</string>
+    <string name="all_apps_library_social_short">Réseaux sociaux</string>
+    <string name="all_apps_library_stores">Magasins d\'applications</string>
+    <string name="all_apps_library_stores_short">Magasins d\'applications</string>
+    <string name="all_apps_library_system">Système</string>
+    <string name="all_apps_library_system_short">Système</string>
+    <string name="all_apps_library_utilities">Utilitaires</string>
+    <string name="all_apps_library_utilities_short">Utilitaires</string>
+    <string name="all_apps_library_video">Films et vidéos</string>
+    <string name="all_apps_library_video_short">Vidéo</string>
+    <string name="all_apps_search_files">Fichiers</string>
+    <string name="all_apps_search_settings">Paramètres</string>
+    <string name="desktop_arrange_label">Organiser par nom</string>
+    <string name="desktop_change_wallpaper_label">Changer de fond d\'écran</string>
+    <string name="desktop_empty_trash_label">Vider la corbeille</string>
+    <string name="desktop_files_cut_label">Couper</string>
+    <string name="desktop_files_no_app">Aucune application n\'ouvre ce fichier.</string>
+    <string name="desktop_files_open_with_label">Ouvrir avec</string>
+    <string name="desktop_files_show_in_files_label">Afficher dans les fichiers</string>
+    <string name="desktop_grid_automatic">Automatique</string>
+    <string name="desktop_grid_columns_title">Colonnes d\'icônes sur le bureau</string>
+    <string name="desktop_grid_rows_title">Lignes d\'icônes sur le bureau</string>
+    <string name="desktop_icon_size_large">Grand</string>
+    <string name="desktop_icon_size_medium">Normal</string>
+    <string name="desktop_icon_size_small">Petit</string>
+    <string name="desktop_icon_size_title">Taille de l\'icône du bureau</string>
+    <string name="desktop_paste_failed">Certains éléments ne peuvent pas être collés. Réessayez.</string>
+    <string name="desktop_paste_label">Coller</string>
+    <string name="drawer_default_view_title">Ouvrir le tiroir de l\'application dans</string>
+    <string name="handoff_suggestion_label">%1$s sur %2$s</string>
+    <string name="icon_edit_change_icon">Modifier l\'icône</string>
+    <string name="icon_edit_image_failed">Impossible d\'utiliser cette image.</string>
+    <string name="icon_edit_label">Modifier</string>
+    <string name="icon_edit_name_hint">Nom</string>
+    <string name="icon_edit_pack_empty">Aucune icône trouvée.</string>
+    <string name="icon_edit_pack_search">Rechercher des icônes</string>
+    <string name="icon_edit_pick_title">Choisir une icône</string>
+    <string name="icon_edit_reset">Réinitialiser</string>
+    <string name="icon_edit_save">Enregistrer</string>
+    <string name="icon_edit_source_app">Icône de l\'application</string>
+    <string name="icon_edit_source_gallery">Galerie ou fichiers</string>
+    <string name="icon_edit_title">Modifier l\'application</string>
+    <string name="icon_pack_system_default">Paramètre système par défaut</string>
+    <string name="icon_pack_title">Icône</string>
+    <string name="manage_windows_icon_text">Ouvrir la fenêtre %1$d</string>
+    <string name="minimize_app_taskbar">Réduire</string>
+    <string name="move_to_new_desk_taskbar">Passer à un nouveau bureau</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu à développer</string>
+    <string name="open_in_new_desk_taskbar">Ouvrir dans un nouveau bureau</string>
+    <string name="overview_desk_drop_label">Bureau virtuel %1$d</string>
+    <string name="pc_bar_menu_settings">Paramètres de la barre des tâches</string>
+    <string name="pc_bar_menu_task_manager">Gestionnaire des tâches</string>
+    <string name="pc_hide_bar">Masquer la barre des tâches</string>
+    <string name="pc_phone_hub_away">Barq Connect : téléphone non connecté</string>
+    <string name="pc_phone_hub_battery">Barq Connect : téléphone à %1$d %%</string>
+    <string name="pc_phone_hub_connected">Barq Connect : téléphone connecté</string>
+    <string name="pc_show_bar">Conserver la barre des tâches affichée</string>
+    <string name="remove_from_desktop_label">Supprimer du bureau</string>
+    <string name="send_to_desktop_label">Envoyer sur le bureau</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Le dernier utilisé</item>
+        <item>Catégories</item>
+        <item>Tuiles de paramètres rapides</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

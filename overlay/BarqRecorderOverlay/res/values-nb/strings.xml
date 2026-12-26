@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm">Bekreft</string>
+    <string name="confirm_result_message">Vil du bruke det siste opptaket?</string>
+    <string name="confirm_result_title">Bruker du opptak?</string>
+    <string name="delete_all">Slett alle</string>
+    <string name="delete_all_message">Er du sikker på at du vil slette alle opptak?</string>
+    <string name="delete_all_title">Slett alle</string>
+    <string name="delete_recording_message">Vil du slette dette opptaket? Dette kan ikke angres</string>
+    <string name="delete_selected">Slett valgt</string>
+    <string name="delete_selected_message">Er du sikker på at du vil slette de valgte opptakene?</string>
+    <string name="delete_selected_title">Slett valgt</string>
+    <string name="dialog_permissions_location">Recorder trenger posisjonstillatelse for å automatisk merke opptakene dine for å hjelpe deg med å organisere dem</string>
+    <string name="dialog_permissions_mic_notifications">Opptaker trenger tillatelse til å ta opp lyd og varsler for å vise opptakskontroller</string>
+    <string name="dialog_permissions_mic_phone_notifications">Opptaker trenger mikrofontillatelse for å ta opp lyd, tilgang til telefonstatus for å forhindre at denne appen tar opp mens du ringer, og varsler om tillatelse til å vise opptakskontroller</string>
+    <string name="dialog_permissions_notifications">Recorder trenger varsler for å vise opptakskontroller</string>
+    <string name="dialog_permissions_phone_notifications">Recorder trenger tilgang til telefonstatus for å forhindre at denne appen tar opp mens du ringer og varsler om at du viser opptakskontroller</string>
+    <string name="discard">Forkast</string>
+    <string name="list_edit_confirm">Endre</string>
+    <string name="list_edit_title">Rediger innspillingsnavn</string>
+    <string name="list_error_empty">Alle opptakene dine vises her</string>
+    <string name="list_item_menu">Flere handlinger</string>
+    <string name="list_title">Mine opptak</string>
+    <string name="pause">Sett på pause</string>
+    <string name="record_again">Ta opp igjen</string>
+    <string name="rename">Gi nytt navn</string>
+    <string name="resume">Gjenoppta</string>
+    <string name="settings_location_message">Tagge opptakene dine med din nåværende posisjon</string>
+    <string name="settings_quality_high">Ta opp i høy kvalitet</string>
+    <string name="settings_title">Innstillinger</string>
+    <string name="share_selected">Del valgt</string>
+    <string name="snack_permissions_no_permission_location">Stedstillatelse ble nektet, aktiver den fra Innstillinger-appen for å merke opptakene dine</string>
+    <string name="sound_channel_desc">Varsel ved opptak av lyd og varsling etter at den er fullført</string>
+    <string name="sound_channel_title">Lydopptak</string>
+    <string name="sound_recording_title_paused">Satt på pause</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d er valgt</item>
+        <item quantity="other">%d er valgt</item>
+    </plurals>
+</resources>

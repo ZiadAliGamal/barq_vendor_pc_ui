@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analog urtavla med stora siffror</string>
+    <string name="clock_bignum_name">Stora siffror</string>
+    <string name="clock_calligraphy_description">Kursiva siffror</string>
+    <string name="clock_calligraphy_name">Kalligrafi</string>
+    <string name="clock_growth_description">Höga siffror med schablonskärningar</string>
+    <string name="clock_growth_name">Stencilstil</string>
+    <string name="clock_inflate_description">Runda överlappande siffror</string>
+    <string name="clock_inflate_name">Ballongstil</string>
+    <string name="clock_metro_description">Digiter ritade som transitlinjer</string>
+    <string name="clock_metro_name">Kollektivtrafik</string>
+    <string name="clock_numoverlap_description">Stora överlappande siffror i två färger</string>
+    <string name="clock_numoverlap_name">Överlappande</string>
+    <string name="clock_weather_description">Tid med datum och väder</string>
+    <string name="clock_weather_name">Väder</string>
+</resources>

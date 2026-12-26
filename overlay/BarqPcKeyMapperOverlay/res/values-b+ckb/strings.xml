@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دیاریکردنی دوگمەکان</string>
+    <string name="binding_none">دیاری نەکراوە</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="change">گۆڕین</string>
+    <string name="delete">سڕینەوە</string>
+    <string name="editor_add_joystick">جۆیستیک</string>
+    <string name="editor_add_scroll">دەستنووس</string>
+    <string name="editor_add_swipe">خلیساندن</string>
+    <string name="editor_close">داخستن</string>
+    <string name="editor_delete">سڕینەوە</string>
+    <string name="editor_save">پاشەکەوتکردن</string>
+    <string name="games_title">یارییەکان</string>
+    <string name="hotkeys_title">قەدبڕەکان</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="label_cancel">پاشگەزبوونەوە</string>
+    <string name="label_center">ناوەڕاست</string>
+    <string name="label_fire">ئاگرکوژێنەوە</string>
+    <string name="label_opacity_off">ناچالاکە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="service_label">دیاریکردنی دوگمەکان</string>
+    <string name="slot_left">چەپ</string>
+    <string name="slot_right">ڕاست</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="tooltip_description">پێشنیاری یارمەتی (Tooltip)</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Баскыч</string>
+    <string name="classical">Класска</string>
+    <string name="custom">Өзгөчө</string>
+    <string name="custom_n">Жеке %1$d</string>
+    <string name="dance">Бийик</string>
+    <string name="device_headset">Гарнитура</string>
+    <string name="device_line_out">Сыдыруу</string>
+    <string name="device_speaker">Катуу сүйлөткүч</string>
+    <string name="devices">Түзмөктөр</string>
+    <string name="effect_unavalable_for_speaker">Динамик режими жеткиликсиз.</string>
+    <string name="electronic">Электроника</string>
+    <string name="flat">Түзмөк</string>
+    <string name="folk">Байланыш</string>
+    <string name="heavy_metal">Катуу метал</string>
+    <string name="jazz">Джаз</string>
+    <string name="multimedia">Мультимедиа</string>
+    <string name="normal">Кадимки</string>
+    <string name="picker_title">Музыканы башкаруу панели</string>
+    <string name="pop">Поп</string>
+    <string name="remove_custom_preset_warning_message">%1$s колдонмосун өчүрөсүзбү?</string>
+    <string name="rename">Аталышын өзгөртүү</string>
+    <string name="reverb">Калыбына келтирүү</string>
+    <string name="rock">Рок</string>
+    <string name="small_speakers">Кичинекей сүйлөмдөр</string>
+    <string name="snack_bar_not_default">AudioFX демейки эффекттериңиз эмес.</string>
+    <string name="snack_bar_not_default_not_now">Азыр эмес</string>
+    <string name="snack_bar_not_default_set">Демейки кылып жөндөө</string>
+    <string name="virtualizer">Виртуалдык</string>
+</resources>

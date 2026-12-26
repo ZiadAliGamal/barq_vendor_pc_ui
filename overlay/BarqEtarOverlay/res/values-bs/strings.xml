@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">Dodavanje učesnika</string>
+    <string name="accessibility_add_reminder">Dodajte podsjetnik</string>
+    <string name="accessibility_all_day">Celodnevni događaj</string>
+    <string name="accessibility_pick_end_date">Datum završetka</string>
+    <string name="accessibility_pick_end_time">Vrijeme završetka</string>
+    <string name="accessibility_pick_recurrence">Ponovi događaj</string>
+    <string name="accessibility_pick_start_date">Datum početka</string>
+    <string name="accessibility_pick_start_time">Vrijeme početka</string>
+    <string name="accessibility_pick_time_zone">Vremenska zona</string>
+    <string name="accessibility_reminder_privacy">Privatnost</string>
+    <string name="accessibility_reminder_showmeas">Pokaži mi</string>
+    <string name="accessibility_reminder_time">Podsjeti vrijeme</string>
+    <string name="accessibility_reminder_type">Podsjetnik tip</string>
+    <string name="accessibility_remove_attendee">Ukloni učesnika</string>
+    <string name="accessibility_remove_reminder">Ukloni podsjećanje</string>
+    <string name="acessibility_recurrence_choose_end_date_description">datum završetka</string>
+    <string name="acessibility_selected_marker_description">Izabrani događaj</string>
+    <string name="add_calendar">Dodajte kalendar</string>
+    <string name="after_start_of_event">nakon početka događaja</string>
+    <string name="agenda_today">Danas %1$s</string>
+    <string name="agenda_tomorrow">Sutra, %1$s</string>
+    <string name="agenda_yesterday">Jučer, u %1$s</string>
+    <string name="alert_title">Kalendarski rasporedi</string>
+    <string name="app_copyright">© 2015-%1$s Projekat Etar. Dionice © 2005-%1$s Projekat Android Open Source.</string>
+    <string name="app_label">Kalendar</string>
+    <string name="authors">Autori</string>
+    <string name="cal_export_calendar_summary">Izvoz svih događaja iz kalendara u fajl.ics</string>
+    <string name="cal_export_calendar_title">Kalendar izvoza</string>
+    <string name="cal_export_error">Nije uspio izvoziti događaj</string>
+    <string name="cal_export_event_title">Izvozni događaj</string>
+    <string name="cal_export_select_calendar_title">Odaberite kalendar za izvoz</string>
+    <string name="cal_export_succ_msg">Događaj se uspješno izvozi</string>
+    <string name="cal_export_success">Događaj se uspješno izvozi</string>
+    <string name="cal_import_error_date_msg">Nije moguće razumjeti datum: %s</string>
+    <string name="cal_import_error_msg">Uvoz u kalendar nije uspio</string>
+    <string name="cal_import_error_time_zone_msg">Nije moguće razumjeti datu vremensku zonu: %s</string>
+    <string name="cal_import_menu_title">Uvoz događaja</string>
+    <string name="cal_nothing_to_import">Ništa se ne uvozi</string>
+    <string name="cal_pick_ics">Odaberite fajl za uvoz</string>
+    <string name="cal_share_intent_title">Pošaljite događaj na:</string>
+    <string name="calendar_color_picker_dialog_title">Boja kalendara</string>
+    <string name="calendar_permission_not_granted">Potrebne dozvole su odbijene, omogućite im od aplikacije za postavke da uređuju događaje</string>
+    <string name="calendar_refresh">Osvježi</string>
+    <string name="calendar_square_color_picker_description">Birač boje</string>
+    <string name="calendars">Kalendari</string>
+    <string name="call_label">Pozovi</string>
+    <string name="cancel">Otkaži</string>
+    <string name="change_response_title">Promijeni odgovor</string>
+    <string name="changelog">Promjena</string>
+    <string name="chips_action_cancel">Otkaži</string>
+    <string name="choose_event_color_label">Odaberite boju događaja</string>
+    <string name="color_picker_default_title">Odaberite boju</string>
+    <string name="color_swatch_description">Boja %1$d</string>
+    <string name="color_swatch_description_selected">Izabrana boja %1$d</string>
+    <string name="copy_db">Pošaljite bazu podataka</string>
+    <string name="create_event_dialog_save">Sačuvaj</string>
+    <string name="creating_event">Događaj je nastao.</string>
+    <string name="creating_event_with_guest">Pozivi će biti poslati.</string>
+    <string name="custom">Prilagođeno (ne može se prilagoditi telefonom)</string>
+    <string name="custom_reminder_label">Prilagođeno…</string>
+    <string name="custom_reminder_title">Postavite vrijeme podsjećanja</string>
+    <string name="day_view">Dan</string>
+    <string name="day_view_new_event_hint">+ Novi događaj</string>
+    <string name="default_start_last">Prethodno korišteni prikaz</string>
+    <string name="default_start_title">Zadani prikaz</string>
+    <string name="delete_label">Izbrišite</string>
+    <string name="delete_recurring_event_title">Izbriši %s?</string>
+    <string name="delete_this_event_title">Izbriši ovaj događaj?</string>
+    <string name="directory_searching_fmt">Pretraživanje %s…</string>
+    <string name="discard">Odbaci</string>
+    <string name="discard_event_changes">Želite li odbaciti promjene?</string>
+    <string name="discard_label">Otkaži</string>
+    <string name="dismiss_all_label">Odbaci sve</string>
+    <string name="display_location">Prikaži lokaciju</string>
+    <string name="display_options">Opcije ekrana</string>
+    <string name="display_time">Prikaz vremena</string>
+    <string name="does_not_repeat">Jednokratni događaj</string>
+    <string name="duplicate_label">Dupliciraj</string>
+    <string name="edit_event_all_day_label">Cijeli dan</string>
+    <string name="edit_event_calendar_label">Kalendar</string>
+    <string name="edit_event_label">Detalji</string>
+    <string name="edit_label">Uredi</string>
+    <string name="email_guests_label">Gosti e-pošte</string>
+    <string name="email_organizer_label">Organizator e-pošte</string>
+    <string name="email_picker_label">Emailom</string>
+    <string name="empty_event">Prazni događaj nije stvoren.</string>
+    <string name="endByDate">; do %s</string>
+    <string name="error_generating_ics">Problemi na koje se nailazi prilikom deljenja događaja</string>
+    <string name="event_color_picker_dialog_title">Boja događaja</string>
+    <string name="event_color_set_to_default">Postavite na zadanu boju kalendara</string>
+    <string name="event_create">Novi događaj</string>
+    <string name="event_delete">Izbriši događaj</string>
+    <string name="event_edit">Uređivanje događaja</string>
+    <string name="event_info_organizer">Organizator:</string>
+    <string name="event_info_reminders_label">Podsjetnici</string>
+    <string name="event_info_title">Prikaži događaj</string>
+    <string name="event_info_title_invite">Poziv za sastanak</string>
+    <string name="event_not_found">Događaj nije pronađen.</string>
+    <string name="event_status_canceled">Otkazano</string>
+    <string name="event_status_confirmed">Potvrđeno</string>
+    <string name="event_status_none">Nema statusa</string>
+    <string name="event_status_tentative">Preduslovi</string>
+    <string name="event_view">Prikaži događaj</string>
+    <string name="every_weekday">Svakog radnog dana (Mon-Fri)</string>
+    <string name="fifteen_minutes">15 minuta</string>
+    <string name="five_days">5 dana</string>
+    <string name="foreground_notification_channel_description">Obavještenja potrebna za internu sinhronizaciju možete sigurno sakriti ovaj kanal.</string>
+    <string name="foreground_notification_channel_name">Zadaci</string>
+    <string name="foreground_notification_title">Zakazivanje novih podsjećanja…</string>
+    <string name="four_days">4 dana</string>
+    <string name="gadget_no_events">Nema predstojećih događaja u kalendaru</string>
+    <string name="goto_date">Idi na…</string>
+    <string name="goto_today">Danas</string>
+    <string name="hide_controls">Sakrivanje kontrola</string>
+    <string name="hint_attendees">Gosti</string>
+    <string name="hint_description">Opis</string>
+    <string name="hint_what">Ime događaja</string>
+    <string name="hint_where">Lokacija</string>
+    <string name="license">Licenca</string>
+    <string name="loading">Učitavanje...</string>
+    <string name="map_label">Karta</string>
+    <string name="maximum_number_of_lines">Maksimalan broj linija u događaju</string>
+    <string name="menu_info">Informacije</string>
+    <string name="menu_preferences">Postavke</string>
+    <string name="modify_all">Promijeni sve događaje u seriji</string>
+    <string name="modify_all_following">Promijeni ovu i sve buduće događaje</string>
+    <string name="modify_event">Promijeni samo ovaj događaj</string>
+    <string name="month_view">Mjesec</string>
+    <string name="month_widget_description">Prikazuje trenutni mjesec s indikatorima događaja</string>
+    <string name="month_widget_label">Pogled na mjesečni kalendar</string>
+    <string name="monthly">Mesečno</string>
+    <string name="mtrl_button_collapsed_content_description">Suženo</string>
+    <string name="mtrl_button_expanded_content_description">Prošireno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Preklopni meni</string>
+    <string name="nav_rail_collapsed_a11y_label">Suženo</string>
+    <string name="nav_rail_expanded_a11y_label">Prošireno</string>
+    <string name="new_event_dialog_label">Novi događaj</string>
+    <string name="new_event_dialog_option">Novi događaj</string>
+    <string name="no_calendars_found">Prije nego što dodate događaj, morate dodati barem jedan kalendar na uređaj</string>
+    <string name="no_map">Nema instalirane aplikacije za mape</string>
+    <string name="no_reminder_label">Ništa</string>
+    <string name="no_snooze_label">Ništa</string>
+    <string name="no_syncable_calendars">Nema kalendara</string>
+    <string name="no_title_label">(Bez naslova)</string>
+    <string name="offline_account_name">Offline kalendar</string>
+    <string name="one_and_a_half_hours">1.5 sati</string>
+    <string name="one_hour">1 sat</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">Uvijek koristite zadano odlaganje snooze</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">Zatraži zakašnjenje snoozea kad god se podsjetuje</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Zatražite podsjećanje na kašnjenje snooze</string>
+    <string name="preferences_alerts_popup_title">Pop-up obavještenje</string>
+    <string name="preferences_alerts_ringtone_title">Zvuk</string>
+    <string name="preferences_alerts_title">Obavještenja</string>
+    <string name="preferences_alerts_vibrateWhen_title">Vibracija</string>
+    <string name="preferences_black_theme">Crna</string>
+    <string name="preferences_build_version">Izgradite verziju</string>
+    <string name="preferences_calendar_account">%1$s račun</string>
+    <string name="preferences_calendar_account_local">Offline kalendar</string>
+    <string name="preferences_calendar_color">U boji</string>
+    <string name="preferences_calendar_color_warning_button">Razumem</string>
+    <string name="preferences_calendar_color_warning_message">Promena boje može se preokrenuti kada se kalendar ponovo sintetiše. U DAVx5 \'Upravljajte bojama kalendara\' može se onemogućiti da se ovo spriječi.</string>
+    <string name="preferences_calendar_color_warning_title">Upozorenje</string>
+    <string name="preferences_calendar_configure_account">Konfigurišite kalendar u %1$s</string>
+    <string name="preferences_calendar_delete">Izbriši kalendar</string>
+    <string name="preferences_calendar_delete_cancel">Otkaži</string>
+    <string name="preferences_calendar_delete_delete">Izbriši kalendar</string>
+    <string name="preferences_calendar_delete_message">Da li zaista želite izbrisati ovaj kalendar?</string>
+    <string name="preferences_calendar_display_name">Promijeni ime</string>
+    <string name="preferences_calendar_info_category">Informacije o kalendaru</string>
+    <string name="preferences_calendar_no_display_name">Neimenovani kalendar</string>
+    <string name="preferences_calendar_number_of_events">%1$d događaji</string>
+    <string name="preferences_calendar_synchronize">Sinhronizujte ovaj kalendar</string>
+    <string name="preferences_calendar_visible">Prikaz događaja</string>
+    <string name="preferences_clear_search_history_summary">Ukloni sve upite koje ste izvršili</string>
+    <string name="preferences_clear_search_history_title">Jasna istorija pretrage</string>
+    <string name="preferences_color">Primarna boja</string>
+    <string name="preferences_color_pick">Primarna boja</string>
+    <string name="preferences_dark_theme">Tamno</string>
+    <string name="preferences_days_per_week_dialog">Dani sedmično</string>
+    <string name="preferences_days_per_week_title">Dani sedmično</string>
+    <string name="preferences_default_event_duration_title">Zadano trajanje događaja</string>
+    <string name="preferences_default_reminder_dialog">Zadano vrijeme podsjećanja</string>
+    <string name="preferences_default_reminder_title">Zadano vrijeme podsjećanja</string>
+    <string name="preferences_default_snooze_delay_dialog">Zadano odlaganje snooze</string>
+    <string name="preferences_default_snooze_delay_title">Zadano vrijeme odlaganja snoozea</string>
+    <string name="preferences_do_not_check_battery_optimization">Ne provjeravajte automatizaciju baterije</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">Koristite na sopstveni rizik! Obavještenja više neće funkcionirati, vidžet više neće ažurirati i pozadinske usluge će se srušiti. Ali nećete se ponovo pitati ako želite omogućiti pozadinsku uslugu.</string>
+    <string name="preferences_experimental_category">Eksperimentalno</string>
+    <string name="preferences_general_title">Postavka prikaza kalendara</string>
+    <string name="preferences_hide_declined_title">Sakrij odbačene događaje</string>
+    <string name="preferences_home_tz_title">Matična vremenska zona</string>
+    <string name="preferences_issues">Izvještaji</string>
+    <string name="preferences_light_theme">Lagano</string>
+    <string name="preferences_list_add_offline">Dodaj offline kalendar</string>
+    <string name="preferences_list_add_offline_button">Dodajte kalendar</string>
+    <string name="preferences_list_add_offline_cancel">Otkaži</string>
+    <string name="preferences_list_add_offline_error_empty">Unesite ime kalendara!</string>
+    <string name="preferences_list_add_offline_message">Kalendari van mreže nisu sinhronizovani sa uslugom informatičkog oblaka i dostupni su samo na računaru.</string>
+    <string name="preferences_list_add_offline_name">Ime</string>
+    <string name="preferences_list_add_offline_title">Dodaj offline kalendar</string>
+    <string name="preferences_list_add_remote">Dodaj CalDAV kalendar</string>
+    <string name="preferences_list_add_remote_etesync">Dodaj EteSync kalendar</string>
+    <string name="preferences_list_calendar_summary_invisible">Događaji nisu prikazani</string>
+    <string name="preferences_list_calendar_summary_sync_off">Nije sinhronizovano</string>
+    <string name="preferences_list_general">Opšte postavke</string>
+    <string name="preferences_manage_notifications">Upravljanje obavještenjima</string>
+    <string name="preferences_menu_about">O kompaniji Etar</string>
+    <string name="preferences_menu_about_lineage">O kalendaru</string>
+    <string name="preferences_month_view_landscape">Raspored pregleda mjeseca (pejzaž)</string>
+    <string name="preferences_month_view_portrait">Raspored pregleda mjeseca (Portret)</string>
+    <string name="preferences_pure_black_night_mode">Čist način noći</string>
+    <string name="preferences_real_event_colors">Koristite prave boje događaja</string>
+    <string name="preferences_reminder_title">Obavještenja i podsjećanja</string>
+    <string name="preferences_reminders_responded_dialog">Preskočite podsetnike</string>
+    <string name="preferences_reminders_responded_label">Preskočite podsetnike</string>
+    <string name="preferences_show_week_num_title">Prikaži broj sedmice</string>
+    <string name="preferences_staggered_display_summary">Prikazajte preklapajuće događaje u zategnutom rasporedu</string>
+    <string name="preferences_staggered_display_title">Upečatljiv prikaz</string>
+    <string name="preferences_system_theme">Sistemski zadano</string>
+    <string name="preferences_theme">Tema</string>
+    <string name="preferences_title">Postavke</string>
+    <string name="preferences_use_home_tz_descrip">Prikazuje kalendare i vreme događaja u vašoj matičnoj vremenskoj zoni</string>
+    <string name="preferences_use_home_tz_title">Koristi matičnu vremensku zonu</string>
+    <string name="preferences_view_switch_buttons">Pogledaj dugmad u traci alatki</string>
+    <string name="preferences_view_switch_buttons_summary">Prebacivanje između dana, sedmice i mjeseca u jednoj traci (mjeseci su prekršaj u naslovu)</string>
+    <string name="preferences_week_start_day_dialog">Sedmica počinje</string>
+    <string name="preferences_week_start_day_title">Sedmica počinje</string>
+    <string name="presence_label">Pokaži mi</string>
+    <string name="privacy_label">Privatnost</string>
+    <string name="quick_response_custom_msg">Napišite svoje…</string>
+    <string name="quick_response_dialog_title">Odaberite brzi odgovor</string>
+    <string name="quick_response_email_failed">Nije uspio pronaći program e-pošte</string>
+    <string name="quick_response_settings">Brzi odgovori</string>
+    <string name="quick_response_settings_edit_title">Brz odgovor</string>
+    <string name="quick_response_settings_summary">Uređivanje podrazumevanih odgovora prilikom e-maila gostiju</string>
+    <string name="recurrence_end_continously">zauvijek</string>
+    <string name="recurrence_end_count_label">Za niz događaja</string>
+    <string name="recurrence_end_date">Do %s</string>
+    <string name="recurrence_end_date_label">Do datuma</string>
+    <string name="recurrence_month_pattern_by_day">istog dana svakog mjeseca</string>
+    <string name="reminder_after">%1$s nakon</string>
+    <string name="reminder_before">%1$s prije</string>
+    <string name="reminder_email">E-pošta</string>
+    <string name="reminder_email_suffix">kao email</string>
+    <string name="reminder_notification">Obavještenje</string>
+    <string name="reminder_unit_days">Dani</string>
+    <string name="reminder_unit_hours">sati</string>
+    <string name="reminder_unit_minutes">Minuta</string>
+    <string name="reminder_unit_weeks">sedmice</string>
+    <string name="reminders_label">Dodajte podsjetnik</string>
+    <string name="response_maybe">Možda</string>
+    <string name="response_no">Ne</string>
+    <string name="response_yes">Da</string>
+    <string name="rsvp_accepted">Odgovorio je da.</string>
+    <string name="rsvp_declined">Odgovorio je ne.</string>
+    <string name="rsvp_tentative">Odgovorili su možda.</string>
+    <string name="save_label">Gotovo</string>
+    <string name="saving_event">Događaj je spašen.</string>
+    <string name="saving_event_with_guest">Ažuriranja će se slati.</string>
+    <string name="search">Pretraživanje</string>
+    <string name="search_history_cleared">Istorija pretrage je očišćena.</string>
+    <string name="search_title">Pretraži moje kalendare</string>
+    <string name="select_synced_calendars_button">Kalendari za sinhronizaciju</string>
+    <string name="seven_days">7 dana</string>
+    <string name="share_label">Dijeli</string>
+    <string name="show_controls">Prikazivanje kontrola</string>
+    <string name="show_day_view">Prikaži dan</string>
+    <string name="show_newer_events">Dodirnite da pregledate događaje nakon %1$s</string>
+    <string name="show_older_events">Dodirnite da pregledate događaje prije %1$s</string>
+    <string name="show_time_no">Nemoj prikazati vrijeme</string>
+    <string name="show_time_start">Samo početak vremena</string>
+    <string name="show_time_start_end">Započnite i okončajte vrijeme</string>
+    <string name="show_time_start_end_below">Započnite i završite vrijeme ispod događaja</string>
+    <string name="six_days">6 dana</string>
+    <string name="snooze_delay_dialog_title">Postavite kašnjenje snooze</string>
+    <string name="snooze_label">Odloži</string>
+    <string name="source_code">Izvor</string>
+    <string name="template_announce_item_index">Događaj %1$s %2$s.</string>
+    <string name="thirty_minutes">30 minuta</string>
+    <string name="three_days">3 dana</string>
+    <string name="today">Danas</string>
+    <string name="today_at_time_fmt">Danas na %s</string>
+    <string name="tomorrow">Sutra</string>
+    <string name="tomorrow_at_time_fmt">Sutra na %s</string>
+    <string name="two_days">2 dana</string>
+    <string name="two_hours">2 sata</string>
+    <string name="user_rejected_calendar_write_permission">Etar zahtijeva čitanje kalendara i pisanje dozvola za rad kako treba. Pokušajte ponovo.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Kalendar zahtijeva čitanje i pisanje dozvola za rad kako treba. Pokušajte ponovo.</string>
+    <string name="view_event_calendar_label">Kalendar:</string>
+    <string name="view_event_organizer_label">Organizator:</string>
+    <string name="view_event_response_label">Prisustvovanje?</string>
+    <string name="view_settings">Prikaži postavke</string>
+    <string name="visibility_confidential">Tajno</string>
+    <string name="visibility_default">Zadano</string>
+    <string name="visibility_private">Privatno</string>
+    <string name="visibility_public">Javno</string>
+    <string name="week_start_locale_default">Lokalno zadano</string>
+    <string name="week_view">sedmica</string>
+    <string name="week_widget_description">Prikazuje trenutnu sedmicu s vremenom i detaljima događaja</string>
+    <string name="week_widget_label">Pregled sedmice kalendara</string>
+    <string name="when_label">Kada</string>
+    <string name="widget_configure_description">Odaberite kalendare čiji događaji treba prikazati u ovom vidžetu:</string>
+    <string name="widget_configure_save">Sačuvaj</string>
+    <string name="widget_configure_title">Kalendari vidžeta</string>
+    <string name="widget_event_overflow">i još %d</string>
+    <string name="widget_no_title">(Bez naslova)</string>
+    <string name="yearly_plain">Godišnje</string>
+    <string name="zero_minutes">0 minuta</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 događaj</item>
+        <item quantity="other">+%d događaji</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">1 dan</item>
+        <item quantity="other">%d dana</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">1 događaj</item>
+        <item quantity="other">%d događaji</item>
+    </plurals>
+    <plurals name="Nhours">
+        <item quantity="one">1 sat</item>
+        <item quantity="other">%d h</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="Nminutes">
+        <item quantity="one">1 minuta</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">1 sedmica</item>
+        <item quantity="other">%d sedmice</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">Dnevni</item>
+        <item quantity="other">Svaki %d dan</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">; za jedan put</item>
+        <item quantity="other">; za vrijeme %d</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">Za događaj %d</item>
+        <item quantity="other">Za događaje %d</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">Svaki dan %d</item>
+        <item quantity="other">Svaki %d dan</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">Svaki %d mjesec</item>
+        <item quantity="other">Svaki %d mjeseci</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">Svaka %d sedmica</item>
+        <item quantity="other">Svaka %d sedmica</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="one">Svaka %d godina</item>
+        <item quantity="other">Svaka %d godina</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">Nedelja %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">Nedeljnik na %2$s</item>
+        <item quantity="other">Svaka %1$d sedmica na %2$s</item>
+    </plurals>
+    <string-array name="availability">
+        <item>Zauzeto</item>
+        <item>Dostupno</item>
+        <item>Preduslovi</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>Dan</item>
+        <item>sedmica</item>
+        <item>Mjesec</item>
+        <item>Agenda</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Samo ovaj događaj</item>
+        <item>Svi događaji u seriji</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Samo ovaj događaj</item>
+        <item>Ovaj i budući događaji</item>
+        <item>Svi događaji</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>Samo ako je odbijen</item>
+        <item>Ako je odbijen ili nije odgovorio</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>Trčanje je kasnilo samo nekoliko minuta.</item>
+        <item>Budite tamo za oko 10 minuta.</item>
+        <item>Idite naprijed i počnite bez mene.</item>
+        <item>Žao mi je, ne mogu uspjeti. Morat ćemo ponovo zakazati.</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>PONOVO DNEVNO</item>
+        <item>PONOVITE NEDELJNO</item>
+        <item>PONOVITE MESEČNO</item>
+        <item>PONOVO GODIŠNJE</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>Obavještenje</item>
+        <item>E-pošta</item>
+        <item>Alarm</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Nema odgovora</item>
+        <item>Da</item>
+        <item>Možda</item>
+        <item>Ne</item>
+    </string-array>
+</resources>

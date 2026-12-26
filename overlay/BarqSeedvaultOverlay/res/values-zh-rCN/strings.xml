@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">闩埋咗</string>
+    <string name="mtrl_button_expanded_content_description">打开咗</string>
+    <string name="mtrl_button_overflow_icon_content_description">展开式菜单</string>
+    <string name="nav_rail_collapsed_a11y_label">闩埋咗</string>
+    <string name="nav_rail_expanded_a11y_label">打开咗</string>
+    <string name="settings_backup_nothing_selected_text">您没有选择要备份的任何内容。请先打开“备份我的应用”或“备份我的文件”。</string>
+    <string name="settings_backup_nothing_selected_title">无可支持</string>
+</resources>

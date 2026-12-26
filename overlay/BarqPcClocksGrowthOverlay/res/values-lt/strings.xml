@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analoginis ratukas su dideliais skaičiais</string>
+    <string name="clock_bignum_name">Dideli numeriai</string>
+    <string name="clock_calligraphy_description">Italijos serifų skaitmenys</string>
+    <string name="clock_calligraphy_name">Kaligrafija</string>
+    <string name="clock_growth_description">Aukšti skaitmenys su trafaretais</string>
+    <string name="clock_growth_name">Stencils</string>
+    <string name="clock_inflate_description">Apvalūs skaitmenys</string>
+    <string name="clock_inflate_name">Baliono stilius</string>
+    <string name="clock_metro_description">Skaitmenys, nupiešti kaip tranzito linijos</string>
+    <string name="clock_metro_name">Viešasis transportas</string>
+    <string name="clock_numoverlap_description">Dideli skaitmenys dviem spalvomis</string>
+    <string name="clock_numoverlap_name">Persidengiantis</string>
+    <string name="clock_weather_description">Laikas su data ir oru</string>
+    <string name="clock_weather_name">Oras</string>
+</resources>

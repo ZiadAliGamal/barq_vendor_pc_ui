@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_jpeg_with_raw_summary">Vypnout aplikaci JPEG, když je zapnutá aplikace RAW</string>
+    <string name="disable_jpeg_with_raw_title">Vypnout JPEG pomocí RAW</string>
+    <string name="enable_raw_image_capture_summary">Povolit snímek RAW. Fotky nelze uložit jako JPEG Ultra HDR, když je povoleno zachytávání RAW</string>
+    <string name="enable_raw_image_capture_title">Povolit zachycení obrázků RAW</string>
+    <string name="use_photo_jpeg_ultra_hdr_summary">Uložit obrázky jako JPEG Ultra HDR, když jsou k dispozici pro vylepšení obrázků HDR</string>
+    <string name="use_photo_jpeg_ultra_hdr_title">Uložit obrázky jako JPEG Ultra HDR</string>
+</resources>

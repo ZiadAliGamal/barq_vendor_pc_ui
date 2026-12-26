@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ଆକ୍ସେସ୍ ସର୍ଚ୍ଚଗୁଡ଼ିକ</string>
+    <string name="action_back">ପଛକୁ ଫେରନ୍ତୁ</string>
+    <string name="action_cancel">ବାତିଲ କରନ୍ତୁ</string>
+    <string name="action_copy">କପି କରନ୍ତୁ</string>
+    <string name="action_disconnect">ଡିସକନେକ୍ଟ କରନ୍ତୁ</string>
+    <string name="app_name">ରିମୋଟ ଡେସ୍କଟପ</string>
+    <string name="channel_connected">ସୁନିଶ୍ଚିତ ଡେସ୍କଟପ ସଂଯୋଗଗୁଡ଼ିକ</string>
+    <string name="channel_listening">ସୁଦୂର ଡେସ୍କଟପ ଚାଲୁ ଅଛି</string>
+    <string name="client_unknown">ଅଜଣା ଠିକଣା</string>
+    <string name="client_user">%1$s ଭାବରେ</string>
+    <string name="clients_none">কেউ କନେକ୍ଟ କରାଯାଇନାହିଁ।</string>
+    <string name="clients_title">ବର୍ତ୍ତମାନ କନେକ୍ଟ କରାଯାଇଛି</string>
+    <string name="connect_no_network">ଏହି କମ୍ପ୍ୟୁଟର ଏକ ନେଟୱାର୍କ ସହ କନେକ୍ଟ କରାଯାଇନାହିଁ।</string>
+    <string name="connect_text">ଅନ୍ୟ କମ୍ପ୍ୟୁଟର ଏକ ଦୂର ଡେସ୍କଟପ ଆପରେ, ଏହି ଠିକଣାଗୁଡ଼ିକରୁ ଜଣେ, ତାପରେ ୟୁଜର ଏବଂ ପାସୱାର୍ଡ ନିମ୍ନରେ ଟାଇପ କରନ୍ତୁ।</string>
+    <string name="connect_title">କିପରି ସଂଯୋଗ କରିବେ</string>
+    <string name="label_address">ଠିକଣା</string>
+    <string name="label_password">ପାସୱାର୍ଡ</string>
+    <string name="label_password_again">ପୁଣି ପାସୱାର୍ଡ</string>
+    <string name="label_port">ପୋର୍ଟ</string>
+    <string name="label_user">ୟୁଜର</string>
+    <string name="notification_connected">ଜଣେ ଏହି କମ୍ପ୍ୟୁଟରକୁ ପୁଣି ବ୍ୟବହାର କରୁଛନ୍ତି</string>
+    <string name="notification_no_network">ଏକ ନେଟ୍‌ୱର୍କ ପାଇଁ ଅପେକ୍ଷା କରୁଅଛି</string>
+    <string name="notification_on">ସୁଦୂର ଡେସ୍କଟପ ଚାଲୁ ଅଛି</string>
+    <string name="notification_on_text">%1$s ସହ ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="password_not_set">ସେଟ କରାଯାଇପାରିଲା ନାହିଁ। ରିଦୂର ଡେସ୍କଟପକୁ ଚାଲୁ କରିବା ପାଇଁ ଏକ ସେଟ୍ କରନ୍ତୁ।</string>
+    <string name="password_set">ସେଟ୍‍ କରନ୍ତୁ</string>
+    <string name="password_text">ଅତିକମରେ %1$d ଅକ୍ଷର ବ୍ୟବହାର କରନ୍ତୁ। ଏହି ପାସୱାର୍ଡ ଏବଂ ଠିକଣା ଏହି କମ୍ପ୍ୟୁଟର ବ୍ୟବହାର କରିପାରିବ।</string>
+    <string name="password_title">ସୁଦୂର ଆକ୍ସେସ ପାଇଁ ପାସୱାର୍ଡ</string>
+    <string name="password_yours">ଆପଣ ସୁନିଶ୍ଚିତ ଆକ୍ସେସ ପାଇଁ ସେଟ କରିଥିବା ବ୍ୟକ୍ତି</string>
+    <string name="status_connected">ଏବେ କିଛି କନେକ୍ଟ କରାଯାଇଛି।</string>
+    <string name="status_failed">ଚାଲୁ କରିପାରିବ ନାହିଁ। ଅନ୍ୟ ଏକ ପୋର୍ଟ ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="status_listening">ଚାଲୁ ଅଛି। ଏକ ସଂଯୋଗ ପାଇଁ ଅପେକ୍ଷା କରୁଅଛି।</string>
+    <string name="status_off">ବନ୍ଦ ଅଛି। ଅନ୍ୟ କମ୍ପ୍ୟୁଟରଗୁଡ଼ିକ ସଂଯୋଗ କରିପାରିବ ନାହିଁ।</string>
+    <string name="status_starting">ଚାଲୁ କରାଯାଉଛି…</string>
+    <string name="switch_title">ରିମୋଟ ଡେସ୍କଟପ</string>
+</resources>

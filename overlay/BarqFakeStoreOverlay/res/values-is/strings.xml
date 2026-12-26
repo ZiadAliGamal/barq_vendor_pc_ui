@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Leyfa „microG Companion“ að setja upp forrit sem hlaðið er niður úr „%1$s“</string>
+    <string name="app_install_needs_permissions_title">Setja upp forrit</string>
+    <string name="app_install_not_remind_again">Halda þessu vali og ekki spyrja aftur</string>
+    <string name="app_install_permission_allowed">Leyfa</string>
+    <string name="app_install_refuse_permission_remind">Ef þú hafnar mun uppsetning forritsins mistakast.</string>
+    <string name="app_install_refuse_permission_remind_sub">Þú getur breytt leyfisstöðuheimildum hvenær sem er í microG Service Stillingum.</string>
+</resources>

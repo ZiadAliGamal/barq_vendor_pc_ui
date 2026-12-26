@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Çok sayıda analog arama</string>
+    <string name="clock_bignum_name">Çok sayıda</string>
+    <string name="clock_calligraphy_description">İtalyan serif rakamları</string>
+    <string name="clock_growth_description">Şablon kesikli uzun rakamlar</string>
+    <string name="clock_growth_name">Şablon stili</string>
+    <string name="clock_inflate_description">Rakamın üzerinde yuvarla</string>
+    <string name="clock_inflate_name">Balon stili</string>
+    <string name="clock_metro_description">Geçiş hatları olarak çizilen rakamlar</string>
+    <string name="clock_metro_name">Toplu taşıma</string>
+    <string name="clock_numoverlap_description">İki renkte büyük basamaklı rakamlar</string>
+    <string name="clock_numoverlap_name">Üst üste</string>
+    <string name="clock_weather_description">Tarih ve hava durumu</string>
+    <string name="clock_weather_name">Hava durumu</string>
+</resources>

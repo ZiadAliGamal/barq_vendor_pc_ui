@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavanda</string>
+    <string name="bundle1_color_name">Karbon</string>
+    <string name="bundle2_color_name">Qog‘oz</string>
+    <string name="bundle3_color_name">Quyosh</string>
+    <string name="default_color_name">Klassik</string>
+    <string name="fruit1_color_name">Sariq va qizil ikki rangli bilaguzuk</string>
+    <string name="fruit2_color_name">Yashil va to‘q sariq ikki rangli bilaguzuk</string>
+    <string name="fruit3_color_name">Koʻk va yashil ikki rangli bilaguzuk</string>
+    <string name="fruit4_color_name">Engil binafsha va koʻk ikki rangli binafsharang</string>
+    <string name="fruit5_color_name">Pushti va indigo ikki rangli bilaguzuk</string>
+    <string name="jade_color_name">Jild</string>
+    <string name="lemongrass_color_name">Limon oʻtlari</string>
+    <string name="moonstone_color_name">Oy tutilishi</string>
+    <string name="porcelain_color_name">Porselan</string>
+    <string name="red_color_name">Berri qizil</string>
+    <string name="wht_color_name">Mog‘or</string>
+</resources>

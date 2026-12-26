@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="move_files_dialog_button_label_cancel">Encaboxar</string>
+    <string name="move_files_dialog_button_label_copy">Copiar</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="private_space_activity_label">Amiestu</string>
+    <string name="selected">Na seleición</string>
+    <string name="state_empty">Balero</string>
+</resources>

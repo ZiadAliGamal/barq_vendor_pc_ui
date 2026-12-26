@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Voces instaladas</string>
+    <string name="current_tts_locale">Voz predeterminada</string>
+    <string name="engine_settings">eSpeak Configuración de TTS</string>
+    <string name="error_message">Perdón, eSpeak non se puido iniciar.</string>
+    <string name="installing_voice_data">Instalando datos de voz…</string>
+    <string name="loading">Cargando, por favor espere…</string>
+    <string name="sample_text">Esta é unha mostra do texto falado en %s</string>
+    <string name="set_default_message">eSpeak non se define como o teu motor predeterminado de texto a voz.</string>
+    <string name="setting_default_pitch">Ton</string>
+    <string name="setting_default_rate">Velocidade da fala</string>
+    <string name="tts_settings">Configuración xeral de TTS</string>
+    <string name="tts_settings_label">Configuración de eSpeak TTS</string>
+    <string name="voice_data_failed_message">eSpeak non puido instalar datos de voz. Verifique a súa tarxeta SD.</string>
+</resources>

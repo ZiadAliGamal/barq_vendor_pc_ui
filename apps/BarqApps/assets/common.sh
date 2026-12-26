@@ -7,6 +7,7 @@
 #   dlstatus:… and pmstatus:…    apt's own progress, with a percentage
 # Everything else goes to the log.
 set -u
+umask 022
 export HOME=/root LC_ALL=C.UTF-8 DEBIAN_FRONTEND=noninteractive PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 LOG=/var/log/barq-apps.log
 PERSON=$(getent passwd 1000 | cut -d: -f1)

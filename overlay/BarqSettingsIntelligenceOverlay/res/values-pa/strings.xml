@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">ਸਮੇਟਿਆ ਗਿਆ</string>
+    <string name="mtrl_button_expanded_content_description">ਵਿਸਤਾਰ ਕੀਤਾ ਗਿਆ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ਓਵਰਫ਼ਲੋ ਮੀਨੂ</string>
+    <string name="nav_rail_collapsed_a11y_label">ਸਮੇਟਿਆ ਗਿਆ</string>
+    <string name="nav_rail_expanded_a11y_label">ਵਿਸਤਾਰ ਕੀਤਾ ਗਿਆ</string>
+</resources>

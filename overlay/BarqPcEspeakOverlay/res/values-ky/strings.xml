@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Үндөр орнотулду</string>
+    <string name="current_tts_locale">Демейки үн</string>
+    <string name="engine_settings">eSpeak TTS параметрлери</string>
+    <string name="error_message">Кечиресиз, eSpeak башталбай калды.</string>
+    <string name="installing_voice_data">Үн дайындары орнотулууда…</string>
+    <string name="loading">Жүктөлүүдө…</string>
+    <string name="sample_text">Бул %s түзмөгүндөгү тексттин үлгүсү</string>
+    <string name="set_default_message">eSpeak демейки текстти жонуңузга багытталган эмес.</string>
+    <string name="setting_default_pitch">Негизги тон</string>
+    <string name="setting_default_rate">Кеп ылдамдыгы</string>
+    <string name="tts_settings">Жалпы TTS параметрлери</string>
+    <string name="tts_settings_label">eSpeak TTS параметрлери</string>
+    <string name="voice_data_failed_message">eSpeak ses маалыматын орното алган жок. SD картаңызды текшериңиз.</string>
+</resources>

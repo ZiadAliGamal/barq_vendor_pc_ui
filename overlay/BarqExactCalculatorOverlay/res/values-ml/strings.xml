@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">രക്ഷാകർതൃത്വം</string>
+    <string name="mtrl_button_collapsed_content_description">ചുരുക്കി</string>
+    <string name="mtrl_button_expanded_content_description">വികസിപ്പിച്ചു</string>
+    <string name="mtrl_button_overflow_icon_content_description">ഓവർഫ്ലോ മെനു</string>
+    <string name="nav_rail_collapsed_a11y_label">ചുരുക്കി</string>
+    <string name="nav_rail_expanded_a11y_label">വികസിപ്പിച്ചു</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">କ୍ଲିପବୋର୍ଡ</string>
+    <string name="back">ପଛକୁ ଫେରନ୍ତୁ</string>
+    <string name="clear_all">ସବୁ ଖାଲି କରନ୍ତୁ</string>
+    <string name="copied">କପିଡ କରାଯାଇଛି। Ctrl+V ସହ ଏହାକୁ ପିକ କରନ୍ତୁ।</string>
+    <string name="empty_hint">ଏକ ଟେକ୍ସଟ କିମ୍ବା ଗୋଟିଏ ଇମେଜ କପି କରନ୍ତୁ ଏବଂ ଏହା ଏଠାରେ ଦେଖାଯାଏ।</string>
+    <string name="empty_title">ଏବେ କିଛି କପି କରାଯାଇ ନାହିଁ</string>
+    <string name="history_size">କ୍ଲିପବୋର୍ଡ ଇତିହାସର ଆକାର</string>
+    <string name="history_size_hint">ଇତିହାସ ସମ୍ପୂର୍ଣ୍ଣ ହେଲେ ପୁରୁଣା ଆଇଟମଗୁଡ଼ିକୁ କାଢ଼ି ଦିଆଯାଇଛି।</string>
+    <string name="history_size_items">%1$dଟି ଆଇଟମ୍‍</string>
+    <string name="image">ଛବି</string>
+    <string name="panel_title">କ୍ଲିପବୋର୍ଡ</string>
+    <string name="remove">କାଢ଼ି ଦିଅନ୍ତୁ</string>
+    <string name="settings">ସେଟିଂସ୍</string>
+</resources>

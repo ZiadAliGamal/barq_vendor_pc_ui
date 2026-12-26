@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Bütün hadisələri bir təqvimdən .cs faylına ixrac edin</string>
+    <string name="cal_export_calendar_title">İxrac təqvimi</string>
+    <string name="cal_export_select_calendar_title">İxrac etmək üçün təqvim seçin</string>
+    <string name="color_picker_default_title">Rəng seçin</string>
+    <string name="color_swatch_description">Rəng %1$d</string>
+    <string name="color_swatch_description_selected">Rəng %1$d seçilib</string>
+    <string name="custom_reminder_label">Xüsusi…</string>
+    <string name="custom_reminder_title">Xatırlatma vaxtını təyin edin</string>
+    <string name="event_status_canceled">Ləğv edildi</string>
+    <string name="event_status_confirmed">Təsdiqləndi</string>
+    <string name="event_status_none">Status yoxdur</string>
+    <string name="event_status_tentative">Sınaq</string>
+    <string name="month_widget_description">Cari ayı hadisə göstəriciləri ilə göstərin</string>
+    <string name="month_widget_label">Təqvim Ayı Baxışı</string>
+    <string name="mtrl_button_collapsed_content_description">Yığcamlaşdırıldı</string>
+    <string name="mtrl_button_expanded_content_description">Genişləndirildi</string>
+    <string name="mtrl_button_overflow_icon_content_description">Əlavə menyu</string>
+    <string name="nav_rail_collapsed_a11y_label">Yığcamlaşdırıldı</string>
+    <string name="nav_rail_expanded_a11y_label">Genişləndirildi</string>
+    <string name="preferences_view_switch_buttons">Toolbarda düymələrə baxın</string>
+    <string name="preferences_view_switch_buttons_summary">Gün, həftə və ay görünüşləri arasında keçid (aylar başlıqda qısaldılmışdır)</string>
+    <string name="reminder_after">%1$s sonra</string>
+    <string name="reminder_alarm">Siqnal</string>
+    <string name="reminder_before">%1$s əvvəl</string>
+    <string name="reminder_email">E-poçt</string>
+    <string name="reminder_email_suffix">E-poçt kimi</string>
+    <string name="reminder_notification">Bildiriş</string>
+    <string name="reminder_unit_days">Günlər</string>
+    <string name="reminder_unit_hours">saatlar</string>
+    <string name="reminder_unit_minutes">Dəqiqələr</string>
+    <string name="reminder_unit_weeks">həftə</string>
+    <string name="week_widget_description">Tədbir vaxtı və detalları ilə cari həftəni göstərin</string>
+    <string name="week_widget_label">Təqvim Həftəsi Baxışı</string>
+    <string name="widget_configure_description">Tədbirlərin bu widgetda göstərilməli olan təqvimləri seçin:</string>
+    <string name="widget_configure_title">Widget Təqvimləri</string>
+    <string name="widget_event_overflow">+%d daha çox</string>
+</resources>

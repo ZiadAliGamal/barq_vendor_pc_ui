@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Прегледувач</string>
+    <string name="download">Преземи</string>
+    <string name="download_error">Грешка при преземањето на датотеката</string>
+    <string name="download_successful">Превземи успешно</string>
+    <string name="find_in_page">Најдете на страницата</string>
+    <string name="open_with">Отвори со…</string>
+    <string name="pdf_document">ПДФ-документ</string>
+    <string name="print">Печати</string>
+    <string name="share">Сподели</string>
+</resources>

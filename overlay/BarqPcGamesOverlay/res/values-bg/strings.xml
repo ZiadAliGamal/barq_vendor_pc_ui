@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Информация за приложението</string>
+    <string name="action_key_mapper">Картина на клавиатурата за игри</string>
+    <string name="action_play">Пускане</string>
+    <string name="action_uninstall">Деинсталиране</string>
+    <string name="app_name">Игри</string>
+    <string name="cannot_open">%1$s не може да се отвори.</string>
+    <string name="channel_notices">Запазени записи</string>
+    <string name="channel_recording">Записът на последните моменти се изпълнява</string>
+    <string name="empty_library">Все още няма игри. Игрите, които инсталирате от Play Store или в контейнер за Linux, се показват тук.</string>
+    <string name="empty_search">Няма мачове от играта „%1$s“.</string>
+    <string name="hint_options">Опции</string>
+    <string name="hint_search">Търсене</string>
+    <string name="length_minutes">%1$d мин</string>
+    <string name="length_seconds">%1$d секунди</string>
+    <string name="replay_chip_off">Запис на последните моменти изключено</string>
+    <string name="replay_chip_on">Запис на последните моменти</string>
+    <string name="replay_failed">Преиграване спря. Включете отново, за да запазите записа.</string>
+    <string name="replay_length">Продължителност</string>
+    <string name="replay_length_capped">Без памет при тази резолюция позволява до %1$s, така че възпроизвеждането поддържа %1$s.</string>
+    <string name="replay_length_custom">Друга дължина (1:30 или 1,5)</string>
+    <string name="replay_length_min">Най-краткото преиграване е %1$d секунди.</string>
+    <string name="replay_length_wrong">Въведете минути и секунди, като например 1:30 или минути, като 1,5.</string>
+    <string name="replay_max_length">При тази резолюция възпроизвеждането може да продължи до %1$s.</string>
+    <string name="replay_no_encoder">Възпроизвеждането се нуждае от видеокодера на графичната карта, който този компютър няма или не е изключен.</string>
+    <string name="replay_recording_text">Запазване на последното %1$s.</string>
+    <string name="replay_recording_title">Записът на последните моменти е включен</string>
+    <string name="replay_resolution">Разделителна способност</string>
+    <string name="replay_restarted">Перапіска пачалася спачатку з новых налад.</string>
+    <string name="replay_save">Запазване на записа</string>
+    <string name="replay_save_failed">Възпроизвеждането не може да бъде запазено. Опитайте отново.</string>
+    <string name="replay_saved">Възпроизвеждането е запазено във филми/преигравания.</string>
+    <string name="replay_status_off">Записът на последните моменти е изключен.</string>
+    <string name="replay_status_recording">Възпроизвеждането е включено. Запазете го оттук или от известието му.</string>
+    <string name="replay_summary">Запазва последните моменти от екрана и звука, готови за запазване във филми/преиграния.</string>
+    <string name="replay_title">Запис на последните моменти</string>
+    <string name="replay_turn_off">Изключване</string>
+    <string name="replay_turn_on">Включване</string>
+    <string name="resolution_screen">Екран</string>
+    <string name="search_hint">Име на играта</string>
+    <string name="shelf_android">Игри с Android</string>
+    <string name="shelf_linux">Игри с Linux</string>
+</resources>

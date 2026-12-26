@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Rhagor o ddewisiadau</string>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_activity_chooser_view_see_all">Gweld y cwbl</string>
+    <string name="abc_activitychooserview_choose_application">Dewis ap</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="call_notification_answer_action">Ateb</string>
+    <string name="call_notification_answer_video_action">Fideo</string>
+    <string name="call_notification_decline_action">Gwrthod</string>
+    <string name="list_item_text_back_camera">Camera cefn</string>
+    <string name="list_item_text_front_camera">Camera blaen</string>
+    <string name="search_menu_title">Chwilio</string>
+</resources>

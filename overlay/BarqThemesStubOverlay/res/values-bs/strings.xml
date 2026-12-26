@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavanda</string>
+    <string name="bundle1_color_name">Ugljeđivanje</string>
+    <string name="bundle2_color_name">Papir</string>
+    <string name="bundle3_color_name">Sunce</string>
+    <string name="default_color_name">Klasično</string>
+    <string name="fruit1_color_name">Žuto i crveno dvobojno</string>
+    <string name="fruit2_color_name">Zelena i narandžasta dvobojka</string>
+    <string name="fruit3_color_name">Plavo i zeleno dvobojno</string>
+    <string name="fruit4_color_name">Svetlo ljubičasto i plavo dvobojno</string>
+    <string name="fruit5_color_name">Ružičasto i indigo dvobojno</string>
+    <string name="lemongrass_color_name">Limengras</string>
+    <string name="obsidian_color_name">Opsidijan</string>
+    <string name="peony_color_name">Pionir</string>
+    <string name="porcelain_color_name">Porcelan</string>
+    <string name="red_color_name">Berry crveno</string>
+    <string name="wht_color_name">Magla</string>
+</resources>

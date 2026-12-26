@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Udklipsholder</string>
+    <string name="back">Tilbage</string>
+    <string name="clear_all">Ryd alt</string>
+    <string name="copied">Indsæt den med Ctrl+V.</string>
+    <string name="empty_hint">Kopier en tekst eller et billede, og den vises her.</string>
+    <string name="empty_title">Intet er kopieret endnu</string>
+    <string name="history_size">Udklipsholderens størrelse</string>
+    <string name="history_size_hint">Ældre elementer fjernes, når historikken er fuld.</string>
+    <string name="history_size_items">%1$d elementer</string>
+    <string name="image">Billede</string>
+    <string name="panel_title">Udklipsholder</string>
+    <string name="remove">Fjern</string>
+    <string name="settings">Indstillinger</string>
+</resources>

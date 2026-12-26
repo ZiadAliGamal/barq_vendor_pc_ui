@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Sta microG Companion toe om apps te installeren die zijn gedownload van %1$s</string>
+    <string name="app_install_needs_permissions_title">App-installatie</string>
+    <string name="app_install_not_remind_again">Houd deze selectie en vraag het niet opnieuw</string>
+    <string name="app_install_refuse_permission_remind">Als je het afwijst, mislukt de installatie van de app.</string>
+    <string name="app_install_refuse_permission_remind_sub">Je kunt de vergunningenstatus op elk moment wijzigen in microG-serviceinstellingen.</string>
+    <string name="billing_permission_desc">Hiermee kan de gebruiker items kopen via Google Play vanuit deze app.</string>
+    <string name="billing_permission_label">Google Play-facturatieservice</string>
+    <string name="download_notification_attachment_file">Aanvullende bestanden voor %s</string>
+    <string name="error_network">Niet verbonden met internet. Zorg dat wifi of mobiel netwerk aanstaat en probeer het opnieuw.</string>
+    <string name="error_passwd">Het door jou opgegeven wachtwoord is onjuist.</string>
+    <string name="error_unknown">Onbekende fout, verlaat en probeer het opnieuw.</string>
+    <string name="installer_dependency_noun">Vereiste componenten voor %s</string>
+    <string name="installer_notification_channel_description">Toont app- en componentinstallatievoortgang, succesvolle en falende berichten.</string>
+    <string name="installer_notification_channel_name">App- en componentinstallatie</string>
+    <string name="installer_notification_progress_failed">Kan %s niet installeren</string>
+    <string name="installer_notification_progress_splitinstall_click_install">Klik om de componenten te installeren die vereist zijn door %s</string>
+    <string name="installer_notification_progress_splitinstall_commiting">Vereiste componenten installeren voor %s</string>
+    <string name="installer_notification_progress_splitinstall_downloading">Vereiste componenten downloaden voor %s</string>
+    <string name="pay_disabled">Betalen is momenteel niet mogelijk</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">अ‍ॅप माहिती</string>
+    <string name="action_key_mapper">खेळांसाठी कीबोर्ड मॅपिंग</string>
+    <string name="action_play">प्ले करा</string>
+    <string name="action_uninstall">अनइंस्टॉल करा</string>
+    <string name="app_name">गेम</string>
+    <string name="cannot_open">%1$s उघडू शकला नाही.</string>
+    <string name="channel_notices">सेव्ह केलेले रेकॉर्डिंग</string>
+    <string name="channel_recording">शेवटच्या क्षणांचे रेकॉर्डिंग चालू आहे</string>
+    <string name="empty_library">अद्याप कोणतेही खेळ नाहीत. प्ले स्टोअरमधून किंवा लिनक्स कंटेनरमध्ये तुम्ही खेळ इंस्टॉल करा.</string>
+    <string name="empty_search">कोणताही गेम सामना \"%1$s\" नाही.</string>
+    <string name="hint_options">पर्याय</string>
+    <string name="hint_search">शोधा</string>
+    <string name="length_minutes">%1$d मिनिटे</string>
+    <string name="length_seconds">%1$d सेकंद</string>
+    <string name="replay_chip_off">शेवटचे क्षण रेकॉर्ड करणे</string>
+    <string name="replay_chip_on">शेवटच्या क्षणांचे रेकॉर्डिंग</string>
+    <string name="replay_failed">रिप्ले थांबवा. रेकॉर्डिंग सुरू ठेवण्यासाठी ते पुन्हा सुरू करा.</string>
+    <string name="replay_length">कालावधी</string>
+    <string name="replay_length_capped">या रिझोल्यूशनवरील मेमरी %1$s पर्यंत विनामूल्य आहे, म्हणून रीप्ले %1$s ठेवते.</string>
+    <string name="replay_length_custom">इतर लांबी (1:30 किंवा 1,5)</string>
+    <string name="replay_length_min">सर्वात लहान रीप्ले %1$d सेकंद आहे.</string>
+    <string name="replay_length_wrong">मिनिट आणि सेकंद टाइप करा, जसे की 1:30, किंवा मिनिटे, जसे की 1,5.</string>
+    <string name="replay_max_length">या रिझोल्यूशनमध्ये, रीप्ले %1$s पर्यंत राहू शकतो.</string>
+    <string name="replay_no_encoder">रिप्लेला ग्राफिक्स कार्डचा व्हिडिओ एन्कोडर आवश्यक आहे, जो या पीसीमध्ये नाही किंवा बंद केला आहे.</string>
+    <string name="replay_recording_text">शेवटचा %1$s ठेवा.</string>
+    <string name="replay_recording_title">शेवटच्या क्षणांचे रेकॉर्डिंग सुरू आहे</string>
+    <string name="replay_resolution">रेझोल्यूशन</string>
+    <string name="replay_restarted">नवीन सेटिंग्ज वापरून पुन्हा सुरू केले.</string>
+    <string name="replay_save">रेकॉर्डिंग सेव्ह करा</string>
+    <string name="replay_save_failed">रिप्ले सेव्ह करता आला नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="replay_saved">चित्रपट/रिप्लेमध्ये सेव्ह केलेले रीप्ले करा.</string>
+    <string name="replay_status_off">शेवटच्या क्षणांचे रेकॉर्डिंग बंद आहे.</string>
+    <string name="replay_status_recording">Replay सुरू आहे. ते इथून किंवा त्याच्या नोटिफिकेशनमधून सेव्ह करा.</string>
+    <string name="replay_summary">स्क्रीनचा शेवटचा क्षण आणि आवाज, चित्रपट / रीप्लेमध्ये सेव्ह करण्यासाठी सज्ज आहे.</string>
+    <string name="replay_title">शेवटच्या क्षणांची रेकॉर्डिंग</string>
+    <string name="replay_turn_off">बंद करा</string>
+    <string name="replay_turn_on">सुरू करा</string>
+    <string name="resolution_screen">स्क्रीन</string>
+    <string name="search_hint">खेळाचे नाव</string>
+    <string name="shelf_android">Android गेम्स</string>
+    <string name="shelf_linux">लिनक्स गेम्स</string>
+    <string name="source_linux">लिनक्स, %1$s</string>
+</resources>

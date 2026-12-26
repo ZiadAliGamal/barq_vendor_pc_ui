@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">已安裝的語音庫數量</string>
+    <string name="current_tts_locale">默認語音</string>
+    <string name="engine_settings">eSpeak 文字轉語音 (TTS) 設置</string>
+    <string name="error_message">很抱歉，eSpeak 啓動失敗。</string>
+    <string name="installing_voice_data">正在安裝語音數據...</string>
+    <string name="loading">正在加載，請稍候...</string>
+    <string name="sample_text">正在朗讀的是%s的語音示例</string>
+    <string name="set_default_message">未將 eSpeak 設置為文字轉語音的默認引擎。</string>
+    <string name="setting_default_pitch">默認聲調</string>
+    <string name="setting_default_rate">語速倍數</string>
+    <string name="tts_settings">文字轉語音 (TTS) 常規設置</string>
+    <string name="tts_settings_label">eSpeak 文字轉語音 (TTS) 設置</string>
+    <string name="voice_data_failed_message">eSpeak 無法安裝語音數據。請檢查您的 SD 卡。</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">Откажи</string>
+    <string name="charging_control_notification_channel">Контрола пуњења</string>
+    <string name="charging_control_notification_content_limit">Батерија ће бити напуњена на %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">Батерија се пуни на %1$d%%</string>
+    <string name="charging_control_notification_content_target">Батерија ће бити потпуно напуњена на %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Батерија се пуни</string>
+    <string name="charging_control_notification_title">Контрола пуњења</string>
+    <string name="charging_speed">Брзина пуњења</string>
+    <string name="charging_speed_fast">Брза</string>
+    <string name="charging_speed_slow">Спора</string>
+    <string name="charging_speed_super_fast">Супер брзо</string>
+    <string name="keyhandler_name_apps">Апликације</string>
+    <string name="keyhandler_name_input">Унос</string>
+    <string name="keyhandler_name_settings">Подешавања</string>
+</resources>

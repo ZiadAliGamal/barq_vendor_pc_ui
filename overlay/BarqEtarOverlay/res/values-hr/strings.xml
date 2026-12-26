@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Izvoz svih događaja iz kalendara u.ics datoteku</string>
+    <string name="cal_export_calendar_title">Izvoz kalendara</string>
+    <string name="cal_export_select_calendar_title">Odaberite kalendar za izvoz</string>
+    <string name="color_picker_default_title">Odaberite boju</string>
+    <string name="color_swatch_description">Boja %1$d</string>
+    <string name="color_swatch_description_selected">Odabrana je boja %1$d</string>
+    <string name="custom_reminder_title">Postavite vrijeme podsjetnika</string>
+    <string name="event_status_canceled">Otkazano</string>
+    <string name="event_status_confirmed">Potvrđeno</string>
+    <string name="event_status_none">Nema statusa</string>
+    <string name="event_status_tentative">Privremena</string>
+    <string name="month_widget_description">Prikazuje trenutni mjesec s pokazateljima događaja</string>
+    <string name="month_widget_label">Prikaz mjeseca kalendara</string>
+    <string name="mtrl_button_collapsed_content_description">Sažeto</string>
+    <string name="mtrl_button_expanded_content_description">Prošireno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Dodatni izbornik</string>
+    <string name="nav_rail_collapsed_a11y_label">Sažeto</string>
+    <string name="nav_rail_expanded_a11y_label">Prošireno</string>
+    <string name="preferences_menu_about_lineage">O kalendaru</string>
+    <string name="preferences_staggered_display_summary">Prikaz nepredviđenih događaja u postupnom izgledu</string>
+    <string name="preferences_staggered_display_title">Stagerirani zaslon</string>
+    <string name="preferences_view_switch_buttons">Prikaži gumbe na alatnoj traci</string>
+    <string name="preferences_view_switch_buttons_summary">Prebacivanje između prikaza dana, tjedna i mjeseca jednim dodirom (mjeseci se prekidaju u naslovu)</string>
+    <string name="reminder_after">%1$s nakon</string>
+    <string name="reminder_before">%1$s prije</string>
+    <string name="reminder_email">E-pošta</string>
+    <string name="reminder_email_suffix">kao e-pošta</string>
+    <string name="reminder_notification">Obavijest</string>
+    <string name="reminder_unit_days">Dani</string>
+    <string name="reminder_unit_hours">h</string>
+    <string name="reminder_unit_minutes">Minute</string>
+    <string name="reminder_unit_weeks">tjedna</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Kalendar zahtijeva dozvole za čitanje i pisanje kalendara da bi ispravno funkcionirao. Pokušajte ponovo.</string>
+    <string name="week_start_locale_default">Lokalno zadano</string>
+    <string name="week_widget_description">Prikazuje tekući tjedan s vremenom događaja i detaljima</string>
+    <string name="week_widget_label">Prikaz tjedna kalendara</string>
+    <string name="widget_configure_description">Odaberite kalendare čije događaje treba prikazati u ovom widgetu:</string>
+    <string name="widget_configure_title">Widget kalendari</string>
+    <string name="widget_event_overflow">i još %d</string>
+</resources>

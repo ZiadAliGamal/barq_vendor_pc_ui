@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ବ୍ସ</string>
+    <string name="custom_n">କଷ୍ଟମ୍ %1$d</string>
+    <string name="device_line_out">ରେଖା ବାହାର୍ କରନ୍ତୁ</string>
+    <string name="devices">ଡିଭାଇସଗୁଡ଼ିକ</string>
+    <string name="multimedia">ବହୁମାଧ୍ଯମ</string>
+    <string name="picker_title">ମାଧ୍ୟମ ପ୍ରଭାବ ନିୟନ୍ତ୍ରଣ ପ୍ୟାନେଲ</string>
+    <string name="remove_custom_preset_warning_message">ଆପଣ %1$sକୁ କାଢ଼ି ଦେବାକୁ ଚାହୁଁଛନ୍ତି?</string>
+    <string name="rename">ରିନେମ କରନ୍ତୁ</string>
+    <string name="snack_bar_not_default">AudioFX ଆପଣଙ୍କ ଡିଫଲ୍ଟ ପ୍ରଭାବ ନିୟନ୍ତ୍ରଣ ପ୍ୟାନେଲ ନୁହଁ।</string>
+    <string name="snack_bar_not_default_not_now">ଏବେ ନୁହେଁ</string>
+    <string name="snack_bar_not_default_set">ଡିଫଲ୍ଟ ସେଟ୍ କରନ୍ତୁ</string>
+    <string name="virtualizer">ଭ୍ୟୁଲାଇଜର</string>
+</resources>

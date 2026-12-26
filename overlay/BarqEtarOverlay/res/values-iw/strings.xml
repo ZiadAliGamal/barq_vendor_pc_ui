@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">בחירת צבע</string>
+    <string name="color_swatch_description">צבע %1$d</string>
+    <string name="color_swatch_description_selected">צבע %1$d שנבחר</string>
+    <string name="custom_reminder_label">מותאם אישית…</string>
+    <string name="custom_reminder_title">הגדרת זמן תזכורת</string>
+    <string name="event_status_canceled">בוטלה</string>
+    <string name="event_status_confirmed">יש אישור</string>
+    <string name="event_status_label">סטטוס</string>
+    <string name="event_status_none">אין מצב</string>
+    <string name="event_status_tentative">לא סופי</string>
+    <string name="mtrl_button_collapsed_content_description">מכווץ</string>
+    <string name="mtrl_button_expanded_content_description">מורחב</string>
+    <string name="mtrl_button_overflow_icon_content_description">אפשרויות נוספות</string>
+    <string name="nav_rail_collapsed_a11y_label">מכווץ</string>
+    <string name="nav_rail_expanded_a11y_label">מורחב</string>
+    <string name="reminder_after">%1$s לאחר</string>
+    <string name="reminder_alarm">שעון מעורר</string>
+    <string name="reminder_before">%1$s לפני</string>
+    <string name="reminder_email">אימייל</string>
+    <string name="reminder_email_suffix">כדוא\"ל</string>
+    <string name="reminder_notification">התראה</string>
+    <string name="reminder_unit_days">ימים</string>
+    <string name="reminder_unit_hours">שעות</string>
+    <string name="reminder_unit_minutes">דקות</string>
+    <string name="reminder_unit_weeks">שבועות</string>
+    <string name="widget_configure_description">יש לבחור את לוחות השנה שיש להציג את האירועים שלהם בווידג\'ט הזה:</string>
+    <string name="widget_configure_title">לוחות שנה של ווידג\'טים</string>
+</resources>

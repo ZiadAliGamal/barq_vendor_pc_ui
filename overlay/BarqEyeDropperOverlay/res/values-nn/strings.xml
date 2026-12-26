@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_apply_button_text">Stadfest</string>
+    <string name="color_picker_description">Letval</string>
+    <string name="color_picker_move_down_button_text">Flytt ned ein piksel</string>
+    <string name="color_picker_move_left_button_text">Flytt venstre ein piksel</string>
+    <string name="color_picker_move_right_button_text">Flytt høgre ein piksel</string>
+    <string name="color_picker_move_up_button_text">Flytt opp ein piksel</string>
+    <string name="color_picker_selected_color_description">Farge %1$s</string>
+    <string name="in_progress">Pågår</string>
+    <string name="indeterminate">Justert kontrollert</string>
+    <string name="not_selected">Ikkje valt</string>
+    <string name="selected">Valt</string>
+    <string name="state_empty">Tomt</string>
+    <string name="state_off">Av</string>
+    <string name="state_on">På</string>
+    <string name="switch_role">Byt</string>
+    <string name="template_percent">%1$d prosent.</string>
+</resources>

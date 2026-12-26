@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="clock_color_title">Dath</string>
+    <string name="copy">Dèan lethbhreac</string>
+    <string name="dialog_permissions_ask">Faighnich dhìom a-rithist</string>
+    <string name="dialog_permissions_settings">Roghainnean</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="material_slider_value">Luach</string>
+    <string name="more_options">Barrachd roghainnean</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="night_mode_brightness_text_title">Soilleireachd</string>
+    <string name="night_mode_enabled_title">An comas</string>
+    <string name="not_set">Cha deach a shuidheachadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="screensaver_change_settings">Roghainnean</string>
+    <string name="screensaver_preview">Ro-sheall</string>
+    <string name="selected">_Tagh</string>
+    <string-array name="clock_color_entries">
+        <item>Geal</item>
+        <item>Dearg</item>
+        <item>Uaine</item>
+        <item>Gorm</item>
+    </string-array>
+</resources>

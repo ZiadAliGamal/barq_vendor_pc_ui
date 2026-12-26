@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analitiese dial met groot getalle</string>
+    <string name="clock_bignum_name">Groot getalle</string>
+    <string name="clock_calligraphy_description">Italiaanse serif syfers</string>
+    <string name="clock_calligraphy_name">Calligrafie</string>
+    <string name="clock_growth_description">Lang syfers met stensilsnitte</string>
+    <string name="clock_growth_name">Stensilstyl</string>
+    <string name="clock_inflate_description">Ronde oorvleueling syfers</string>
+    <string name="clock_inflate_name">Ballonstyl</string>
+    <string name="clock_metro_description">Wyse getrek as transitolyne</string>
+    <string name="clock_metro_name">Openbare vervoer</string>
+    <string name="clock_numoverlap_description">Groot oorvleueling syfers in twee kleure</string>
+    <string name="clock_numoverlap_name">Oorvleueling</string>
+    <string name="clock_weather_description">Tyd met die datum en die weer</string>
+    <string name="clock_weather_name">Weer</string>
+</resources>

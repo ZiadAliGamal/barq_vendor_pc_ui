@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_log_error">儲存 logcat 出錯</string>
+    <string name="export_log_success">成功儲存了 Logcat</string>
+    <string name="pref_export_log_summary">建立對除錯有幫助的 logcat 輸出檔案。小心，它可能包含敏感資訊！</string>
+    <string name="pref_export_log_title">除錯日誌</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="double_tap_to_seek_enabled_description">Tvísmella á vinstri eða hægri hlið myndbandsins til að sleppa aftur eða áfram</string>
+    <string name="double_tap_to_seek_enabled_title">Virkja tvísmella til að leita</string>
+    <string name="double_tap_to_seek_seconds_description">Sekúndur til að sleppa þegar þú smellir á myndbandið</string>
+    <string name="double_tap_to_seek_seconds_title">Tvísmella til að leita að tímalengd</string>
+    <string name="edge_tap_navigation_enable_title">Kveikja á flakki</string>
+    <string name="edge_tap_navigation_enabled_description">Pikkaðu til vinstri eða hægri á skjánum til að fletta á milli fjölmiðla</string>
+    <string name="general_header">Almennt</string>
+    <string name="hide_native_seek_buttons_description">Fela aftursenda og flýtihnappa úr myndbandsspilarastýringunum</string>
+    <string name="hide_native_seek_buttons_title">Fela innfædda leitarhnappa</string>
+    <string name="library_title">Safn</string>
+    <string name="motion_photo_show_photo">Sýna mynd</string>
+    <string name="motion_photo_show_video">Sýna myndskeið</string>
+    <string name="remember_video_playback_position_enabled_description">Endurtaka myndskeið úr síðustu stöðvunarstöðu</string>
+    <string name="remember_video_playback_position_enabled_title">Muna endurgreiðslustöðu</string>
+    <string name="title_activity_settings">Stillingar</string>
+    <string name="video_header">Myndsímtal</string>
+    <string name="warning_bin_time_period">Skrám verður eytt varanlega eftir 30 daga.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d atriði</item>
+        <item quantity="other">%d atriði</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Ertu viss um að þú viljir eyða þessari skrá varanlega?</item>
+        <item quantity="other">Ertu viss um að þú viljir eyða %d skrám varanlega?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Skrá eytt varanlega</item>
+        <item quantity="other">%d skrám eytt varanlega</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Ekki tókst að eyða skránni varanlega</item>
+        <item quantity="other">%d skrár var ekki hægt að eyða varanlega</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ertu viss um að þú viljir færa eina skrá í ruslið?</item>
+        <item quantity="other">Ertu viss um að þú viljir færa %d skrár í ruslið?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Skrá flutt í ruslið</item>
+        <item quantity="other">%d skrár fluttar í ruslið</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Ekki tókst að færa skrána í ruslið</item>
+        <item quantity="other">%d skrár voru ekki færðar í ruslið</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Ertu viss um að þú viljir endurheimta eina skrá úr rusli?</item>
+        <item quantity="other">Ertu viss um að þú viljir endurheimta %d skrár úr rusli?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Skrá endurheimt úr rusli</item>
+        <item quantity="other">%d skrár endurheimtar úr rusli</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Ekki tókst að endurheimta skrána úr rusli</item>
+        <item quantity="other">Ekki var hægt að endurheimta %d skrár úr rusli</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d valin(n)</item>
+        <item quantity="other">%d valin(n)</item>
+    </plurals>
+</resources>

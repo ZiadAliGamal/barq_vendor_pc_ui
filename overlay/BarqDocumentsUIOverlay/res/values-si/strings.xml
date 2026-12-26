@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">බාගනිමින්...</string>
+    <string name="file_operation_rejected_m3">ක්‍රියාවට සහාය නොදේ</string>
+    <string name="menu_add_shortcut">දියත් කරන්නා කෙටි කරන්න</string>
+    <string name="no_results_m3">ගැළපෙන ප්‍රතිඵල නැත</string>
+    <string name="sync_error_description_m3">සමමුහුර්ත කළ නොහැකි විය</string>
+    <string name="synced_description_m3">සංශ්ලේෂණය</string>
+    <string name="upload_description_m3">සමමුහුර්ත කිරීමට ලබා ගත හැකිය</string>
+    <string name="uploading_description_m3">උඩුගත කරමින්...</string>
+</resources>

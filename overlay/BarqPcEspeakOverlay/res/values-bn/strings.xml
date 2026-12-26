@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ভয়েস ইনস্টল করা হয়েছে</string>
+    <string name="current_tts_locale">ডিফল্ট ভয়েস</string>
+    <string name="engine_settings">eSpeak TTS সেটিংস</string>
+    <string name="error_message">দুঃখিত, eSpeak শুরু করতে ব্যর্থ হয়েছে।</string>
+    <string name="installing_voice_data">ভয়েস ডেটা ইনস্টল করা হচ্ছে…</string>
+    <string name="loading">লোড হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন…</string>
+    <string name="sample_text">এটি %s-এ কথিত পাঠ্যের একটি নমুনা</string>
+    <string name="set_default_message">eSpeak আপনার ডিফল্ট টেক্সট-টু-স্পিচ ইঞ্জিন হিসেবে সেট করা নেই।</string>
+    <string name="setting_default_pitch">পিচ</string>
+    <string name="setting_default_rate">স্পিচ রেট</string>
+    <string name="tts_settings">জেনারেল টিটিএস সেটিংস</string>
+    <string name="tts_settings_label">eSpeak TTS সেটিংস</string>
+    <string name="voice_data_failed_message">eSpeak ভয়েস ডেটা ইনস্টল করতে ব্যর্থ হয়েছে। অনুগ্রহ করে আপনার এসডি কার্ড চেক করুন।</string>
+</resources>

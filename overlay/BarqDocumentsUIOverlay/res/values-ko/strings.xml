@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">다운로드 중...</string>
+    <string name="file_operation_rejected_m3">지원하지 않는 작업</string>
+    <string name="no_results_m3">일치하는 결과 없음</string>
+    <string name="sync_error_description_m3">동기화할 수 없음</string>
+    <string name="synced_description_m3">동기화됨</string>
+    <string name="upload_description_m3">동기화 가능</string>
+    <string name="uploading_description_m3">업로드 중...</string>
+</resources>

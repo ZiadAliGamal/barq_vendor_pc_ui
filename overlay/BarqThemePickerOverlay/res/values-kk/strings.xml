@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">оралу</string>
+    <string name="accessibility_close_overlay_box_description">артқа</string>
+    <string name="clock_default_name">Әдепкі</string>
+    <string name="dest_title">Бағыт атауы</string>
+    <string name="manage_windows_icon_text">%1$d терезесін ашу</string>
+    <string name="mtrl_button_collapsed_content_description">Жиылды</string>
+    <string name="mtrl_button_expanded_content_description">Жайылды</string>
+    <string name="mtrl_button_overflow_icon_content_description">Қосымша мәзір</string>
+    <string name="nav_rail_collapsed_a11y_label">Жиылды</string>
+    <string name="nav_rail_expanded_a11y_label">Жайылды</string>
+</resources>

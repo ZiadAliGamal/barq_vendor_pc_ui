@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Privremena memorija</string>
+    <string name="back">Nazad</string>
+    <string name="clear_all">Obriši sve</string>
+    <string name="copied">Kopiraj. Zalepite ga pomoću Ctrl+V.</string>
+    <string name="empty_hint">Kopirajte tekst ili sliku i ona se pojavljuje ovde.</string>
+    <string name="empty_title">Još ništa nije kopirano</string>
+    <string name="history_size">Veličina istorije klipa</string>
+    <string name="history_size_hint">Stariji predmeti se uklanjaju kada je istorija puna.</string>
+    <string name="history_size_items">%1$d stavki</string>
+    <string name="image">Slika</string>
+    <string name="panel_title">Privremena memorija</string>
+    <string name="remove">Ukloni</string>
+    <string name="settings">Podešavanja</string>
+</resources>

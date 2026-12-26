@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_version">ເວີຊັນ: %s</string>
+    <string name="backup_app_no_data">ແອັບບໍ່ມີຂໍ້ມູນສໍາລັບສໍາຮອງສໍາຮອງຂໍ້ມູນ</string>
+    <string name="backup_app_not_yet_backed_up">ກໍາລັງສະແດງຂໍ້ມູນຂໍ້ມູນ…</string>
+    <string name="backup_app_quota_exceeded">ເພີ່ມເຕີມຫນ້າຈໍສໍາຮອງແລ້ວ</string>
+    <string name="backup_app_was_stopped">ບໍ່ສາມາດສໍາຮອງຂໍ້ມູນເນື່ອງຈາກບໍ່ໄດ້ໃຊ້ໄດ້ຫຼ້າສຸດ</string>
+    <string name="backup_call_log">ປະຫວັດການໂທ</string>
+    <string name="backup_contacts">ລາຍຊື່ລາຍຊື່ຕິດຕໍ່ທັງຫມົດ</string>
+    <string name="backup_settings">ການຕັ້ງຄ່າອຸປະກອນ</string>
+    <string name="backup_sms">ຂໍ້ຂໍ້ມູນຂໍ້ຄວາມ SMS</string>
+    <string name="current_destination_string">ສະຖານະ ແລະ ການຕັ້ງຄ່າການສໍາຮອງ</string>
+    <string name="data_management_label">ສໍາຮອງຂໍ້ມູນສໍາຮອງ Seedvault</string>
+    <string name="mtrl_button_collapsed_content_description">ຫຍໍ້ແລ້ວ</string>
+    <string name="mtrl_button_expanded_content_description">ຂະຫຍາຍແລ້ວ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ເມ​ນູລົ້ນ</string>
+    <string name="nav_back">ນຳທາງກັບຄືນ</string>
+    <string name="nav_rail_collapsed_a11y_label">ຫຍໍ້ແລ້ວ</string>
+    <string name="nav_rail_expanded_a11y_label">ຂະຫຍາຍແລ້ວ</string>
+    <string name="restore_app_not_yet_backed_up">ຍັງບໍ່ຮອງຮັບຂໍ້ມູນແລ້ວ</string>
+    <string name="restore_app_was_stopped">ບໍ່ຖືກຮອງຮັບຂໍ້ມູນເນື່ອງຈາກບໍ່ໄດ້ໃຊ້ໄດ້ຫຼ້າສຸດ</string>
+    <string name="restore_installing_error_message">ສາມາດກູ້ຄືນຂໍ້ມູນເພື່ອຕິດຕັ້ງແອັບແລ້ວ.ແຕະແອັບບໍ່ສໍາເລັດເພື່ອพยายามຕິດຕັ້ງຂໍ້ມູນມືກ່ອນນີ້.</string>
+    <string name="restore_installing_error_title">ບໍ່ຖືກຕິດຕັ້ງແອັບບໍ່ໄດ້</string>
+    <string name="restore_installing_tap_to_install">ແຕະເພື່ອຕິດຕັ້ງ</string>
+    <string name="restore_restoring_error_message">ທ່ານສາມາດຕິດຕັ້ງແອັບນີ້ອັດຕະໂນມັດຄືນຂໍ້ມູນຄືນຂໍ້ມູນ (ເມື່ອເປີດການນໍາໃຊ້).</string>
+    <string name="restore_restoring_error_title">ບໍ່ສາມາດກູ້ຄືນແອັບໄດ້</string>
+    <string name="settings_backup_nothing_selected_text">ທ່ານບໍ່ໄດ້ເລືອກບໍ່ໄດ້ສໍາເລັດເພື່ອສໍາຮອງຂໍ້ມູນ. ທໍາອິດເປີດເປີດ \"ສໍາຮອງແອັບຂອງຂ້ອຍ\" ຫຼື \"ສໍາຮອງໄຟລ໌ຂອງຂ້ອຍ\".</string>
+    <string name="settings_backup_nothing_selected_title">ບໍ່ມີພື້ນທີ່ສໍາເລັດແລ້ວ</string>
+</resources>

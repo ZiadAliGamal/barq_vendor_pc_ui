@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Sbaleno</string>
+    <string name="mtrl_button_expanded_content_description">Rozbaleno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozbalovací nabídka</string>
+    <string name="nav_rail_collapsed_a11y_label">Sbaleno</string>
+    <string name="nav_rail_expanded_a11y_label">Rozbaleno</string>
+    <string name="settings_backup_nothing_selected_text">Nevybrali jste nic k zálohování. Nejprve zapněte zálohování mých aplikací nebo zálohování mých souborů.</string>
+    <string name="settings_backup_nothing_selected_title">Nic k zálohování</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ព័ត៌មាន​កម្មវិធី</string>
+    <string name="action_key_mapper">ការ ផ្គូផ្គង ក្ដារ ចុច សម្រាប់ ល្បែង</string>
+    <string name="action_play">ចាក់</string>
+    <string name="action_uninstall">លុប</string>
+    <string name="app_name">ហ្គេម</string>
+    <string name="cannot_open">មិនអាចបើក %1$sបានទេ។</string>
+    <string name="channel_notices">បានរក្សាទុក កត់ត្រា</string>
+    <string name="channel_recording">ការថត នៃពេលចុងក្រោយ កំពុង ដំណើរការ</string>
+    <string name="empty_library">មិន ទាន់ មាន ល្បែង នៅ ឡើយ ទេ។ ល្បែង ដែល អ្នក ដំឡើង ពី ការ ទុក ការចាក់ ឬ នៅក្នុង ឧបករណ៍ផ្ទុក Linux បង្ហាញ នៅទី នេះ។</string>
+    <string name="empty_search">គ្មាន ល្បែង ផ្គូផ្គង \"%1$s\" ទេ។</string>
+    <string name="hint_options">ជម្រើស</string>
+    <string name="hint_search">ស្វែងរក</string>
+    <string name="length_minutes">%1$d នាទី</string>
+    <string name="length_seconds">%1$d វិនាទី</string>
+    <string name="replay_chip_off">ការថត នៃពេលចុងក្រោយ ត្រូវបានបិទ</string>
+    <string name="replay_chip_on">ការថត នៃពេលចុងក្រោយកំពុងបើក</string>
+    <string name="replay_failed">បាន បញ្ឈប់ ការ ចាក់ ឡើងវិញ។ បើកវា ម្ដងទៀត ដើម្បី រក្សា ការ ថត។</string>
+    <string name="replay_length">ថិរវេលា</string>
+    <string name="replay_length_capped">សតិ ឥតគិតថ្លៃ នៅ ការដោះស្រាយនេះ អនុញ្ញាតឱ្យ %1$s ឡើងវិញ រក្សា %1$s។</string>
+    <string name="replay_length_custom">ប្រវែងផ្សេងទៀត (1:30 ឬ 15)</string>
+    <string name="replay_length_min">ការ លេង ខ្លី បំផុត គឺ %1$d វិនាទី។</string>
+    <string name="replay_length_wrong">វាយ នាទី និងនាទី ដូចជា 1:30, ឬ នាទី, ដូចជា 1.5.</string>
+    <string name="replay_max_length">នៅ គុណភាព បង្ហាញ នេះ ការ លេង ឡើងវិញ អាច បន្ត ទៅ %1$s បាន។</string>
+    <string name="replay_no_encoder">លេង ឡើង វិញ ត្រូវការ អ៊ិនកូឌ័រកូដ វីដេអូ ក្រាហ្វិក ដែល កុំព្យូទ័រ នេះ មិន មាន ឬ បានបិទ។</string>
+    <string name="replay_recording_text">កំពុង រក្សា %1$s ចុងក្រោយ។</string>
+    <string name="replay_recording_title">ការថត នៃពេលចុងក្រោយ ត្រូវបានបើក</string>
+    <string name="replay_resolution">កម្រិតគុណភាព</string>
+    <string name="replay_restarted">បាន ចាប់ផ្ដើម លេង ឡើងវិញ ជាមួយ នឹង ការ កំណត់ ថ្មី ។</string>
+    <string name="replay_save">រក្សាទុកការថត</string>
+    <string name="replay_save_failed">មិនអាច រក្សាទុក ការ ចាក់ ឡើងវិញ បានទេ ។ សូមព្យាយាម ម្ដងទៀត។</string>
+    <string name="replay_saved">ចាក់ ឡើងវិញ បានរក្សាទុក នៅ ក្នុង ភាពយន្ត/ចាក់ ឡើងវិញ។</string>
+    <string name="replay_status_off">ការថត នៃពេលចុងក្រោយ ត្រូវបានបិទ។</string>
+    <string name="replay_status_recording">ចាក់ឡើង វិញត្រូវបានបើក។ រក្សាទុកវាពី ទីនេះ ឬពីការជូនដំណឹង របស់វា។</string>
+    <string name="replay_summary">រក្សា រយៈពេល ចុងក្រោយ នៃ អេក្រង់ និង សំឡេង រួចរាល់ ក្នុងការ រក្សាទុក នៅក្នុង ភាពយន្ត/ចាក់ ឡើងវិញ។</string>
+    <string name="replay_title">កំពុងថត នៃពេលចុងក្រោយ</string>
+    <string name="replay_turn_off">បិទ</string>
+    <string name="replay_turn_on">បើក</string>
+    <string name="resolution_screen">អេក្រង់</string>
+    <string name="search_hint">ឈ្មោះ ល្បែង</string>
+    <string name="shelf_android">ល្បែងស្ប៉ត</string>
+    <string name="shelf_linux">ល្បែង Linux</string>
+    <string name="source_linux">លីនុច %1$s</string>
+</resources>

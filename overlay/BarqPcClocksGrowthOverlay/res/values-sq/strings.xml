@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Dialogu analog me numra të mëdhenj</string>
+    <string name="clock_bignum_name">Numrat e mëdhenj</string>
+    <string name="clock_calligraphy_description">Shifrat e serifit italian</string>
+    <string name="clock_calligraphy_name">Kaligrafia</string>
+    <string name="clock_growth_description">Shifrat e larta me shkurtime të stencilëve</string>
+    <string name="clock_growth_name">Stili i stencil</string>
+    <string name="clock_inflate_description">Rretho mbi shifrat e shifrave</string>
+    <string name="clock_inflate_name">Stili i balonave</string>
+    <string name="clock_metro_description">Shifrat e vizatuara si linja tranziti</string>
+    <string name="clock_metro_name">Transporti publik</string>
+    <string name="clock_numoverlap_description">Shifrat e mëdha mbi shifrat në dy ngjyra</string>
+    <string name="clock_numoverlap_name">Mbiprerja</string>
+    <string name="clock_weather_description">Koha me datën dhe motin</string>
+    <string name="clock_weather_name">Moti</string>
+</resources>

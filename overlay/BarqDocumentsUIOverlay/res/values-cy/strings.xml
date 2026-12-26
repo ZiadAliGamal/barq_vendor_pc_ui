@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="copy_completed">Copïwyd</string>
+    <string name="downloading_description_m3">Wrthi\'n lawrlwytho...</string>
+    <string name="empty_trash_banner_button">Gwagu’r sbwriel</string>
+    <string name="file_open_in_trash_dialog_restore_action_button">Adfer</string>
+    <string name="file_operation_rejected_m3">Ni chynhelir y weithred</string>
+    <string name="get_info_unknown_file_type">Anhysbys</string>
+    <string name="job_progress_item_byte_progress">%1$s o %2$s</string>
+    <string name="job_progress_item_canceled">Canslwyd</string>
+    <string name="m3_loading_indicator_content_description">Yn llwytho</string>
+    <string name="menu_move_to_trash">Symud i\'r bin sbwriel</string>
+    <string name="menu_refresh">Ail-lwytho</string>
+    <string name="menu_restore_from_trash">Adfer</string>
+    <string name="metadata_address">Lleoliad</string>
+    <string name="metadata_dimensions">Dimensiynau</string>
+    <string name="metadata_duration">Hyd</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="new_archive_file_name_2">Archif</string>
+    <string name="no_results_m3">Dim canlyniadau cyfatebol</string>
+    <string name="overwrite_file_confirmation_positive_button">Disodli</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="peek_metadata_date_modified">Dyddiad a addaswyd</string>
+    <string name="peek_metadata_header_title">Manylion</string>
+    <string name="root_trash">Sbwriel</string>
+    <string name="sort_dimension_summary">Disgrifiad</string>
+    <string name="summary_consent_ok_button">Troi ymlaen</string>
+    <string name="summary_consent_remind_later_button">Dim nawr</string>
+    <string name="sync_error_description_m3">Methu cysoni</string>
+    <string name="synced_description_m3">Wedi’i gydweddu</string>
+    <string name="upload_description_m3">Ar gael i’w gydweddu</string>
+    <string name="uploading_description_m3">Wrthi\'n uwchlwytho...</string>
+</resources>

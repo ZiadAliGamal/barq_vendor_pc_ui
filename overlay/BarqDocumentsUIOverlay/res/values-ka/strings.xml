@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">მიმდინარეობს ჩამოტვირთვა…</string>
+    <string name="file_operation_rejected_m3">მოქმედება მხარდაუჭერელია</string>
+    <string name="no_results_m3">შედეგებში არ არის დამთხვევა</string>
+    <string name="sync_error_description_m3">სინქრონიზაცია ვერ მოხერხდა</string>
+    <string name="synced_description_m3">სინქრონიზაცია</string>
+    <string name="upload_description_m3">ხელმისაწვდომია სინქრონიზაცია</string>
+    <string name="uploading_description_m3">მიმდინარეობს ატვირთვა...</string>
+</resources>

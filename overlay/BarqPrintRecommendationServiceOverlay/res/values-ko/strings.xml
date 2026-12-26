@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_vendor_fuji_xerox">후지 제록스</string>
+    <string name="plugin_vendor_konica_minolta">코니카 미놀타</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">訪問控制</string>
+    <string name="action_back">返回</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_copy">複製</string>
+    <string name="action_disconnect">斷開連線</string>
+    <string name="action_save">儲存</string>
+    <string name="app_name">遠端桌面</string>
+    <string name="channel_connected">遠端桌面連線</string>
+    <string name="channel_listening">遠端桌面已開啟</string>
+    <string name="client_unknown">未知地址</string>
+    <string name="client_user">身份：%1$s</string>
+    <string name="clients_none">當前無人連線。</string>
+    <string name="clients_title">當前已連線</string>
+    <string name="connect_no_network">此電腦未連線到網路。</string>
+    <string name="connect_text">在另一臺電腦的遠端桌面應用中輸入以下地址之一，再輸入下方的使用者名稱和密碼。</string>
+    <string name="connect_title">如何連線</string>
+    <string name="label_address">地址</string>
+    <string name="label_password">密碼</string>
+    <string name="label_password_again">再次輸入密碼</string>
+    <string name="label_port">埠</string>
+    <string name="label_user">使用者</string>
+    <string name="notification_connected">有人正在遠端使用這臺電腦</string>
+    <string name="notification_no_network">正在等待網路</string>
+    <string name="notification_on">遠端桌面已開啟</string>
+    <string name="notification_on_text">連線到 %1$s</string>
+    <string name="password_not_set">未設定。請先設定密碼再開啟遠端桌面。</string>
+    <string name="password_set">已設定</string>
+    <string name="password_text">請至少使用 %1$d 個字元。任何知道此密碼和地址的人都可以操作這臺電腦。</string>
+    <string name="password_title">遠端訪問密碼</string>
+    <string name="password_yours">你為遠端訪問設定的密碼</string>
+    <string name="status_connected">當前有人已連線。</string>
+    <string name="status_failed">無法開啟，請嘗試其他埠。</string>
+    <string name="status_listening">已開啟，正在等待連線。</string>
+    <string name="status_off">已關閉。其他電腦無法連線。</string>
+    <string name="status_starting">正在開啟</string>
+    <string name="switch_title">遠端桌面</string>
+</resources>

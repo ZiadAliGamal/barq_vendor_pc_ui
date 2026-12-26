@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">ਮਨਪਸੰਦ</string>
+    <string name="album_photos">ਫੋਟੋ</string>
+    <string name="album_reels">ਰੇਲ</string>
+    <string name="album_trash">ਰੱਦੀ</string>
+    <string name="album_videos">ਵੀਡੀਓ</string>
+    <string name="albums_title">ਐਲਬਮਾਂ</string>
+    <string name="app_name">ਗੈਲਰੀ</string>
+    <string name="app_permissions_toast">ਵਰਤੋਂਕਾਰ ਵੱਲੋਂ ਇਜਾਜ਼ਤਾਂ ਨਹੀਂ ਹਨ।</string>
+    <string name="categories_title">ਸ਼੍ਰੇਣੀਆਂ</string>
+    <string name="double_tap_to_seek_enabled_description">ਪਿੱਛੇ ਛੱਡਣ ਜਾਂ ਅੱਗੇ ਜਾਣ ਲਈ ਵੀਡੀਓ ਦੇ ਖੱਬੇ ਜਾਂ ਸੱਜੇ ਪਾਸੇ ਦਾ ਡਬਲ-ਟੈਪ ਕਰੋ</string>
+    <string name="double_tap_to_seek_enabled_title">ਖੋਜ ਕਰਨ ਲਈ ਡਬਲ-ਟੈਪ ਚਾਲੂ ਕਰੋ</string>
+    <string name="double_tap_to_seek_seconds_description">ਵੀਡੀਓ ਨੂੰ ਡਬਲ-ਟੈਪ ਕਰਨ \'ਤੇ ਨੱਚਣ ਲਈ ਸਕਿੰਟ</string>
+    <string name="double_tap_to_seek_seconds_title">ਅਵਸਥਾ ਨੂੰ ਲੱਭਣ ਲਈ ਡਬਲ-ਟੈਪ ਕਰੋ</string>
+    <string name="edge_tap_navigation_enable_title">ਕੋਨਾ ਟੈਪ ਨੈਵੀਗੇਸ਼ਨ</string>
+    <string name="edge_tap_navigation_enabled_description">ਮੀਡੀਆ ਦੇ ਵਿਚਕਾਰ ਨੈਵੀਗੇਟ ਕਰਨ ਲਈ ਸਕ੍ਰੀਨ ਦੇ ਖੱਬੇ ਜਾਂ ਸੱਜੇ ਪਾਸੇ ਟੈਪ ਕਰੋ</string>
+    <string name="file_action_add_to_favorites">ਪਸੰਦੀਦਾ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="file_action_delete_forever">ਹਮੇਸ਼ਾਂ ਲਈ ਮਿਟਾਓ</string>
+    <string name="file_action_edit">ਸੰਪਾਦਨ ਕਰੋ</string>
+    <string name="file_action_empty_trash">ਰੱਦੀ ਖਾਲੀ ਕਰੋ</string>
+    <string name="file_action_information">ਜਾਣਕਾਰੀ</string>
+    <string name="file_action_move_to_trash">ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਓ</string>
+    <string name="file_action_remove_from_favorites">ਮਨਪਸੰਦ ਤੋਂ ਹਟਾਓ</string>
+    <string name="file_action_restore_from_trash">ਰੱਦੀ ਵਿੱਚੋਂ ਮੁੜ-ਬਹਾਲ ਕਰੋ</string>
+    <string name="file_action_share">ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="file_action_undo_action">ਅਣਕੀਤਾ ਕਰੋ</string>
+    <string name="file_action_use_as">ਇਸ ਤੌਰ \'ਤੇ ਵਰਤੋਂ ਕਰੋ</string>
+    <string name="general_header">ਸਧਾਰਨ</string>
+    <string name="hide_native_seek_buttons_description">ਵੀਡੀਓ ਪਲੇਅਰ ਕੰਟਰੋਲਾਂ ਤੋਂ ਮੁੜ-ਵਿੱਚ ਅਤੇ ਤੇਜ਼ੀ ਨਾਲ ਅੱਗੇ ਜਾਣ ਵਾਲੇ ਬਟਨ ਓਹਲੇ ਕਰੋ</string>
+    <string name="hide_native_seek_buttons_title">ਮੂਲ ਸਿੱਕੇ ਬਟਨ ਓਹਲੇ ਕਰੋ</string>
+    <string name="intent_action_not_supported">ਕਾਰਵਾਈ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ।</string>
+    <string name="intent_media_not_found">ਮੀਡੀਆ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">ਕੋਈ ਸਿਸਟਮ ਕਾਸਟਪਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
+    <string name="intent_wallpaper_cannot_be_changed">ਵਾਲਪੇਪਰ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ</string>
+    <string name="library_title">ਲਾਇਬ੍ਰੇਰੀ</string>
+    <string name="manage_media_permission_message">ਆਪਣੀਆਂ ਚਿੱਤਰਾਂ ਅਤੇ ਵੀਡੀਓਆਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰਨ ਲਈ, ਐਪ ਨੂੰ ਆਪਣੀਆਂ ਮੀਡੀਆ ਫ਼ਾਈਲਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ</string>
+    <string name="manage_media_permission_title">ਮੀਡੀਆ ਇਜਾਜ਼ਤ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</string>
+    <string name="media_info_add_description_hint">ਵੇਰਵਾ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="media_info_location_loading_placeholder">ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...</string>
+    <string name="media_info_location_open_with">ਇਸ ਨਾਲ ਟਿਕਾਣਾ ਦੇਖੋ</string>
+    <string name="media_info_unknown">ਅਗਿਆਤ</string>
+    <string name="media_info_write_description_failed">ਮੀਡੀਆ ਵਰਣਨ ਨੂੰ ਬਦਲਣ ਵਿੱਚ ਅਸਫਲ ਰਿਹਾ</string>
+    <string name="motion_photo_show_photo">ਫੋਟੋ ਦਿਖਾਓ</string>
+    <string name="motion_photo_show_video">ਵਿਡੀਓ ਦਿਖਾਓ</string>
+    <string name="no_media">ਮੀਡੀਆ ਨਹੀਂ</string>
+    <string name="pick_a_media">ਮੀਡੀਆ ਚੁਣੋ</string>
+    <string name="pick_a_photo">ਫੋਟੋ ਚੁਣੋ</string>
+    <string name="pick_a_video">ਵਿਡੀਓ ਚੁਣੋ</string>
+    <string name="picker_done">ਹੋ ਗਿਆ</string>
+    <string name="reels_title">ਰੇਲ</string>
+    <string name="remember_video_playback_position_enabled_description">ਆਖਰੀ ਬੰਦ ਕੀਤੀ ਸਥਿਤੀ ਤੋਂ ਵੀਡੀਓ ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="remember_video_playback_position_enabled_title">ਪਲੇਅਬੈਕ ਦੀ ਸਥਿਤੀ ਯਾਦ ਰੱਖੋ</string>
+    <string name="set_wallpaper">ਵਾਲਪੇਪਰ ਸੈੱਟ ਕਰੋ</string>
+    <string name="set_wallpaper_both">ਹੋਮ ਅਤੇ ਸਕ੍ਰੀਨ ਨੂੰ ਲਾਕ ਕਰੋ</string>
+    <string name="set_wallpaper_dialog_title">ਵਾਲਪੇਪਰ ਲਈ ਸਕ੍ਰੀਨ ਚੁਣੋ</string>
+    <string name="set_wallpaper_home_screen">ਹੋਮ ਸਕ੍ਰੀਨ</string>
+    <string name="set_wallpaper_label">ਵਾਲਪੇਪਰ</string>
+    <string name="set_wallpaper_lock_screen">ਲਾਕ ਸਕ੍ਰੀਨ</string>
+    <string name="title_activity_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="video_header">ਵੀਡੀਓ</string>
+    <string name="warning_bin_time_period">ਫ਼ਾਈਲਾਂ ਨੂੰ 30 ਦਿਨਾਂ ਤੋਂ ਬਾਅਦ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ਆਈਟਮ</item>
+        <item quantity="other">%d ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ ਇਸ ਫ਼ਾਈਲ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+        <item quantity="other">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ %d ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ਫ਼ਾਈਲ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾਈ ਗਈ</item>
+        <item quantity="other">%d ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ਫ਼ਾਈਲ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</item>
+        <item quantity="other">%d ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ \'ਤੇ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ ਇੱਕ ਫ਼ਾਈਲ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+        <item quantity="other">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ %d ਫ਼ਾਈਲਾਂ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ਫ਼ਾਈਲ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਇਆ ਗਿਆ</item>
+        <item quantity="other">%d ਫ਼ਾਈਲਾਂ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਇਆ ਗਿਆ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ਫ਼ਾਈਲ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</item>
+        <item quantity="other">%d ਫ਼ਾਈਲਾਂ ਨੂੰ ਰੱਦੀ ਵਿੱਚ ਲਿਜਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ ਰੱਦੀ ਤੋਂ ਇੱਕ ਫ਼ਾਈਲ ਨੂੰ ਮੁੜ-ਬਹਾਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+        <item quantity="other">ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ \'ਤੇ ਰੱਦੀ ਤੋਂ %d ਫ਼ਾਈਲਾਂ ਨੂੰ ਮੁੜ-ਬਹਾਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ਰੱਦੀ ਤੋਂ ਫ਼ਾਈਲ ਰੀਸਟੋਰ ਕੀਤਾ ਗਿਆ</item>
+        <item quantity="other">ਰੱਦੀ ਤੋਂ %d ਫ਼ਾਈਲਾਂ ਨੂੰ ਮੁੜ-ਬਹਾਲ ਕੀਤਾ ਗਿਆ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ਰੱਦੀ ਤੋਂ ਫ਼ਾਈਲ ਨੂੰ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</item>
+        <item quantity="other">ਰੱਦੀ ਤੋਂ %d ਫ਼ਾਈਲਾਂ ਨੂੰ ਰੀਸਟੋਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ਨੂੰ ਚੁਣਿਆ ਗਿਆ</item>
+        <item quantity="other">%d ਨੂੰ ਚੁਣਿਆ ਗਿਆ</item>
+    </plurals>
+</resources>

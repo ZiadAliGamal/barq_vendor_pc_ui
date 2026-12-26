@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">लॅव्हेंडर</string>
+    <string name="bundle1_color_name">कार्बन</string>
+    <string name="bundle2_color_name">पेपर</string>
+    <string name="bundle3_color_name">सूर्य</string>
+    <string name="default_color_name">क्लासिक</string>
+    <string name="fruit1_color_name">पिवळा आणि लाल रंगाचे दोन रंग</string>
+    <string name="fruit2_color_name">ग्रीन आणि ऑरेंज द्वि-रंग पॅलेट</string>
+    <string name="fruit3_color_name">निळा आणि हिरवा दोन रंग</string>
+    <string name="fruit4_color_name">फिकट जांभळा आणि निळा दोन-रंग पॅलेट</string>
+    <string name="fruit5_color_name">गुलाबी आणि इंडिगो दोन-रंग पॅलेट</string>
+    <string name="indigo_color_name">गडद निळा</string>
+    <string name="iris_color_name">आयरिस</string>
+    <string name="jade_color_name">जेडी</string>
+    <string name="lemongrass_color_name">महाराष्ट्राने</string>
+    <string name="moonstone_color_name">मूनस्टोन</string>
+    <string name="obsidian_color_name">ओबिडियन</string>
+    <string name="peony_color_name">पेनी</string>
+    <string name="porcelain_color_name">पोर्सेलिन</string>
+    <string name="red_color_name">बॅरी रेड</string>
+    <string name="wht_color_name">फोर्क</string>
+</resources>

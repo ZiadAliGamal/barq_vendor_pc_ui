@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Diálogo analóxico con números grandes</string>
+    <string name="clock_bignum_name">Números grandes</string>
+    <string name="clock_calligraphy_description">Díxitos de serif italiano</string>
+    <string name="clock_calligraphy_name">Caligrafía</string>
+    <string name="clock_growth_description">Altos díxitos con cortes de figuras</string>
+    <string name="clock_growth_name">Estilo «% 1 »</string>
+    <string name="clock_inflate_description">Dixitalización redondeada</string>
+    <string name="clock_inflate_name">Estilo de reprodución</string>
+    <string name="clock_metro_description">Os díxitos debuxaranse como liñas de tránsito</string>
+    <string name="clock_metro_name">Transporte público</string>
+    <string name="clock_numoverlap_description">Grandes díxitos en dúas cores</string>
+    <string name="clock_numoverlap_name">Sobrepostas</string>
+    <string name="clock_weather_description">Tempo coa data e o tempo</string>
+    <string name="clock_weather_name">O tempo</string>
+</resources>

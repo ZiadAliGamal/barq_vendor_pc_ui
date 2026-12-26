@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Drets d\'accés</string>
+    <string name="action_back">Enrere</string>
+    <string name="action_cancel">Cancel·la</string>
+    <string name="action_copy">Copia</string>
+    <string name="action_disconnect">Desconnecta</string>
+    <string name="action_save">Desa</string>
+    <string name="app_name">Escriptori remot</string>
+    <string name="channel_connected">Connexió a l\'escriptori remot</string>
+    <string name="channel_listening">L\'escriptori remot està activat</string>
+    <string name="client_unknown">Adreça desconeguda</string>
+    <string name="client_user">Com %1$s</string>
+    <string name="clients_none">Ningú està connectat.</string>
+    <string name="clients_title">Connecta ara</string>
+    <string name="connect_no_network">Aquest ordinador no està connectat a una xarxa.</string>
+    <string name="connect_text">En una aplicació d\'escriptori remota de l\'altre ordinador, escriviu una d\'aquestes adreces i, a continuació, l\'usuari i la contrasenya de sota.</string>
+    <string name="connect_title">Com connectar</string>
+    <string name="label_address">Adreça</string>
+    <string name="label_password">Contrasenya</string>
+    <string name="label_password_again">Contrasenya de nou</string>
+    <string name="label_user">Usuari</string>
+    <string name="notification_connected">Algú està utilitzant aquest ordinador de manera remota</string>
+    <string name="notification_no_network">Esperant una xarxa</string>
+    <string name="notification_on">L\'escriptori remot està activat</string>
+    <string name="notification_on_text">Connexió amb %1$s</string>
+    <string name="password_not_set">No s\'ha configurat. Estableix un per activar l\'escriptori remot.</string>
+    <string name="password_set">Defineix</string>
+    <string name="password_text">Utilitza almenys %1$d caràcters. Qualsevol persona amb aquesta contrasenya i l\'adreça pot utilitzar aquest ordinador.</string>
+    <string name="password_title">Contrasenya per a l\'accés remot</string>
+    <string name="password_yours">La que estableixes per a l\'accés remot</string>
+    <string name="status_connected">Ara hi ha algú connectat.</string>
+    <string name="status_failed">No s\'ha pogut activar. Prova un altre port.</string>
+    <string name="status_listening">S\'està esperant una connexió.</string>
+    <string name="status_off">Fora. Altres ordinadors no es poden connectar.</string>
+    <string name="status_starting">S\'està activant…</string>
+    <string name="switch_title">Escriptori remot</string>
+</resources>

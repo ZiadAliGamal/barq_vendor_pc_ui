@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Ыкчам</string>
+    <string name="bundle1_color_name">Карбон</string>
+    <string name="bundle2_color_name">Кагаз</string>
+    <string name="bundle3_color_name">Күн</string>
+    <string name="default_color_name">Классикалык тема</string>
+    <string name="fruit1_color_name">Сары жана кызыл эки түстүү палитра</string>
+    <string name="fruit2_color_name">Жашыл жана кызгылт сары түс</string>
+    <string name="fruit3_color_name">Көк жана жашыл түстүү палитра</string>
+    <string name="fruit4_color_name">Жарык кызгылт көк жана эки түстүү палитра</string>
+    <string name="fruit5_color_name">Pink жана intigo\'да эки бурчтук</string>
+    <string name="indigo_color_name">ИНДИГО</string>
+    <string name="iris_color_name">Ирис</string>
+    <string name="jade_color_name">Жад</string>
+    <string name="moonstone_color_name">Ай</string>
+    <string name="obsidian_color_name">Аккаунт</string>
+    <string name="peony_color_name">Байланыш</string>
+    <string name="porcelain_color_name">Порчелан</string>
+    <string name="red_color_name">Чарчыланган кызыл</string>
+    <string name="wht_color_name">Туман</string>
+</resources>

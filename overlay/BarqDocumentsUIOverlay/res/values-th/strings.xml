@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">กำลังดาวน์โหลด...</string>
+    <string name="file_operation_rejected_m3">ไม่รองรับการทำงาน</string>
+    <string name="menu_add_shortcut">เพิ่มทางลัดตัวเปิด</string>
+    <string name="no_results_m3">ไม่มีผลลัพธ์ที่ตรงกัน</string>
+    <string name="sync_error_description_m3">ซิงค์ไม่ได้</string>
+    <string name="synced_description_m3">ซิงค์</string>
+    <string name="upload_description_m3">พร้อมใช้งานเพื่อซิงค์</string>
+    <string name="uploading_description_m3">กำลังอัปโหลด...</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_notification_answer_action">Rispuint</string>
+    <string name="call_notification_decline_action">Refude</string>
+    <string name="default_error_message">Ingresso non valido</string>
+    <string name="default_popup_window_title">Finestre a comparsa</string>
+    <string name="in_progress">In cors</string>
+    <string name="indeterminate">Parzialmente controllato</string>
+    <string name="not_selected">No selezionât</string>
+    <string name="selected">Selezionât</string>
+    <string name="state_empty">Vueit</string>
+    <string name="switch_role">Passe a</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Deskargatzen…</string>
+    <string name="file_operation_rejected_m3">Ez da onartzen ekintza hori</string>
+    <string name="menu_add_shortcut">Gehitu lasterbidea</string>
+    <string name="no_results_m3">Ez dago bat datorren emaitzarik</string>
+    <string name="sync_error_description_m3">Ezin izan da sinkronizatu</string>
+    <string name="synced_description_m3">Sinkronizatuta</string>
+    <string name="upload_description_m3">Sinkronizazioa egiteko prest</string>
+    <string name="uploading_description_m3">Kargatzen…</string>
+</resources>

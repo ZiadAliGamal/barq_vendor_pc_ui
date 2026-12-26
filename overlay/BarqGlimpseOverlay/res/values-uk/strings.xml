@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Вибрані</string>
+    <string name="album_photos">Світлини</string>
+    <string name="album_reels">Рулони</string>
+    <string name="album_trash">Кошик</string>
+    <string name="album_videos">Відео</string>
+    <string name="albums_title">Альбоми</string>
+    <string name="app_name">Галерея</string>
+    <string name="app_permissions_toast">Дозволи не надані користувачем.</string>
+    <string name="categories_title">Категорії</string>
+    <string name="double_tap_to_seek_enabled_description">Двічі торкніться лівої або правої сторони відео, щоб пропустити назад або вперед</string>
+    <string name="double_tap_to_seek_enabled_title">Увімкнути подвійне натискання</string>
+    <string name="double_tap_to_seek_seconds_description">Секунди, щоб пропустити під час подвійного натискання на відео</string>
+    <string name="double_tap_to_seek_seconds_title">Двічі торкніться, щоб шукати тривалість пропуску</string>
+    <string name="edge_tap_navigation_enable_title">Навігація по краю</string>
+    <string name="edge_tap_navigation_enabled_description">Торкніться лівого або правого краю екрана, щоб орієнтуватися між медіафайлами</string>
+    <string name="file_action_add_to_favorites">Додати в обране</string>
+    <string name="file_action_edit">Редагувати</string>
+    <string name="file_action_empty_trash">Очистити кошик</string>
+    <string name="file_action_information">Інформація</string>
+    <string name="file_action_move_to_trash">Перемістити в кошик</string>
+    <string name="file_action_remove_from_favorites">Вилучити з обраного</string>
+    <string name="file_action_restore_from_trash">Відновити з кошика</string>
+    <string name="file_action_share">Надіслати</string>
+    <string name="file_action_undo_action">Відмінити</string>
+    <string name="file_action_use_as">Використовувати як</string>
+    <string name="general_header">Загальні</string>
+    <string name="hide_native_seek_buttons_description">Сховати кнопки перемотування й швидкого руху від елементів керування відеоплеєром</string>
+    <string name="hide_native_seek_buttons_title">Сховати кнопки пошуку</string>
+    <string name="intent_action_not_supported">Дія не підтримується</string>
+    <string name="intent_media_not_found">ЗМІ не знайдено</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Недоступний системний урожай</string>
+    <string name="intent_wallpaper_cannot_be_changed">Шпалери не можна змінити</string>
+    <string name="library_title">Бібліотека</string>
+    <string name="manage_media_permission_message">Щоб краще керувати зображеннями й відео, дайте програмі керувати медіафайлами</string>
+    <string name="manage_media_permission_title">Керувати дозволом на доступ до медіафайлів</string>
+    <string name="media_info_add_description_hint">Додати опис</string>
+    <string name="media_info_location_loading_placeholder">Завантаження...</string>
+    <string name="media_info_location_open_with">Переглянути розташування за допомогою</string>
+    <string name="media_info_unknown">Невідомо</string>
+    <string name="media_info_write_description_failed">Не вдалося змінити опис ЗМІ</string>
+    <string name="motion_photo_show_photo">Показати фото</string>
+    <string name="motion_photo_show_video">Показати відео</string>
+    <string name="no_media">Немає медіафайлів</string>
+    <string name="pick_a_media">Вибрати засіб масової інформації</string>
+    <string name="pick_a_photo">Вибрати фотографію</string>
+    <string name="pick_a_video">Вибрати відео</string>
+    <string name="picker_done">Готово</string>
+    <string name="reels_title">Рулони</string>
+    <string name="remember_video_playback_position_enabled_description">Відновити відео з останньої заблокованої позиції</string>
+    <string name="remember_video_playback_position_enabled_title">Запам’ятати положення відтворення</string>
+    <string name="set_wallpaper">Зробити фоном</string>
+    <string name="set_wallpaper_both">Домашній і заблокований екран</string>
+    <string name="set_wallpaper_dialog_title">Установити як фоновий малюнок</string>
+    <string name="set_wallpaper_home_screen">Головний екран</string>
+    <string name="set_wallpaper_label">Фоновий мал.</string>
+    <string name="set_wallpaper_lock_screen">Заблокований екран</string>
+    <string name="title_activity_settings">Налаштування</string>
+    <string name="video_header">Відео</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d елемент</item>
+        <item quantity="other">%d елемента</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Ви хочете назавжди видалити цей файл?</item>
+        <item quantity="other">Ви хочете назавжди видалити файли %d?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Файл остаточно видалено</item>
+        <item quantity="other">Файли %d остаточно видалено</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Файл не можна видалити назавжди</item>
+        <item quantity="other">Файли %d неможливо видалити назавжди</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ви хочете перемістити один файл в кошик?</item>
+        <item quantity="other">Ви хочете перемістити файли %d в кошик?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Файл переміщено в кошик</item>
+        <item quantity="other">Файли %d переміщено в кошик</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Не вдалося перемістити файл у кошик</item>
+        <item quantity="other">Не вдалося перемістити файли %d в кошик</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Ви хочете відновити один файл з кошика?</item>
+        <item quantity="other">Ви хочете відновити файли %d з кошика?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Файл відновлено з кошика</item>
+        <item quantity="other">%d файлів відновлено з кошика</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Не вдалося відновити файл з кошика</item>
+        <item quantity="other">Не вдалося відновити файли %d з кошика</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Вибрано %d</item>
+        <item quantity="other">Вибрано %d</item>
+    </plurals>
+</resources>

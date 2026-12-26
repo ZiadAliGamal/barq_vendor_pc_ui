@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_not_remind_again">این انتخاب را حفظ کنید و دیگر نپرسید</string>
+    <string name="app_install_refuse_permission_remind_sub">هرزمان خواستید می توانید اجازه وضعیت اجازه را در microG Service تنظیمات تغییر دهید.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">zagrada</string>
+    <string name="mtrl_button_collapsed_content_description">Sažeto</string>
+    <string name="mtrl_button_expanded_content_description">Prošireno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Dodatni izbornik</string>
+    <string name="nav_rail_collapsed_a11y_label">Sažeto</string>
+    <string name="nav_rail_expanded_a11y_label">Prošireno</string>
+</resources>

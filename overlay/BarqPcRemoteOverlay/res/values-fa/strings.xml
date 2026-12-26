@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">دسترسی به حقوق</string>
+    <string name="action_back">برگشتن</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_copy">کپی کردن</string>
+    <string name="action_disconnect">قطع ارتباط</string>
+    <string name="action_save">ذخیره</string>
+    <string name="app_name">رایانهٔ راه دور</string>
+    <string name="channel_connected">اتصال های رومیزی از راه دور</string>
+    <string name="channel_listening">میز کار از راه دور روشن است</string>
+    <string name="client_unknown">نشانی ناشناس</string>
+    <string name="client_user">به عنوان %1$s</string>
+    <string name="clients_none">هیچکس متصل نیست.</string>
+    <string name="clients_title">اکنون متصل شده است</string>
+    <string name="connect_no_network">این رایانه به شبکه متصل نیست.</string>
+    <string name="connect_text">در یک برنامه رومیزی از راه دور در رایانه دیگر، یکی از این نشانی ها، سپس کاربر و گذرواژه زیر را تایپ کنید.</string>
+    <string name="connect_title">نحوه اتصال</string>
+    <string name="label_address">نشانی</string>
+    <string name="label_password">گذرواژه</string>
+    <string name="label_password_again">گذرواژه دوباره</string>
+    <string name="label_port">درگاه</string>
+    <string name="label_user">کاربر</string>
+    <string name="notification_connected">کسی از این رایانه از راه دور استفاده می کند</string>
+    <string name="notification_no_network">درانتظار شبکه</string>
+    <string name="notification_on">میز کار از راه دور روشن است</string>
+    <string name="notification_on_text">اتصال به %1$s</string>
+    <string name="password_not_set">تنظیم نشده است. برای روشن کردن میز کار از راه دور، یکی را تنظیم کنید.</string>
+    <string name="password_set">تنظیم</string>
+    <string name="password_text">از حداقل %1$d نویسه استفاده کنید. هرکسی با این گذرواژه و نشانی می تواند از این رایانه استفاده کند.</string>
+    <string name="password_title">گذرواژه برای دسترسی از راه دور</string>
+    <string name="password_yours">موردی که برای دسترسی از راه دور تنظیم کرده اید</string>
+    <string name="status_connected">اکنون شخصی متصل شده است.</string>
+    <string name="status_failed">روشن نشد. درگاه دیگری را امتحان کنید.</string>
+    <string name="status_listening">روشن. درانتظار اتصال.</string>
+    <string name="status_off">خاموش. کامپیوترهای دیگر نمی توانند متصل شوند.</string>
+    <string name="status_starting">درحال روشن کردن…</string>
+    <string name="switch_title">رایانهٔ راه دور</string>
+</resources>

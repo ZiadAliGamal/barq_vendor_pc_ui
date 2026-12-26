@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="activity_most_played_artists">La maggior parte degli artisti</string>
+    <string name="activity_most_played_genres">La maggior parte dei generi riprodotti</string>
+    <string name="audio_format_compression_unknown">No cognossût</string>
+    <string name="audio_output_device_name">Non</string>
+    <string name="audio_output_device_name_unknown">No cognossût</string>
+    <string name="audio_output_device_type">Gjenar</string>
+    <string name="audio_output_device_type_builtin">Inserito</string>
+    <string name="audio_output_device_type_headphones">Scufis</string>
+    <string name="audio_output_device_type_unknown">No cognossût</string>
+    <string name="bottomsheet_state_collapsed">Strenzût</string>
+    <string name="bottomsheet_state_expanded">Slargjât</string>
+    <string name="copy">Copie</string>
+    <string name="local_network_permissions_toast">Permette l\'accesso ai servers nella rete locale.</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menù di overflow</string>
+    <string name="material_slider_value">Valore</string>
+    <string name="media3_controls_play_description">Riprodûs</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menù di overflow</string>
+    <string name="mtrl_button_snackbar_close_content_description">Siere</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="not_set">No configurât</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="searchview_navigation_content_description">Indaûr</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">ბუელიული მნიშვნელობა.</string>
+    <string name="any_int_type_description">სრული მნიშვნელობა.</string>
+    <string name="any_string_type_description">მიმდინარეობს მნიშვნელობა.</string>
+    <string name="display_id_type_description">სისტემის ეკრანის identifikator (ინტერნეტის ან გარეშე შეუძლებელია კონფიგურაცია).</string>
+    <string name="installed_package_name_type_description">მოწყობილობაზე დაინსტალირებული ნებისმიერი პაკეტი.</string>
+    <string name="int_in_range_type_description_between">ნაბიჯით %3$d-ით, მიმდინარეობს მიმდინარე დონეში [%1$d, %2$d].</string>
+    <string name="int_in_range_type_description_from">%1$d-ზე მეტი ან ტოლია, ნაბიჯით %2$d-ით.</string>
+    <string name="int_in_range_type_description_to">%1$d-თან, ნაბიჯი %2$d-ით, ან ზოგიერთი მთავარი.</string>
+    <string name="mtrl_button_collapsed_content_description">ჩაკეცილი</string>
+    <string name="mtrl_button_expanded_content_description">გაშლილი</string>
+    <string name="mtrl_button_overflow_icon_content_description">გადავსების მენიუ</string>
+    <string name="nav_rail_collapsed_a11y_label">ჩაკეცილი</string>
+    <string name="nav_rail_expanded_a11y_label">გაშლილი</string>
+    <string name="settingslib_action_label_pause">დაპაუზება</string>
+    <string name="settingslib_action_label_resume">გაგრძელება</string>
+    <string name="settingslib_illustration_content_description">ანიმაცია</string>
+    <string name="sim_slot_id_type_description">სწორი SIM სলტი ID.</string>
+    <string name="subscription_id_type_description">ანაბეჭდის შესახებ არასწორი ID.</string>
+    <string name="time_duration_type_description">დროის ხანგრძლივობა, რომელიც აჩვენებს წამების ზუსტად.</string>
+    <string name="time_of_day_type_description">24 საათის ფორმატი HH:mm-ის მიერ დანიშნულია დღის დრო.</string>
+    <string name="wifi_ssid_type_description">Wi-Fi ქსელის SSID.</string>
+</resources>

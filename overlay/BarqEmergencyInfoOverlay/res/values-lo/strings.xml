@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">ຄ່າ Boolean.</string>
+    <string name="any_int_type_description">ຄ່າທັງຫມົດ.</string>
+    <string name="any_string_type_description">ຄ່າຂໍ້ຄວາມ.</string>
+    <string name="display_id_type_description">ຕົວລະບົບຈໍສະແດງການສະແດງລະບົບ (ສາມາດຖືກເປີດໃນພື້ນພື້ນທີ່ຢູ່ການຕັ້ງຄ່າ).</string>
+    <string name="installed_package_name_type_description">ຕິດຕັ້ງແພັກເກດຢູ່ອຸປະກອນ.</string>
+    <string name="int_in_range_type_description_between">ຈໍານວນຕົວໃນພື້ນທີ່ຖືກຕ້ອງ [%1$d, %2$d], ມີຂະຫຍາຍ %3$d.</string>
+    <string name="int_in_range_type_description_from">ເນື້ອຫາເພີ່ມເຕັມกว่า ຫຼື เท่ากับ %1$d, ມີຂະຫຍາຍ %2$d.</string>
+    <string name="int_in_range_type_description_to">ຈໍານວນຕົວຫນ້ອຍ ຫຼື เท่ากับ %1$d, ມີຂໍ້ມູນ %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">ຫຍໍ້ແລ້ວ</string>
+    <string name="mtrl_button_expanded_content_description">ຂະຫຍາຍແລ້ວ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ເມ​ນູລົ້ນ</string>
+    <string name="nav_rail_collapsed_a11y_label">ຫຍໍ້ແລ້ວ</string>
+    <string name="nav_rail_expanded_a11y_label">ຂະຫຍາຍແລ້ວ</string>
+    <string name="settingslib_action_label_pause">ຢຸດຊົ່ວຄາວ</string>
+    <string name="settingslib_action_label_resume">ດຳເນີນການຕໍ່</string>
+    <string name="settingslib_illustration_content_description">ອະນິເມຊັນ</string>
+    <string name="sim_slot_id_type_description">ID Slot SIM ທີ່ຖືກຕ້ອງ.</string>
+    <string name="subscription_id_type_description">ID ການບັນທຶກແບບບໍ່ຖືກຕ້ອງ.</string>
+    <string name="time_duration_type_description">ໄລຍະເວລາທີ່ຖືກຕັ້ງຄ່າໃນເຕືອນເຕືອນທີ່ມີຄວາມຕໍ່ຂອງວັນທີ.</string>
+    <string name="time_of_day_type_description">ເວລາຂອງวันທີ່ຈໍາກັນໂດຍຮູບແບບ 24 ຊົ່ວໂມງ HH:mm.</string>
+    <string name="wifi_ssid_type_description">SSID ຂອງເຄືອຂ່າຍ Wi-Fi.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Pravice dostopa</string>
+    <string name="action_back">Nazaj</string>
+    <string name="action_cancel">Prekliči</string>
+    <string name="action_copy">Kopiraj</string>
+    <string name="action_disconnect">Prekini povezavo</string>
+    <string name="action_save">Shrani</string>
+    <string name="app_name">Oddaljeno namizje</string>
+    <string name="channel_connected">Daljinske povezave</string>
+    <string name="channel_listening">Daljinsko namizje je vklopljeno</string>
+    <string name="client_unknown">Neznan naslov</string>
+    <string name="client_user">Kot %1$s</string>
+    <string name="clients_none">Nihče ni povezan.</string>
+    <string name="clients_title">Povezano zdaj</string>
+    <string name="connect_no_network">Ta računalnik ni povezan z omrežjem.</string>
+    <string name="connect_text">V aplikacijo za oddaljeno namizje v drugem računalniku vnesite enega od teh naslovov, nato pa spodaj uporabnika in geslo.</string>
+    <string name="connect_title">Kako se povezati</string>
+    <string name="label_address">Naslov</string>
+    <string name="label_password">Geslo</string>
+    <string name="label_password_again">Geslo znova</string>
+    <string name="label_port">Vrata</string>
+    <string name="label_user">Uporabnik</string>
+    <string name="notification_connected">Nekdo uporablja ta računalnik na daljavo</string>
+    <string name="notification_no_network">Čakanje na omrežje</string>
+    <string name="notification_on">Daljinsko namizje je vklopljeno</string>
+    <string name="notification_on_text">Povezovanje z %1$s</string>
+    <string name="password_not_set">Ni nastavljeno. Nastavite eno za vklop oddaljenega namizja.</string>
+    <string name="password_set">Nastavi</string>
+    <string name="password_text">Uporabi vsaj %1$d znakov. Vsakdo s tem geslom in naslovom lahko uporablja ta računalnik.</string>
+    <string name="password_title">Geslo za oddaljen dostop</string>
+    <string name="password_yours">Tisti, ki ste ga nastavili za oddaljen dostop</string>
+    <string name="status_connected">Nekdo je zdaj povezan.</string>
+    <string name="status_failed">Ni bilo mogoče vklopiti. Poskusite drugo pristanišče.</string>
+    <string name="status_listening">Vklopljeno. Počakajte na povezavo.</string>
+    <string name="status_off">Izklop. Drugi računalniki se ne morejo povezati.</string>
+    <string name="status_starting">Vklapljanje …</string>
+    <string name="switch_title">Oddaljeno namizje</string>
+</resources>

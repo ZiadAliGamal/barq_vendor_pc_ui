@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ਸਥਾਪਤ ਕੀਤੀ ਗਈਵਾਈਸ</string>
+    <string name="current_tts_locale">ਮੂਲ ਅਵਾਜ਼</string>
+    <string name="engine_settings">eSpeak TTS ਸੈਟਿੰਗਾਂ</string>
+    <string name="error_message">ਮਾਫ਼ ਕਰਨਾ, eSpeak ਸ਼ੁਰੂ ਕਰਨ ਵਿੱਚ ਅਸਫਲ ਰਿਹਾ।</string>
+    <string name="installing_voice_data">ਅਵਾਜ਼ ਡਾਟਾ ਸਥਾਪਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="loading">ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ…</string>
+    <string name="sample_text">ਇਹ %s ਵਿੱਚ ਬੋਲੇ ਗਏ ਲਿਖਤ ਦਾ ਨਮੂਨਾ ਹੈ</string>
+    <string name="set_default_message">eSpeak ਤੁਹਾਡੇ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਲਿਖਤ ਤੋਂ ਬੋਲੀ ਇੰਜਣ ਵਜੋਂ ਸੈੱਟ ਨਹੀਂ ਹੈ।</string>
+    <string name="setting_default_pitch">ਪਿਚ</string>
+    <string name="setting_default_rate">ਬੋਲਣ ਦੀ ਗਤੀ</string>
+    <string name="tts_settings">ਆਮ TTS ਸੈਟਿੰਗਾਂ</string>
+    <string name="tts_settings_label">eSpeak TTS ਸੈਟਿੰਗਾਂ</string>
+    <string name="voice_data_failed_message">eSpeak ਅਵਾਜ਼ੀ ਡਾਟਾ ਸਥਾਪਤ ਕਰਨ ਵਿੱਚ ਅਸਫਲ ਰਿਹਾ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ SD ਕਾਰਡ ਦੀ ਜਾਂਚ ਕਰੋ।</string>
+</resources>

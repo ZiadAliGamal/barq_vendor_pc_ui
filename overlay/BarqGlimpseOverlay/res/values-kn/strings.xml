@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">ಮೆಚ್ಚಿನವುಗಳು</string>
+    <string name="album_photos">ಫೋಟೋಗಳು</string>
+    <string name="album_reels">ರೀಲ್ ಗಳು</string>
+    <string name="album_trash">ಟ್ರ್ಯಾಶ್</string>
+    <string name="album_videos">ವೀಡಿಯೊಗಳು</string>
+    <string name="albums_title">ಆಲ್ಬಮ್ ಗಳು</string>
+    <string name="app_name">ಗ್ಯಾಲರಿ</string>
+    <string name="app_permissions_toast">ಬಳಕೆದಾರರಿಂದ ಅನುಮತಿಗಳನ್ನು ನೀಡಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="categories_title">ವಿಭಾಗಗಳು</string>
+    <string name="double_tap_to_seek_enabled_description">ಹಿಂದಕ್ಕೆ ಅಥವಾ ಮುಂದಕ್ಕೆ ಹೋಗಲು ವೀಡಿಯೊದ ಎಡ ಅಥವಾ ಬಲಕ್ಕೆ ಡಬಲ್-ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="double_tap_to_seek_enabled_title">ಡಬಲ್-ಟ್ಯಾಪ್ ಅನ್ನು ಹುಡುಕಲು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="double_tap_to_seek_seconds_description">ವೀಡಿಯೊವನ್ನು ಡಬಲ್-ಟ್ಯಾಪಿಂಗ್ ಮಾಡುವಾಗ ಸ್ಕಿಪ್ ಮಾಡಲು ಸೆಕೆಂಡುಗಳು</string>
+    <string name="double_tap_to_seek_seconds_title">ಸ್ಕಿಪ್ ಅವಧಿಯನ್ನು ಪಡೆಯಲು ಡಬಲ್-ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="edge_tap_navigation_enable_title">ಎಡ್ಜ್ ಟ್ಯಾಪ್ ನ್ಯಾವಿಗೇಶನ್</string>
+    <string name="edge_tap_navigation_enabled_description">ಮಾಧ್ಯಮಗಳ ನಡುವೆ ನ್ಯಾವಿಗೇಟ್ ಮಾಡಲು ಎಡ ಅಥವಾ ಬಲ ಅಂಚನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="file_action_add_to_favorites">ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ</string>
+    <string name="file_action_delete_forever">ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ</string>
+    <string name="file_action_edit">ಎಡಿಟ್</string>
+    <string name="file_action_empty_trash">ಟ್ರ್ಯಾಶ್ ಅನ್ನು ಖಾಲಿ ಮಾಡಿ</string>
+    <string name="file_action_information">ಮಾಹಿತಿ</string>
+    <string name="file_action_move_to_trash">ಟ್ರ್ಯಾಶ್‌ಗೆ ಸರಿಸಿ</string>
+    <string name="file_action_remove_from_favorites">ಮೆಚ್ಚಿನವುಗಳಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="file_action_restore_from_trash">ಟ್ರ್ಯಾಶ್‌ನಿಂದ ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="file_action_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="file_action_undo_action">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="file_action_use_as">ಇದನ್ನು ಬಳಸಿ</string>
+    <string name="general_header">ಸಾಮಾನ್ಯ</string>
+    <string name="hide_native_seek_buttons_description">ವೀಡಿಯೊ ಪ್ಲೇಯರ್ ನಿಯಂತ್ರಣಗಳಿಂದ ರಿವೈಂಡ್ ಮತ್ತು ಫಾಸ್ಟ್ ಫಾರ್ವರ್ಡ್ ಬಟನ್ ಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="hide_native_seek_buttons_title">ಸ್ಥಳೀಯ ಹುಡುಕಾಟ ಗುಂಡಿಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="intent_action_not_supported">ಕ್ರಿಯೆಯು ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="intent_media_not_found">ಮಾಧ್ಯಮಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">ಯಾವುದೇ ಸಿಸ್ಟಮ್ ಬೆಳೆ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="intent_wallpaper_cannot_be_changed">ವಾಲ್ಪೇಪರ್ ಅನ್ನು ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string name="library_title">ಲೈಬ್ರರಿ</string>
+    <string name="manage_media_permission_message">ನಿಮ್ಮ ಚಿತ್ರಗಳು ಮತ್ತು ವೀಡಿಯೊಗಳನ್ನು ಉತ್ತಮವಾಗಿ ನಿರ್ವಹಿಸಲು, ನಿಮ್ಮ ಮಾಧ್ಯಮ ಫೈಲ್ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅಪ್ಲಿಕೇಶನ್ಗೆ ಅನುಮತಿಸಿ</string>
+    <string name="manage_media_permission_title">ಮಾಧ್ಯಮ ಅನುಮತಿಯನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="media_info_add_description_hint">ವಿವರಣೆಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="media_info_location_loading_placeholder">ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
+    <string name="media_info_location_open_with">ಇದರೊಂದಿಗೆ ಸ್ಥಳವನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="media_info_unknown">ಅಪರಿಚಿತ</string>
+    <string name="media_info_write_description_failed">ಮಾಧ್ಯಮ ವಿವರಣೆಯನ್ನು ಬದಲಾಯಿಸಲು ವಿಫಲವಾಗಿದೆ</string>
+    <string name="motion_photo_show_photo">ಫೋಟೋ ತೋರಿಸಿ</string>
+    <string name="motion_photo_show_video">ವೀಡಿಯೊವನ್ನು ತೋರಿಸಿ</string>
+    <string name="no_media">ಯಾವುದೇ ಮಾಧ್ಯಮವಿಲ್ಲ</string>
+    <string name="pick_a_media">ಮಾಧ್ಯಮವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="pick_a_photo">ಫೋಟೋವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="pick_a_video">ವೀಡಿಯೊವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="picker_done">ಆಯಿತು</string>
+    <string name="reels_title">ರೀಲ್ ಗಳು</string>
+    <string name="remember_video_playback_position_enabled_description">ಕೊನೆಯ ಸ್ಟಾಪ್ ಸ್ಥಾನದಿಂದ ವೀಡಿಯೊಗಳನ್ನು ಪುನರಾರಂಭಿಸಿ</string>
+    <string name="remember_video_playback_position_enabled_title">ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಾನವನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಿ</string>
+    <string name="set_wallpaper">ವಾಲ್‌ಪೇಪರ್ ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="set_wallpaper_both">ಮುಖಪುಟ ಮತ್ತು ಲಾಕ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="set_wallpaper_dialog_title">ವಾಲ್‌ಪೇಪರ್ ಅನ್ನು ಆನ್‌ಗೆ ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="set_wallpaper_home_screen">ಹೋಮ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="set_wallpaper_label">ವಾಲ್‌ಪೇಪರ್</string>
+    <string name="set_wallpaper_lock_screen">ಲಾಕ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="title_activity_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="video_header">ವೀಡಿಯೊ</string>
+    <string name="warning_bin_time_period">30 ದಿನಗಳ ನಂತರ ಫೈಲ್ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ಐಟಂ</item>
+        <item quantity="other">%d ಐಟಂಗಳು</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ಈ ಫೈಲ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+        <item quantity="other">%d ಫೈಲ್ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ಫೈಲ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ಫೈಲ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</item>
+        <item quantity="other">%d ಫೈಲ್ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">ನೀವು ಕಸಕ್ಕೆ ಒಂದು ಫೈಲ್ ಅನ್ನು ಸರಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ಕಸಕ್ಕೆ ಫೈಲ್ ಅನ್ನು ಸರಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ಕಡತವನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಸರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">ಕಸದಿಂದ ಒಂದು ಫೈಲ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+        <item quantity="other">ಕಸದಿಂದ %d ಫೈಲ್ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ಕಸದಿಂದ ಫೈಲ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಕಸದಿಂದ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ಕಸದಿಂದ ಫೈಲ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗಲಿಲ್ಲ</item>
+        <item quantity="other">%d ಕಡತಗಳನ್ನು ಕಸದ ಬುಟ್ಟಿಯಿಂದ ಮರುಸ್ಥಾಪಿಸಲಾಗಲಿಲ್ಲ</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+    </plurals>
+</resources>

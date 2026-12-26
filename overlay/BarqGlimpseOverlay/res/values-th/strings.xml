@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">รายการโปรด</string>
+    <string name="album_photos">รูปภาพ</string>
+    <string name="album_reels">รีล</string>
+    <string name="album_trash">ถังขยะ</string>
+    <string name="album_videos">วิดีโอ</string>
+    <string name="albums_title">อัลบั้ม</string>
+    <string name="app_name">แกลอรี่</string>
+    <string name="app_permissions_toast">ไม่ได้ให้สิทธิ์โดยผู้ใช้</string>
+    <string name="categories_title">หมวดหมู่</string>
+    <string name="double_tap_to_seek_enabled_description">แตะที่ด้านซ้ายหรือด้านขวาของวิดีโอเพื่อข้ามไปข้างหลังหรือไปข้างหน้า</string>
+    <string name="double_tap_to_seek_enabled_title">เปิดใช้การแตะสองครั้งเพื่อค้นหา</string>
+    <string name="double_tap_to_seek_seconds_description">วินาทีที่จะข้ามเมื่อแตะวิดีโอสองครั้ง</string>
+    <string name="double_tap_to_seek_seconds_title">แตะสองครั้งเพื่อค้นหาระยะเวลาข้าม</string>
+    <string name="edge_tap_navigation_enable_title">การนําทางแตะขอบ</string>
+    <string name="edge_tap_navigation_enabled_description">แตะขอบซ้ายหรือขวาของหน้าจอเพื่อไปยังส่วนต่างๆ ของสื่อ</string>
+    <string name="file_action_add_to_favorites">เพิ่มในรายการโปรด</string>
+    <string name="file_action_delete_forever">ลบทิ้งถาวร</string>
+    <string name="file_action_edit">แก้ไข</string>
+    <string name="file_action_empty_trash">ล้างข้อมูลในถังขยะ</string>
+    <string name="file_action_information">ข้อมูล</string>
+    <string name="file_action_move_to_trash">ย้ายไปที่ถังขยะ</string>
+    <string name="file_action_remove_from_favorites">นําออกจากรายการโปรด</string>
+    <string name="file_action_restore_from_trash">กู้คืนจากถังขยะ</string>
+    <string name="file_action_share">แชร์</string>
+    <string name="file_action_undo_action">เลิกทำ</string>
+    <string name="file_action_use_as">ใช้เป็น</string>
+    <string name="general_header">ทั่วไป</string>
+    <string name="hide_native_seek_buttons_description">ซ่อนปุ่มย้อนกลับและไปข้างหน้าอย่างรวดเร็วจากการควบคุมเครื่องเล่นวิดีโอ</string>
+    <string name="hide_native_seek_buttons_title">ซ่อนปุ่มค้นหาพื้นเมือง</string>
+    <string name="intent_action_not_supported">ไม่รองรับการทำงาน</string>
+    <string name="intent_media_not_found">ไม่พบสื่อ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">ไม่มีเครื่องบดระบบ</string>
+    <string name="intent_wallpaper_cannot_be_changed">เปลี่ยนวอลเปเปอร์ไม่ได้</string>
+    <string name="library_title">ไลบรารี</string>
+    <string name="manage_media_permission_message">เพื่อให้จัดการรูปภาพและวิดีโอได้ดีขึ้น อนุญาตให้แอปจัดการไฟล์มีเดียของคุณ</string>
+    <string name="manage_media_permission_title">จัดการสิทธิ์ของสื่อ</string>
+    <string name="media_info_add_description_hint">เพิ่มคําอธิบาย</string>
+    <string name="media_info_location_loading_placeholder">กำลังโหลด...</string>
+    <string name="media_info_location_open_with">ดูตําแหน่งด้วย</string>
+    <string name="media_info_unknown">ไม่ทราบ</string>
+    <string name="media_info_write_description_failed">เปลี่ยนคําอธิบายสื่อไม่สําเร็จ</string>
+    <string name="motion_photo_show_photo">แสดงรูปภาพ</string>
+    <string name="motion_photo_show_video">แสดงวิดีโอ</string>
+    <string name="no_media">ไม่มีสื่อ</string>
+    <string name="pick_a_media">เลือกสื่อ</string>
+    <string name="pick_a_photo">เลือกรูปภาพ</string>
+    <string name="pick_a_video">เลือกวิดีโอ</string>
+    <string name="picker_done">เสร็จ</string>
+    <string name="reels_title">รีล</string>
+    <string name="remember_video_playback_position_enabled_description">ดําเนินการต่อวิดีโอจากตําแหน่งหยุดล่าสุด</string>
+    <string name="remember_video_playback_position_enabled_title">จดจําตําแหน่งการเล่น</string>
+    <string name="set_wallpaper">ตั้งค่าวอลเปเปอร์</string>
+    <string name="set_wallpaper_both">หน้าแรกและหน้าจอล็อก</string>
+    <string name="set_wallpaper_dialog_title">ตั้งวอลเปเปอร์ใน</string>
+    <string name="set_wallpaper_home_screen">หน้าจอหลัก</string>
+    <string name="set_wallpaper_label">วอลเปเปอร์</string>
+    <string name="set_wallpaper_lock_screen">หน้าจอล็อก</string>
+    <string name="title_activity_settings">การตั้งค่า</string>
+    <string name="video_header">วิดีโอ</string>
+    <string name="warning_bin_time_period">ไฟล์จะถูกลบออกอย่างถาวรหลังจาก 30 วัน</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d รายการ</item>
+        <item quantity="other">%d รายการ</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">คุณแน่ใจไหมว่าต้องการลบไฟล์นี้อย่างถาวร</item>
+        <item quantity="other">คุณแน่ใจไหมว่าต้องการลบไฟล์ %d อย่างถาวร</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ลบไฟล์อย่างถาวร</item>
+        <item quantity="other">ลบไฟล์ %d แล้ว</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ลบไฟล์ไม่ได้อย่างถาวร</item>
+        <item quantity="other">ลบไฟล์ %d ได้อย่างถาวร</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">คุณแน่ใจไหมว่าต้องการย้ายไฟล์หนึ่งไปยังถังขยะ</item>
+        <item quantity="other">คุณแน่ใจไหมว่าต้องการย้ายไฟล์ %d ไปยังถังขยะ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ย้ายไฟล์ไปยังถังขยะแล้ว</item>
+        <item quantity="other">ย้ายไฟล์ %d ไปยังถังขยะ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ย้ายไฟล์ไปยังถังขยะไม่ได้</item>
+        <item quantity="other">ไม่สามารถย้ายไฟล์ %d ไปยังถังขยะ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">คุณแน่ใจไหมว่าต้องการคืนค่าหนึ่งไฟล์จากถังขยะ</item>
+        <item quantity="other">คุณแน่ใจไหมว่าต้องการกู้คืนไฟล์ %d จากถังขยะ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">กู้คืนไฟล์จากถังขยะแล้ว</item>
+        <item quantity="other">กู้คืนไฟล์ %d จากถังขยะแล้ว</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">กู้คืนไฟล์จากถังขยะไม่ได้</item>
+        <item quantity="other">ไม่สามารถกู้คืนไฟล์ %d จากถังขยะได้</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">เลือก %d แล้ว</item>
+        <item quantity="other">เลือก %d แล้ว</item>
+    </plurals>
+</resources>

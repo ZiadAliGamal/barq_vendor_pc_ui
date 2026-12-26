@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">O aplikacji</string>
+    <string name="action_key_mapper">Mapowanie klawiatury dla gier</string>
+    <string name="action_play">Odtwórz</string>
+    <string name="action_uninstall">Odinstaluj</string>
+    <string name="app_name">Gry</string>
+    <string name="cannot_open">Nie udało się otworzyć pliku %1$s.</string>
+    <string name="channel_notices">Zapisane nagrania</string>
+    <string name="channel_recording">Nagrywam ostatnie chwile</string>
+    <string name="empty_library">Brak gier. Tutaj pojawią się gry zainstalowane z Sklepu Play lub kontenera na Linuksa.</string>
+    <string name="empty_search">Żadna gra nie odpowiada „%1$s”.</string>
+    <string name="hint_options">Opcje</string>
+    <string name="hint_search">Szukaj</string>
+    <string name="length_seconds">%1$d sekundy</string>
+    <string name="replay_chip_off">Nagrywam ostatnie chwile wyłączone</string>
+    <string name="replay_chip_on">Nagrywam ostatnie chwile włączone</string>
+    <string name="replay_failed">Resetowanie zostało zatrzymane. Włącz ponownie, aby kontynuować nagrywanie.</string>
+    <string name="replay_length">Czas trwania</string>
+    <string name="replay_length_capped">Pamięć w tej rozdzielczości jest wolna, więc ponownie zagraj %1$s.</string>
+    <string name="replay_length_custom">Inna długość (1:30 lub 1,5)</string>
+    <string name="replay_length_min">Najkrótsza powtórka to %1$d sekundy.</string>
+    <string name="replay_length_wrong">Wpisz minuty i sekundy, np. 1:30 lub 1,5.</string>
+    <string name="replay_max_length">Przy tej rozdzielczości, ponowne odtwarzanie może trwać do %1$s.</string>
+    <string name="replay_no_encoder">Resetowanie wymaga kodowania wideo karty graficznej, którego ten komputer nie ma lub wyłączył.</string>
+    <string name="replay_recording_text">Zatrzymuję ostatni %1$s.</string>
+    <string name="replay_recording_title">Nagrywanie ostatnich chwil jest włączone</string>
+    <string name="replay_resolution">Rozdzielczość</string>
+    <string name="replay_restarted">Ponowna gra została rozpoczęta z nowymi ustawieniami.</string>
+    <string name="replay_save">Zapisz nagranie</string>
+    <string name="replay_save_failed">Nie udało się zapisać ponownego odtwarzania. Spróbuj ponownie.</string>
+    <string name="replay_saved">Reply zapisane w filmach/replays.</string>
+    <string name="replay_status_off">Nagrywanie ostatnich chwil jest wyłączone.</string>
+    <string name="replay_status_recording">Powiadomienia są włączone. Zapisz je stąd lub z powiadomienia.</string>
+    <string name="replay_summary">Zachowuje ostatnie chwile ekranu i dźwięku, gotowe do zapisu w filmach/Replays.</string>
+    <string name="replay_title">Nagrywam ostatnie chwile</string>
+    <string name="replay_turn_off">Wyłącz</string>
+    <string name="replay_turn_on">Włącz</string>
+    <string name="resolution_screen">Ekran</string>
+    <string name="search_hint">Nazwa gry</string>
+    <string name="shelf_android">Gry Android</string>
+    <string name="shelf_linux">Gry na Linuksa</string>
+</resources>

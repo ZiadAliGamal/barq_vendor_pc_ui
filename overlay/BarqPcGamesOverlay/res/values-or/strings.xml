@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ଆପ୍‍ ସୂଚନା</string>
+    <string name="action_key_mapper">ଜେମ ପାଇଁ କୀବୋର୍ଡ ମ୍ୟାପ କରିବା</string>
+    <string name="action_play">ପ୍ଲେ କରନ୍ତୁ</string>
+    <string name="action_uninstall">ଅନଇନଷ୍ଟଲ କରନ୍ତୁ</string>
+    <string name="app_name">ଗେମ୍</string>
+    <string name="cannot_open">%1$sକୁ ଖୋଲିପାରିଲା ନାହିଁ।</string>
+    <string name="channel_notices">ସାହାଯ୍ୟ କରାଯାଇଥିବା ରେକର୍ଡିଂ</string>
+    <string name="channel_recording">ଗତ ଶୀଘ୍ର ରେକର୍ଡ ଚାଲୁ ଅଛି</string>
+    <string name="empty_library">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଖେଳ ନାହିଁ। ଆପଣ Play Storeରୁ ଇନଷ୍ଟଲ କରିଛନ୍ତି କିମ୍ବା ଏକ Linux କନେକ୍ଟରରେ ଏଠାରେ ଦେଖାଯାଏ।</string>
+    <string name="empty_search">କୌଣସି ଖେଳ \"%1$s\" ମେଳ ଖାଉନାହିଁ।</string>
+    <string name="hint_options">ବିକଳ୍ପଗୁଡ଼ିକ</string>
+    <string name="hint_search">ସର୍ଚ୍ଚ କରନ୍ତୁ</string>
+    <string name="length_minutes">%1$d ମିନିଟ୍</string>
+    <string name="length_seconds">%1$d ସେକେଣ୍ଡ</string>
+    <string name="replay_chip_off">ଶେଷ ଶୀର୍ଷକୁ ରେକର୍ଡ କରାଯାଉଛି</string>
+    <string name="replay_chip_on">ଶେଷ ଥର ରେକର୍ଡ କରାଯାଉଛି</string>
+    <string name="replay_failed">ରିପ୍ଲେକୁ ବନ୍ଦ କରାଯାଇଛି। ରେକର୍ଡିଂ ରଖିବାକୁ ପୁଣି ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="replay_length">ଅବଧି</string>
+    <string name="replay_length_capped">ଏହି ରିସେସନ୍‌ରେ ମେମୋରୀକୁ ଖାଲି କରାଯାଇଛି %1$sକୁ ଅନୁମତି ଦେଇଥାଏ, ତେଣୁ ରିସନ୍‌ ରିସନ୍‌ରେ %1$s ରଖାଯାଇଥାଏ।</string>
+    <string name="replay_length_custom">ଅନ୍ୟ ଲମ୍ବ (100 କିମ୍ବା 1,55)</string>
+    <string name="replay_length_min">ସର୍ଟକଟ ରିସନ୍‌ ହେଉଛି %1$d ସେକଣ୍ଡ।</string>
+    <string name="replay_length_wrong">1,5 ମାଧ୍ୟମରେ ମିନିଟ ଏବଂ ସେକଣ୍ଡଗୁଡ଼ିକ ଟାଇପ କରନ୍ତୁ।</string>
+    <string name="replay_max_length">ଏହି ରିସେସନ୍‌ରେ ରିସନ୍‌କୁ %1$sରେ ରଖାଯାଇପାରିବ।</string>
+    <string name="replay_no_encoder">ଗ୍ରାଫିକ୍ସ କାର୍ଡର ଭିଡ଼ିଓ ସାଙ୍କେତିକରଣର ରିକୋଡର୍ ଆବଶ୍ୟକ କରେ, ଯାହାରେ PC ନାହିଁ କିମ୍ବା ବନ୍ଦ କରାଯାଇଛି।</string>
+    <string name="replay_recording_text">ଗତ %1$sକୁ ବାନ୍ଧ କରୁଅଛି।</string>
+    <string name="replay_recording_title">ଶେଷ ଶୀଘ୍ର ରେକର୍ଡିଂ ଚାଲୁ ଅଛି</string>
+    <string name="replay_resolution">ରିଜୋଲ୍ୟୁସନ</string>
+    <string name="replay_restarted">ନୂଆ ସେଟିଂସ ମାଧ୍ୟମରେ ରିଷ୍ଟଲ୍ ଆରମ୍ଭ ହୋଇଛି।</string>
+    <string name="replay_save">ରେକର୍ଡକୁ ସେଭ କରନ୍ତୁ</string>
+    <string name="replay_save_failed">ରିପ୍ଲେକୁ ସେଭ କରାଯାଇପାରିବ ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="replay_saved">ଭ୍ୟୁରେଜ/Replaceରେ ସେଭ କରାଯାଇଛି।</string>
+    <string name="replay_status_off">ଗତ ଶୀର୍ଷର ରେକର୍ଡ୍ ବନ୍ଦ ଅଛି।</string>
+    <string name="replay_status_recording">ରିପ୍ଲେ ଚାଲୁ ଅଛି। ଏଠାରୁ କିମ୍ବା ଏହାର ବିଜ୍ଞପ୍ତିରୁ ସେଭ କରନ୍ତୁ।</string>
+    <string name="replay_summary">ଭ୍ୟୁର ଏବଂ ଭଏସର ଶେଷ ଶୀଘ୍ର ସ୍ୱିଚାଳିତ ଥାଏ, ଫୋଲ୍ଡର/ରିଗେସରେ ସେଭ କରିବା ପାଇଁ ପ୍ରସ୍ତୁତ।</string>
+    <string name="replay_title">ଶେଷ ସମୟର ରେକର୍ଡ କରାଯାଉଛି</string>
+    <string name="replay_turn_off">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="replay_turn_on">ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="resolution_screen">ସ୍କ୍ରିନ୍</string>
+    <string name="search_hint">ଖେଳ ନାମ</string>
+    <string name="shelf_android">Android ଖେଳ</string>
+    <string name="shelf_linux">Linux ଖେଳ</string>
+    <string name="source_linux">Linux୍, %1$s</string>
+</resources>

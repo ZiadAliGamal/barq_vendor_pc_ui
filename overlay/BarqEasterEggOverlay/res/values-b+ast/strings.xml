@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_notification_answer_action">Contestar</string>
+    <string name="call_notification_answer_video_action">Videu</string>
+    <string name="call_notification_decline_action">Refugar</string>
+    <string name="default_error_message">Entrada non válida</string>
+    <string name="default_popup_window_title">Ventana emergente</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="selected">Na seleición</string>
+    <string name="state_empty">Balero</string>
+    <string name="state_off">Desactivaes</string>
+    <string name="state_on">Sí</string>
+    <string name="switch_role">Cambiar</string>
+    <string name="tab">Tabulador</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">זכויות גישה</string>
+    <string name="action_back">חזרה</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_copy">העתקה</string>
+    <string name="action_disconnect">ניתוק</string>
+    <string name="action_save">שמירה</string>
+    <string name="app_name">שולחן עבודה מרוחק</string>
+    <string name="channel_connected">חיבורי שולחן עבודה מרוחקים</string>
+    <string name="channel_listening">שולחן העבודה המרוחק מופעל</string>
+    <string name="client_unknown">כתובת לא ידועה</string>
+    <string name="client_user">כ-%1$s</string>
+    <string name="clients_none">אף אחד לא מחובר.</string>
+    <string name="clients_title">מחובר עכשיו</string>
+    <string name="connect_no_network">המחשב הזה לא מחובר לרשת.</string>
+    <string name="connect_text">ביישום שולחן עבודה מרוחק במחשב השני, הקלד אחת מהכתובות האלה ולאחר מכן את המשתמש והסיסמה למטה.</string>
+    <string name="connect_title">איך להתחבר</string>
+    <string name="label_address">כתובת</string>
+    <string name="label_password">סיסמה</string>
+    <string name="label_password_again">שוב סיסמה</string>
+    <string name="label_port">יציאה</string>
+    <string name="label_user">משתמש/ת</string>
+    <string name="notification_connected">מישהו משתמש במחשב הזה מרחוק</string>
+    <string name="notification_no_network">מחכה לרשת</string>
+    <string name="notification_on">שולחן העבודה המרוחק מופעל</string>
+    <string name="notification_on_text">התחברות אל %1$s</string>
+    <string name="password_not_set">לא מוגדר. הגדר אחד כדי להפעיל את שולחן העבודה המרוחק.</string>
+    <string name="password_set">הגדרה</string>
+    <string name="password_text">השתמש בתווים של %1$d לפחות. כל אחד עם הסיסמה הזו והכתובת יכולים להשתמש במחשב הזה.</string>
+    <string name="password_title">סיסמה לגישה מרחוק</string>
+    <string name="password_yours">ההגדרה לגישה מרחוק</string>
+    <string name="status_connected">מישהו מחובר עכשיו.</string>
+    <string name="status_failed">לא ניתן להפעיל. אפשר לנסות יציאה אחרת.</string>
+    <string name="status_listening">אני מחכה לחיבור.</string>
+    <string name="status_off">כיבוי. מחשבים אחרים לא יכולים להתחבר.</string>
+    <string name="status_starting">מתבצעת הפעלה…</string>
+    <string name="switch_title">שולחן עבודה מרוחק</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">HTML दर्शक</string>
+    <string name="cannot_open_link">कुनै पनि एपले यो लिंक खोल्न सक्दैन।</string>
+</resources>

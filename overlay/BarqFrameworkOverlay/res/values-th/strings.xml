@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="date_picker_day_of_week_typeface">sans-serif-ปานกลาง</string>
+    <string name="date_picker_day_typeface">sans-serif-ปานกลาง</string>
+    <string name="date_picker_month_typeface">sans-serif-ปานกลาง</string>
+    <string-array name="theming_defaults">
+        <item>*|VIBRANT|#2E90F1</item>
+    </string-array>
+</resources>

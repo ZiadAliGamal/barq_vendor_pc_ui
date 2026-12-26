@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">Qatnashchini qoʻshish</string>
+    <string name="accessibility_add_reminder">Xotira qoʻshish</string>
+    <string name="accessibility_all_day">Barcha kun voqealari</string>
+    <string name="accessibility_pick_end_date">Tugash sanasi</string>
+    <string name="accessibility_pick_end_time">Tugash vaqti</string>
+    <string name="accessibility_pick_recurrence">Voqeani takrorlash</string>
+    <string name="accessibility_pick_start_date">Boshlanish sanasi</string>
+    <string name="accessibility_pick_start_time">Boshlanish vaqti</string>
+    <string name="accessibility_pick_time_zone">Vaqt mintaqasi</string>
+    <string name="accessibility_reminder_privacy">Maxfiylik</string>
+    <string name="accessibility_reminder_showmeas">Menga koʻrsatish</string>
+    <string name="accessibility_reminder_time">Vaqtni eslab qolish</string>
+    <string name="accessibility_reminder_type">Xotira turi</string>
+    <string name="accessibility_remove_attendee">Qatnashchini olib tashlash</string>
+    <string name="accessibility_remove_reminder">Xotirani olib tashlash</string>
+    <string name="acessibility_recurrence_choose_end_date_description">Sanani oʻzgartirish</string>
+    <string name="acessibility_selected_marker_description">Bekor qilingan voqea</string>
+    <string name="add_calendar">Taqvimni kiritish</string>
+    <string name="after_start_of_event">Tadbir boshlanganidan keyin</string>
+    <string name="agenda_today">Bugun %1$s</string>
+    <string name="agenda_tomorrow">Ertaga, %1$s</string>
+    <string name="agenda_view">Kun tartibi</string>
+    <string name="agenda_yesterday">Kecha, %1$s</string>
+    <string name="alert_title">Taqvim sozlamalari</string>
+    <string name="app_copyright">© 2015%1$s Etar loyihasi. 2005%1$s qismlar Android Open Source Project.</string>
+    <string name="app_label">Taqvim</string>
+    <string name="authors">Mualliflar</string>
+    <string name="cal_export_calendar_summary">Barcha voqealarni taqvimdan .cs fayliga eksport qilish</string>
+    <string name="cal_export_calendar_title">Taqvim eksport qilinmoqda</string>
+    <string name="cal_export_error">Voqeani eksport qilish mumkin emas</string>
+    <string name="cal_export_event_title">Eksport tadbiri</string>
+    <string name="cal_export_select_calendar_title">Taqvimni eksport qilish</string>
+    <string name="cal_export_succ_msg">Tadbir muvaffaqiyatli oʻtdi</string>
+    <string name="cal_export_success">Tadbir muvaffaqiyatli oʻtdi</string>
+    <string name="cal_import_error_date_msg">Berilgan sanani tushunib boʻlmadi: %s</string>
+    <string name="cal_import_error_msg">Taqvimga import qilish</string>
+    <string name="cal_import_error_time_zone_msg">Berilgan vaqt zonasini tushunib boʻlmadi: %s</string>
+    <string name="cal_import_menu_title">Import hodisasi</string>
+    <string name="cal_nothing_to_import">Hech narsa import qilinmaydi</string>
+    <string name="cal_pick_ics">Import qilish uchun faylni tanlang</string>
+    <string name="cal_share_intent_title">Tadbirni yuborish:</string>
+    <string name="calendar_color_picker_dialog_title">Taqvim rangi</string>
+    <string name="calendar_permission_not_granted">Kerakli ruxsatlar rad etildi, ilovalardan voqealarni tahrirlashga ruxsat berildi</string>
+    <string name="calendar_refresh">Yangilash</string>
+    <string name="calendar_square_color_picker_description">Rang tanlash</string>
+    <string name="calendars">Taqvimlar</string>
+    <string name="call_label">Chaqiruv</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="change_response_title">Javobni oʻzgartirish</string>
+    <string name="changelog">Oʻzgartirish</string>
+    <string name="chips_action_cancel">Bekor qilish</string>
+    <string name="choose_event_color_label">Tadbir rangini tanlash</string>
+    <string name="color_picker_default_title">Rang tanlash</string>
+    <string name="color_swatch_description">%1$d</string>
+    <string name="color_swatch_description_selected">Rang %1$d tanlangan</string>
+    <string name="copy_db">Maʼlumotlar bazasini yuborish</string>
+    <string name="create_event_dialog_save">Saqlash</string>
+    <string name="creating_event">Tadbir tashkil etildi.</string>
+    <string name="creating_event_with_guest">deklaratsiyalar qabul qilinadi.</string>
+    <string name="custom">Custom (telefonda sozlash mumkin emas)</string>
+    <string name="custom_reminder_label">Maxsus…</string>
+    <string name="custom_reminder_title">Xotira vaqtini belgilash</string>
+    <string name="day_view">Kun</string>
+    <string name="day_view_new_event_hint">+ Yangi tadbir</string>
+    <string name="default_start_last">Ilgari ishlatilgan koʻrinish</string>
+    <string name="default_start_title">Tashqi koʻrinish</string>
+    <string name="delete_label">O‘chirish</string>
+    <string name="delete_recurring_event_title">%s oʻchirildimi?</string>
+    <string name="delete_this_event_title">Bu voqea bekor qilindimi?</string>
+    <string name="directory_searching_fmt">%s qidiruvi</string>
+    <string name="discard">Rad etish</string>
+    <string name="discard_event_changes">Oʻzgarishlarni bekor qilmoqchimisiz?</string>
+    <string name="discard_label">Bekor qilish</string>
+    <string name="dismiss_all_label">Hammasini yopish</string>
+    <string name="display_location">Joylashuvni koʻrsatish</string>
+    <string name="display_options">Ekran parametrlari</string>
+    <string name="display_time">Ekran vaqti</string>
+    <string name="does_not_repeat">Bir martalik tadbir</string>
+    <string name="duplicate_label">Nusxalash</string>
+    <string name="edit_event_all_day_label">Butun kun</string>
+    <string name="edit_event_calendar_label">Taqvim</string>
+    <string name="edit_event_label">Tafsilotlar</string>
+    <string name="edit_label">Tahrirlash</string>
+    <string name="email_guests_label">Elektron pochta mehmonlari</string>
+    <string name="email_organizer_label">Elektron pochta xabarlari</string>
+    <string name="email_picker_label">Elektron pochta</string>
+    <string name="empty_event">Boʻsh hodisa yaratilmadi.</string>
+    <string name="endByDate">• %s gacha</string>
+    <string name="error_generating_ics">Voqeani baham ko‘rishda muammolar</string>
+    <string name="event_color_picker_dialog_title">Tadbir rangi</string>
+    <string name="event_color_set_to_default">Taqvim rangini bekor qilish uchun sozlash</string>
+    <string name="event_create">Yangi voqea</string>
+    <string name="event_delete">Tadbirni bekor qilish</string>
+    <string name="event_edit">Voqeani tahrirlash</string>
+    <string name="event_info_organizer">Bekor qilish:</string>
+    <string name="event_info_reminders_label">Eslatmalar</string>
+    <string name="event_info_title">Voqeani koʻrish</string>
+    <string name="event_info_title_invite">Uchrashuv taklifi</string>
+    <string name="event_not_found">Voqea topilmadi.</string>
+    <string name="event_status_canceled">Bekor qilindi</string>
+    <string name="event_status_confirmed">Tasdiqlangan</string>
+    <string name="event_status_label">Holati</string>
+    <string name="event_status_none">Holat yoʻq</string>
+    <string name="event_status_tentative">Tentament</string>
+    <string name="event_view">Voqeani koʻrish</string>
+    <string name="every_weekday">Har hafta (Mon-Fri)</string>
+    <string name="fifteen_minutes">15 daqiqa</string>
+    <string name="five_days">5 kun</string>
+    <string name="foreground_notification_channel_description">Ichki sinxronlash uchun zarur boʻlgan bildirishnomalar. Bu kanalni xavfsiz yashirish mumkin.</string>
+    <string name="foreground_notification_channel_name">Vazifalarni bajarish</string>
+    <string name="foreground_notification_title">Yangi eslatmalarni rejalashtirish…</string>
+    <string name="four_days">4 kun</string>
+    <string name="gadget_no_events">Kelgusi taqvim tadbirlari yo‘q</string>
+    <string name="goto_date">Kirish…</string>
+    <string name="goto_today">Bugun</string>
+    <string name="hide_controls">Tugmalarni berkitish</string>
+    <string name="hint_attendees">Mehmonlar</string>
+    <string name="hint_description">Tavsif</string>
+    <string name="hint_what">Tadbir nomi</string>
+    <string name="hint_where">Joylashuv</string>
+    <string name="license">Litsenziya</string>
+    <string name="loading">Yuklanmoqda…</string>
+    <string name="map_label">Xarita</string>
+    <string name="maximum_number_of_lines">Tadbir davomida qatorlar soni</string>
+    <string name="menu_info">Axborot</string>
+    <string name="menu_preferences">Sozlamalar</string>
+    <string name="modify_all">Serialdagi barcha voqealarni oʻzgartirish</string>
+    <string name="modify_all_following">Bu va kelajakdagi barcha voqealarni oʻzgartirish</string>
+    <string name="modify_event">Faqat bu hodisani oʻzgartirish</string>
+    <string name="month_view">Oy</string>
+    <string name="month_widget_description">Joriy oyni tadbir ko‘rsatkichlari bilan ko‘rsatish</string>
+    <string name="month_widget_label">Taqvim oyi koʻrinishi</string>
+    <string name="monthly">Oylik</string>
+    <string name="mtrl_button_collapsed_content_description">Yigʻilgan</string>
+    <string name="mtrl_button_expanded_content_description">Yoyilgan</string>
+    <string name="mtrl_button_overflow_icon_content_description">Kengaytirilgan menyu</string>
+    <string name="nav_rail_collapsed_a11y_label">Yigʻilgan</string>
+    <string name="nav_rail_expanded_a11y_label">Yoyilgan</string>
+    <string name="new_event_dialog_label">Yangi voqea</string>
+    <string name="new_event_dialog_option">Yangi voqea</string>
+    <string name="no_calendars_found">Tadbirni qoʻshishdan oldin qurilmangizga kamida bitta taqvim qoʻshishingiz kerak</string>
+    <string name="no_map">Xaritalar ilovasi o‘rnatilmagan</string>
+    <string name="no_reminder_label">Hech qanday</string>
+    <string name="no_snooze_label">Hech qanday</string>
+    <string name="no_syncable_calendars">Hech qanday taqvim topilmadi</string>
+    <string name="no_title_label">(Nomsiz)</string>
+    <string name="offline_account_name">Offline taqvim</string>
+    <string name="one_and_a_half_hours">1,5 soat</string>
+    <string name="one_hour">1 soat</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">Har doim kechikish kechikishidan foydalaning</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">Kechiktirilganda kechikishni soʻrang</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Xotirani kechiktirishni soʻrash</string>
+    <string name="preferences_alerts_popup_title">Pop-up sozlamalari</string>
+    <string name="preferences_alerts_ringtone_title">Tovush</string>
+    <string name="preferences_alerts_title">Bildirishnomalar</string>
+    <string name="preferences_alerts_vibrateWhen_title">Tebranish</string>
+    <string name="preferences_black_theme">Qora</string>
+    <string name="preferences_build_version">Versiyani yaratish</string>
+    <string name="preferences_calendar_account">%1$s hisobi</string>
+    <string name="preferences_calendar_account_local">Offline taqvim</string>
+    <string name="preferences_calendar_color">Rang</string>
+    <string name="preferences_calendar_color_warning_button">Men tushunaman</string>
+    <string name="preferences_calendar_color_warning_message">Taqvim qayta tiklanganda rangni oʻzgartirish mumkin. Bunga yo‘l qo‘ymaslik uchun “DAVX5” dasturida o‘chirib qo‘yilishi mumkin.</string>
+    <string name="preferences_calendar_color_warning_title">Diqqat</string>
+    <string name="preferences_calendar_configure_account">Taqvimni %1$s formatida moslash</string>
+    <string name="preferences_calendar_delete">Taqvimni oʻchirish</string>
+    <string name="preferences_calendar_delete_cancel">Bekor qilish</string>
+    <string name="preferences_calendar_delete_delete">Taqvimni oʻchirish</string>
+    <string name="preferences_calendar_delete_message">Haqiqatan ham bu taqvimni oʻchirib tashlamoqchimisiz?</string>
+    <string name="preferences_calendar_display_name">Nomni oʻzgartirish</string>
+    <string name="preferences_calendar_info_category">Taqvim maʼlumotlari</string>
+    <string name="preferences_calendar_no_display_name">Nomsiz taqvim</string>
+    <string name="preferences_calendar_number_of_events">%1$d voqealari</string>
+    <string name="preferences_calendar_synchronize">Bu taqvimni sinxronlash</string>
+    <string name="preferences_calendar_visible">Voqealarni koʻrsatish</string>
+    <string name="preferences_clear_search_history_summary">Qidirgan barcha teglarni olib tashlash</string>
+    <string name="preferences_clear_search_history_title">Qidiruv tarixini ochish</string>
+    <string name="preferences_color">Asosiy rang</string>
+    <string name="preferences_color_pick">Asosiy rang</string>
+    <string name="preferences_dark_theme">Tungi</string>
+    <string name="preferences_days_per_week_dialog">Hafta kunlari</string>
+    <string name="preferences_days_per_week_title">Hafta kunlari</string>
+    <string name="preferences_default_event_duration_title">Tadbir davomiyligi</string>
+    <string name="preferences_default_reminder_dialog">Xotira vaqti</string>
+    <string name="preferences_default_reminder_title">Xotira vaqti</string>
+    <string name="preferences_default_snooze_delay_dialog">Kechiktirilgan kechikish</string>
+    <string name="preferences_default_snooze_delay_title">Kechikish vaqtini bekor qilish</string>
+    <string name="preferences_do_not_check_battery_optimization">Batareya quvvatini tekshirmang</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">O\'zingizning xavfingizdan foydalaning! bildirishnomalar endi ishlamaydi, vidjet endi yangilanmaydi va fon xizmatlari buziladi. Ammo, agar siz fon xizmatini taklif qilmoqchi bo\'lsangiz, sizdan boshqa so\'ralmaydi.</string>
+    <string name="preferences_experimental_category">Tajribaviy</string>
+    <string name="preferences_general_title">Taqvim koʻrinishi sozlamalari</string>
+    <string name="preferences_hide_declined_title">Kesilgan voqealarni yashirish</string>
+    <string name="preferences_home_tz_title">Mening vaqt mintaqam</string>
+    <string name="preferences_issues">Hisobot masalalari</string>
+    <string name="preferences_light_theme">Yengil</string>
+    <string name="preferences_list_add_offline">Ochiq taqvimni qoʻshish</string>
+    <string name="preferences_list_add_offline_button">Taqvimni kiritish</string>
+    <string name="preferences_list_add_offline_cancel">Bekor qilish</string>
+    <string name="preferences_list_add_offline_error_empty">Taqvim nomini kiriting!</string>
+    <string name="preferences_list_add_offline_message">Offlayn taqvimlar bulut xizmatiga oʻtkazilmaydi va faqat kompyuteringizda mavjud.</string>
+    <string name="preferences_list_add_offline_name">Ism</string>
+    <string name="preferences_list_add_offline_title">Ochiq taqvimni qoʻshish</string>
+    <string name="preferences_list_add_remote">CalDAV taqvimini qoʻshish</string>
+    <string name="preferences_list_add_remote_etesync">EteSync taqvimini qoʻshish</string>
+    <string name="preferences_list_calendar_summary_invisible">Hodisalar koʻrsatilmagan</string>
+    <string name="preferences_list_calendar_summary_sync_off">Oʻchirilmaydi</string>
+    <string name="preferences_list_general">Umumiy sozlamalar</string>
+    <string name="preferences_manage_notifications">Nazoratni boshqarish</string>
+    <string name="preferences_menu_about">Etar haqida</string>
+    <string name="preferences_menu_about_lineage">Taqvim haqida</string>
+    <string name="preferences_month_view_landscape">Oyni koʻrish tartibi ( Landscape)</string>
+    <string name="preferences_month_view_portrait">Oylik koʻrish tartibi (portret)</string>
+    <string name="preferences_pure_black_night_mode">Sof qora tun rejimi</string>
+    <string name="preferences_real_event_colors">Haqiqiy voqea ranglaridan foydalanish</string>
+    <string name="preferences_reminder_title">Xabarlar va eslatmalar</string>
+    <string name="preferences_reminders_responded_dialog">Xotiralarni oʻchirish</string>
+    <string name="preferences_reminders_responded_label">Xotiralarni oʻchirish</string>
+    <string name="preferences_show_week_num_title">Haftalik raqamni koʻrsatish</string>
+    <string name="preferences_staggered_display_summary">Voqealarni sahnalashtirilgan tartibda koʻrsatish</string>
+    <string name="preferences_staggered_display_title">Sahnalashtirilgan displey</string>
+    <string name="preferences_system_theme">Tizim standarti</string>
+    <string name="preferences_theme">Mavzu</string>
+    <string name="preferences_title">Sozlamalar</string>
+    <string name="preferences_use_home_tz_descrip">Sayohat paytida taqvim va tadbirlar vaqtini ko‘rsatish</string>
+    <string name="preferences_use_home_tz_title">Uydagi vaqt mintaqasi</string>
+    <string name="preferences_view_switch_buttons">Asboblar panelidagi tugmalarni koʻrish</string>
+    <string name="preferences_view_switch_buttons_summary">Kun, hafta va oylik koʻrinishlar oʻrtasida bir marta bosish (oylar sarlavhada aks ettiriladi)</string>
+    <string name="preferences_week_start_day_dialog">Hafta boshlandi</string>
+    <string name="preferences_week_start_day_title">Hafta boshlandi</string>
+    <string name="presence_label">Menga koʻrsatish</string>
+    <string name="privacy_label">Maxfiylik</string>
+    <string name="quick_response_custom_msg">Oʻzingiz yozing…</string>
+    <string name="quick_response_dialog_title">Tezkor javob tanlash</string>
+    <string name="quick_response_email_failed">Elektron pochta dasturi topilmadi</string>
+    <string name="quick_response_settings">Tezkor javoblar</string>
+    <string name="quick_response_settings_edit_title">Tezkor javob</string>
+    <string name="quick_response_settings_summary">Mehmonlarni elektron pochta orqali jo‘natishda noto‘g‘ri javoblarni tahrirlash</string>
+    <string name="recurrence_end_continously">Abadiy</string>
+    <string name="recurrence_end_count_label">Bir qator voqealar uchun</string>
+    <string name="recurrence_end_date">%s gacha</string>
+    <string name="recurrence_end_date_label">Bir kunga qadar</string>
+    <string name="recurrence_month_pattern_by_day">Har oyda bir xil</string>
+    <string name="reminder_after">%1$s keyin</string>
+    <string name="reminder_alarm">Signal</string>
+    <string name="reminder_before">%1$s oldin</string>
+    <string name="reminder_email_suffix">Elektron pochta sifatida</string>
+    <string name="reminder_notification">Bildirishnoma</string>
+    <string name="reminder_unit_days">Kunlar</string>
+    <string name="reminder_unit_hours">soat</string>
+    <string name="reminder_unit_minutes">Daqiqalar</string>
+    <string name="reminder_unit_weeks">hafta</string>
+    <string name="reminders_label">Xotira qoʻshish</string>
+    <string name="response_maybe">Balki</string>
+    <string name="response_no">Yo‘q</string>
+    <string name="response_yes">Ha</string>
+    <string name="rsvp_accepted">Javob: Ha.</string>
+    <string name="rsvp_declined">Javob: Yoʻq.</string>
+    <string name="rsvp_tentative">Balki javob bergandir.</string>
+    <string name="save_label">OK</string>
+    <string name="saving_event">Voqea saqlandi.</string>
+    <string name="saving_event_with_guest">Yangilanishlar yuboriladi.</string>
+    <string name="search">Qidiruv</string>
+    <string name="search_history_cleared">Qidiruv tarixi tozalandi.</string>
+    <string name="search_title">Taqvimlarni qidirish</string>
+    <string name="select_synced_calendars_button">Taqvimlar sinxronlandi</string>
+    <string name="seven_days">7 kun</string>
+    <string name="share_label">Yuborish</string>
+    <string name="show_controls">Tugmalarni chiqarish</string>
+    <string name="show_day_view">Kunni koʻrsatish</string>
+    <string name="show_newer_events">%1$s dan keyin voqealarni koʻrish uchun bosing</string>
+    <string name="show_older_events">%1$s oldidan voqealarni koʻrish uchun bosing</string>
+    <string name="show_time_no">Vaqtni koʻrsatmang</string>
+    <string name="show_time_start">Faqat boshlash vaqti</string>
+    <string name="show_time_start_end">Boshlash va tugash vaqti</string>
+    <string name="show_time_start_end_below">Tadbirning boshlanish va tugash vaqti</string>
+    <string name="six_days">6 kun</string>
+    <string name="snooze_delay_dialog_title">Kechikish vaqtini belgilash</string>
+    <string name="snooze_label">Kechiktirish</string>
+    <string name="source_code">Manba</string>
+    <string name="thirty_minutes">30 daqiqa</string>
+    <string name="three_days">3 kun</string>
+    <string name="today">Bugun</string>
+    <string name="today_at_time_fmt">Bugun %s</string>
+    <string name="tomorrow">Ertaga</string>
+    <string name="tomorrow_at_time_fmt">Ertaga %s</string>
+    <string name="two_days">2 kun</string>
+    <string name="two_hours">2 soat</string>
+    <string name="user_rejected_calendar_write_permission">Etar taqvimni o‘qish va to‘g‘ri ishlashi uchun ruxsatlar yozishni talab qiladi. Qayta urining.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Taqvim taqvimni o‘qish va to‘g‘ri ishlashi uchun ruxsatlarni yozishni talab qiladi. Qayta urining.</string>
+    <string name="view_event_calendar_label">Taqvim:</string>
+    <string name="view_event_organizer_label">Bekor qilish:</string>
+    <string name="view_event_response_label">Qatnashishmi?</string>
+    <string name="view_settings">Sozlamalarni ochish</string>
+    <string name="visibility_confidential">Maxfiy</string>
+    <string name="visibility_default">Standart</string>
+    <string name="visibility_private">Maxfiy</string>
+    <string name="visibility_public">Ommaviy</string>
+    <string name="week_start_locale_default">Mahalliy xato</string>
+    <string name="week_view">hafta</string>
+    <string name="week_widget_description">Joriy hafta voqealar vaqti va tafsilotlari bilan namoyish etiladi</string>
+    <string name="week_widget_label">Taqvim haftalik koʻrinishi</string>
+    <string name="when_label">Qachon</string>
+    <string name="widget_configure_description">Ushbu vidjetda voqealar aks ettirilishi kerak boʻlgan taqvimlarni tanlang:</string>
+    <string name="widget_configure_save">Saqlash</string>
+    <string name="widget_configure_title">Vidjet taqvimlari</string>
+    <string name="widget_event_overflow">+%d ta</string>
+    <string name="widget_no_title">(Nomsiz)</string>
+    <string name="yearly_plain">Yillik</string>
+    <string name="zero_minutes">0 daqiqa</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 voqea</item>
+        <item quantity="other">+%d voqealari</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">1 kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">1 ta tadbir</item>
+        <item quantity="other">%d voqealari</item>
+    </plurals>
+    <plurals name="Nhours">
+        <item quantity="one">1 soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="one">1 daqiqa</item>
+        <item quantity="other">%d daq</item>
+    </plurals>
+    <plurals name="Nminutes">
+        <item quantity="one">1 daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">1 hafta</item>
+        <item quantity="other">%d hafta</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">Kundalik</item>
+        <item quantity="other">Har %d kuni</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">• Bir marta</item>
+        <item quantity="other">%d vaqti</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">%d tadbiri uchun</item>
+        <item quantity="other">%d voqealari uchun</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">Har kuni %d</item>
+        <item quantity="other">Har %d kuni</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">Har %d oyda</item>
+        <item quantity="other">Har %d oyda</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">Har %d haftaligi</item>
+        <item quantity="other">Har %d hafta</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="one">Har %d yili</item>
+        <item quantity="other">Har %d yili</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">Hafta %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">Haftalik %2$s</item>
+        <item quantity="other">%1$d haftaligi %2$s</item>
+    </plurals>
+    <string-array name="availability">
+        <item>Bandlik</item>
+        <item>Mavjud</item>
+        <item>Tentament</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>Kun</item>
+        <item>hafta</item>
+        <item>Oy</item>
+        <item>Kun tartibi</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Faqat bu voqea</item>
+        <item>Serialdagi barcha voqealar</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Faqat bu voqea</item>
+        <item>Bu va kelajakdagi voqealar</item>
+        <item>Barcha voqealar</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>Faqat kamaysa</item>
+        <item>Agar rad etilsa yoki javob bermasa</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>Bir necha daqiqa kechikdi.</item>
+        <item>Taxminan 10 daqiqada u erda bo\'ling.</item>
+        <item>Davom eting va mensiz boshlang.</item>
+        <item>Kechirasiz, men buni qila olmayman. Qayta rejalashtirishimiz kerak.</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>KUNDALIK TAKRORLANISH</item>
+        <item>HAFTALIK TAKRORLANISH</item>
+        <item>OYLIK TAKRORLASH</item>
+        <item>YILLIK TAKRORLANISH</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>Bildirishnoma</item>
+        <item>Email</item>
+        <item>Signal</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Javob yo‘q</item>
+        <item>Ha</item>
+        <item>Balki</item>
+        <item>Yo‘q</item>
+    </string-array>
+</resources>

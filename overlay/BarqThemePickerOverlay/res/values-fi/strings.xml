@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">Siirry takaisin</string>
+    <string name="accessibility_close_overlay_box_description">takaisin</string>
+    <string name="clock_default_name">Oletus</string>
+    <string name="dest_title">kohdenimike</string>
+    <string name="manage_windows_icon_text">Avaa ikkuna %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Tiivistetty</string>
+    <string name="mtrl_button_expanded_content_description">Laajennettu</string>
+    <string name="mtrl_button_overflow_icon_content_description">Ylivuotovalikko</string>
+    <string name="nav_rail_collapsed_a11y_label">Tiivistetty</string>
+    <string name="nav_rail_expanded_a11y_label">Laajennettu</string>
+</resources>

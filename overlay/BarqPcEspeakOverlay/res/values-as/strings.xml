@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ভয়েসেস ইনষ্টল কৰা হ’ল</string>
+    <string name="current_tts_locale">ডিফ’ল্ট ধ্বনি</string>
+    <string name="engine_settings">eSpeak TTS ছেটিং</string>
+    <string name="error_message">দুঃখিত, eSpeak আৰম্ভ হ’বলৈ ব্যৰ্থ হ’ল।</string>
+    <string name="installing_voice_data">ভইচ ডেটা ইনষ্টল কৰি থকা হৈছে…</string>
+    <string name="loading">লোড কৰি থকা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক…</string>
+    <string name="sample_text">এইটো %sত কোৱা পাঠৰ এটা নমুনা</string>
+    <string name="set_default_message">eSpeakএ আপোনাৰ ডিফ’ল্ট পাঠ-টেক ইঞ্জিন হিচাপে ছেট কৰা হোৱা নাই।</string>
+    <string name="setting_default_pitch">পিটচ্‌</string>
+    <string name="setting_default_rate">কথা কোৱাৰ হাৰ</string>
+    <string name="tts_settings">সাধাৰণ TTS ছেটিং</string>
+    <string name="tts_settings_label">eSpeak TTS ছেটিং</string>
+    <string name="voice_data_failed_message">eSpeak ভইচৰ ডেটা ইনষ্টল কৰিব পৰা নগ’ল। অনুগ্ৰহ কৰি আপোনাৰ SD কাৰ্ড পৰীক্ষা কৰক।</string>
+</resources>

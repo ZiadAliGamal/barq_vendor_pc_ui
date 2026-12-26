@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fido_ble_connecting">சாதனத்துடன் இணைக்கப்படுகிறது…</string>
+    <string name="fido_ble_generating">இணைப்பிற்காகக் காத்திருக்கிறது…</string>
+    <string name="fido_qr_code_body">இந்த QR குறியீட்டை ஸ்கேன் செய்ய உங்கள் ஃபோன் அல்லது டேப்லெட்டைப் பயன்படுத்தவும்</string>
+    <string name="fido_sign_in_selection_continue">%1$s ஐப் பயன்படுத்த</string>
+    <string name="fido_sign_in_selection_description">கடவுச்சாவி</string>
+    <string name="fido_sign_in_selection_title">கணக்கைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="fido_transport_selection_hybrid">வேறு சாதனத்தைப் பயன்படுத்து</string>
+    <string name="pref_auth_allow_find_devices_summary">இயக்கப்பட்டால், Google இலிருந்து எனது சாதன அறிவிப்புகளைக் கண்டறிய சாதனம் பதிலளிக்கலாம் ( Cloud Messageing தேவை).</string>
+    <string name="pref_auth_allow_find_devices_title">Google சாதனக் கண்டுபிடிப்பாளருக்கு பதிலளிக்க அனுமதிக்கவும்</string>
+    <string name="pref_location_timeline_summary">அவ்வப்போது உங்கள் இருப்பிடத் தகவலைப் பதிவுசெய்து, Google வரைபடக் காலக்கெடுவுக்குக் கிடைக்கச் செய்யுங்கள்.</string>
+    <string name="pref_location_timeline_title">இருப்பிட வரலாற்றை இயக்கு</string>
+    <string name="pref_location_timeline_upload_summary">இருப்பிட வரலாற்றை Google சேவையகங்களுக்கு ஒத்திசைக்கவும், எனவே அதை பிற சாதனங்களில் காட்ட முடியும்.</string>
+    <string name="pref_location_timeline_upload_title">Google கணக்கில் ஒத்திசைக்கவும்</string>
+    <string name="prefcat_location_timeline_title">Google வரைபடங்கள் காலவரிசை</string>
+</resources>

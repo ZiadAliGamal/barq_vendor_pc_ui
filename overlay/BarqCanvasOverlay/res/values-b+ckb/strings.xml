@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="close_sheet">داخستنی پەڕە</string>
+    <string name="edit_mode_saturation">تێریی ڕەنگ</string>
+    <string name="history">مێژوو</string>
+    <string name="history_mirror">هاوشێوە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">دەسکی کێشان</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="tooltip_description">پێشنیاری یارمەتی (Tooltip)</string>
+</resources>

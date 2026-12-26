@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">წვდომის უფლებები</string>
+    <string name="action_back">უკან</string>
+    <string name="action_cancel">გაუქმება</string>
+    <string name="action_copy">კოპირება</string>
+    <string name="action_disconnect">კავშირის გაწყვეტა</string>
+    <string name="action_save">შენახვა</string>
+    <string name="app_name">დისტანციური დესკტოპი</string>
+    <string name="channel_connected">მიმდინარეობს სამუშაო ტექსტის დაკავშირება</string>
+    <string name="channel_listening">მიმდინარეობს უსაფრთხო სამუშაო ტექსტის ჩართვა</string>
+    <string name="client_unknown">უცნობი მისამართი</string>
+    <string name="client_user">როგორც %1$s</string>
+    <string name="clients_none">არ არის დაკავშირებული.</string>
+    <string name="clients_title">ახლა დაკავშირებულია</string>
+    <string name="connect_no_network">ეს კომპიუტერი არ არის დაკავშირებული ქსელთან.</string>
+    <string name="connect_text">ქვემოთ მომხმარებლისა და პაროლის გარეშე აპში სხვა კომპიუტერში აკრიფეთ ამ მისამართներից ერთი.</string>
+    <string name="connect_title">კავშირის დაკავშირება</string>
+    <string name="label_address">მისამართი</string>
+    <string name="label_password">პაროლი</string>
+    <string name="label_password_again">პაროლი ხელახლა</string>
+    <string name="label_port">პორტი</string>
+    <string name="label_user">მომხმარებელი</string>
+    <string name="notification_connected">ვინმე ამ კომპიუტერს დეტალენტის გამოყენება</string>
+    <string name="notification_no_network">ქსელის მოლოდინება</string>
+    <string name="notification_on">მიმდინარეობს უსაფრთხო სამუშაო ტექსტის ჩართვა</string>
+    <string name="notification_on_text">დაკავშირებულია %1$s-თან</string>
+    <string name="password_not_set">არ არის დაყენებული. დააყენეთ ეკრანზე დაშვებული სამუშაო სამუშაო პროცესის ჩართვა.</string>
+    <string name="password_set">დაყენება</string>
+    <string name="password_text">გამოიყენეთ %1$d სიმბოლო. ნებისმიერი ამ პაროლისა და მისამართის გამოყენება შეუძლებელია.</string>
+    <string name="password_title">მიმდინარეობს უსაფრთხო წვდომის პაროლი</string>
+    <string name="password_yours">მიმდინარეობს უსაფრთხოებად წვდომის დაყენება</string>
+    <string name="status_connected">ზოგი დაკავშირებულია ახლა.</string>
+    <string name="status_failed">ვერ მოხერხდა. ცადეთ სხვა პორტი.</string>
+    <string name="status_listening">ჩართულია. კავშირის მოლოდინება.</string>
+    <string name="status_off">გამორთულია. სხვა კომპიუტერები შეუძლებელია დაკავშირება.</string>
+    <string name="status_starting">მიმდინარეობს …-ის ჩართვა</string>
+    <string name="switch_title">დისტანციური დესკტოპი</string>
+</resources>

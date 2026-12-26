@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Том дугаартай аналогийн дугаар</string>
+    <string name="clock_bignum_name">Том дугаар</string>
+    <string name="clock_calligraphy_description">Сүлжээний сериф цифр</string>
+    <string name="clock_calligraphy_name">Калиграфия</string>
+    <string name="clock_growth_description">Станжилын түлхүүртэй нууцлал</string>
+    <string name="clock_growth_name">Хөдөлгөөнт загвар</string>
+    <string name="clock_inflate_description">Дараах цифрийг цэнэглүүлэх</string>
+    <string name="clock_inflate_name">Баллоны загвар</string>
+    <string name="clock_metro_description">Төхөөрөмжийн цонхаар тэмдэглэсэн чиглэл</string>
+    <string name="clock_metro_name">Олон улсын гүйлгэц</string>
+    <string name="clock_numoverlap_description">Хоёр өнгөтэй том цифрийг буулгасан</string>
+    <string name="clock_numoverlap_name">Түгжээг дамжуулах</string>
+    <string name="clock_weather_description">Цаг болон цагийн цагтай цаг</string>
+    <string name="clock_weather_name">Цаг агаар</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Доступ</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_disconnect">Отключить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="app_name">Удалённый рабочий стол</string>
+    <string name="channel_connected">Удаленные подключения к рабочему столу</string>
+    <string name="channel_listening">Дистанционный рабочий стол включен</string>
+    <string name="client_unknown">Неизвестный адрес</string>
+    <string name="client_user">Как %1$s</string>
+    <string name="clients_none">Никто не подключен.</string>
+    <string name="clients_title">Подключено</string>
+    <string name="connect_no_network">Этот компьютер не подключен к сети.</string>
+    <string name="connect_text">В дистанционном приложении на другом компьютере введите один из этих адресов, затем пользователь и пароль ниже.</string>
+    <string name="connect_title">Как подключить</string>
+    <string name="label_address">Адрес</string>
+    <string name="label_password">Пароль</string>
+    <string name="label_password_again">Пароль снова</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Пользователь</string>
+    <string name="notification_connected">Кто-то использует этот компьютер дистанционно</string>
+    <string name="notification_no_network">Ожидание сети</string>
+    <string name="notification_on">Дистанционный рабочий стол включен</string>
+    <string name="notification_on_text">Подключение к %1$s</string>
+    <string name="password_not_set">Не задано. Установите один, чтобы включить отдаленный рабочий стол.</string>
+    <string name="password_set">Установить</string>
+    <string name="password_text">Используйте по меньшей мере %1$d символов. Любой, у кого есть этот пароль и адрес, может использовать этот компьютер.</string>
+    <string name="password_title">Пароль для дистанционного доступа</string>
+    <string name="password_yours">Тот, который вы назначили для дистанционного доступа</string>
+    <string name="status_connected">Кое-кто подключен.</string>
+    <string name="status_failed">Не удалось включить. Попробуйте другой порт.</string>
+    <string name="status_listening">Включено. Ожидание подключения.</string>
+    <string name="status_off">Выключено. Другие компьютеры не могут подключиться.</string>
+    <string name="status_starting">Включение…</string>
+    <string name="switch_title">Удалённый рабочий стол</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Ekspor semua acara dari kalender ke file .ics</string>
+    <string name="cal_export_calendar_title">Ekspor kalender</string>
+    <string name="cal_export_error">Gagal mengekspor acara</string>
+    <string name="cal_export_select_calendar_title">Pilih kalender untuk diekspor</string>
+    <string name="cal_export_success">Acara berhasil diekspor: {1}</string>
+    <string name="color_picker_default_title">Memilih warna</string>
+    <string name="color_swatch_description">Warna %1$d</string>
+    <string name="color_swatch_description_selected">Warna %1$d dipilih</string>
+    <string name="custom_reminder_label">Sesuaikan…</string>
+    <string name="custom_reminder_title">Setel waktu pengingat</string>
+    <string name="event_status_canceled">Dibatalkan</string>
+    <string name="event_status_confirmed">Dikonfirmasi</string>
+    <string name="event_status_none">Tidak ada status</string>
+    <string name="event_status_tentative">Sementara</string>
+    <string name="month_widget_description">Menampilkan bulan saat ini dengan indikator acara</string>
+    <string name="month_widget_label">Tampilan Bulanan</string>
+    <string name="mtrl_button_collapsed_content_description">Diciutkan</string>
+    <string name="mtrl_button_expanded_content_description">Diluaskan</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu tambahan</string>
+    <string name="nav_rail_collapsed_a11y_label">Diciutkan</string>
+    <string name="nav_rail_expanded_a11y_label">Diluaskan</string>
+    <string name="preferences_staggered_display_summary">Tampilkan acara tumpang tindih di tata letak terhuyung</string>
+    <string name="preferences_staggered_display_title">Tampilan tergagap</string>
+    <string name="preferences_view_switch_buttons">Lihat tombol di toolbar</string>
+    <string name="preferences_view_switch_buttons_summary">Beralih antara hari, tampilan minggu dan bulan dalam satu keran (bulan disingkat dalam judul)</string>
+    <string name="reminder_after">%1$s setelah</string>
+    <string name="reminder_before">%1$s sebelum</string>
+    <string name="reminder_email_suffix">sebagai email</string>
+    <string name="reminder_notification">Notifikasi</string>
+    <string name="reminder_unit_days">Hari</string>
+    <string name="reminder_unit_hours">jam</string>
+    <string name="reminder_unit_minutes">Menit</string>
+    <string name="reminder_unit_weeks">minggu</string>
+    <string name="week_start_locale_default">Lokal</string>
+    <string name="week_widget_description">Menampilkan minggu saat ini dengan waktu dan rincian acara</string>
+    <string name="week_widget_label">Tampilan Minggu Kalender</string>
+    <string name="widget_configure_description">Pilih kalender yang peristiwanya harus ditampilkan di widget ini:</string>
+    <string name="widget_configure_title">Kalender widget</string>
+    <string name="widget_event_overflow">+%d lainnya</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">Selectează o culoare</string>
+    <string name="color_swatch_description">Culoarea %1$d</string>
+    <string name="color_swatch_description_selected">S-a selectat culoarea %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Restrânsă</string>
+    <string name="mtrl_button_expanded_content_description">Extinsă</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meniu suplimentar</string>
+    <string name="nav_rail_collapsed_a11y_label">Restrânsă</string>
+    <string name="nav_rail_expanded_a11y_label">Extinsă</string>
+</resources>

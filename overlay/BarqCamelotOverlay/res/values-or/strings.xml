@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF ପ୍ରଦର୍ଶକName</string>
+    <string name="download">ଡାଉନଲୋଡ କରନ୍ତୁ</string>
+    <string name="download_error">ଫାଇଲ ଡାଉନଲୋଡ କରିବା ସମୟରେ ତ୍ରୁଟି</string>
+    <string name="download_successful">ଡାଉନଲୋଡ ସଫଳ ହୋଇଛି</string>
+    <string name="find_in_page">ପୃଷ୍ଠାରେ ଖୋଜନ୍ତୁ</string>
+    <string name="open_with">ଏହା ସହିତ ଖୋଲନ୍ତୁ…</string>
+    <string name="pdf_document">PDF ଡକୁମେଣ୍ଟ</string>
+    <string name="print">ପ୍ରିଣ୍ଟ କରନ୍ତୁ</string>
+    <string name="share">ସେୟାର୍‍</string>
+</resources>

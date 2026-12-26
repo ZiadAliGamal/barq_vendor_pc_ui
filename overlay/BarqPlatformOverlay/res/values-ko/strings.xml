@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyhandler_name_apps">앱</string>
+    <string name="keyhandler_name_input">입력</string>
+    <string name="keyhandler_name_settings">설정</string>
+</resources>

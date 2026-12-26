@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Mėgstamiausi</string>
+    <string name="album_photos">Nuotraukos</string>
+    <string name="album_reels">Ritės</string>
+    <string name="album_trash">Šiukšliadėžė</string>
+    <string name="album_videos">Vaizdo įrašai</string>
+    <string name="albums_title">Albumai</string>
+    <string name="app_name">Galerija</string>
+    <string name="app_permissions_toast">Naudotojo nesuteikti leidimai.</string>
+    <string name="categories_title">Kategorijos</string>
+    <string name="double_tap_to_seek_enabled_description">Dukart bakstelėkite kairę arba dešinę vaizdo įrašo pusę, kad praleistumėte atgal arba pirmyn</string>
+    <string name="double_tap_to_seek_enabled_title">Įgalinti dukart bakstelėjimą, kad būtų ieškoma</string>
+    <string name="double_tap_to_seek_seconds_description">Sekundėmis praleisti dukart bakstelėjus vaizdo įrašą</string>
+    <string name="double_tap_to_seek_seconds_title">Dukart bakstelėkite, kad ieškotumėte praleidimo trukmės</string>
+    <string name="edge_tap_navigation_enable_title">Spausdinimas ant krašto</string>
+    <string name="edge_tap_navigation_enabled_description">Palieskite kairįjį arba dešinįjį ekrano kraštą, kad galėtumėte naršyti tarp žiniasklaidos priemonių</string>
+    <string name="file_action_add_to_favorites">Pridėti prie mėgstamiausių</string>
+    <string name="file_action_delete_forever">Ištrinti visam laikui</string>
+    <string name="file_action_edit">Redaguoti</string>
+    <string name="file_action_empty_trash">Išvalyti šiukšliadėžę</string>
+    <string name="file_action_information">Informacija</string>
+    <string name="file_action_move_to_trash">Perkelti į šiukšliadėžę</string>
+    <string name="file_action_remove_from_favorites">Pašalinti iš mėgstamiausių</string>
+    <string name="file_action_restore_from_trash">Atkurti iš šiukšliadėžės</string>
+    <string name="file_action_share">Bendrinti</string>
+    <string name="file_action_undo_action">Anuliuoti</string>
+    <string name="file_action_use_as">Naudoti kaip</string>
+    <string name="general_header">Bendra</string>
+    <string name="hide_native_seek_buttons_description">Slėpti atgalinius ir sparčiuosius mygtukus iš vaizdo grotuvo valdiklių</string>
+    <string name="hide_native_seek_buttons_title">Slėpti vietinius paieškos mygtukus</string>
+    <string name="intent_action_not_supported">Veiksmas nepalaikomas</string>
+    <string name="intent_media_not_found">Žiniasklaida nerasta</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Nėra sistemos apkarpytuvo</string>
+    <string name="intent_wallpaper_cannot_be_changed">Ekrano užsklanda negali būti pakeista</string>
+    <string name="library_title">Biblioteka</string>
+    <string name="manage_media_permission_message">Jei norite geriau tvarkyti vaizdus ir vaizdo įrašus, leiskite programai tvarkyti medijos failus</string>
+    <string name="manage_media_permission_title">Tvarkyti medijos leidimą</string>
+    <string name="media_info_add_description_hint">Pridėti aprašymą</string>
+    <string name="media_info_location_loading_placeholder">Įkeliama...</string>
+    <string name="media_info_location_open_with">Peržiūrėti vietovę su</string>
+    <string name="media_info_unknown">Nežinoma</string>
+    <string name="media_info_write_description_failed">Nepavyko pakeisti medijos aprašymo</string>
+    <string name="motion_photo_show_photo">Rodyti nuotrauką</string>
+    <string name="motion_photo_show_video">Rodyti vaizdo įrašą</string>
+    <string name="no_media">Nėra medijos</string>
+    <string name="pick_a_media">Pasirinkite laikmeną</string>
+    <string name="pick_a_photo">Pasirinkite nuotrauką</string>
+    <string name="pick_a_video">Pasirinkite vaizdo įrašą</string>
+    <string name="picker_done">Atlikta</string>
+    <string name="reels_title">Ritės</string>
+    <string name="remember_video_playback_position_enabled_description">Atnaujinti vaizdo įrašus iš paskutinės sustabdytos pozicijos</string>
+    <string name="remember_video_playback_position_enabled_title">Prisiminti atkūrimo poziciją</string>
+    <string name="set_wallpaper">Nustatyti darbalaukio foną</string>
+    <string name="set_wallpaper_both">Pagrindinis ir užrakinamas ekranas</string>
+    <string name="set_wallpaper_dialog_title">Nustatyti ekrano foną</string>
+    <string name="set_wallpaper_home_screen">Pagrindinis ekranas</string>
+    <string name="set_wallpaper_label">Darbalaukio fonas</string>
+    <string name="set_wallpaper_lock_screen">Užrakinimo ekranas</string>
+    <string name="title_activity_settings">Nustatymai</string>
+    <string name="video_header">Vaizdo įrašas</string>
+    <string name="warning_bin_time_period">Failai bus visam laikui ištrinti po 30 dienų.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d punktas</item>
+        <item quantity="other">%d elementų</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Ar tikrai norite visam laikui ištrinti šį failą?</item>
+        <item quantity="other">Ar tikrai norite visam laikui ištrinti „%d“ failus?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Failas visam laikui ištrintas</item>
+        <item quantity="other">%d failai visam laikui ištrinti</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Failo nepavyko visam laikui ištrinti</item>
+        <item quantity="other">%d failai negali būti visam laikui ištrinti</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ar tikrai norite perkelti vieną failą į šiukšliadėžę?</item>
+        <item quantity="other">Ar tikrai norite perkelti %d failus į šiukšliadėžę?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">failas perkeltas į šiukšliadėžę</item>
+        <item quantity="other">%d failai perkelti į šiukšliadėžę</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Failo nepavyko perkelti į šiukšliadėžę</item>
+        <item quantity="other">%d failai negalėjo būti perkelti į šiukšliadėžę</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Ar tikrai norite atkurti vieną failą iš šiukšliadėžės?</item>
+        <item quantity="other">Ar tikrai norite atkurti „%d“ failus iš šiukšlių?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Failas atkurtas iš šiukšliadėžės</item>
+        <item quantity="other">%d failai, atkurti iš šiukšlių</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Failo nepavyko atkurti iš šiukšliadėžės</item>
+        <item quantity="other">%d failų nepavyko atkurti iš šiukšliadėžės</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Pasirinktų elementų: %d</item>
+        <item quantity="other">Pasirinktų elementų: %d</item>
+    </plurals>
+</resources>

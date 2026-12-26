@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_deselect_all">لابردنی دیاریکردنی هەمووی</string>
+    <string name="a11y_select_all">دیاریکردنی هەموو</string>
+    <string name="abc_action_mode_done">تەواو</string>
+    <string name="abc_capital_off">ناچالاک</string>
+    <string name="abc_capital_on">چالاک</string>
+    <string name="abc_search_hint">گەڕان…</string>
+    <string name="abc_searchview_description_clear">سڕینەوەی دەقی گەڕان</string>
+    <string name="abc_searchview_description_search">گەڕان</string>
+    <string name="abc_searchview_description_submit">ناردنی داواکاری</string>
+    <string name="abc_searchview_description_voice">گەڕانی دەنگی</string>
+    <string name="abc_toolbar_collapse_description">کۆکردنەوە</string>
+    <string name="contact_item_collapse_button_content_description">کۆکردنەوە</string>
+    <string name="contact_item_email_icon_content_description">پۆستی ئەلیکترۆنی</string>
+    <string name="contact_item_expand_button_content_description">بڵاوکردنەوە</string>
+    <string name="contact_item_phone_icon_content_description">تەلەفۆن</string>
+    <string name="contact_item_selected_content_description">%1$s دیاریکرا</string>
+    <string name="contacts_picker_favorites_header">دڵخوازەکان</string>
+    <string name="contacts_picker_top_bar_more_options_content_description">هەڵبژاردنی زیاتر</string>
+    <string name="contacts_picker_top_bar_search_placeholder_hint">گەڕان</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">دەسکی کێشان</string>
+    <string name="m3c_search_bar_search">گەڕان</string>
+    <string name="no_name_placeholder">(بێ ناو)</string>
+    <string name="no_results_found">هیچ ئەنجامێک نەدۆزرایەوە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="picker_work_profile_paused_title">بەرنامەکانی کار بە کاتی ڕاگیراون</string>
+    <string name="preview_screen_title">پێشبینین</string>
+    <string name="privacy_banner_dismiss">بێدەنگکردن</string>
+    <string name="privacy_banner_more_details">وردەکاریی زیاتر</string>
+    <string name="privacy_details_data_field_birthday_header">ڕۆژی لەدایکبوون</string>
+    <string name="privacy_details_data_field_name_header">ناو</string>
+    <string name="privacy_details_data_field_nickname_header">نازناو</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="selection_bottom_bar_back_button_label">گەڕانەوە</string>
+    <string name="selection_bottom_bar_clear_button_content_description">لادانی دیاریکردن</string>
+    <string name="selection_bottom_bar_done_button_label">تەواو</string>
+    <string name="selection_bottom_bar_preview_button_label">پێشبینین</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="title_top_bar_back_button_content_description">گەڕانەوە</string>
+    <string name="tooltip_description">پێشنیاری یارمەتی (Tooltip)</string>
+    <string name="user_type_personal">کەسی</string>
+</resources>

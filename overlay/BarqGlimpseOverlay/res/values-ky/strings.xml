@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Тандалмалар</string>
+    <string name="album_photos">Сүрөттөр</string>
+    <string name="album_reels">Кошумча</string>
+    <string name="album_trash">Таштанды</string>
+    <string name="album_videos">Видеолор</string>
+    <string name="albums_title">Альбомдор</string>
+    <string name="app_name">Кальгари</string>
+    <string name="app_permissions_toast">Колдонуучунун уруксаттары жеткиликсиз.</string>
+    <string name="categories_title">Категориялар</string>
+    <string name="double_tap_to_seek_enabled_description">Видеонун сол жагын эки жолу күйгүзүү же алдыга жылдыруу</string>
+    <string name="double_tap_to_seek_enabled_title">Издөө үчүн эки жолу иштетиңиз</string>
+    <string name="double_tap_to_seek_seconds_description">Видео эки жолу күйгүзүлгөндө, секунд өчүрүлсүн</string>
+    <string name="double_tap_to_seek_seconds_title">Сунуштоо үчүн эки жолу чыкылдатыңыз</string>
+    <string name="edge_tap_navigation_enable_title">Кыскача чабыт</string>
+    <string name="edge_tap_navigation_enabled_description">Медиа арасында өтүү үчүн экрандын сол же оң жагы</string>
+    <string name="file_action_add_to_favorites">Өзгөртүлгөндөргө кошуу</string>
+    <string name="file_action_delete_forever">Биротоло өчүрүү</string>
+    <string name="file_action_edit">Өзгөртүү</string>
+    <string name="file_action_empty_trash">Таштандыны бошотуу</string>
+    <string name="file_action_information">Маалымат</string>
+    <string name="file_action_move_to_trash">Таштандыга салуу</string>
+    <string name="file_action_remove_from_favorites">Жигердүүлөрдөн алып салуу</string>
+    <string name="file_action_restore_from_trash">Таштандылар кутусунан калыбына келтирүү</string>
+    <string name="file_action_share">Бөлүшүү</string>
+    <string name="file_action_undo_action">Артка кайтаруу</string>
+    <string name="file_action_use_as">Жандыруу катары</string>
+    <string name="general_header">Жалпы</string>
+    <string name="hide_native_seek_buttons_description">Видео администраторунун башкаруу баскычтарын жашыруу/күйгүзүү</string>
+    <string name="hide_native_seek_buttons_title">Жергиликтүү издөө баскычтарын жашыруу</string>
+    <string name="intent_action_not_supported">Бул аракет колдоого алынбайт</string>
+    <string name="intent_media_not_found">Медиа табылган жок</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Системанын үрөнү жеткиликсиз</string>
+    <string name="intent_wallpaper_cannot_be_changed">Тушкагазды өзгөртүүгө болбойт</string>
+    <string name="library_title">Китепкана</string>
+    <string name="manage_media_permission_message">Сүрөттөрүңүз менен видеолорду тескөө үчүн медиа файлдарын тескеңиз</string>
+    <string name="manage_media_permission_title">Медиа уруксатын тескөө</string>
+    <string name="media_info_add_description_hint">Тастыктама кошуу</string>
+    <string name="media_info_location_loading_placeholder">Жүктөлүүдө…</string>
+    <string name="media_info_location_open_with">Жайгашкан жерди көрүү</string>
+    <string name="media_info_unknown">Белгисиз</string>
+    <string name="media_info_write_description_failed">Мүчүлүштүктөрдүн түшүндүрмөсү өзгөргөн жок</string>
+    <string name="motion_photo_show_photo">Сүрөт көрсөтүү</string>
+    <string name="motion_photo_show_video">Видеону көрсөтүү</string>
+    <string name="no_media">Медиа жок</string>
+    <string name="pick_a_media">Медианы тандоо</string>
+    <string name="pick_a_photo">Сүрөт тандоо</string>
+    <string name="pick_a_video">Видеону тандоо</string>
+    <string name="picker_done">Бүттү</string>
+    <string name="reels_title">Кошумча</string>
+    <string name="remember_video_playback_position_enabled_description">Акыркы жолу токтогон видеолорду улантуу</string>
+    <string name="remember_video_playback_position_enabled_title">Ойноткучтун ордун эстетиңиз</string>
+    <string name="set_wallpaper">Тушкагаз коюу</string>
+    <string name="set_wallpaper_both">Өйдө жана кулпуланган экран</string>
+    <string name="set_wallpaper_dialog_title">Тушкагазды төмөнкүгө коюу:</string>
+    <string name="set_wallpaper_home_screen">Башкы экран</string>
+    <string name="set_wallpaper_label">Тушкагаз</string>
+    <string name="set_wallpaper_lock_screen">Кулпуланган экран</string>
+    <string name="title_activity_settings">Параметрлер</string>
+    <string name="video_header">Видео</string>
+    <string name="warning_bin_time_period">Файлдар 30 күндөн кийин биротоло өчүрүлөт.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d элементи</item>
+        <item quantity="other">%d нерсе</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Бул файлды биротоло өчүрөсүзбү?</item>
+        <item quantity="other">%d файлдарды биротоло өчүрөсүзбү?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Файл биротоло өчүрүлдү</item>
+        <item quantity="other">%d файл биротоло өчүрүлдү</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Файл биротоло өчүрүлгөн жок</item>
+        <item quantity="other">%d файл биротоло өчүрүлгөн жок</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Бир файлды таштандыга жылдырасызбы?</item>
+        <item quantity="other">%d файлын таштандыга жылдырасызбы?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Файл таштандыга жылдырылды</item>
+        <item quantity="other">%d файл таштандыга которулду</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Файл таштандыга жылдырылган жок</item>
+        <item quantity="other">%d файл таштандыга жылдырылган жок</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Бир файлды таштан калыбына келтиресизби?</item>
+        <item quantity="other">%d файлдарын таштан калыбына келтиресизби?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Файл таштан калыбына келтирилди</item>
+        <item quantity="other">%d файл таштан калыбына келтирилди</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Файлды таштандыдан калыбына келтире алган жок</item>
+        <item quantity="other">%d файл таштан калыбына келтирилген жок</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d тандалды</item>
+        <item quantity="other">%d тандалды</item>
+    </plurals>
+</resources>

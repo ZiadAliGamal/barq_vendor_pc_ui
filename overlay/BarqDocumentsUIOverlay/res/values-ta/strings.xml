@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">பதிவிறக்குகிறது...</string>
+    <string name="file_operation_rejected_m3">செயலேலாமை</string>
+    <string name="no_results_m3">பொருந்தும் முடிவுகள் எதுவுமில்லை</string>
+    <string name="sync_error_description_m3">ஒத்திசைக்க முடியவில்லை</string>
+    <string name="synced_description_m3">ஒத்திசைக்கப்பட்டது</string>
+    <string name="upload_description_m3">ஒத்திசைக்க கிடைக்கிறது</string>
+    <string name="uploading_description_m3">பதிவேற்றுகிறது...</string>
+</resources>

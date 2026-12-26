@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">পজ করুন</string>
+    <string name="settingslib_action_label_resume">আবার চালু করুন</string>
+    <string name="settingslib_illustration_content_description">অ্যানিমেশন</string>
+</resources>

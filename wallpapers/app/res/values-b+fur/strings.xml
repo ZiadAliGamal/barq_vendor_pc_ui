@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sfonts di Barq</string>
+    <string name="aurora_ice">Luci del nord, ghiaccio</string>
+    <string name="aurora_night">Luci nordiche, notte</string>
+    <string name="aurora_sea">Luci del nord, mare</string>
+    <string name="bolt_day">Lampo di fulmini, giorno</string>
+    <string name="bolt_night">Lampe di fulmini, notte</string>
+    <string name="bolt_sky">Lampo di lampi, cielo</string>
+    <string name="calm_day">Calma, giorno</string>
+    <string name="calm_night">Calma, notte</string>
+    <string name="calm_sky">Calma, cielo</string>
+    <string name="folds_day">Dì</string>
+    <string name="folds_night">Gnot</string>
+    <string name="folds_sea">Il mare</string>
+    <string name="folds_sunrise">Cricâ dì</string>
+    <string name="glass_day">Glass, die</string>
+    <string name="glass_night">Glass, notte</string>
+    <string name="glass_sky">Glass</string>
+    <string name="lines_day">Linee di contorno, giorno</string>
+    <string name="lines_night">Linee di contorno, notte</string>
+    <string name="lines_sky">Linee di contorno, celeste</string>
+    <string name="logo_day">Logo, giorno</string>
+    <string name="logo_night">Logo, notte</string>
+    <string name="set_1">Lampo di fulmini</string>
+    <string name="set_2">Luci settentrionali</string>
+    <string name="set_3">Linee di contor</string>
+    <string name="set_4">Materiali di vetro</string>
+    <string name="set_5">Pietra di cristallo</string>
+    <string name="set_6">Calma</string>
+    <string name="stone_day">Crystal, die</string>
+    <string name="stone_night">Crystal, notte</string>
+</resources>

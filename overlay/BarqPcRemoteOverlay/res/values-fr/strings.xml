@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Droits d\'accès</string>
+    <string name="action_back">Retour</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_disconnect">Déconnecter</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="app_name">Bureau à distance</string>
+    <string name="channel_connected">Connexions de bureau à distance</string>
+    <string name="channel_listening">Bureau à distance activé</string>
+    <string name="client_unknown">Adresse inconnue</string>
+    <string name="client_user">Comme %1$s</string>
+    <string name="clients_none">Personne n\'est connecté.</string>
+    <string name="clients_title">Connecté maintenant</string>
+    <string name="connect_no_network">Cet ordinateur n\'est pas connecté à un réseau.</string>
+    <string name="connect_text">Dans une application de bureau à distance sur l\'autre ordinateur, saisissez une de ces adresses, puis l\'utilisateur et le mot de passe ci-dessous.</string>
+    <string name="connect_title">Comment se connecter</string>
+    <string name="label_address">Adresse</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="label_password_again">Mot de passe à nouveau</string>
+    <string name="label_user">Utilisateur</string>
+    <string name="notification_connected">Quelqu\'un utilise cet ordinateur à distance</string>
+    <string name="notification_no_network">En attente d\'un réseau</string>
+    <string name="notification_on">Bureau à distance activé</string>
+    <string name="notification_on_text">Se connecter à %1$s</string>
+    <string name="password_not_set">Non défini. Définissez-en un pour activer le bureau à distance.</string>
+    <string name="password_set">Définir</string>
+    <string name="password_text">Utiliser au moins %1$d caractères. Toute personne possédant ce mot de passe et l\'adresse peuvent utiliser cet ordinateur.</string>
+    <string name="password_title">Mot de passe pour un accès à distance</string>
+    <string name="password_yours">Celui que vous avez défini pour l\'accès à distance</string>
+    <string name="status_connected">Quelqu\'un est connecté maintenant.</string>
+    <string name="status_failed">Impossible d\'activer. Essayez un autre port.</string>
+    <string name="status_listening">Activé. En attendant une connexion.</string>
+    <string name="status_off">Désactivé. Les autres ordinateurs ne peuvent pas se connecter.</string>
+    <string name="status_starting">Activation…</string>
+    <string name="switch_title">Bureau à distance</string>
+</resources>

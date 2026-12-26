@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_log_error">Errore durante il salvataggio del logcat</string>
+    <string name="export_log_success">Logcat salvato correttamente</string>
+    <string name="pref_export_log_summary">Crea un file con uscita logcat utile per il debug. Attento, potrebbe contenere informazioni sensibili!</string>
+    <string name="pref_export_log_title">Log di debug</string>
+</resources>

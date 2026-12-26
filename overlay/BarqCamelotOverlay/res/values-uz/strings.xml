@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF koʻruvchi</string>
+    <string name="download">Yuklab olish</string>
+    <string name="download_error">Faylni yuklab olishda xatolik yuz berdi</string>
+    <string name="download_successful">Muvaffaqiyatli yuklab olish</string>
+    <string name="find_in_page">Sahifada topish</string>
+    <string name="open_with">U bilan ochish…</string>
+    <string name="pdf_document">PDF hujjat</string>
+    <string name="print">Chop etish</string>
+    <string name="share">Yuborish</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bảng nhớ tạm</string>
+    <string name="back">Quay lại</string>
+    <string name="clear_all">Xoá tất cả</string>
+    <string name="copied">Đã sao chép. Hãy dán nó bằng Ctrl+V.</string>
+    <string name="empty_hint">Sao chép văn bản hoặc hình ảnh và xuất hiện ở đây.</string>
+    <string name="empty_title">Chưa sao chép được</string>
+    <string name="history_size">Kích thước của lịch sử clipboard</string>
+    <string name="history_size_hint">Các mục cũ hơn sẽ bị xóa khi lịch sử đã đầy.</string>
+    <string name="history_size_items">%1$d mục</string>
+    <string name="image">Hình ảnh</string>
+    <string name="panel_title">Bảng nhớ tạm</string>
+    <string name="remove">Xóa</string>
+    <string name="settings">Cài đặt</string>
+</resources>

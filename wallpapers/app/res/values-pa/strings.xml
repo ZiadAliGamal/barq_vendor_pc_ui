@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq ਵਾਲਪੇਪਰ</string>
+    <string name="aurora_ice">ਉੱਤਰੀ ਲਾਈਟਾਂ, ਬਰਫ਼</string>
+    <string name="aurora_night">ਉੱਤਰੀ ਲਾਈਟਾਂ, ਰਾਤ</string>
+    <string name="aurora_sea">ਉੱਤਰੀ ਲਾਈਟਾਂ, ਸਮੁੰਦਰ</string>
+    <string name="bolt_day">ਦਿਨ ਵਿੱਚ ਅਵਾਜ਼ ਦਾ ਫਲਸ਼</string>
+    <string name="bolt_night">ਅਵਾਜ਼ ਦਾ ਫਲਸ਼, ਰਾਤ</string>
+    <string name="bolt_sky">ਅਕਾਸ਼ ਦਾ ਫਲਸ਼</string>
+    <string name="calm_day">ਸ਼ਾਂਤ ਰਹੋ, ਦਿਨ</string>
+    <string name="calm_night">ਸ਼ਾਂਤ ਰਹੋ, ਰਾਤ</string>
+    <string name="calm_sky">ਸ਼ਾਂਤ ਕਰੋ, ਅਕਾਸ਼</string>
+    <string name="folds_day">ਦਿਨ</string>
+    <string name="folds_night">ਰਾਤ</string>
+    <string name="folds_sea">ਸਮੁੰਦਰ</string>
+    <string name="folds_sunrise">ਸਵੇਰ</string>
+    <string name="glass_day">ਗਲਾਸ, ਦਿਨ</string>
+    <string name="glass_night">ਗਲਾਸ, ਰਾਤ</string>
+    <string name="glass_sky">ਗਲਾਸ, ਅਕਾਸ਼</string>
+    <string name="lines_day">ਧੁਨੀਆਂ ਦੀਆਂ ਲਾਈਨਾਂ, ਦਿਨ</string>
+    <string name="lines_night">ਧੁੰਦਲੀ ਲਾਈਨਾਂ, ਰਾਤ</string>
+    <string name="lines_sky">ਧੁੰਦਲੀ ਲਾਈਨਾਂ, ਅਕਾਸ਼</string>
+    <string name="logo_day">ਲੋਗੋ, ਦਿਨ</string>
+    <string name="logo_night">ਲੋਗੋ, ਰਾਤ</string>
+    <string name="set_1">ਅਸਮਾਨੀ ਬਿਜਲੀ</string>
+    <string name="set_2">ਉੱਤਰੀ ਲਾਈਟਾਂ</string>
+    <string name="set_3">ਧੁਨੀਆਂ ਦੀਆਂ ਲਾਈਨਾਂ</string>
+    <string name="set_4">ਸ਼ੀਸ਼ੇ ਦਾ ਵਿਕਲਪ</string>
+    <string name="set_5">ਕ੍ਰਿਸਟਲ ਪੱਥਰ</string>
+    <string name="set_6">ਸ਼ਾਂਤਮਈ</string>
+    <string name="stone_day">ਕ੍ਰਿਸਟਲ, ਦਿਨ</string>
+    <string name="stone_night">ਕ੍ਰਿਸਟਲ, ਰਾਤ</string>
+    <string name="stone_sky">ਕ੍ਰਿਸਟਲ, ਅਕਾਸ਼</string>
+</resources>

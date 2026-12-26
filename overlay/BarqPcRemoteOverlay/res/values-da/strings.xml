@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Adgangsrettigheder</string>
+    <string name="action_back">Tilbage</string>
+    <string name="action_cancel">Annuller</string>
+    <string name="action_copy">Kopiér</string>
+    <string name="action_disconnect">Afbryd forbindelse</string>
+    <string name="action_save">Gem</string>
+    <string name="app_name">Fjernskrivebord</string>
+    <string name="channel_connected">Fjernskrivebordsforbindelser</string>
+    <string name="channel_listening">Fjernskrivebordet er aktiveret</string>
+    <string name="client_unknown">Ukendt adresse</string>
+    <string name="client_user">Som %1$s</string>
+    <string name="clients_none">Der er ingen forbindelse.</string>
+    <string name="clients_title">Forbundet nu</string>
+    <string name="connect_no_network">Denne computer er ikke forbundet til et netværk.</string>
+    <string name="connect_text">I en ekstern desktop-app på den anden computer skal du indtaste en af disse adresser, derefter brugeren og adgangskoden nedenfor.</string>
+    <string name="connect_title">Sådan oprettes forbindelse</string>
+    <string name="label_address">Adresse</string>
+    <string name="label_password">Adgangskode</string>
+    <string name="label_password_again">Adgangskode igen</string>
+    <string name="label_user">Bruger</string>
+    <string name="notification_connected">Nogen bruger denne computer eksternt</string>
+    <string name="notification_no_network">Venter på et netværk</string>
+    <string name="notification_on">Fjernskrivebordet er aktiveret</string>
+    <string name="notification_on_text">Opret forbindelse til %1$s</string>
+    <string name="password_not_set">Ikke indstillet. Sæt en til at tænde for fjernskrivebordet.</string>
+    <string name="password_set">Angiv</string>
+    <string name="password_text">Brug mindst %1$d tegn. Enhver med denne adgangskode og adressen kan bruge denne computer.</string>
+    <string name="password_title">Adgangskode til fjernadgang</string>
+    <string name="password_yours">Den, du indstiller til fjernadgang</string>
+    <string name="status_connected">Nogen er forbundet nu.</string>
+    <string name="status_failed">Du kunne ikke aktivere. Prøv en anden port.</string>
+    <string name="status_listening">Venter på en forbindelse.</string>
+    <string name="status_off">Andre computere kan ikke tilsluttes.</string>
+    <string name="status_starting">Aktiverer…</string>
+    <string name="switch_title">Fjernskrivebord</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Åtkomsträttigheter</string>
+    <string name="action_back">Tillbaka</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_copy">Kopiera</string>
+    <string name="action_disconnect">Koppla från</string>
+    <string name="action_save">Spara</string>
+    <string name="app_name">Fjärrskrivbord</string>
+    <string name="channel_connected">Fjärranslutning till skrivbordet</string>
+    <string name="channel_listening">Fjärrskrivbordet är på</string>
+    <string name="client_unknown">Okänd adress</string>
+    <string name="client_user">Som %1$s</string>
+    <string name="clients_none">Ingen är ansluten.</string>
+    <string name="clients_title">Ansluten nu</string>
+    <string name="connect_no_network">Den här datorn är inte ansluten till ett nätverk.</string>
+    <string name="connect_text">Skriv in en av dessa adresser i en fjärrdator, sedan användaren och lösenordet nedan.</string>
+    <string name="connect_title">Hur du ansluter</string>
+    <string name="label_address">Adress</string>
+    <string name="label_password">Lösenord</string>
+    <string name="label_password_again">Lösenord igen</string>
+    <string name="label_user">Användare</string>
+    <string name="notification_connected">Någon använder den här datorn på distans</string>
+    <string name="notification_no_network">Väntar på ett nätverk</string>
+    <string name="notification_on">Fjärrskrivbordet är på</string>
+    <string name="notification_on_text">Anslut till %1$s</string>
+    <string name="password_not_set">Inte inställd. Ställ in en för att aktivera fjärrskrivbordet.</string>
+    <string name="password_set">Ställ in</string>
+    <string name="password_text">Använd åtminstone %1$d tecken. Vem som helst med detta lösenord och adressen kan använda den här datorn.</string>
+    <string name="password_title">Lösenord för fjärråtkomst</string>
+    <string name="password_yours">Den du har ställt in för fjärråtkomst</string>
+    <string name="status_connected">Någon är ansluten nu.</string>
+    <string name="status_failed">Det gick inte att aktivera. Testa en annan port.</string>
+    <string name="status_listening">Väntar på en anslutning.</string>
+    <string name="status_off">Andra datorer kan inte anslutas.</string>
+    <string name="status_starting">Aktiverar …</string>
+    <string name="switch_title">Fjärrskrivbord</string>
+</resources>

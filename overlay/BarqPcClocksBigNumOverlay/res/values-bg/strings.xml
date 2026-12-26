@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Аналогов диалог с големи числа</string>
+    <string name="clock_bignum_name">Големи числа</string>
+    <string name="clock_calligraphy_description">Италиански серифни цифри</string>
+    <string name="clock_calligraphy_name">Калиграфия</string>
+    <string name="clock_growth_description">Високи цифри с разфасовки</string>
+    <string name="clock_growth_name">Стил на шаблони</string>
+    <string name="clock_inflate_description">Закръглени припокриващи се цифри</string>
+    <string name="clock_inflate_name">Стил на балон</string>
+    <string name="clock_metro_description">Цифри, изготвени като транзитни линии</string>
+    <string name="clock_metro_name">Обществен транспорт</string>
+    <string name="clock_numoverlap_description">Големи припокриващи се цифри в два цвята</string>
+    <string name="clock_numoverlap_name">Прекомерно</string>
+    <string name="clock_weather_description">Време с датата и времето</string>
+    <string name="clock_weather_name">Времето</string>
+</resources>

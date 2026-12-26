@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Омиљено</string>
+    <string name="album_photos">Фотографије</string>
+    <string name="album_reels">Реелс</string>
+    <string name="album_trash">Отпад</string>
+    <string name="album_videos">Видеи</string>
+    <string name="albums_title">Албуми</string>
+    <string name="app_name">Галерија</string>
+    <string name="app_permissions_toast">Ограничења није одобрена од стране корисника.</string>
+    <string name="categories_title">Категорије</string>
+    <string name="double_tap_to_seek_enabled_description">Двапут додирните леву или десну страну видеа да бисте прескочили уназад или напред</string>
+    <string name="double_tap_to_seek_enabled_title">Омогући двапут додирните да бисте потражили</string>
+    <string name="double_tap_to_seek_seconds_description">Секунде за прескакање када двапут додирнете видео</string>
+    <string name="double_tap_to_seek_seconds_title">Двапут додирните да бисте тражили трајање прескакања</string>
+    <string name="edge_tap_navigation_enable_title">Навигација додиром са ивице</string>
+    <string name="edge_tap_navigation_enabled_description">Додирните налево или на десној ивици екрана да бисте се кретали између медија</string>
+    <string name="file_action_add_to_favorites">Додај у фаворите</string>
+    <string name="file_action_delete_forever">Избриши заувек</string>
+    <string name="file_action_edit">Измени</string>
+    <string name="file_action_empty_trash">Испразни отпад</string>
+    <string name="file_action_information">Информације</string>
+    <string name="file_action_move_to_trash">Премести у отпад</string>
+    <string name="file_action_remove_from_favorites">Уклони из омиљених</string>
+    <string name="file_action_restore_from_trash">Врати из отпада</string>
+    <string name="file_action_share">Дели</string>
+    <string name="file_action_undo_action">Опозови</string>
+    <string name="file_action_use_as">Користи се као</string>
+    <string name="general_header">Опште</string>
+    <string name="hide_native_seek_buttons_description">Сакриј дугмад за премотавање уназад и брзо напред са контрола видео плејера</string>
+    <string name="hide_native_seek_buttons_title">Сакриј изворна дугмад за тражење</string>
+    <string name="intent_action_not_supported">Радња није подржана</string>
+    <string name="intent_media_not_found">Медији нису пронађени</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Није доступан системски цроппер</string>
+    <string name="intent_wallpaper_cannot_be_changed">Позадина се не може променити</string>
+    <string name="library_title">Библиотека</string>
+    <string name="manage_media_permission_message">Да бисте боље управљали сликама и видео снимцима, дозволите апликацији да управља медијским датотекама</string>
+    <string name="manage_media_permission_title">Управљајте медијским дозволама</string>
+    <string name="media_info_add_description_hint">Додајте опис</string>
+    <string name="media_info_location_loading_placeholder">Учитава се…</string>
+    <string name="media_info_location_open_with">Погледајте локацију са</string>
+    <string name="media_info_unknown">Непознато</string>
+    <string name="media_info_write_description_failed">Није успело да промени опис медија</string>
+    <string name="motion_photo_show_photo">Прикажи слику</string>
+    <string name="motion_photo_show_video">Прикажи видео</string>
+    <string name="no_media">Нема медија</string>
+    <string name="pick_a_media">Изаберите медије</string>
+    <string name="pick_a_photo">Изаберите слику</string>
+    <string name="pick_a_video">Изаберите видео</string>
+    <string name="picker_done">Готово</string>
+    <string name="reels_title">Реелс</string>
+    <string name="remember_video_playback_position_enabled_description">Настави видео са последње заустављене позиције</string>
+    <string name="remember_video_playback_position_enabled_title">Запамтите позицију репродукције</string>
+    <string name="set_wallpaper">Подеси позадину</string>
+    <string name="set_wallpaper_both">Почетни и закључани екран</string>
+    <string name="set_wallpaper_dialog_title">Подесите позадину на</string>
+    <string name="set_wallpaper_home_screen">Почетни екран</string>
+    <string name="set_wallpaper_label">Позадина</string>
+    <string name="set_wallpaper_lock_screen">Закључани екран</string>
+    <string name="title_activity_settings">Подешавања</string>
+    <string name="video_header">Видео</string>
+    <string name="warning_bin_time_period">Фајлови ће бити трајно избрисани после 30 дана.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ставка</item>
+        <item quantity="other">%d ставки</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Да ли сте сигурни да желите да трајно избришете ову датотеку?</item>
+        <item quantity="other">Да ли сте сигурни да желите да трајно избришете %d датотеке?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Датотека је трајно избрисана</item>
+        <item quantity="other">%d датотеке су трајно избрисане</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Датотека није могла да буде трајно избрисана</item>
+        <item quantity="other">%d фајлови нису могли да буду трајно избрисани</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Да ли сте сигурни да желите да преместите једну датотеку у смеће?</item>
+        <item quantity="other">Да ли сте сигурни да желите да преместите датотеке %d у смеће?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Датотека је премештена у отпад</item>
+        <item quantity="other">%d датотеке су премештене у отпад</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Датотека није могла да се премести у отпад</item>
+        <item quantity="other">%d датотеке нису могле да се премештају у смеће</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Да ли сте сигурни да желите да вратите једну датотеку из смећа?</item>
+        <item quantity="other">Да ли сте сигурни да желите да вратите %d датотеке из смећа?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Датотека је враћена из смећа</item>
+        <item quantity="other">%d датотеке су враћене из смећа</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Датотека није могла да се врати из смећа</item>
+        <item quantity="other">%d датотеке се не могу вратити из смећа</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Изабрано: %d</item>
+        <item quantity="other">Изабрано: %d</item>
+    </plurals>
+</resources>

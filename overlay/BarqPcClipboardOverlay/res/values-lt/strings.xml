@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Iškarpinė</string>
+    <string name="back">Atgal</string>
+    <string name="clear_all">Išvalyti viską</string>
+    <string name="copied">Kopijuoti. Įklijuoti su Ctrl + V.</string>
+    <string name="empty_hint">Nukopijuokite tekstą ar vaizdą ir jis rodomas čia.</string>
+    <string name="empty_title">Kol kas nėra kopijuojama</string>
+    <string name="history_size">Iškarpinės istorijos dydis</string>
+    <string name="history_size_hint">Senesni daiktai pašalinami, kai istorija pilna.</string>
+    <string name="history_size_items">%1$d elementų</string>
+    <string name="image">Vaizdas</string>
+    <string name="panel_title">Iškarpinė</string>
+    <string name="remove">Pašalinti</string>
+    <string name="settings">Nustatymai</string>
+</resources>

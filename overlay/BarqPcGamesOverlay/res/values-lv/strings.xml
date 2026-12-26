@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Lietotnes informācija</string>
+    <string name="action_key_mapper">Īsinājumtaustiņi spēlēm</string>
+    <string name="action_play">Atskaņot</string>
+    <string name="action_uninstall">Atinstalēt</string>
+    <string name="app_name">Spēles</string>
+    <string name="cannot_open">%1$s nevarēja atvērt.</string>
+    <string name="channel_notices">Saglabātie ieraksti</string>
+    <string name="channel_recording">Notiek pēdējā momenta ierakstīšana</string>
+    <string name="empty_library">Vēl nav nevienas spēles. Spēles, ko instalējat Play veikalā vai Linux konteinerā, tiek rādītas šeit.</string>
+    <string name="empty_search">Nav spēles atbilstības “%1$s”.</string>
+    <string name="hint_options">Iespējas</string>
+    <string name="hint_search">Meklēt</string>
+    <string name="length_seconds">%1$d sekundes</string>
+    <string name="replay_chip_off">Pēdējo mirkļu reģistrēšana ir izslēgta</string>
+    <string name="replay_chip_on">Pēdējo mirkļu ierakstīšana</string>
+    <string name="replay_failed">Replay apstājās. Ieslēdziet to vēlreiz, lai turpinātu ierakstīšanu.</string>
+    <string name="replay_length">Ilgums</string>
+    <string name="replay_length_capped">Atmiņa bez maksas šajā izšķirtspējā ļauj atskaņot līdz %1$s, tāpēc atskaņojums saglabā %1$s.</string>
+    <string name="replay_length_custom">Cits garums (1:30 vai 1,5)</string>
+    <string name="replay_length_min">Īsākais atskaņojums ir %1$d sekundes.</string>
+    <string name="replay_length_wrong">Ierakstiet minūtes un sekundes, piemēram, 1:30 vai minūtes, piemēram, 1,5.</string>
+    <string name="replay_max_length">Šajā rezolūcijā replika var saglabāt līdz %1$s.</string>
+    <string name="replay_no_encoder">Replay ir nepieciešams grafikas kartes video kodētājs, kuru šim datoram nav vai ir izslēgts.</string>
+    <string name="replay_recording_text">Paturēt pēdējo %1$s.</string>
+    <string name="replay_recording_title">Pēdējo mirkļu ierakstīšana ir ieslēgta</string>
+    <string name="replay_resolution">Izšķirtspēja</string>
+    <string name="replay_restarted">Replay sākās ar jaunajiem iestatījumiem.</string>
+    <string name="replay_save">Saglabāt ierakstu</string>
+    <string name="replay_save_failed">Replay nevarēja saglabāt. Mēģiniet vēlreiz.</string>
+    <string name="replay_saved">Replay saglabāts filmās/replays.</string>
+    <string name="replay_status_off">Pēdējo mirkļu ierakstīšana ir izslēgta.</string>
+    <string name="replay_status_recording">Replay ir ieslēgts. Saglabājiet to šeit vai no tā paziņojuma.</string>
+    <string name="replay_summary">Saglabā pēdējos ekrāna un skaņas mirkļus, kas ir gatavi saglabāt filmās/replays.</string>
+    <string name="replay_title">Pēdējo mirkļu ierakstīšana</string>
+    <string name="replay_turn_off">Izslēgt</string>
+    <string name="replay_turn_on">Ieslēgt</string>
+    <string name="resolution_screen">Ekrāns</string>
+    <string name="search_hint">Spēles nosaukums</string>
+    <string name="shelf_android">Android spēles</string>
+    <string name="shelf_linux">Linux spēles</string>
+</resources>

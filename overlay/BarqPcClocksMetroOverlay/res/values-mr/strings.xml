@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">मोठ्या संख्येने अ ॅनालॉग डायल करा</string>
+    <string name="clock_bignum_name">मोठ्या संख्येने</string>
+    <string name="clock_calligraphy_description">इटालियन सरिफ अंक</string>
+    <string name="clock_calligraphy_name">कॅलिग्राफी</string>
+    <string name="clock_growth_description">स्टेनिल कपातीसह उंच अंक</string>
+    <string name="clock_growth_name">स्टेनिल स्टाईल</string>
+    <string name="clock_inflate_description">गोल ओव्हरस्क्रिप्टिंग अंक</string>
+    <string name="clock_inflate_name">शिवणकाम शैली</string>
+    <string name="clock_metro_description">ट्रान्झिट लाइन म्हणून काढलेल्या डिजिट</string>
+    <string name="clock_metro_name">सार्वजनिक वाहतूक</string>
+    <string name="clock_numoverlap_description">दोन रंगांमध्ये मोठे ओव्हरलॅपिंग अंक</string>
+    <string name="clock_numoverlap_name">ओव्हरलॅपिंग</string>
+    <string name="clock_weather_description">तारीख आणि हवामानासह वेळ</string>
+    <string name="clock_weather_name">हवामान</string>
+</resources>

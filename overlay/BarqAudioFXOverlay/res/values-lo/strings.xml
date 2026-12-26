@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ບັດ</string>
+    <string name="custom">ກຳນົດເອງ</string>
+    <string name="custom_n">ແບບກຳນົດເອງ %1$d</string>
+    <string name="dance">ແຕະແບບ</string>
+    <string name="device_headset">ຊຸດຫູຟັງ</string>
+    <string name="device_line_out">ອອກຈາກ</string>
+    <string name="device_speaker">ລຳໂພງ</string>
+    <string name="devices">ອຸປະກອນ</string>
+    <string name="effect_unavalable_for_speaker">ບໍ່ສາມາດໃຊ້ອຸປະກອນສໍາລັບໂຫມດຫນ້າຈໍ.</string>
+    <string name="electronic">ແອຣນເຕີເນክ</string>
+    <string name="flat">ຮູບແບບ</string>
+    <string name="folk">ປະເທດ</string>
+    <string name="heavy_metal">ໄມທາງເຫຼືອ</string>
+    <string name="jazz">ແຈສ</string>
+    <string name="multimedia">ຂໍ້ມູນອື່ນຂຶ້ນ</string>
+    <string name="normal">ປົກກະຕິ</string>
+    <string name="picker_title">ແຜນການຄວບຄຸມແອັບສຽງສຽງ</string>
+    <string name="remove_custom_preset_warning_message">ທ່ານແນ່ຕ້ອງການລຶບ %1$s ບໍ?</string>
+    <string name="rename">ປ່ຽນຊື່</string>
+    <string name="reverb">ປ່ຽນຄືນ</string>
+    <string name="rock">ຣາກ</string>
+    <string name="small_speakers">ບັນທຶກສຽງ ນ້ອຍ</string>
+    <string name="snack_bar_not_default">AudioFX ບໍ່ใช่ພື້ນທີ່ຄວບຄຸມແອັບຜົນຕົວເລີ່ມຕົ້ນຂອງທ່ານ.</string>
+    <string name="snack_bar_not_default_not_now">ບໍ່ຟ້າວເທື່ອ</string>
+    <string name="snack_bar_not_default_set">ຕັ້ງຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="virtualizer">ຮູບແບບຜູ້ເຄື່ອງມືແລ້ວ</string>
+</resources>

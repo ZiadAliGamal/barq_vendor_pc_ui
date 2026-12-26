@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_label">लेबल जोडा</string>
+    <string name="alarm_missed_channel">हरवलेली अलार्म</string>
+    <string name="alarm_snooze_channel">स्नूकर अलार्म</string>
+    <string name="alarm_upcoming_channel">खबरदारीचा इशारा</string>
+    <string name="bold_text_title">ठळक घडीचा मजकूर</string>
+    <string name="clock_color_title">रंग</string>
+    <string name="dialog_permissions_ask">पुन्हा विचारा</string>
+    <string name="dialog_permissions_dismiss">डिसमिस करा</string>
+    <string name="dialog_permissions_no_permission">आवश्यक परवानग्या नाकारल्या गेल्या, त्यांना सेटिंग्ज अ ॅपवरून सक्षम केले</string>
+    <string name="dialog_permissions_post_notifications">हे अ ॅप सूचनांवर अवलंबून आहे. त्यांच्याशिवाय ते चालवता येणार नाही!</string>
+    <string name="dialog_permissions_power_off_alarm">या परवानगीशिवाय तुमचे डिव्हाइस अलार्म फायर करण्यासाठी आपोआप पॉवर करू शकणार नाही</string>
+    <string name="dialog_permissions_settings">सेटिंग्ज</string>
+    <string name="dialog_permissions_title">परवानग्या</string>
+    <string name="firing_alarms_timers_channel">अलार्म आणि टाइमर्स शूट करत आहे</string>
+    <string name="flip_action_title">डिव्हाइस फ्लिप ॲक्शन</string>
+    <string name="more_options">आणखी पर्याय</string>
+    <string name="night_mode_brightness_text_title">ब्राइटनेस</string>
+    <string name="night_mode_dnd_summary">नाइट मोड स्टेटसला व्यत्यय आणत नाही</string>
+    <string name="night_mode_dnd_title">DND स्टेटचे अनुसरण करा</string>
+    <string name="night_mode_enabled_title">सुरू केले</string>
+    <string name="screensaver_change_settings">सेटिंग्ज</string>
+    <string name="screensaver_change_settings_summary">घड्याळाची स्क्रीन सेव्हर सेटिंग्ज उघडा</string>
+    <string name="screensaver_daydream_settings">स्क्रीन सेव्हर निवडा/सक्षम करा</string>
+    <string name="screensaver_daydream_settings_summary">मुख्य स्क्रीन सेव्हर सेटिंग्ज उघडा</string>
+    <string name="screensaver_preview">पूर्वावलोकन</string>
+    <string name="screensaver_preview_summary">स्क्रीन सेव्हर ताबडतोब सुरू करा</string>
+    <string name="screensaver_settings_title">स्क्रीन सेव्हर</string>
+    <string name="selected">निवडला</string>
+    <string name="shake_action_title">डिव्हाइस स्टॅक कृती</string>
+    <string name="show_ampm_title">AM/PM निर्देशक दाखवा</string>
+    <string name="stopwatch_channel">स्टॉपवॉच</string>
+    <string name="timer_channel">टायमर</string>
+    <string name="widget_choice_title">तुमची शैली निवडा</string>
+    <string name="widget_name_solid">बॅक्ड</string>
+    <string name="widget_name_transparent">पाठिंबा दिला नाही</string>
+    <string-array name="action_setting_entries">
+        <item>स्नूझ करा</item>
+        <item>डिसमिस करा</item>
+        <item>काहीही नाही</item>
+    </string-array>
+    <string-array name="clock_color_entries">
+        <item>पांढरा</item>
+        <item>लाल</item>
+        <item>हिरवा</item>
+        <item>निळा</item>
+    </string-array>
+</resources>

@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqContactsPickerOverlay",
+    product_specific: true,
+}

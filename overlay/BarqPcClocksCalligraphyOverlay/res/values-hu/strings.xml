@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analóg tárcsázás nagy számmal</string>
+    <string name="clock_bignum_name">Nagy számok</string>
+    <string name="clock_calligraphy_description">Dőlt sorszámok</string>
+    <string name="clock_calligraphy_name">Kalligráfia</string>
+    <string name="clock_growth_description">Magas számjegyek stencilezéssel</string>
+    <string name="clock_growth_name">Stencilstílus</string>
+    <string name="clock_inflate_description">Kerek átfedő számjegyek</string>
+    <string name="clock_inflate_name">Léggömb stílusa</string>
+    <string name="clock_metro_description">Tranzitvonalként húzott rudak</string>
+    <string name="clock_metro_name">Tömegközlekedés</string>
+    <string name="clock_numoverlap_description">Nagy átfedő számjegyek két színben</string>
+    <string name="clock_numoverlap_name">Felbontás</string>
+    <string name="clock_weather_description">Idő a dátummal és az időjárással</string>
+    <string name="clock_weather_name">Időjárás</string>
+</resources>

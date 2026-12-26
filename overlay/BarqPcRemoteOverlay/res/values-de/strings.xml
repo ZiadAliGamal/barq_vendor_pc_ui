@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Zugriffsrechte</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_disconnect">Verbindung trennen</string>
+    <string name="action_save">Speichern</string>
+    <string name="app_name">Remotedesktop</string>
+    <string name="channel_connected">Remote-Desktopverbindungen</string>
+    <string name="channel_listening">Remote Desktop ist aktiviert</string>
+    <string name="client_unknown">Unbekannte Adresse</string>
+    <string name="client_user">Als %1$s</string>
+    <string name="clients_none">Niemand ist verbunden.</string>
+    <string name="clients_title">Jetzt verbunden</string>
+    <string name="connect_no_network">Dieser Computer ist nicht mit einem Netzwerk verbunden.</string>
+    <string name="connect_text">Gib in einer Remote-Desktop-App auf dem anderen Computer eine dieser Adressen ein, dann den Nutzer und das Passwort unten.</string>
+    <string name="connect_title">Verbindung</string>
+    <string name="label_address">Adresse</string>
+    <string name="label_password">Passwort</string>
+    <string name="label_password_again">Passwort noch einmal</string>
+    <string name="label_user">Nutzer</string>
+    <string name="notification_connected">Jemand verwendet diesen Computer fernab</string>
+    <string name="notification_no_network">Warten auf ein Netzwerk</string>
+    <string name="notification_on">Remote Desktop ist aktiviert</string>
+    <string name="notification_on_text">Mit %1$s verbinden</string>
+    <string name="password_not_set">Nicht festgelegt. Lege eine fest, um den Remote-Desktop zu aktivieren.</string>
+    <string name="password_set">Speichern</string>
+    <string name="password_text">Verwende mindestens %1$d Zeichen. Jeder mit diesem Passwort und der Adresse kann diesen Computer verwenden.</string>
+    <string name="password_title">Passwort für Remotezugriff</string>
+    <string name="password_yours">Für den Remote-Zugriff festgelegt</string>
+    <string name="status_connected">Jemand ist jetzt verbunden.</string>
+    <string name="status_failed">Aktivieren nicht möglich. Versuche es mit einem anderen Port.</string>
+    <string name="status_listening">An. Warten auf eine Verbindung.</string>
+    <string name="status_off">Aus. Andere Computer können keine Verbindung herstellen.</string>
+    <string name="status_starting">Wird aktiviert…</string>
+    <string name="switch_title">Remotedesktop</string>
+</resources>

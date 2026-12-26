@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ταπετσαρίες Barq</string>
+    <string name="aurora_ice">Βόρεια φώτα, πάγος</string>
+    <string name="aurora_night">Βόρεια φώτα, νύχτα</string>
+    <string name="aurora_sea">Βόρεια φώτα, θάλασσα</string>
+    <string name="bolt_day">Φλας αστραπής, ημέρα</string>
+    <string name="bolt_night">Αναλαμπή αστραπής, νύχτα</string>
+    <string name="bolt_sky">Αναλαμπή αστραπής, ουρανός</string>
+    <string name="calm_day">Ηρέμησε, ημέρα</string>
+    <string name="calm_night">Ηρέμησε, νύχτα</string>
+    <string name="calm_sky">Ήρεμος, ουρανός</string>
+    <string name="folds_day">Ημέρα</string>
+    <string name="folds_night">Νύχτα</string>
+    <string name="folds_sea">Η θάλασσα</string>
+    <string name="folds_sunrise">Ανατολή ηλίου</string>
+    <string name="glass_day">Γυαλί, ημέρα</string>
+    <string name="glass_night">Γυαλί, νύχτα</string>
+    <string name="glass_sky">Γυαλί, ουρανός</string>
+    <string name="lines_day">Γραμμές Contour, ημέρα</string>
+    <string name="lines_night">Γραμμές συντόμευσης, νύχτα</string>
+    <string name="lines_sky">Γραμμές Contour, ουρανός</string>
+    <string name="logo_day">Λογότυπος, ημέρα</string>
+    <string name="logo_night">Λογότυπος, νύχτα</string>
+    <string name="set_1">Αστραπή</string>
+    <string name="set_2">Βόρεια φώτα</string>
+    <string name="set_3">Γραμμές συντόμευσης</string>
+    <string name="set_4">Γυάλινο υλικό</string>
+    <string name="set_5">Κρυστάλλινη πέτρα</string>
+    <string name="set_6">Ηρεμία</string>
+    <string name="stone_day">Κρύσταλλο, ημέρα</string>
+    <string name="stone_night">Κρυστάλλινη νύχτα</string>
+    <string name="stone_sky">Κρύσταλλος, ουρανός</string>
+</resources>

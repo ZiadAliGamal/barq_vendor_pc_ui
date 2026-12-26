@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Peržiūrėta</string>
+    <string name="bundle1_color_name">Anglis</string>
+    <string name="bundle2_color_name">Popierius</string>
+    <string name="bundle3_color_name">Saulė</string>
+    <string name="default_color_name">Klasikinė</string>
+    <string name="fruit1_color_name">Geltona ir raudona dviejų spalvų paletė</string>
+    <string name="fruit2_color_name">Žalia ir oranžinė dviejų spalvų paletė</string>
+    <string name="fruit3_color_name">Mėlyna ir žalia dviejų spalvų paletė</string>
+    <string name="fruit4_color_name">Šviesiai violetinė ir mėlyna dviejų spalvų paletė</string>
+    <string name="fruit5_color_name">Rožinė ir indigo dviejų spalvų paletė</string>
+    <string name="lemongrass_color_name">Citrinžolė</string>
+    <string name="moonstone_color_name">Mėnulio akmuo</string>
+    <string name="obsidian_color_name">Obsidianas</string>
+    <string name="porcelain_color_name">Porcelianas</string>
+    <string name="red_color_name">Uogos raudona</string>
+    <string name="wht_color_name">Rūkas</string>
+</resources>

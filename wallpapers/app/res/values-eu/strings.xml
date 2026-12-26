@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq horma-paperak</string>
+    <string name="aurora_ice">Iparraldeko argiak, izotza</string>
+    <string name="aurora_night">Iparraldeko argiak, gaua</string>
+    <string name="aurora_sea">Iparraldeko argiak, itsasoa</string>
+    <string name="bolt_day">Argiztapenaren flasha, eguna</string>
+    <string name="bolt_night">Argia piztu da, gaua</string>
+    <string name="bolt_sky">Argia piztu da, zerua</string>
+    <string name="calm_day">Lasai, eguna</string>
+    <string name="calm_night">Lasai, gaua</string>
+    <string name="calm_sky">Lasai, zerua</string>
+    <string name="folds_day">Eguna</string>
+    <string name="folds_night">Gaua</string>
+    <string name="folds_sea">Itsasoa</string>
+    <string name="folds_sunrise">Egunsentia</string>
+    <string name="glass_day">Kristala, eguna</string>
+    <string name="glass_night">Kristala, gaua</string>
+    <string name="glass_sky">Kristala, zerua</string>
+    <string name="lines_day">Bira-lerroak, eguna</string>
+    <string name="lines_night">Bira-lerroak, gaua</string>
+    <string name="lines_sky">Bira-lerroak, zerua</string>
+    <string name="logo_day">Logotipoa, eguna</string>
+    <string name="logo_night">Logotipoa, gaua</string>
+    <string name="set_1">Tximista</string>
+    <string name="set_2">Iparraldeko argiak</string>
+    <string name="set_3">Buelta-lerroak</string>
+    <string name="set_4">Beira-materiala</string>
+    <string name="set_5">Kristal-harria</string>
+    <string name="set_6">Lasaitasuna</string>
+    <string name="stone_day">Kristala, eguna</string>
+    <string name="stone_night">Kristala, gaua</string>
+    <string name="stone_sky">Kristala, zerua</string>
+</resources>

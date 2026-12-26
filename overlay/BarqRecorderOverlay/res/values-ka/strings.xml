@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="recording_selection_count">
+        <item quantity="one">არჩეულია %d</item>
+        <item quantity="other">არჩეულია %d</item>
+    </plurals>
+</resources>

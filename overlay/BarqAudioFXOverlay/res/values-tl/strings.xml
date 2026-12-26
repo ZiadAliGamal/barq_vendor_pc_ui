@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classical">Klasikal</string>
+    <string name="device_line_out">Mag-on out</string>
+    <string name="devices">Mga Device</string>
+    <string name="effect_unavalable_for_speaker">Hindi available ang effect para sa Speaker mode.</string>
+    <string name="electronic">Elektroniko</string>
+    <string name="flat">Paputok</string>
+    <string name="heavy_metal">Mabigat na Metal</string>
+    <string name="remove_custom_preset_warning_message">Sigurado ka bang gusto mong alisin ang %1$s?</string>
+    <string name="rename">Palitan ang pangalan</string>
+    <string name="rock">Bato</string>
+    <string name="small_speakers">Maliliit na tagapagsalita</string>
+    <string name="snack_bar_not_default">Hindi iyong default effects control panel ang AudioFX.</string>
+    <string name="snack_bar_not_default_not_now">Huwag ngayon</string>
+    <string name="snack_bar_not_default_set">Itakda ang default</string>
+    <string name="virtualizer">Virtilizer</string>
+</resources>

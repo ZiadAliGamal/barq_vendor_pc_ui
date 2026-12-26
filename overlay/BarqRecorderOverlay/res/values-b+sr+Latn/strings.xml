@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm">Potvrdi</string>
+    <string name="confirm_result_message">Želite li da koristite poslednji snimak?</string>
+    <string name="confirm_result_title">Koristite snimak?</string>
+    <string name="delete_all">Izbriši sve</string>
+    <string name="delete_all_message">Da li ste sigurni da želite da izbrišete sve snimke?</string>
+    <string name="delete_all_title">Izbriši sve</string>
+    <string name="delete_recording_message">Da li ste sigurni da želite da izbrišete ovaj snimak?</string>
+    <string name="delete_selected">Izbriši izabrane</string>
+    <string name="delete_selected_message">Da li ste sigurni da želite da izbrišete izabrane snimke?</string>
+    <string name="delete_selected_title">Izbriši izabrane</string>
+    <string name="dialog_permissions_location">Za automatsko označavanje snimaka potrebna je dozvola za lokaciju da bi vam pomogli da ih organizujete</string>
+    <string name="dialog_permissions_mic_notifications">Za snimanje zvuka i obaveštenja potrebna je dozvola za mikrofon</string>
+    <string name="dialog_permissions_mic_phone_notifications">Snimku je potrebna dozvola za mikrofon da bi snimila zvuk, pristup statusu telefona da bi sprečila snimanje ove aplikacije dok zovete, i dozvola za obaveštenja da bi prikazivala kontrole snimanja</string>
+    <string name="dialog_permissions_notifications">Recorder treba dozvolu za obaveštenja da biste prikazali kontrole snimanja</string>
+    <string name="dialog_permissions_phone_notifications">Snimku je potreban pristup statusu telefona da bi sprečila snimanje ove aplikacije dok zovete i obaveštavate dozvolu da biste prikazali kontrole snimanja</string>
+    <string name="discard">Odbaci</string>
+    <string name="list_edit_confirm">Promeni</string>
+    <string name="list_edit_title">Izmenite ime za snimanje</string>
+    <string name="list_error_empty">Svi snimci će biti prikazani ovde</string>
+    <string name="list_item_menu">Još radnji</string>
+    <string name="list_title">Moji snimci</string>
+    <string name="pause">Pauziraj</string>
+    <string name="record_again">Snimanje ponovo</string>
+    <string name="rename">Preimenuj</string>
+    <string name="resume">Nastavi</string>
+    <string name="settings_location_message">Označi snimke aktuelnom pozicijom</string>
+    <string name="settings_quality_high">Snimanje u visokom kvalitetu</string>
+    <string name="settings_title">Podešavanja</string>
+    <string name="share_selected">Delite izabrane</string>
+    <string name="snack_permissions_no_permission_location">Dozvola za lokaciju je odbijena, omogućite je iz aplikacije Podešavanja da biste označili snimke</string>
+    <string name="sound_recording_title_paused">Pauzirano</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">Izabrano: %d</item>
+        <item quantity="other">Izabrano: %d</item>
+    </plurals>
+</resources>

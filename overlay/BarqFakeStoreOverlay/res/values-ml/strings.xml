@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">\"%1$s\" എന്നതിൽ നിന്ന് ഡൗൺലോഡ് ചെയ്ത ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ \"microG Companion\" അനുവദിക്കുക</string>
+    <string name="app_install_needs_permissions_title">ആപ്പ് ഇൻസ്റ്റാളർ</string>
+    <string name="app_install_not_remind_again">ഈ തിരഞ്ഞെടുപ്പ് തുടരുക, വീണ്ടും ചോദിക്കരുത്</string>
+    <string name="app_install_permission_allowed">അനുവദിക്കുക</string>
+    <string name="app_install_refuse_permission_remind">നിങ്ങൾ നിരസിക്കുകയാണെങ്കിൽ, അപ്ലിക്കേഷൻ ഇൻസ്റ്റാളേഷൻ പരാജയപ്പെടും.</string>
+    <string name="app_install_refuse_permission_remind_sub">microG Service ക്രമീകരണത്തിൽ നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും പ്രവേശന നില അനുമതികൾ പരിഷ്കരിക്കാം.</string>
+    <string name="billing_permission_desc">ഈ ആപ്പിനുള്ളിൽ നിന്ന് Google Play വഴി ഇനങ്ങൾ വാങ്ങാൻ ഉപയോക്താവിനെ അനുവദിക്കുന്നു.</string>
+    <string name="billing_permission_label">Google Play ബില്ലിംഗ് സേവനം</string>
+    <string name="download_notification_attachment_file">%s-നുള്ള അധിക ഫയലുകൾ</string>
+    <string name="download_notification_tips">ഡൗൺലോഡുചെയ്യുന്നു</string>
+    <string name="error_network">ഇന്റർനെറ്റിലേക്ക് കണക്റ്റുചെയ്തിട്ടില്ല. വൈഫൈ അല്ലെങ്കിൽ മൊബൈൽ നെറ്റ് വർക്ക് ഓണാക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="installer_dependency_noun">%s-ന് ആവശ്യമായ ഘടകങ്ങൾ</string>
+    <string name="installer_notification_channel_description">ആപ്പ്, ഘടക ഇൻസ്റ്റാളേഷൻ പുരോഗതി, വിജയം, പരാജയ സന്ദേശങ്ങൾ എന്നിവ കാണിക്കുന്നു.</string>
+    <string name="installer_notification_channel_name">ആപ്പ്, ഘടക ഇൻസ്റ്റാളേഷൻ</string>
+    <string name="installer_notification_progress_commiting">\"%s\" ഇൻസ്റ്റാൾ ചെയ്യുന്നു</string>
+    <string name="installer_notification_progress_complete">\"%s\" എന്ന താളിലേക്കുള്ള കണ്ണികൾ</string>
+    <string name="installer_notification_progress_downloading">\"%s\" ഡൗൺലോഡുചെയ്യുക</string>
+    <string name="installer_notification_progress_failed">\"%s\" ഇൻസ്റ്റാൾ ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="installer_notification_progress_splitinstall_click_install">%s ആവശ്യമായ ഘടകങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ ക്ലിക്കുചെയ്യുക</string>
+    <string name="installer_notification_progress_splitinstall_commiting">%s-ന് ആവശ്യമായ ഘടകങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="installer_notification_progress_splitinstall_downloading">%s-ന് ആവശ്യമായ ഘടകങ്ങൾ ഡൗൺലോഡുചെയ്യുന്നു</string>
+    <string name="pay_disabled">നിലവിൽ പണമടയ്ക്കാനാകില്ല</string>
+    <string name="text_verify_button">പരിശോധിച്ചുറപ്പിക്കൂ</string>
+    <string name="tips_forget_passwd">പാസ് വേഡ് മറന്നോ?</string>
+    <string name="tips_more_details">കൂടുതലറിയുക</string>
+    <string name="tips_remember_login_info">ഈ ഉപകരണത്തിലെ എന്റെ ലോഗിൻ ഓർക്കുക</string>
+    <string name="vending_activity_name">വർക്ക് ആപ്പ് സ്റ്റോർ</string>
+    <string name="vending_overview_enterprise_no_apps_available">നിങ്ങളുടെ അഡ് മിനിസ് ട്രേറ്റീവ് ആപ്പുകളൊന്നും ലഭ്യമല്ല.</string>
+    <string name="vending_overview_enterprise_no_apps_available_wait">ആപ്ലിക്കേഷനുകൾ ഡ download ൺലോഡ് ചെയ്യാൻ തയ്യാറാകുന്നതിന് മുമ്പ് നിങ്ങളുടെ വർക്ക് പ്രൊഫൈൽ സജ്ജീകരിച്ച് കുറച്ച് മണിക്കൂറുകൾ എടുത്തേക്കാം.</string>
+    <string name="vending_overview_enterprise_row_mandatory">ഇൻസ്റ്റലേഷൻ ആവശ്യമാണ്</string>
+    <string name="vending_overview_enterprise_row_mandatory_hint">ഈ ആപ്പുകൾ നിങ്ങളുടെ മാനേജുചെയ് ത പ്രൊഫൈലിൽ ഇൻസ്റ്റാൾ ചെയ്യണമെന്ന് നിങ്ങളുടെ അഡ് മിൻ ആവശ്യപ്പെടുന്നു.</string>
+    <string name="vending_overview_enterprise_row_mandatory_missing_hint">നിങ്ങളുടെ ഉപകരണം നിങ്ങളുടെ അഡ് മിനിസ് ട്രേറ്റർ തിരഞ്ഞെടുത്ത നിർബന്ധിത ആപ്പുകൾ നഷ് ടപ്പെടുത്തുന്നു.</string>
+    <string name="vending_overview_enterprise_row_offered">ലഭ്യമായ ആപ്പുകൾ</string>
+    <string name="vending_overview_enterprise_row_offered_hint">നിങ്ങളുടെ എന്റർപ്രൈസ് ലഭ്യമാക്കിയിരിക്കുന്ന എല്ലാ ആപ്പുകളും ഇവയാണ്.</string>
+    <string name="vending_overview_row_action_install">ഇന്‍സ്റ്റാള്‍ ചെയ്യുക</string>
+    <string name="vending_overview_row_action_uninstall">അൺഇൻസ്‌റ്റാൾ ചെയ്യുക</string>
+    <string name="vending_overview_row_action_update">അപ്ഡേറ്റ് ചെയ്യുക</string>
+    <string name="vending_overview_row_installed">സ്ഥാപിച്ചിട്ടുള്ള പ്രയോഗങ്ങള്‍</string>
+    <string name="vending_overview_row_update_available">പുതിയ പതിപ്പ് ലഭ്യമാണ്</string>
+</resources>

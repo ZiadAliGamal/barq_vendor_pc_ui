@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classical">Klasik</string>
+    <string name="custom">Peribadi</string>
+    <string name="custom_n">Tersuai %1$d</string>
+    <string name="dance">Tarian</string>
+    <string name="device_headset">Set Kepala</string>
+    <string name="device_line_out">Garis keluar</string>
+    <string name="device_speaker">Pembesar suara</string>
+    <string name="devices">Peranti</string>
+    <string name="effect_unavalable_for_speaker">Kesan tidak tersedia untuk mod Speaker.</string>
+    <string name="electronic">Elektronik</string>
+    <string name="folk">Orang ramai</string>
+    <string name="heavy_metal">Logam berat</string>
+    <string name="normal">Biasa</string>
+    <string name="remove_custom_preset_warning_message">Apakah Anda yakin ingin menghapus %1$s?</string>
+    <string name="rename">Namakan semula</string>
+    <string name="small_speakers">Speaker kecil</string>
+    <string name="snack_bar_not_default">AudioFX bukan panel kawalan kesan lalai anda.</string>
+    <string name="snack_bar_not_default_not_now">Bukan sekarang</string>
+    <string name="snack_bar_not_default_set">Tetapkan lalai</string>
+</resources>

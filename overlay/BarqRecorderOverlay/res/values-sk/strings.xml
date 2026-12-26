@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm">Potvrdiť</string>
+    <string name="confirm_result_message">Chcete použiť poslednú nahrávku?</string>
+    <string name="confirm_result_title">Používate nahrávanie?</string>
+    <string name="delete_all">Odstrániť všetko</string>
+    <string name="delete_all_message">Ste si istí, že chcete odstrániť všetky záznamy? Toto sa nedá zrušiť</string>
+    <string name="delete_all_title">Odstrániť všetko</string>
+    <string name="delete_selected">Odstrániť vybrané</string>
+    <string name="delete_selected_message">Ste si istý, že chcete odstrániť vybrané záznamy? Toto sa nedá zrušiť</string>
+    <string name="delete_selected_title">Odstrániť vybrané</string>
+    <string name="dialog_permissions_mic_notifications">Rekordér potrebuje povolenie na mikrofón na zaznamenávanie povolení na zvuk a upozornenia na zobrazovanie ovládacích prvkov záznamu</string>
+    <string name="dialog_permissions_mic_phone_notifications">Rekordér potrebuje povolenie mikrofónu na zaznamenávanie zvuku, prístup k stavu telefónu, aby sa zabránilo nahrávaniu tejto aplikácie počas hovoru, a na zobrazovanie ovládacích prvkov záznamu sa vyžaduje povolenie upozornení</string>
+    <string name="dialog_permissions_notifications">Na zobrazenie ovládacích prvkov nahrávania je potrebné povolenie na nahrávanie</string>
+    <string name="dialog_permissions_phone_notifications">Rekordér potrebuje prístup k stavu telefónu, aby zabránil nahrávaniu tejto aplikácie počas hovorov a upozornení na zobrazovanie ovládacích prvkov záznamu</string>
+    <string name="discard">Zahodiť</string>
+    <string name="record_again">Nahrávať znova</string>
+    <string name="share_selected">Zdieľať vybrané</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">Vybrané (%d)</item>
+        <item quantity="other">Vybrané (%d)</item>
+    </plurals>
+</resources>

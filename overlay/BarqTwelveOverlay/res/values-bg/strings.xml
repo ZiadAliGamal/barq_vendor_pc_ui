@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_most_played_artists">Най-играните артисти</string>
+    <string name="activity_most_played_genres">Най-играните жанрове</string>
+    <string name="activity_most_played_songs">Най-играните песни</string>
+    <string name="ampache_compatible">Съвместимо</string>
+    <string name="audio_output_issue_downmixing">Разбъркване</string>
+    <string name="fullscreen_mode">Режим на цял екран</string>
+    <string name="fullscreen_mode_summary">Активиране на режим на цял екран. Това ще скрие лентата за навигация и лентата за състоянието, но все пак ще се увери, че не се припокрива съдържание, което може да се докосва, с екранните изрезки</string>
+    <string name="local_network_permissions_toast">Разрешаване на достъп до сървъри в локалната мрежа.</string>
+</resources>

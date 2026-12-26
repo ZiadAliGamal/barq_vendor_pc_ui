@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">zátvorka</string>
+    <string name="mtrl_button_collapsed_content_description">Zbalené</string>
+    <string name="mtrl_button_expanded_content_description">Rozbalené</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozšírená ponuka</string>
+    <string name="nav_rail_collapsed_a11y_label">Zbalené</string>
+    <string name="nav_rail_expanded_a11y_label">Rozbalené</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Kirish huquqlari</string>
+    <string name="action_back">Orqaga</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_copy">Nusxa olish</string>
+    <string name="action_disconnect">Uzish</string>
+    <string name="action_save">Saqlash</string>
+    <string name="app_name">Masofaviy ish stoli</string>
+    <string name="channel_connected">masofaviy ish stoli ulanishlari</string>
+    <string name="channel_listening">masofaviy ish stoli ishga tushirildi</string>
+    <string name="client_unknown">Nomaʼlum manzil</string>
+    <string name="client_user">%1$s sifatida</string>
+    <string name="clients_none">Hech kim bogʻlanmagan.</string>
+    <string name="clients_title">Hozir ulandi</string>
+    <string name="connect_no_network">Bu kompyuter tarmoqqa ulanmagan.</string>
+    <string name="connect_text">Boshqa kompyuterda masofaviy ish stoli ilovasida ushbu manzillardan birini, keyin esa foydalanuvchi va parolni kiriting.</string>
+    <string name="connect_title">Qanday ulanish kerak</string>
+    <string name="label_address">Manzil</string>
+    <string name="label_password">Parol</string>
+    <string name="label_password_again">Maxfiy soʻz</string>
+    <string name="label_user">Foydalanuvchi</string>
+    <string name="notification_connected">Kimdir bu kompyuterdan masofadan foydalanadi</string>
+    <string name="notification_no_network">Tarmoqni kutish</string>
+    <string name="notification_on">masofaviy ish stoli ishga tushirildi</string>
+    <string name="notification_on_text">%1$s tarmog‘iga ulanish</string>
+    <string name="password_not_set">Oʻrnatilmagan. Masofadagi ish stoliga oʻtish uchun birini oʻrnating.</string>
+    <string name="password_set">O‘rnatish</string>
+    <string name="password_text">Hech boʻlmaganda %1$d belgilardan foydalaning. Bu parol va manzilli har kim bu kompyuterdan foydalanishi mumkin.</string>
+    <string name="password_title">Masofadan foydalanish uchun parol</string>
+    <string name="password_yours">Masofadan foydalanish uchun o‘rnatilgan</string>
+    <string name="status_connected">Hozir kimdir bogʻlangan.</string>
+    <string name="status_failed">Ulanmadi. Boshqa portni sinab ko‘ring.</string>
+    <string name="status_listening">Aloqani kuting.</string>
+    <string name="status_off">Boshqa kompyuterlar ulana olmaydi.</string>
+    <string name="status_starting">Yoqilmoqda…</string>
+    <string name="switch_title">Masofaviy ish stoli</string>
+</resources>

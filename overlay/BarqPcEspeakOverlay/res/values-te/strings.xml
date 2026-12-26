@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">వాయిస్ ఇన్ స్టాల్ చేయబడింది</string>
+    <string name="current_tts_locale">అప్రమేయ వాయిస్</string>
+    <string name="engine_settings">eSpeak TS సెట్టింగ్ లు</string>
+    <string name="error_message">క్షమించండి, eSpeak ప్రారంభించడంలో విఫలమైంది.</string>
+    <string name="installing_voice_data">వాయిస్ డేటాను ఇన్ స్టాల్ చేస్తోంది…</string>
+    <string name="loading">లోడ్ చేయండి, దయచేసి వేచి ఉండండి…</string>
+    <string name="sample_text">ఇది %s లో మాట్లాడే టెక్స్ట్ యొక్క నమూనా</string>
+    <string name="set_default_message">మీ డిఫాల్ట్ టెక్స్ట్-టు-స్పీచ్ ఇంజిన్ గా eSpeak సెట్ చేయబడలేదు.</string>
+    <string name="setting_default_pitch">పిచ్</string>
+    <string name="setting_default_rate">స్పీచ్ రేట్</string>
+    <string name="tts_settings">జనరల్ టిఎస్ సెట్టింగ్ లు</string>
+    <string name="tts_settings_label">TTS సెట్టింగ్ లను eSpeak చేయండి</string>
+    <string name="voice_data_failed_message">వాయిస్ డేటాను ఇన్ స్టాల్ చేయడంలో eSpeak విఫలమైంది. దయచేసి మీ SD కార్డ్ ను చెక్ చేయండి.</string>
+</resources>

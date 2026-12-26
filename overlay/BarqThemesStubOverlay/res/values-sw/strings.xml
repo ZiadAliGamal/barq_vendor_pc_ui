@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bundle2_color_name">Karatasi</string>
+    <string name="bundle3_color_name">Jua</string>
+    <string name="default_color_name">Kawaida</string>
+    <string name="fruit1_color_name">Kichupo cha rangi ya manjano na nyekundu</string>
+    <string name="fruit2_color_name">Kichupo cha rangi mbili za kijani na machungwa</string>
+    <string name="fruit3_color_name">Kichupo cha rangi ya bluu na kijani</string>
+    <string name="fruit4_color_name">Nyepesi ya rangi ya zambarau na bluu ya rangi mbili</string>
+    <string name="fruit5_color_name">Rangi ya rangi ya pink na indigo ya rangi mbili</string>
+    <string name="indigo_color_name">Nili</string>
+    <string name="lemongrass_color_name">SKU: N/A</string>
+    <string name="peony_color_name">Peny</string>
+    <string name="red_color_name">Beri nyekundu</string>
+    <string name="wht_color_name">Ficha</string>
+</resources>

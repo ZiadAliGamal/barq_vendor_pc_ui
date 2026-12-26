@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analoginen soittaa suuria numeroita</string>
+    <string name="clock_bignum_name">Suuria numeroita</string>
+    <string name="clock_calligraphy_description">Italian seriffi</string>
+    <string name="clock_calligraphy_name">Kalligrafia</string>
+    <string name="clock_growth_description">Pitkät numerot stencil-leikkauksilla</string>
+    <string name="clock_growth_name">Stencil-tyyli</string>
+    <string name="clock_inflate_description">Pyöristetyt numerot</string>
+    <string name="clock_inflate_name">Ilmapallotyyli</string>
+    <string name="clock_metro_description">Numerot, jotka on piirretty kauttakulkulinjoiksi</string>
+    <string name="clock_metro_name">Julkinen liikenne</string>
+    <string name="clock_numoverlap_description">Suuret numerot kahdessa värissä</string>
+    <string name="clock_numoverlap_name">Päällekkäiset</string>
+    <string name="clock_weather_description">Aika päivämäärän ja sään kanssa</string>
+    <string name="clock_weather_name">Sää</string>
+</resources>

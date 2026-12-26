@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">Utzi</string>
+    <string name="charging_control_notification_channel">Kontrola kargatzen</string>
+    <string name="charging_control_notification_content_limit">Bateria %% %1$d(e)ra kargatuko da</string>
+    <string name="charging_control_notification_content_limit_reached">Bateria %%%1$d(e)n kargatu da</string>
+    <string name="charging_control_notification_content_target">Bateria guztiz kargatuko da: %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Bateria kargatuta dago</string>
+    <string name="charging_control_notification_title">Kontrola kargatzen</string>
+    <string name="charging_speed">Karga-abiadura</string>
+    <string name="charging_speed_fast">Bizkorra</string>
+    <string name="charging_speed_slow">Motela</string>
+    <string name="charging_speed_super_fast">Superbizkorra</string>
+    <string name="keyhandler_name_apps">Aplikazioak</string>
+    <string name="keyhandler_name_input">Sarrera</string>
+    <string name="keyhandler_name_settings">Ezarpenak</string>
+</resources>

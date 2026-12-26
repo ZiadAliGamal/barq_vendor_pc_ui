@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_upcoming_channel">即將響鈴的鬧鐘</string>
+    <string name="dialog_permissions_no_permission">所需的權限被拒絕，請在“設置”應用中啓用。</string>
+    <string name="dialog_permissions_post_notifications">此應用依賴於通知，若沒有它就無法運行！</string>
+    <string name="firing_alarms_timers_channel">觸發鬧鐘和計時器</string>
+    <string name="flip_action_title">設備翻轉行為</string>
+    <string name="night_mode_dnd_summary">夜間模式跟隨勿擾模式設置</string>
+    <string name="night_mode_dnd_title">跟隨勿擾模式</string>
+    <string name="screensaver_daydream_settings">選擇/啓用屏幕保護程序</string>
+    <string name="shake_action_title">設備搖晃行為</string>
+    <string name="show_ampm_title">顯示 上午/下午 指示器</string>
+    <string name="stopwatch_channel">計時器</string>
+    <string name="widget_choice_title">選擇您喜歡的外觀</string>
+    <string name="widget_name_solid">純色</string>
+    <string name="widget_name_transparent">透明</string>
+</resources>

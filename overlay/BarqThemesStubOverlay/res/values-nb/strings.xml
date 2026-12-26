@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavner</string>
+    <string name="bundle1_color_name">Karbon</string>
+    <string name="bundle2_color_name">Papir</string>
+    <string name="bundle3_color_name">Sol</string>
+    <string name="default_color_name">Klassisk</string>
+    <string name="fruit1_color_name">Gul og rød palett med to farger</string>
+    <string name="fruit2_color_name">Grønn og oransje palett med to farger</string>
+    <string name="fruit3_color_name">Blå og grønn palett med to farger</string>
+    <string name="fruit4_color_name">Lys lilla og blå tofarget palett</string>
+    <string name="fruit5_color_name">Rosa og indigo 2-fargepalett</string>
+    <string name="lemongrass_color_name">Sitrongress</string>
+    <string name="porcelain_color_name">Porselen</string>
+    <string name="red_color_name">Bær rød</string>
+    <string name="wht_color_name">Tåk</string>
+</resources>

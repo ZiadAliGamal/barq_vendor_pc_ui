@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Aksesibilitas</string>
+    <string name="all_apps_library_accessibility_short">Aksesibilitas</string>
+    <string name="all_apps_library_audio">Musik &amp; Audio</string>
+    <string name="all_apps_library_audio_short">Musik</string>
+    <string name="all_apps_library_edit_done">Selesai</string>
+    <string name="all_apps_library_edit_hint">Memegang aplikasi dan menjatuhkannya di lain untuk membuat folder</string>
+    <string name="all_apps_library_folder_hint">Tarik aplikasi keluar untuk mengeluarkannya dari folder</string>
+    <string name="all_apps_library_games">Game</string>
+    <string name="all_apps_library_games_short">Game</string>
+    <string name="all_apps_library_images">Foto &amp; Gambar</string>
+    <string name="all_apps_library_images_short">Foto</string>
+    <string name="all_apps_library_linux">Aplikasi Linux</string>
+    <string name="all_apps_library_maps">Peta &amp; Navigasi</string>
+    <string name="all_apps_library_mode_categories">Kategori</string>
+    <string name="all_apps_library_mode_tiles">Setting cepat</string>
+    <string name="all_apps_library_news">Berita &amp; pembacaan</string>
+    <string name="all_apps_library_news_short">Berita</string>
+    <string name="all_apps_library_other">Lainnya</string>
+    <string name="all_apps_library_other_short">Lainnya</string>
+    <string name="all_apps_library_productivity">Produktivitas &amp; keuangan</string>
+    <string name="all_apps_library_productivity_short">Produktivitas</string>
+    <string name="all_apps_library_recent">Baru saja ditambahkan</string>
+    <string name="all_apps_library_recent_short">Terbaru</string>
+    <string name="all_apps_library_social">Sosial &amp; Komunikasi</string>
+    <string name="all_apps_library_social_short">Sosial</string>
+    <string name="all_apps_library_stores">Toko aplikasi</string>
+    <string name="all_apps_library_stores_short">Toko aplikasi</string>
+    <string name="all_apps_library_system">Sistem</string>
+    <string name="all_apps_library_system_short">Sistem</string>
+    <string name="all_apps_library_utilities">Utilitas</string>
+    <string name="all_apps_library_utilities_short">Utilitas</string>
+    <string name="all_apps_library_video">Film &amp; Video</string>
+    <string name="all_apps_search_files">File</string>
+    <string name="all_apps_search_settings">Setelan</string>
+    <string name="desktop_arrange_label">Atur menurut nama</string>
+    <string name="desktop_change_wallpaper_label">Ubah wallpaper</string>
+    <string name="desktop_empty_trash_label">Kosongkan sampah</string>
+    <string name="desktop_files_cut_label">Potong</string>
+    <string name="desktop_files_no_app">Tidak ada aplikasi yang membuka file ini.</string>
+    <string name="desktop_files_open_with_label">Buka dengan</string>
+    <string name="desktop_files_show_in_files_label">Tampilkan dalam File</string>
+    <string name="desktop_grid_automatic">Otomatis</string>
+    <string name="desktop_grid_columns_title">Kolom ikon di desktop</string>
+    <string name="desktop_grid_rows_title">Baris ikon di desktop</string>
+    <string name="desktop_icon_size_large">Besar</string>
+    <string name="desktop_icon_size_medium">Sedang</string>
+    <string name="desktop_icon_size_small">Kecil</string>
+    <string name="desktop_icon_size_title">Ukuran ikon desktop</string>
+    <string name="desktop_paste_failed">Beberapa item tidak dapat ditempel. Coba lagi.</string>
+    <string name="desktop_paste_label">Tempel</string>
+    <string name="drawer_default_view_title">Buka laci aplikasi di</string>
+    <string name="handoff_suggestion_label">%1$s di %2$s</string>
+    <string name="icon_edit_change_icon">Ubah ikon</string>
+    <string name="icon_edit_image_failed">Tidak dapat menggunakan gambar ini.</string>
+    <string name="icon_edit_name_hint">Nama</string>
+    <string name="icon_edit_pack_empty">Ikon tidak ditemukan.</string>
+    <string name="icon_edit_pack_search">Cari ikon</string>
+    <string name="icon_edit_pick_title">Pilih ikon</string>
+    <string name="icon_edit_save">Simpan</string>
+    <string name="icon_edit_source_app">Ikon aplikasi</string>
+    <string name="icon_edit_source_gallery">Galeri atau file</string>
+    <string name="icon_edit_title">Edit aplikasi</string>
+    <string name="icon_pack_system_default">Default sistem</string>
+    <string name="icon_pack_title">Ransel ikon</string>
+    <string name="manage_windows_icon_text">Buka Jendela %1$d</string>
+    <string name="minimize_app_taskbar">Perkecil</string>
+    <string name="move_to_new_desk_taskbar">Pindah ke desktop baru</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu tambahan</string>
+    <string name="open_in_new_desk_taskbar">Buka di desktop baru</string>
+    <string name="overview_desk_drop_label">Desktop virtual %1$d</string>
+    <string name="pc_bar_menu_settings">Setelan taskbar</string>
+    <string name="pc_bar_menu_task_manager">Pengelola tugas</string>
+    <string name="pc_hide_bar">Sembunyikan taskbar</string>
+    <string name="pc_phone_hub_away">Barq Connect: ponsel tidak terhubung</string>
+    <string name="pc_phone_hub_battery">Barq Connect: ponsel pukul %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: ponsel terhubung</string>
+    <string name="pc_show_bar">Tampilkan taskbar</string>
+    <string name="pebble_shape_title">Batu kerikil</string>
+    <string name="pref_show_hotseat_qsb_summary">Di bagian bawah layar utama</string>
+    <string name="pref_show_hotseat_qsb_title">Tampilkan kolom penelusuran</string>
+    <string name="pref_sleep_gesture_summary">Ruang kosong dua kali di layar utama untuk menonaktifkan layar</string>
+    <string name="pure_square_shape_title">Persegi murni</string>
+    <string name="remove_from_desktop_label">Hapus dari desktop</string>
+    <string name="send_to_desktop_label">Kirim ke desktop</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Yang terakhir digunakan</item>
+        <item>Kategori</item>
+        <item>Setting cepat</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

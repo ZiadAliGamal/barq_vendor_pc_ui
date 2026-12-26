@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">መዳረሻ መብቶች</string>
+    <string name="action_back">ተመለስ</string>
+    <string name="action_cancel">ተወው</string>
+    <string name="action_copy">ግላባጭ</string>
+    <string name="action_disconnect">ግንኙነት አቋርጥ</string>
+    <string name="action_save">አስቀምጥ</string>
+    <string name="app_name">የርቀት ዴስክቶፕ</string>
+    <string name="channel_connected">የርቀት ዴስክቶፕ ግንኙነትዎች</string>
+    <string name="channel_listening">የርቀት ዴስክቶፕ በርቷል</string>
+    <string name="client_unknown">የማትታወቅ አድራሻ</string>
+    <string name="client_user">እንደ %1$s</string>
+    <string name="clients_none">ምንም አልተገናኘም።</string>
+    <string name="clients_title">አሁን ተገናኝቷል</string>
+    <string name="connect_no_network">ይህ ኮምፒውተር ከአውታረ መረብ ጋር አልተገናኘም።</string>
+    <string name="connect_text">በሌላ ኮምፒውተር ላይ ባለ የራቀ ዴስክቶፕ መተግበሪያ ውስጥ ከእነዚህ አድራሻዎች አንዱን ይተይዙ፥ ከዚያም ተጠቃሚው እና የይለፍ ቃል ከታች።</string>
+    <string name="connect_title">አገናኝ</string>
+    <string name="label_address">አድራሻ</string>
+    <string name="label_password">የይለፍ ቃል</string>
+    <string name="label_password_again">የይለፍ ቃል እንደገና</string>
+    <string name="label_port">ወደብ</string>
+    <string name="label_user">ተጠቃሚ</string>
+    <string name="notification_connected">አንድ ሰው ይህን ኮምፒውተር በርቀት እየተጠቀመ ነው</string>
+    <string name="notification_no_network">አውታረ መረብ በመጠባበቅ ላይ</string>
+    <string name="notification_on">የርቀት ዴስክቶፕ በርቷል</string>
+    <string name="notification_on_text">ከ%1$s ጋር ተገናኝ</string>
+    <string name="password_not_set">አልተቀናበረም። የርቀት ዴስክቶፕን ለማብራት አንድ ያዋቅሩ።</string>
+    <string name="password_set">አዘጋጅ</string>
+    <string name="password_text">ቢያንስ %1$d ቁምፊዎችን ይጠቀሙ። በዚህ የይለፍ ቃል እና አድራሻ ውስጥ ያለ ማንኛውም ሰው ይህን ኮምፒውተር መጠቀም ይችላል።</string>
+    <string name="password_title">ለርቀት መዳረሻ የይለፍ ቃል</string>
+    <string name="password_yours">ለርቀት መዳረሻ ያቀናበሩት</string>
+    <string name="status_connected">አንድ ሰው አሁን ተገናኝቷል።</string>
+    <string name="status_failed">ማብራት አልተቻለም። ሌላ ወደብ ይሞክሩ።</string>
+    <string name="status_listening">ግንኙነትን በመጠባበቅ ላይ።</string>
+    <string name="status_off">ሌሎች ኮምፒውተሮች ማገናኘት አይችሉም።</string>
+    <string name="status_starting">በማብራት ላይ</string>
+    <string name="switch_title">የርቀት ዴስክቶፕ</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Ulwazi nge-app</string>
+    <string name="action_key_mapper">Imaphu yekhibhodi yemidlalo</string>
+    <string name="action_play">Dlala</string>
+    <string name="action_uninstall">Khipha</string>
+    <string name="app_name">Imidlalo</string>
+    <string name="cannot_open">I-%1$s ayikwazanga ukuvulwa.</string>
+    <string name="channel_notices">Amarekhodi agciniwe</string>
+    <string name="channel_recording">Ukurekhoda izikhathi zokugcina kuyasebenza</string>
+    <string name="empty_library">Awukabikho umdlalo. Imidlalo oyifaka kuSitoreji Sokudlala noma kubhokisi le-Linux iyavela lapha.</string>
+    <string name="empty_search">Awukho umdlalo ofana nawo \"%1$s\".</string>
+    <string name="hint_options">Ongakukhetha</string>
+    <string name="hint_search">Sesha</string>
+    <string name="length_minutes">%1$d amaminithi</string>
+    <string name="length_seconds">%1$d amasekhondi</string>
+    <string name="replay_chip_off">Ukurekhoda izikhathi zokugcina</string>
+    <string name="replay_chip_on">Ukurekhoda izikhathi zokugcina</string>
+    <string name="replay_failed">Phumeza kabusha. Yivule futhi ukuze uqhubeke urekhoda.</string>
+    <string name="replay_length">Ubude besikhathi</string>
+    <string name="replay_length_capped">Inkumbulo ekhululekile kuleli zwi lesinqumo ivumela i-%1$s, ngakho ukudlala kabusha kugcina i-%1$s.</string>
+    <string name="replay_length_custom">Obunye ubude (1:30 noma 1,5)</string>
+    <string name="replay_length_min">Ukudlala kabusha okufushane yimizuzwana engu-%1$d.</string>
+    <string name="replay_length_wrong">Uhlobo lwemizuzu, njengo-1.30, noma imizuzu, njengo-1.5</string>
+    <string name="replay_max_length">Kulesi sinqumo, ukudlala kabusha kungaqhubeka kufinyelela ku-%1$s.</string>
+    <string name="replay_no_encoder">Idlala kabusha idinga ukunamathisela kwevidiyo yevidiyo, okungenayo le PC noma okuyivalile.</string>
+    <string name="replay_recording_text">Igcina i-%1$s yokugcina.</string>
+    <string name="replay_recording_title">Ukurekhoda izikhathi zokugcina kuvuliwe</string>
+    <string name="replay_resolution">Ukucaca</string>
+    <string name="replay_restarted">Ukudlala kabusha kuqalwe ngamasethingi amasha.</string>
+    <string name="replay_save">Gcina ukurekhoda</string>
+    <string name="replay_save_failed">Ukudlala kabusha akukwazanga ukulondolozwa. Zama futhi.</string>
+    <string name="replay_saved">Yenza kabusha kulondolozwe kuma-movie/Imidlalo.</string>
+    <string name="replay_status_off">Ukurekhoda izikhathi zokugcina kuphelile.</string>
+    <string name="replay_status_recording">Ukudlala futhi kuvuliwe. Kulondoloze kusukela lapha noma kusaziso sakho.</string>
+    <string name="replay_summary">Igcina izikhathi zokugcina zesikrini nomsindo, ilungele ukulondolozwa kuma-movie/Imidlalo.</string>
+    <string name="replay_title">Ukurekhoda izikhathi zokugcina</string>
+    <string name="replay_turn_off">Vala</string>
+    <string name="replay_turn_on">Vula</string>
+    <string name="resolution_screen">Isikrini</string>
+    <string name="search_hint">Igama lomdlalo</string>
+    <string name="shelf_android">Imidlalo ye-Android</string>
+    <string name="shelf_linux">Imidlalo ye-Linux</string>
+</resources>

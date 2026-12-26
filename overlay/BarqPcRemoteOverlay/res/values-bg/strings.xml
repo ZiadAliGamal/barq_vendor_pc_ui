@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Права за достъп</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="action_copy">Копиране</string>
+    <string name="action_disconnect">Прекратяване на връзката</string>
+    <string name="action_save">Запазване</string>
+    <string name="app_name">Отдалечен работен плот</string>
+    <string name="channel_connected">Отдалечени настолни връзки</string>
+    <string name="channel_listening">Дистанционен работен плот е включен</string>
+    <string name="client_unknown">Неизвестен адрес</string>
+    <string name="client_user">Як %1$s</string>
+    <string name="clients_none">Никой не е свързан.</string>
+    <string name="clients_title">Свързано сега</string>
+    <string name="connect_no_network">Този компютър не е свързан с мрежа.</string>
+    <string name="connect_text">В приложение за отдалечен работен плот на другия компютър въведете един от тези адреси, след което потребителят и паролата по-долу.</string>
+    <string name="connect_title">Как да се свържете</string>
+    <string name="label_address">Адрес</string>
+    <string name="label_password">Парола</string>
+    <string name="label_password_again">Парола отново</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Потребител</string>
+    <string name="notification_connected">Някой използва този компютър дистанционно</string>
+    <string name="notification_no_network">Изчакване на мрежа</string>
+    <string name="notification_on">Дистанционен работен плот е включен</string>
+    <string name="notification_on_text">Свързване със: %1$s</string>
+    <string name="password_not_set">Не е зададено. Задайте такъв, за да включите отдалечен работен плот.</string>
+    <string name="password_set">Задаване</string>
+    <string name="password_text">Използвайте поне знаците %1$d. Всеки с тази парола и адреса може да използва този компютър.</string>
+    <string name="password_title">Парола за отдалечен достъп</string>
+    <string name="password_yours">Този, който сте задали за отдалечен достъп</string>
+    <string name="status_connected">Някой е свързан сега.</string>
+    <string name="status_failed">Не можа да се включи. Опитайте друг порт.</string>
+    <string name="status_listening">4) Чакаць сувязі.</string>
+    <string name="status_off">Другите компютри не могат да се свържат.</string>
+    <string name="status_starting">Включва се</string>
+    <string name="switch_title">Отдалечен работен плот</string>
+</resources>

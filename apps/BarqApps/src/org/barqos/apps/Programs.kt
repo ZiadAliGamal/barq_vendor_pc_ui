@@ -73,9 +73,10 @@ object Programs {
         fields.takeIf { it.size >= 4 && NAME.matches(it[0]) }?.let { mapOf("package" to it[0], "version" to it[1], "size" to it[2], "about" to it[3]) }
     }
 
-    suspend fun installDeb(context: Context, container: Container, path: String, onPart: (Float) -> Unit) = blocking {
-        val shares = Shares(Setup.sharesOf(context, "deb"))
-        Setup.script(context, container, "deb", mapOf("FILE" to path)) { onPart(shares.take(it)) }
+    /** [script] is the one of assets/ for this kind of file: deb or appimage. */
+    suspend fun installFile(context: Context, container: Container, script: String, path: String, onPart: (Float) -> Unit) = blocking {
+        val shares = Shares(Setup.sharesOf(context, script))
+        Setup.script(context, container, script, mapOf("FILE" to path)) { onPart(shares.take(it)) }
     }
 
     private const val MAX_FOUND = 40

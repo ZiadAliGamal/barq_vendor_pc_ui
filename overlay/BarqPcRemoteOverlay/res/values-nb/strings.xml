@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Tilgangsrettigheter</string>
+    <string name="action_back">Tilbake</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_copy">Kopiér</string>
+    <string name="action_disconnect">Koble fra</string>
+    <string name="action_save">Lagre</string>
+    <string name="app_name">Eksternt skrivebord</string>
+    <string name="channel_connected">Eksterne skrivebordstilkoblinger</string>
+    <string name="channel_listening">Eksternt skrivebord er på</string>
+    <string name="client_unknown">Ukjent adresse</string>
+    <string name="client_user">Som %1$s</string>
+    <string name="clients_none">Ingen er tilkoblet.</string>
+    <string name="clients_title">Koblet til nå</string>
+    <string name="connect_no_network">Denne datamaskinen er ikke koblet til et nettverk.</string>
+    <string name="connect_text">I en ekstern skrivebordsapp på den andre datamaskinen skriver du inn en av disse adressene, deretter brukeren og passordet nedenfor.</string>
+    <string name="connect_title">Slik kobler du til</string>
+    <string name="label_address">Adresse</string>
+    <string name="label_password">Passord</string>
+    <string name="label_password_again">Passord igjen</string>
+    <string name="label_user">Bruker</string>
+    <string name="notification_connected">Noen bruker denne datamaskinen eksternt</string>
+    <string name="notification_no_network">Venter på et nettverk</string>
+    <string name="notification_on">Eksternt skrivebord er på</string>
+    <string name="notification_on_text">Koble til %1$s</string>
+    <string name="password_not_set">Ikke angitt. Angi en for å slå på eksternt skrivebord.</string>
+    <string name="password_set">Lagre</string>
+    <string name="password_text">Bruk minst %1$d tegn. Alle med dette passordet og adressen kan bruke denne datamaskinen.</string>
+    <string name="password_title">Passord for ekstern tilgang</string>
+    <string name="password_yours">Den du angir for ekstern tilgang</string>
+    <string name="status_connected">Noen er koblet til nå.</string>
+    <string name="status_failed">Kunne ikke slå på. Prøv en annen port.</string>
+    <string name="status_listening">Venter på en tilkobling.</string>
+    <string name="status_off">Andre datamaskiner kan ikke koble til.</string>
+    <string name="status_starting">Slår på …</string>
+    <string name="switch_title">Eksternt skrivebord</string>
+</resources>

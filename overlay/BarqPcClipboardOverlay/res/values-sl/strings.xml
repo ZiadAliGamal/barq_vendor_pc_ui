@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Odložišče</string>
+    <string name="back">Nazaj</string>
+    <string name="clear_all">Počisti vse</string>
+    <string name="copied">Kopirajte. Prilepite ga s Ctrl+V.</string>
+    <string name="empty_hint">Kopirajte besedilo ali sliko in se prikaže tukaj.</string>
+    <string name="empty_title">Nič še kopiranega</string>
+    <string name="history_size">Velikost zgodovine odložišča</string>
+    <string name="history_size_hint">Starejši elementi so odstranjeni, ko je zgodovina polna.</string>
+    <string name="history_size_items">%1$d elementov</string>
+    <string name="image">Slika</string>
+    <string name="panel_title">Odložišče</string>
+    <string name="remove">Odstrani</string>
+    <string name="settings">Nastavitve</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_mode_saturation">Κορεσμός</string>
+    <string name="edit_mode_tint">Χρώμα</string>
+    <string name="edit_mode_warmth">Θέρμανση χρωμάτων</string>
+    <string name="filter_cool">Κρύα χρώματα</string>
+    <string name="filter_fade">Απαλά χρώματα</string>
+    <string name="filter_negative">Αρνητική εικόνα</string>
+    <string name="filter_noir">Σκούρο ασπρόμαυρο</string>
+    <string name="filter_punch">Ζωντανά χρώματα</string>
+    <string name="filter_vintage">Ειδοποίηση</string>
+    <string name="history">Ιστορικό</string>
+    <string name="history_mirror">Κατοπτρισμός</string>
+    <string name="history_mirror_both">Καθρέφτης οριζόντια και κατακόρυφα</string>
+    <string name="history_mirror_horizontal">Οριζοντίως καθρέπτης</string>
+    <string name="history_mirror_vertical">Καθρέπτης κατακόρυφα</string>
+    <string name="history_original">Αρχική εικόνα</string>
+    <string name="mirror_horizontally">Οριζοντίως καθρέπτης</string>
+    <string name="mirror_vertically">Καθρέπτης κατακόρυφα</string>
+</resources>

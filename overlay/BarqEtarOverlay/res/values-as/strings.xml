@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">অংশগ্ৰহণকাৰী যোগ কৰক</string>
+    <string name="accessibility_add_reminder">ৰিমাইন্ডাৰ যোগ কৰক</string>
+    <string name="accessibility_all_day">সাৰাদিনব্যাপী অনুষ্ঠান</string>
+    <string name="accessibility_pick_end_time">সমাপ্ত হোৱাৰ সময়</string>
+    <string name="accessibility_pick_recurrence">ঘটনা পুনৰাবৃত্তি কৰক</string>
+    <string name="accessibility_pick_start_time">আৰম্ভ হোৱাৰ সময়</string>
+    <string name="accessibility_pick_time_zone">সময় মণ্ডল</string>
+    <string name="accessibility_reminder_privacy">গোপনীয়তা</string>
+    <string name="accessibility_reminder_showmeas">মোক এই ধৰণে দেখুৱাওক</string>
+    <string name="accessibility_reminder_time">ৰিমাইন্ডাৰ সময়</string>
+    <string name="accessibility_reminder_type">ৰিমাইন্ডাৰৰ ধৰণ</string>
+    <string name="accessibility_remove_attendee">অংশগ্ৰহণকাৰী আঁতৰাওক</string>
+    <string name="accessibility_remove_reminder">ৰিমাইন্ডাৰ আতৰাওক</string>
+    <string name="acessibility_recurrence_choose_end_date_description">অন্তৰ তাৰিখ সলনি কৰক</string>
+    <string name="acessibility_selected_marker_description">নিৰ্বাচিত অনুষ্ঠান</string>
+    <string name="add_calendar">বৰ্ষপঞ্জি যোগ দিয়ক</string>
+    <string name="after_start_of_event">অনুষ্ঠান আৰম্ভ হোৱাৰ পাছত</string>
+    <string name="agenda_today">আজি, %1$s</string>
+    <string name="agenda_tomorrow">কাইলৈ, %1$s আগত</string>
+    <string name="agenda_view">এগন্ন্ডা</string>
+    <string name="agenda_yesterday">কালি, %1$s ঘণ্টা পিছ পৰা</string>
+    <string name="alert_title">বৰ্ষপঞ্জিৰ জাননী</string>
+    <string name="app_copyright">© ২০১৫-%1$sএটাৰ প্ৰ’জেক্ট। প\'ৰ্টন © ২০০৫-%1$sএণ্ড’ৰ ওপেন উৎসৰ প্ৰকল্প।</string>
+    <string name="app_label">কেলেণ্ডাৰ</string>
+    <string name="authors">লেখক</string>
+    <string name="cal_export_calendar_summary">বৰ্ষপঞ্জিৰ পৰা .ics ফাইলত আটাইবোৰ ঘটনাসমূহ ৰপ্তানি কৰক</string>
+    <string name="cal_export_calendar_title">বৰ্ষপঞ্জি ৰপ্তানি কৰক</string>
+    <string name="cal_export_error">অনুষ্ঠান ৰপ্তানি কৰিবলৈ ব্যৰ্থ</string>
+    <string name="cal_export_event_title">অনুষ্ঠান এক্সপোৰ্ট কৰক</string>
+    <string name="cal_export_select_calendar_title">এক্সপোৰ্ট কৰিবলৈ বৰ্ষপঞ্জি বাছনি কৰক</string>
+    <string name="cal_export_succ_msg">অনুষ্ঠানটো সফলভাৱে এক্সপোৰ্ট কৰা হ’ল</string>
+    <string name="cal_export_success">অনুষ্ঠানটো সফলভাৱে এক্সপোৰ্ট কৰা হ’ল</string>
+    <string name="cal_import_error_date_msg">প্ৰদান কৰা তাৰিখটো বুজিব পৰা নগ\'ল: %s</string>
+    <string name="cal_import_error_msg">বৰ্ষপঞ্জিতে ইমপোৰ্ট কৰিবলৈ ব্যৰ্থ</string>
+    <string name="cal_import_error_time_zone_msg">প্ৰদান কৰা সময় অঞ্চলটো বুজিব পৰা নগ\'ল: %s</string>
+    <string name="cal_import_menu_title">অনুষ্ঠানটো ইমপোৰ্ট কৰক</string>
+    <string name="cal_nothing_to_import">ইমপোৰ্ট কৰিবলৈ একো নাই</string>
+    <string name="cal_pick_ics">ইমপোৰ্ট কৰিবলৈ ফাইল বাছনি কৰক</string>
+    <string name="cal_share_intent_title">অনুষ্ঠানটো পঠিয়াওক:</string>
+    <string name="calendar_color_picker_dialog_title">বৰ্ষপঞ্জিৰ ৰং</string>
+    <string name="calendar_permission_not_granted">প্ৰয়োজনীয় অনুমতি নাকচ কৰা হৈছে, ঘটনাসমূহ সম্পাদনা কৰিবলৈ ছেটিঙ এপ্‌ৰ পৰা انہیں সামৰ্থবান কৰক</string>
+    <string name="calendar_refresh">ৰিফ্ৰেশ্ব কৰক</string>
+    <string name="calendar_square_color_picker_description">ৰং বাছনি কৰোঁতা</string>
+    <string name="calendars">বৰ্ষপঞ্জি</string>
+    <string name="call_label">কল কৰক</string>
+    <string name="cancel">বাতিল কৰক</string>
+    <string name="change_response_title">প্ৰতিক্ৰিয়া সলনি কৰক</string>
+    <string name="changelog">লগ সলনি কৰক</string>
+    <string name="chips_action_cancel">বাতিল কৰক</string>
+    <string name="choose_event_color_label">ইভেন্টৰ ৰং বাছনি কৰক</string>
+    <string name="color_picker_default_title">এটা ৰং বাছনি কৰক</string>
+    <string name="color_swatch_description">ৰং %1$d</string>
+    <string name="color_swatch_description_selected">%1$d ৰং বাছনি কৰা হৈছে</string>
+    <string name="copy_db">ডেটাবেচ পঠিয়াওক</string>
+    <string name="creating_event">অনুষ্ঠান সৃষ্টি কৰা হ’ল।</string>
+    <string name="creating_event_with_guest">আমন্ত্ৰণ পঠিয়া হ’ব।</string>
+    <string name="custom">কাষ্টম (ফ’নত কাষ্টম কৰিব নোৱাৰি)</string>
+    <string name="custom_reminder_label">স্বনিৰ্বাচিত…</string>
+    <string name="custom_reminder_title">ৰিমাইন্ডাৰৰ সময় ছেট কৰক</string>
+    <string name="day_view">দিন</string>
+    <string name="day_view_new_event_hint">+ নতুন অনুষ্ঠান</string>
+    <string name="default_start_last">আগতে ব্যৱহাৰ কৰা ভিউ</string>
+    <string name="default_start_title">অবিকল্পিত ভিউ</string>
+    <string name="delete_label">মচক</string>
+    <string name="delete_recurring_event_title">%s মচিবনে?</string>
+    <string name="delete_this_event_title">এই অনুষ্ঠানটো মচিবনে?</string>
+    <string name="directory_searching_fmt">%s সন্ধান কৰি থকা হৈছে…</string>
+    <string name="discard">বাতিল কৰক</string>
+    <string name="discard_event_changes">আপুনি পৰিবৰ্তনসমূহ বৰ্জন কৰিব বিচাৰে নেকি?</string>
+    <string name="discard_label">বাতিল কৰক</string>
+    <string name="dismiss_all_label">আটাইবোৰ অগ্ৰাহ্য কৰক</string>
+    <string name="display_location">অৱস্থান প্ৰদৰ্শন কৰক</string>
+    <string name="display_options">ডিছপ্লে’ৰ বিকল্পসমূহ</string>
+    <string name="display_time">ডিছপ্লে’ সময়</string>
+    <string name="does_not_repeat">একসময়ৰ ঘটনা</string>
+    <string name="duplicate_label">ডুপ্লিকেট</string>
+    <string name="edit_event_all_day_label">দিনজোৰা</string>
+    <string name="edit_event_calendar_label">কেলেণ্ডাৰ</string>
+    <string name="edit_event_label">সবিশেষ</string>
+    <string name="edit_label">সম্পাদনা কৰক</string>
+    <string name="email_guests_label">ইমেইল অতিথি</string>
+    <string name="email_organizer_label">ইমেইল সংগঠক</string>
+    <string name="email_picker_label">ইমেইলৰ জৰিয়তে</string>
+    <string name="empty_event">খালি অনুষ্ঠান সৃষ্টি কৰা হোৱা নাই।</string>
+    <string name="endByDate">%sলৈকে ;</string>
+    <string name="error_generating_ics">অনুষ্ঠান শ্বেয়াৰ কৰি থকাৰ সময়ত সমস্যা দেখা দিছে</string>
+    <string name="event_color_picker_dialog_title">অনুষ্ঠানৰ ৰং</string>
+    <string name="event_color_set_to_default">ডিফ’ল্ট বৰ্ষপঞ্জিৰ ৰংলৈ ছেট কৰক</string>
+    <string name="event_create">নতুন অনুষ্ঠান</string>
+    <string name="event_delete">অনুষ্ঠান মচক</string>
+    <string name="event_edit">অনুষ্ঠান সম্পাদনা কৰক</string>
+    <string name="event_info_organizer">সংগঠক:</string>
+    <string name="event_info_reminders_label">ৰিমাইণ্ডাৰসমূহ</string>
+    <string name="event_info_title">ঘটনা চাওক</string>
+    <string name="event_info_title_invite">সভাৰ আমন্ত্ৰণ</string>
+    <string name="event_not_found">অনুষ্ঠান পোৱা নগ’ল।</string>
+    <string name="event_status_canceled">বাতিল কৰিছে</string>
+    <string name="event_status_confirmed">নিশ্চিত কৰিলে</string>
+    <string name="event_status_label">স্থিতি</string>
+    <string name="event_status_none">স্থিতি নাই</string>
+    <string name="event_status_tentative">অস্থায়ীৰূপে</string>
+    <string name="event_view">ঘটনা চাওক</string>
+    <string name="every_weekday">প্ৰতি সপ্তাহ (মান – শুক্ৰ)</string>
+    <string name="fifteen_minutes">১৫ মিনিট</string>
+    <string name="five_days">৫ দিন</string>
+    <string name="foreground_notification_channel_description">অভ্যন্তৰীণ syncৰ বাবে জাননীৰ আৱশ্যক। আপুনি এই চেনেলটো সুৰক্ষিতভাৱে লুকুৱাব পাৰে।</string>
+    <string name="foreground_notification_channel_name">পৃষ্ঠভূমিৰ কাৰ্য</string>
+    <string name="foreground_notification_title">নতুন সতৰ্কবাৰ্তা শ্বেয়াৰ কৰি থকা হৈছে…</string>
+    <string name="four_days">৪ দিন</string>
+    <string name="gadget_no_events">কোনো আহি থকা কেলেন্ডাৰৰ অনুষ্ঠান নাই</string>
+    <string name="goto_date">ইয়াত যাওক…</string>
+    <string name="goto_today">আজি</string>
+    <string name="hide_controls">নিয়ন্ত্ৰণসমূহ লুকুৱাওক</string>
+    <string name="hint_attendees">অতিথি</string>
+    <string name="hint_description">বিৱৰণ</string>
+    <string name="hint_what">অনুষ্ঠানৰ নাম</string>
+    <string name="hint_where">অৱস্থান</string>
+    <string name="license">লাইচেঞ্চ</string>
+    <string name="loading">ল’ড হৈ আছে…</string>
+    <string name="map_label">মেপ</string>
+    <string name="maximum_number_of_lines">অনুষ্ঠানত সৰ্বাধিক শাৰীৰ সংখ্যা</string>
+    <string name="menu_info">তথ্য</string>
+    <string name="menu_preferences">ছেটিং</string>
+    <string name="modify_all">ছিৰিলিকত থকা আটাইবোৰ অনুষ্ঠান সলনি কৰক</string>
+    <string name="modify_all_following">এইটো আৰু আটাইবোৰ ভৱিষ্যতৰ ঘটনা সলনি কৰক</string>
+    <string name="modify_event">কেৱল এই ঘটনা সলনি কৰক</string>
+    <string name="month_view">মাহ</string>
+    <string name="month_widget_description">ইভেন্ট নিৰ্দেশকৰ জৰিয়তে বৰ্তমানৰ মাহ দেখুৱায়</string>
+    <string name="month_widget_label">বৰ্ষপঞ্জিৰ মাহ ভিউ</string>
+    <string name="monthly">মাহিকভাৱে</string>
+    <string name="mtrl_button_overflow_icon_content_description">উপচি থোৱা মেনু</string>
+    <string name="new_event_dialog_label">নতুন অনুষ্ঠান</string>
+    <string name="new_event_dialog_option">নতুন অনুষ্ঠান</string>
+    <string name="no_calendars_found">আপুনি কোনো অনুষ্ঠান যোগ দিবলৈ আগতে, আপুনি আপোনাৰ ডিভাইচত অন্তত এটা কেলেন্ডাৰ যোগ দিব লাগিব</string>
+    <string name="no_map">কোনো মেপ এপ্ ইনষ্টল কৰা হোৱা নাই</string>
+    <string name="no_reminder_label">একো নাই</string>
+    <string name="no_snooze_label">একো নাই</string>
+    <string name="no_syncable_calendars">কোনো কেলেণ্ডাৰ নাই</string>
+    <string name="no_title_label">(শিৰোনাম নাই)</string>
+    <string name="offline_account_name">অফলাইন কেলেণ্ডাৰ</string>
+    <string name="one_and_a_half_hours">১.৫ ঘণ্টা</string>
+    <string name="one_hour">১ ঘণ্টা</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">সদায় ডিফ’ল্ট snoz বিলম্ব ব্যৱহাৰ কৰক</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">সঞ্চয় কৰাৰ সময়ত স্ন’জ বিলম্বৰ বাবে সোধক</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">ৰিমাইন্ডাৰ স্নুজ বিলম্বৰ বাবে সোধক</string>
+    <string name="preferences_alerts_popup_title">প\'প-আপ জাননী</string>
+    <string name="preferences_alerts_ringtone_title">ধ্বনি</string>
+    <string name="preferences_alerts_title">জাননী</string>
+    <string name="preferences_alerts_vibrateWhen_title">কম্পন</string>
+    <string name="preferences_black_theme">ক\'লা</string>
+    <string name="preferences_build_version">সংস্কৰণ সৃষ্টি কৰক</string>
+    <string name="preferences_calendar_account">%1$s একাউণ্ট</string>
+    <string name="preferences_calendar_account_local">অফলাইন বৰ্ষপঞ্জি</string>
+    <string name="preferences_calendar_color">ৰং</string>
+    <string name="preferences_calendar_color_warning_button">মই বুজিব পাৰিছোঁ</string>
+    <string name="preferences_calendar_color_warning_message">কেলেন্ডাৰ পুনৰ সংমিহলি কৰিলে ৰঙ সলনি কৰিব পাৰি। DAVx5ত \' কেলেণ্ডাৰৰ ৰং\'ত এইটো প্ৰতিৰোধ কৰিবলৈ অক্ষম কৰিব পাৰে।</string>
+    <string name="preferences_calendar_color_warning_title">সকীয়নি</string>
+    <string name="preferences_calendar_configure_account">%1$sত বৰ্ষপঞ্জি কনফিগাৰ কৰক</string>
+    <string name="preferences_calendar_delete">বৰ্ষপঞ্জি মচক</string>
+    <string name="preferences_calendar_delete_cancel">বাতিল কৰক</string>
+    <string name="preferences_calendar_delete_delete">বৰ্ষপঞ্জি মচক</string>
+    <string name="preferences_calendar_delete_message">আপুনি সঁচাকৈ এই বৰ্ষপঞ্জিটো মচিব বিচাৰেনে?</string>
+    <string name="preferences_calendar_display_name">নাম সলনি কৰক</string>
+    <string name="preferences_calendar_info_category">কেলেণ্ডাৰৰ তথ্য</string>
+    <string name="preferences_calendar_no_display_name">নামবিহীন বৰ্ষপঞ্জি</string>
+    <string name="preferences_calendar_number_of_events">%1$d অনুষ্ঠান</string>
+    <string name="preferences_calendar_synchronize">এই বৰ্ষপঞ্জিটো ছিংক কৰক</string>
+    <string name="preferences_calendar_visible">ঘটনাসমূহ প্ৰদৰ্শন কৰক</string>
+    <string name="preferences_clear_search_history_summary">আপুনি কৰা আটাইবোৰ সন্ধান আতৰাওক</string>
+    <string name="preferences_clear_search_history_title">সন্ধানৰ ইতিহাস মচক</string>
+    <string name="preferences_color">প্ৰাথমিক ৰং</string>
+    <string name="preferences_color_pick">প্ৰাথমিক ৰং</string>
+    <string name="preferences_dark_theme">গাঢ়</string>
+    <string name="preferences_days_per_week_dialog">প্ৰতি সপ্তাহত দিন</string>
+    <string name="preferences_days_per_week_title">প্ৰতি সপ্তাহত দিন</string>
+    <string name="preferences_default_event_duration_title">ডিফ’ল্ট ঘটনাৰ অৱধি</string>
+    <string name="preferences_default_reminder_dialog">অবিকল্পিত ৰিমাইন্ডাৰ সময়</string>
+    <string name="preferences_default_reminder_title">অবিকল্পিত ৰিমাইন্ডাৰ সময়</string>
+    <string name="preferences_default_snooze_delay_dialog">ডিফ’ল্ট স্ন’জ বিলম্ব</string>
+    <string name="preferences_default_snooze_delay_title">ডিফ’ল্ট স্ন’জ বিলম্বৰ সময়</string>
+    <string name="preferences_do_not_check_battery_optimization">বেটাৰী অসামঞ্জস্যতা পৰীক্ষা নকৰিব</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">আপোনাৰ নিজস্ব ঝুঁকিতে ব্যৱহাৰ কৰক! জাননীসমূহ আৰু কাম নকৰিব, ৱিজেটে আৰু আপডে’ট আৰু নেপথ্য সেৱাসমূহ বিপৰ্যস্ত হ’ব। আপুনি নেপথ্য সেৱা সামৰ্থবান কৰিব বিচাৰিলে আপুনি আকৌ সুধিব নোৱাৰিব।</string>
+    <string name="preferences_experimental_category">পৰীক্ষামূলক</string>
+    <string name="preferences_general_title">কেলেণ্ডাৰ ভিউৰ ছেটিং</string>
+    <string name="preferences_hide_declined_title">নাকচ কৰা ঘটনাসমূহ লুকুৱাওক</string>
+    <string name="preferences_home_tz_title">দেশৰ সময় ক্ষেত্ৰ</string>
+    <string name="preferences_issues">সমস্যাসমূহ ৰিপ’ৰ্ট কৰক</string>
+    <string name="preferences_light_theme">পোহৰৰ স্তৰ</string>
+    <string name="preferences_list_add_offline">অফলাইন কেলেন্ডাৰ যোগ দিয়ক</string>
+    <string name="preferences_list_add_offline_button">বৰ্ষপঞ্জি যোগ দিয়ক</string>
+    <string name="preferences_list_add_offline_cancel">বাতিল কৰক</string>
+    <string name="preferences_list_add_offline_error_empty">কেলেণ্ডাৰৰ নাম দিয়ক!</string>
+    <string name="preferences_list_add_offline_message">অফলাইন কেলেন্ডাৰসমূহ এটা ক্লাউড সেৱাত ছিংক কৰা নহয় আৰু কেৱল আপোনাৰ কমপিউটাৰত উপলব্ধ।</string>
+    <string name="preferences_list_add_offline_name">নাম</string>
+    <string name="preferences_list_add_offline_title">অফলাইন কেলেন্ডাৰ যোগ দিয়ক</string>
+    <string name="preferences_list_add_remote">CalDAV বৰ্ষপঞ্জি যোগ দিয়ক</string>
+    <string name="preferences_list_add_remote_etesync">EteSync বৰ্ষপঞ্জি যোগ দিয়ক</string>
+    <string name="preferences_list_calendar_summary_invisible">ঘটনাসমূহ প্ৰদৰ্শন কৰা হোৱা নাই</string>
+    <string name="preferences_list_calendar_summary_sync_off">ছিংক কৰা হোৱা নাই</string>
+    <string name="preferences_list_general">সাধাৰণ ছেটিং</string>
+    <string name="preferences_manage_notifications">জাননী পৰিচালনা কৰক</string>
+    <string name="preferences_menu_about">Etarৰ বিষয়ে</string>
+    <string name="preferences_menu_about_lineage">কেলেণ্ডাৰৰ বিষয়ে</string>
+    <string name="preferences_month_view_landscape">মাহ ভিউৰ বিন্যাস (ল্যান্ডস্কেপ)</string>
+    <string name="preferences_month_view_portrait">মাহ ভিউৰ বিন্যাস (Portrit)</string>
+    <string name="preferences_pure_black_night_mode">শুদ্ধ ক\'লা ম\'ড</string>
+    <string name="preferences_real_event_colors">আসোঁৱাহ অনুষ্ঠানৰ ৰং ব্যৱহাৰ কৰক</string>
+    <string name="preferences_reminder_title">জাননী আৰু সতৰ্কবাৰ্তা</string>
+    <string name="preferences_reminders_responded_dialog">ৰিমাইন্ডাৰসমূহ বাদ দিয়ক</string>
+    <string name="preferences_reminders_responded_label">ৰিমাইন্ডাৰসমূহ বাদ দিয়ক</string>
+    <string name="preferences_show_week_num_title">সপ্তাহৰ নম্বৰ দেখুৱাওক</string>
+    <string name="preferences_staggered_display_summary">ষ্ট’ৰেজ কৰা বিন্যাসৰ অভাৰলেপিং ঘটনাসমূহ দেখুৱাওক</string>
+    <string name="preferences_staggered_display_title">থোৱা ডিছপ্লে’</string>
+    <string name="preferences_system_theme">ছিষ্টেম ডিফ’ল্ট</string>
+    <string name="preferences_theme">থীম</string>
+    <string name="preferences_title">ছেটিং</string>
+    <string name="preferences_use_home_tz_descrip">ভ্রমণ কৰাৰ সময়ত আপোনাৰ ঘৰৰ সময় অঞ্চলত কেলেন্ডাৰসমূহ আৰু অনুষ্ঠানৰ সময় দেখুৱায়</string>
+    <string name="preferences_use_home_tz_title">গৃহ দেশৰ সময় মণ্ডল ব্যৱহাৰ কৰক</string>
+    <string name="preferences_view_switch_buttons">টুলবাৰত বুটামসমূহ দেখুৱাওক</string>
+    <string name="preferences_view_switch_buttons_summary">দিন, সপ্তাহ আৰু মাহৰ ভিউসমূহৰ মাজত সলনি কৰক (মাধ্যমখনৰ শিৰোনামটোত একেবাৰে শ্বেয়াৰ কৰা হয়)</string>
+    <string name="preferences_week_start_day_dialog">সপ্তাহটো আৰম্ভ হয়</string>
+    <string name="preferences_week_start_day_title">সপ্তাহটো আৰম্ভ হয়</string>
+    <string name="presence_label">মোক এই ধৰণে দেখুৱাওক</string>
+    <string name="privacy_label">গোপনীয়তা</string>
+    <string name="quick_response_custom_msg">আপোনাৰ নিজস্বখন লিখক…</string>
+    <string name="quick_response_dialog_title">দ্ৰুত প্ৰতিক্ৰিয়া বাছনি কৰক</string>
+    <string name="quick_response_email_failed">এটা ইমেইল প্ৰগ্ৰাম বিচাৰিবলৈ অক্ষম</string>
+    <string name="quick_response_settings">ক্ষিপ্ৰ প্ৰতিক্ৰিয়া</string>
+    <string name="quick_response_settings_edit_title">ক্ষিপ্ৰ প্ৰতিক্ৰিয়া</string>
+    <string name="quick_response_settings_summary">ইমেইলৰ অতিথিৰ সময়ত ডিফ’ল্ট প্ৰতিক্ৰিয়া সম্পাদনা কৰক</string>
+    <string name="recurrence_end_continously">চিৰকাল</string>
+    <string name="recurrence_end_count_label">বিভিন্ন অনুষ্ঠানৰ বাবে</string>
+    <string name="recurrence_end_date">%s পৰ্যন্ত</string>
+    <string name="recurrence_end_date_label">তাৰিখলৈলৈকে</string>
+    <string name="recurrence_month_pattern_by_day">প্ৰতি মাহত একে দিন</string>
+    <string name="reminder_after">ইয়াৰ পাছত %1$s</string>
+    <string name="reminder_alarm">এলাৰ্ম</string>
+    <string name="reminder_before">আগত %1$s</string>
+    <string name="reminder_email">ইমেইল</string>
+    <string name="reminder_email_suffix">ইমেইল হিচাপে</string>
+    <string name="reminder_notification">জাননী</string>
+    <string name="reminder_unit_days">দিন</string>
+    <string name="reminder_unit_hours">ঘণ্টা</string>
+    <string name="reminder_unit_minutes">মিনিট</string>
+    <string name="reminder_unit_weeks">কেইসপ্তাহমান</string>
+    <string name="reminders_label">ৰিমাইন্ডাৰ যোগ কৰক</string>
+    <string name="response_maybe">হয়তো</string>
+    <string name="response_no">নহয়</string>
+    <string name="response_yes">হয়</string>
+    <string name="rsvp_accepted">উত্তৰ দিয়া হ’ল।</string>
+    <string name="rsvp_declined">উত্তৰ দিয়া হোৱা নাই।</string>
+    <string name="rsvp_tentative">হয়তো উত্তৰ দিয়া হ’ব পাৰে।</string>
+    <string name="save_label">সম্পন্ন হ’ল</string>
+    <string name="saving_event">অনুষ্ঠানটো ছেভ কৰা হ’ল।</string>
+    <string name="saving_event_with_guest">আপডে’টসমূহ প্ৰেৰিত হ’ব।</string>
+    <string name="search">সন্ধান কৰক</string>
+    <string name="search_history_cleared">সন্ধানৰ ইতিহাস মচা হ’ল।</string>
+    <string name="search_title">মোৰ বৰ্ষপঞ্জি সন্ধান কৰক</string>
+    <string name="select_synced_calendars_button">sync কৰিবলৈ বৰ্ষপঞ্জি</string>
+    <string name="seven_days">৭ দিন</string>
+    <string name="share_label">শ্বেয়াৰ কৰক</string>
+    <string name="show_controls">নিয়ন্ত্ৰণসমূহ দেখুৱাওক</string>
+    <string name="show_day_view">দিন দেখুৱাওক</string>
+    <string name="show_newer_events">%1$sৰ পাছত ঘটনাসমূহ চাবলৈ স্পৰ্শ কৰক</string>
+    <string name="show_older_events">%1$sৰ পূৰ্বে ঘটনাসমূহ চাবলৈ স্পৰ্শ কৰক</string>
+    <string name="show_time_no">সময় নেদেখুৱাব</string>
+    <string name="show_time_start">কেৱল আৰম্ভৰ সময়</string>
+    <string name="show_time_start_end">আৰম্ভ আৰু সমাপ্তিৰ সময়</string>
+    <string name="show_time_start_end_below">অনুষ্ঠানৰ তলত আৰম্ভ আৰু সমাপ্তিৰ সময়</string>
+    <string name="six_days">৬ দিন</string>
+    <string name="snooze_delay_dialog_title">স্নুজ বিলম্ব ছেট কৰক</string>
+    <string name="snooze_label">স্নুজ কৰক</string>
+    <string name="source_code">উৎস</string>
+    <string name="template_announce_item_index">%2$sৰ %1$s অনুষ্ঠান।</string>
+    <string name="thirty_minutes">৩০ মিনিট</string>
+    <string name="three_days">৩ দিন</string>
+    <string name="today">আজি</string>
+    <string name="today_at_time_fmt">আজি %sত</string>
+    <string name="tomorrow">কাইলৈ</string>
+    <string name="tomorrow_at_time_fmt">কাল %sত</string>
+    <string name="two_days">২ দিন</string>
+    <string name="two_hours">২ ঘণ্টা</string>
+    <string name="user_rejected_calendar_write_permission">ইটাৰ সঠিকভাৱে কাম কৰিবলৈ বৰ্ষপঞ্জিক পঢ়া আৰু লিখাৰ অনুমতিৰ প্ৰয়োজন। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।</string>
+    <string name="user_rejected_calendar_write_permission_lineage">কেলেণ্ডাৰৰ সঠিকভাৱে কাম কৰিবলৈ বৰ্ষপঞ্জিক পঢ়া আৰু লিখাৰ অনুমতিৰ প্ৰয়োজন। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।</string>
+    <string name="view_event_calendar_label">কেলেণ্ডাৰ:</string>
+    <string name="view_event_organizer_label">সংগঠক:</string>
+    <string name="view_event_response_label">উপস্থিত হ’বনে?</string>
+    <string name="view_settings">ছেটিং চাওক</string>
+    <string name="visibility_confidential">গোপনীয়</string>
+    <string name="visibility_default">ডিফল্ট</string>
+    <string name="visibility_private">প্ৰাইভেট</string>
+    <string name="visibility_public">ৰাজহুৱা</string>
+    <string name="week_start_locale_default">স্থানীয় ডিফ’ল্ট</string>
+    <string name="week_view">সপ্তাহ</string>
+    <string name="week_widget_description">অনুষ্ঠানৰ সময় আৰু সবিশেষৰ জৰিয়তে বৰ্তমান সপ্তাহটো দেখুৱায়</string>
+    <string name="week_widget_label">বৰ্ষপঞ্জিৰ সপ্তাহ ভিউ</string>
+    <string name="when_label">কেতিয়া</string>
+    <string name="widget_configure_description">এই উইজেটটোত অনুষ্ঠানসমূহ দেখুৱাবলৈ বৰ্ষপঞ্জি বাছনি কৰক:</string>
+    <string name="widget_configure_title">ৱিজেটৰ বৰ্ষপঞ্জি</string>
+    <string name="widget_event_overflow">আৰু %d টা</string>
+    <string name="widget_no_title">(শিৰোনাম নাই)</string>
+    <string name="yearly_plain">বছৰত</string>
+    <string name="zero_minutes">০ মিনিট</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 অনুষ্ঠান</item>
+        <item quantity="other">+%d ঘটনাসমূহ</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">১ দিন</item>
+        <item quantity="other">%d দিন</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">১ অনুষ্ঠান</item>
+        <item quantity="other">%d অনুষ্ঠান</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="one">১ মিনিট</item>
+        <item quantity="other">%d মিনিট</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">১ সপ্তাহ</item>
+        <item quantity="other">%d সপ্তাহ</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">সদায়</item>
+        <item quantity="other">প্ৰতিদিন %d দিন</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">; এটা সময়ৰ বাবে</item>
+        <item quantity="other">; %dবাৰ বাবে</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">%dৰ অনুষ্ঠানৰ বাবে</item>
+        <item quantity="other">%d অনুষ্ঠানৰ বাবে</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">প্ৰতিদিন %d টা</item>
+        <item quantity="other">প্ৰতিদিন %d দিন</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">প্ৰতিটো %d মাহ</item>
+        <item quantity="other">প্ৰত্যেক মাহে %d মাস</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">প্ৰতি সপ্তাহ %d</item>
+        <item quantity="other">প্ৰতি সপ্তাহে %d সপ্তাহ</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="other">প্ৰত্যেক বছৰে %d বছৰ</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">সপ্তাহ %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">সপ্তাহিকভাৱে %2$sত</item>
+        <item quantity="other">প্ৰতিটো %1$d সপ্তাহত %2$s</item>
+    </plurals>
+    <string-array name="availability">
+        <item>ব্যস্ত</item>
+        <item>উপলব্ধ</item>
+        <item>অস্থায়ীৰূপে</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>দিন</item>
+        <item>সপ্তাহ</item>
+        <item>মাহ</item>
+        <item>এগন্ন্ডা</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>কেৱল এই ঘটনাটো</item>
+        <item>প্ৰকাৰৰ আটাইবোৰ অনুষ্ঠান</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>কেৱল এই ঘটনাটো</item>
+        <item>এই আৰু ভৱিষ্যতৰ অনুষ্ঠানসমূহ</item>
+        <item>আটাইবোৰ অনুষ্ঠান</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>কেৱল অস্বীকাৰ কৰিলে</item>
+        <item>নাকচ কৰিলে বা উত্তৰ নিদিলে</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>মাত্র কয়েক মিনিট দেরি হৈ আছে।</item>
+        <item>১০ মিনিটৰ ভিতৰত থাকক।</item>
+        <item>আগলৈ যাওক আৰু মোৰ বাহিৰে আৰম্ভ কৰক।</item>
+        <item>দুঃখিত, এইটো কৰিব নোৱাৰি। আমাক পুনৰ স্থিতি কৰিব লাগিব।</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>নিয়মিতভাৱে REPATD</item>
+        <item>একেবাৰে ৰিপ’ট কৰক</item>
+        <item>নিমন্ত্ৰণভাৱে REPAT ম\'ড</item>
+        <item>অৱশেষত REPATY</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>জাননী</item>
+        <item>ইমেইল</item>
+        <item>এলাৰ্ম</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>কোনো প্ৰতিক্ৰিয়া নাই</item>
+        <item>হয়</item>
+        <item>হয়তো</item>
+        <item>নহয়</item>
+    </string-array>
+</resources>

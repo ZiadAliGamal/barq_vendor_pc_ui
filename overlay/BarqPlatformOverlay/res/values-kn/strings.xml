@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">ರದ್ದುಮಾಡಿ</string>
+    <string name="charging_control_notification_channel">ಚಾರ್ಜಿಂಗ್ ಕಂಟ್ರೋಲ್</string>
+    <string name="charging_control_notification_content_limit">ಬ್ಯಾಟರಿಯನ್ನು %1$d%% ಗೆ ವಿಧಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="charging_control_notification_content_limit_reached">%1$d%% ಗೆ ಬ್ಯಾಟರಿಯನ್ನು ವಿಧಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="charging_control_notification_content_target">%1$s ನಲ್ಲಿ ಬ್ಯಾಟರಿ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
+    <string name="charging_control_notification_content_target_reached">ಬ್ಯಾಟರಿ ಚಾರ್ಜ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="charging_control_notification_title">ಚಾರ್ಜಿಂಗ್ ಕಂಟ್ರೋಲ್</string>
+    <string name="charging_speed">ಚಾರ್ಜಿಂಗ್ ವೇಗ</string>
+    <string name="charging_speed_fast">ವೇಗ</string>
+    <string name="charging_speed_slow">ನಿಧಾನ</string>
+    <string name="charging_speed_super_fast">ಸೂಪರ್ ಫಾಸ್ಟ್</string>
+    <string name="keyhandler_name_apps">ಅಪ್ಲಿಕೇಶನ್‌ಗಳು</string>
+    <string name="keyhandler_name_input">ಇನ್‌ಪುಟ್</string>
+    <string name="keyhandler_name_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+</resources>

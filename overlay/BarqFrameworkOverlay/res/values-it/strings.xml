@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_powerStatsThrottlePeriods">cpu: 60000 *:300000</string>
+    <string-array name="theming_defaults">
+        <item>*|VIBRANT|#2E90F1</item>
+    </string-array>
+</resources>

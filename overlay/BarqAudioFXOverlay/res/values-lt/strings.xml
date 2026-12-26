@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Bosas</string>
+    <string name="custom_n">Tinkintas %1$d</string>
+    <string name="device_line_out">Išbraukti</string>
+    <string name="devices">Įrenginiai</string>
+    <string name="multimedia">Multimedija</string>
+    <string name="remove_custom_preset_warning_message">Ar tikrai norite pašalinti „%1$s“?</string>
+    <string name="rename">Pervardyti</string>
+    <string name="snack_bar_not_default">AudioFX nėra numatytasis efektų valdymo pultas.</string>
+    <string name="snack_bar_not_default_not_now">Ne dabar</string>
+    <string name="snack_bar_not_default_set">Nustatyti numatytuosius nustatymus</string>
+    <string name="virtualizer">Virtualizatorius</string>
+</resources>

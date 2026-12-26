@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Marca analóxica con númberos grandes</string>
+    <string name="clock_bignum_name">Númberos grandes</string>
+    <string name="clock_calligraphy_description">Díxitos serif itálicos</string>
+    <string name="clock_calligraphy_name">Caligrafía</string>
+    <string name="clock_growth_description">Díxitos altos con recortes</string>
+    <string name="clock_growth_name">Estilu del estilu</string>
+    <string name="clock_inflate_description">Díxitos redondeaos</string>
+    <string name="clock_inflate_name">Estilu del globu</string>
+    <string name="clock_metro_description">Díxitos dibuxaos como llinies de tránsito</string>
+    <string name="clock_metro_name">Tresportación pública</string>
+    <string name="clock_numoverlap_description">Dígitos grandes sobreposaos en dos colores</string>
+    <string name="clock_numoverlap_name">Sobreplazos</string>
+    <string name="clock_weather_description">Hora cola data y el tiempu</string>
+    <string name="clock_weather_name">Meteorologia</string>
+</resources>

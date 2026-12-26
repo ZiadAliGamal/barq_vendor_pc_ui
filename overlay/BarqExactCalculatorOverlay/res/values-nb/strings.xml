@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">parentes</string>
+    <string name="mtrl_button_collapsed_content_description">Skjult</string>
+    <string name="mtrl_button_expanded_content_description">Vises</string>
+    <string name="mtrl_button_overflow_icon_content_description">Overflytsmeny</string>
+    <string name="nav_rail_collapsed_a11y_label">Skjult</string>
+    <string name="nav_rail_expanded_a11y_label">Vises</string>
+</resources>

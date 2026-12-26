@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_content_limit">Baterai akan dibebankan ke %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">Baterai dibebankan ke %1$d%%</string>
+    <string name="keyhandler_name_apps">Aplikasi</string>
+    <string name="keyhandler_name_settings">Setelan</string>
+</resources>

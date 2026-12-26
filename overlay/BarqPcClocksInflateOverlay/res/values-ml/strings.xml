@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">വലിയ നമ്പറുകളുള്ള അനലോഗ് ഡയൽ</string>
+    <string name="clock_bignum_name">വലിയ സംഖ്യകൾ</string>
+    <string name="clock_calligraphy_description">ഇറ്റാലിയൻ സെരിഫ് അക്കങ്ങൾ</string>
+    <string name="clock_calligraphy_name">കാലിഗ്രാഫി</string>
+    <string name="clock_growth_description">സ്റ്റെയിൻലെസ്സ് സ്റ്റീൽ കട്ടിംഗ് ഉള്ള ഉയർന്ന അക്കങ്ങൾ</string>
+    <string name="clock_growth_name">സ്റ്റെൻസിലിന്റെ ശൈലി</string>
+    <string name="clock_inflate_description">വൃത്താകൃതിയിലുള്ള അക്കങ്ങൾ</string>
+    <string name="clock_inflate_name">ബലൂൺ സ്റ്റൈൽ</string>
+    <string name="clock_metro_description">ട്രാൻസിറ്റ് ലൈനുകളായി വരച്ച അക്കങ്ങൾ</string>
+    <string name="clock_metro_name">പൊതുഗതാഗതം</string>
+    <string name="clock_numoverlap_description">രണ്ട് നിറങ്ങളിൽ വലിയ ഓവർലാപ്പ് അക്കങ്ങൾ</string>
+    <string name="clock_numoverlap_name">ഓവർഷൂട്ടിംഗ്</string>
+    <string name="clock_weather_description">തീയതിയും കാലാവസ്ഥയും</string>
+    <string name="clock_weather_name">കാലാവസ്ഥ</string>
+</resources>

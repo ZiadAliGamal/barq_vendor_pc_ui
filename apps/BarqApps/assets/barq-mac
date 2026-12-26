@@ -8,6 +8,10 @@
   barq-mac prepare          makes the folder that they see as their Mac
   barq-mac menu             brings the start menu up to date
   barq-mac stop             ends all of them
+  barq-mac speed WHAT       the test program of "Speed of the systems": measure or works
+  barq-mac system KEY=VALUE...
+                            what the system tells about its look (SystemLook of the App center); from the start menu a program brings
+                            the same along in $BARQ_LOOK
 
 They run with Darling (docs/licenses.md of the main repository), with its own libraries: nothing here is from Apple's macOS.
 """
@@ -28,6 +32,9 @@ SHARE = Path(os.environ.get('XDG_DATA_HOME') or PERSON / '.local/share')
 MENU, ICONS = SHARE / 'applications', SHARE / 'icons/barq-mac'
 # Its own folder for them: the person's files are on a file system that cannot carry it.
 ENVIRONMENT = {k: v for k, v in os.environ.items() if k != 'DPREFIX'} | {'HOME': str(PLACE), 'PATH': f'{LAYER}:{os.environ.get("PATH", "/usr/bin:/bin")}'}
+# The layer puts letters beside each other as they come. Languages whose letters join, or that run from right to left, cannot be read
+# so: programs for Mac speak English there, with 123.
+UNJOINED = set('ar as bn ckb dv dz fa gu he hi iw km kn ks lo ml mr my ne or pa ps sa sd si ta te th ug ur yi'.split())
 IS_ARABIC = os.environ.get('LANG', '').startswith('ar')
 
 
@@ -164,8 +171,28 @@ def wait_for_screen():
         time.sleep(0.25)
 
 
+def follow(told):
+    """Dark or light, and the language, where a Mac keeps them. The programs read them when they start."""
+    look = dict(pair.split('=', 1) for pair in told if '=' in pair)
+    language, _, country = os.environ.get('LANG', '').split('.')[0].partition('_')
+    if not look or not language.isalpha() or len(language) > 3:
+        return
+    if language in UNJOINED:
+        language = 'en'
+    wanted = [f'{language}_{country}' if country.isalnum() else language, look.get('system-dark') == '1']
+    kept = PLACE.parent / 'mac.look'
+    if kept.exists() and kept.read_text() == repr(wanted):
+        return
+    done = shell('if [ "$1" = True ]; then defaults write -g AppleInterfaceStyle Dark; else defaults delete -g AppleInterfaceStyle; fi 2>/dev/null; '
+                 'defaults write -g AppleLocale "$2" && defaults write -g AppleLanguages -array "$3" en',
+                 wanted[1], wanted[0], wanted[0].replace('_', '-'), stdout=subprocess.DEVNULL)
+    if done.returncode == 0:
+        kept.write_text(repr(wanted))
+
+
 def run(app):
     wait_for_screen()
+    follow(os.environ.get('BARQ_LOOK', '').split())
     return darling('open', '-a', f'/Applications/{app}').returncode if app else 1
 
 
@@ -189,6 +216,14 @@ def main():
         sys.exit(shell('true').returncode)
     elif command == 'menu':
         menu()
+    elif command == 'speed':
+        wait_for_screen()
+        folder = inside(PERSON) if words[0] == 'works' else '/tmp'
+        darling('shell', inside('/usr/local/lib/barq/speed/mac'), words[0], folder, stderr=subprocess.DEVNULL)
+        if words[0] == 'works':
+            print('@32 no')  # Mac programs have not had them since 2019
+    elif command == 'system':
+        follow(words)
     elif command == 'stop':
         darling('shutdown')
     elif command == 'erase':
@@ -196,6 +231,7 @@ def main():
         for entry in MENU.glob('mac-*.desktop'):
             entry.unlink()
         shutil.rmtree(ICONS, ignore_errors=True)
+        (PLACE.parent / 'mac.look').unlink(missing_ok=True)
     else:
         print(__doc__)
 

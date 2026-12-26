@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">பெரிய எண்களுடன் அனலாக் டயல்</string>
+    <string name="clock_bignum_name">பெரிய எண்கள்</string>
+    <string name="clock_calligraphy_description">இத்தாலிய செஃப் இலக்கங்கள்</string>
+    <string name="clock_calligraphy_name">ஒலிபெயர்ப்பு</string>
+    <string name="clock_growth_description">ஸ்டென்சில் வெட்டுக்களுடன் உயரமான இலக்கங்கள்</string>
+    <string name="clock_growth_name">ஸ்டெப் ஸ்டைல்</string>
+    <string name="clock_inflate_description">வட்டமிடும் இலக்கங்கள்</string>
+    <string name="clock_inflate_name">பலூன் பாணி</string>
+    <string name="clock_metro_description">இலக்கங்கள் போக்குவரத்துக் கோடுகளாக வரையப்பட்டுள்ளன</string>
+    <string name="clock_metro_name">பொதுப் போக்குவரத்து</string>
+    <string name="clock_numoverlap_description">இரண்டு வண்ணங்களில் இலக்கங்களை பெரிதாக்குதல்</string>
+    <string name="clock_numoverlap_name">மிகைப்படுத்தல்</string>
+    <string name="clock_weather_description">தேதி மற்றும் வானிலையுடன் நேரம்</string>
+    <string name="clock_weather_name">வானிலை</string>
+</resources>

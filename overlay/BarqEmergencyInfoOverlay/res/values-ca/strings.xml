@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Un valor booleà.</string>
+    <string name="any_int_type_description">Un valor enter.</string>
+    <string name="any_string_type_description">Un valor de cadena.</string>
+    <string name="display_id_type_description">Un identificador de pantalla del sistema (pot ser intern o extern en funció de la configuració).</string>
+    <string name="installed_package_name_type_description">Qualsevol paquet instal·lat al dispositiu.</string>
+    <string name="int_in_range_type_description_between">Un enter en un interval donat [%1$d, %2$d], amb el pas %3$d.</string>
+    <string name="int_in_range_type_description_from">Un enter superior o igual a %1$d, amb el pas %2$d.</string>
+    <string name="int_in_range_type_description_to">Un enter inferior o igual a %1$d, amb el pas %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Replegat</string>
+    <string name="mtrl_button_expanded_content_description">Desplegat</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menú de desbordament</string>
+    <string name="nav_rail_collapsed_a11y_label">Replegat</string>
+    <string name="nav_rail_expanded_a11y_label">Desplegat</string>
+    <string name="settingslib_action_label_pause">posa en pausa</string>
+    <string name="settingslib_action_label_resume">reprèn</string>
+    <string name="settingslib_illustration_content_description">Animació</string>
+    <string name="sim_slot_id_type_description">Un identificador de ranura SIM vàlid.</string>
+    <string name="subscription_id_type_description">Un identificador de subscripció vàlid.</string>
+    <string name="time_duration_type_description">Un temps representat en enter amb la precisió dels segons.</string>
+    <string name="time_of_day_type_description">Una hora del dia definida pel format de 24 hores HH:mm.</string>
+    <string name="wifi_ssid_type_description">El SSID d\'una xarxa Wi-Fi.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Minimiert</string>
+    <string name="mtrl_button_expanded_content_description">Maximiert</string>
+    <string name="mtrl_button_overflow_icon_content_description">Dreipunkt-Menü</string>
+    <string name="nav_back">Zurück</string>
+    <string name="nav_rail_collapsed_a11y_label">Minimiert</string>
+    <string name="nav_rail_expanded_a11y_label">Maximiert</string>
+    <string name="settings_backup_nothing_selected_text">Du hast nichts zum Sichern ausgewählt. Lege zuerst \"Meine Apps sichern\" oder \"Meine Dateien sichern\" ein.</string>
+    <string name="settings_backup_nothing_selected_title">Nichts zum Sichern</string>
+</resources>

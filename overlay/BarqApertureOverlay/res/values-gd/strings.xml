@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="app_name">Camara</string>
+    <string name="cancel_button_description">Sguir dheth</string>
+    <string name="color_correction_aberration_mode_default">Bun-roghainn</string>
+    <string name="color_correction_aberration_mode_off">Dheth</string>
+    <string name="copy">Dèan lethbhreac</string>
+    <string name="distortion_correction_mode_default">Bun-roghainn</string>
+    <string name="distortion_correction_mode_off">Dheth</string>
+    <string name="edge_mode_default">Bun-roghainn</string>
+    <string name="edge_mode_off">Dheth</string>
+    <string name="exo_controls_next_description">Air adhart</string>
+    <string name="exo_controls_pause_description">Cuir ’na stad</string>
+    <string name="exo_controls_play_description">Cluich</string>
+    <string name="exo_controls_playback_speed">Luaths</string>
+    <string name="exo_controls_previous_description">Air ais</string>
+    <string name="exo_controls_settings_description">Roghainnean</string>
+    <string name="exo_track_selection_none">Chan eil gin</string>
+    <string name="exo_track_selection_title_audio">Fuaim</string>
+    <string name="exo_track_unknown">Neo-aithnichte</string>
+    <string name="general_header">Coitcheann</string>
+    <string name="gesture_action_zoom">Sùm</string>
+    <string name="hot_pixel_mode_default">Bun-roghainn</string>
+    <string name="hot_pixel_mode_off">Dheth</string>
+    <string name="location_permission_dialog_turn_on">Cuir air</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="noise_reduction_mode_default">Bun-roghainn</string>
+    <string name="noise_reduction_mode_off">Dheth</string>
+    <string name="not_set">Cha deach a shuidheachadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="photos_header">Grianghraf</string>
+    <string name="qr_share_description">Co-roinn</string>
+    <string name="qr_text">Teacsa</string>
+    <string name="shading_mode_default">Bun-roghainn</string>
+    <string name="shading_mode_off">Dheth</string>
+    <string name="title_activity_settings">Roghainnean</string>
+    <string name="video_mirror_mode_off">Dheth</string>
+    <string name="video_mirror_mode_on">Air</string>
+</resources>

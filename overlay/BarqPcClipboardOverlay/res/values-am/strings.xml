@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ቅንጥብ ሰሌዳ</string>
+    <string name="back">ተመለስ</string>
+    <string name="clear_all">ሁሉንም አጽዳ</string>
+    <string name="copied">ኮፒ ተደርጎበታል። በCtrl+V ይጫኑታል።</string>
+    <string name="empty_hint">ጽሁፍን ወይም ምስል ቅዳ እና እዚህ ላይ ይታያል።</string>
+    <string name="empty_title">ምንም ተቀድቷል</string>
+    <string name="history_size">የቅንጥብ ታሪክ መጠን</string>
+    <string name="history_size_hint">ታሪክ ሲሞላ በዕድሜ የገፉ ንጥሎች ይወገዳሉ።</string>
+    <string name="history_size_items">%1$d ንጥሎች</string>
+    <string name="image">ምስል</string>
+    <string name="panel_title">ቅንጥብ ሰሌዳ</string>
+    <string name="remove">አስወግድ</string>
+    <string name="settings">ቅንብሮች</string>
+</resources>

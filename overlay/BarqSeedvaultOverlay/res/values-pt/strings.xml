@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Fechada</string>
+    <string name="mtrl_button_expanded_content_description">Aberta</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu flutuante</string>
+    <string name="nav_rail_collapsed_a11y_label">Fechada</string>
+    <string name="nav_rail_expanded_a11y_label">Aberta</string>
+    <string name="settings_backup_nothing_selected_text">Você não selecionou nada para fazer backup. Ative \"Backup meus apps\" ou \"Backup meus arquivos\" primeiro.</string>
+    <string name="settings_backup_nothing_selected_title">Nada para fazer backup</string>
+</resources>

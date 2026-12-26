@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">چوون بۆ ماڵەوە</string>
+    <string name="abc_action_bar_up_description">بڕۆ بەرەو سەرەوە</string>
+    <string name="abc_action_menu_overflow_description">هەڵبژاردنی زیاتر</string>
+    <string name="abc_action_mode_done">تەواو</string>
+    <string name="abc_activity_chooser_view_see_all">بینینی هەموو</string>
+    <string name="abc_activitychooserview_choose_application">بەرنامەیەک هەڵبژێره</string>
+    <string name="abc_capital_off">ناچالاک</string>
+    <string name="abc_capital_on">چالاک</string>
+    <string name="abc_menu_delete_shortcut_label">سڕینەوە</string>
+    <string name="abc_menu_enter_shortcut_label">چوونەژوورەوە</string>
+    <string name="abc_menu_space_shortcut_label">بۆشایی</string>
+    <string name="abc_search_hint">گەڕان…</string>
+    <string name="abc_searchview_description_clear">سڕینەوەی دەقی گەڕان</string>
+    <string name="abc_searchview_description_query">داواکاریی گەڕان</string>
+    <string name="abc_searchview_description_search">گەڕان</string>
+    <string name="abc_searchview_description_submit">ناردنی داواکاری</string>
+    <string name="abc_searchview_description_voice">گەڕانی دەنگی</string>
+    <string name="abc_shareactionprovider_share_with">بڵاوکردنەوە لەگەڵ</string>
+    <string name="abc_shareactionprovider_share_with_application">هاوبەشکردن لەگەڵ %s</string>
+    <string name="abc_toolbar_collapse_description">کۆکردنەوە</string>
+    <string name="call_notification_answer_action">وەڵامدانەوە</string>
+    <string name="call_notification_answer_video_action">ڤیدیۆ</string>
+    <string name="call_notification_decline_action">ڕەتکردنەوە</string>
+    <string name="call_notification_hang_up_action">داخستنی پەیوەندی</string>
+    <string name="call_notification_incoming_text">پەیوەندیی هاتوو</string>
+    <string name="call_notification_ongoing_text">پەیوەندیی بەردەوام</string>
+    <string name="call_notification_screening_text">پشکنینی پەیوەندیی هاتوو لەرانسی ڕوونما</string>
+    <string name="fallback_menu_item_copy_link">لەبەرگرتنەوەی لینک</string>
+    <string name="search_menu_title">گەڕان</string>
+</resources>

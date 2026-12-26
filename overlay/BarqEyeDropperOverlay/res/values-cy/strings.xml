@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_cancel_button_text">Diddymu</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="state_empty">Gwag</string>
+    <string name="state_off">I ffwrdd</string>
+    <string name="state_on">Ymlaen</string>
+    <string name="switch_role">Newid</string>
+</resources>

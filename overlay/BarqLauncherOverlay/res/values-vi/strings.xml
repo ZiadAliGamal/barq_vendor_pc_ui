@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Hỗ trợ tiếp cận</string>
+    <string name="all_apps_library_accessibility_short">Hỗ trợ tiếp cận</string>
+    <string name="all_apps_library_audio">Nhạc và âm thanh</string>
+    <string name="all_apps_library_audio_short">Âm nhạc</string>
+    <string name="all_apps_library_edit">Chỉnh sửa</string>
+    <string name="all_apps_library_edit_done">Xong</string>
+    <string name="all_apps_library_edit_hint">Giữ một ứng dụng và thả vào một ứng dụng khác để tạo một thư mục</string>
+    <string name="all_apps_library_folder_hint">Kéo một ứng dụng ra để đưa nó ra khỏi thư mục</string>
+    <string name="all_apps_library_games">Trò chơi</string>
+    <string name="all_apps_library_games_short">Trò chơi</string>
+    <string name="all_apps_library_images">Ảnh và hình ảnh</string>
+    <string name="all_apps_library_images_short">Ảnh</string>
+    <string name="all_apps_library_linux">Ứng dụng Linux</string>
+    <string name="all_apps_library_maps">Bản đồ và dẫn đường</string>
+    <string name="all_apps_library_maps_short">Bản đồ</string>
+    <string name="all_apps_library_mode_categories">Thể loại</string>
+    <string name="all_apps_library_mode_tiles">Gạch cài đặt nhanh</string>
+    <string name="all_apps_library_news">Tin tức và đọc</string>
+    <string name="all_apps_library_news_short">Tin tức</string>
+    <string name="all_apps_library_other">Khác</string>
+    <string name="all_apps_library_other_short">Khác</string>
+    <string name="all_apps_library_productivity">Năng suất và tài chính</string>
+    <string name="all_apps_library_productivity_short">Sản xuất</string>
+    <string name="all_apps_library_recent">Đã thêm gần đây</string>
+    <string name="all_apps_library_recent_short">Gần đây</string>
+    <string name="all_apps_library_social">Xã hội và truyền thông</string>
+    <string name="all_apps_library_social_short">Mạng xã hội</string>
+    <string name="all_apps_library_stores">Cửa hàng ứng dụng</string>
+    <string name="all_apps_library_stores_short">Cửa hàng ứng dụng</string>
+    <string name="all_apps_library_system">Hệ thống</string>
+    <string name="all_apps_library_system_short">Hệ thống</string>
+    <string name="all_apps_library_utilities">Phần mềm tiện ích</string>
+    <string name="all_apps_library_utilities_short">Phần mềm tiện ích</string>
+    <string name="all_apps_library_video">Phim và video</string>
+    <string name="all_apps_search_files">Tệp</string>
+    <string name="all_apps_search_settings">Cài đặt</string>
+    <string name="desktop_arrange_label">Sắp xếp theo tên</string>
+    <string name="desktop_change_wallpaper_label">Thay đổi hình nền</string>
+    <string name="desktop_empty_trash_label">Dọn sạch thùng rác</string>
+    <string name="desktop_files_cut_label">Cắt</string>
+    <string name="desktop_files_no_app">Không có ứng dụng nào mở tệp này.</string>
+    <string name="desktop_files_open_with_label">Mở bằng</string>
+    <string name="desktop_files_show_in_files_label">Hiện trong tệp</string>
+    <string name="desktop_grid_automatic">Tự động</string>
+    <string name="desktop_grid_columns_title">Cột biểu tượng trên máy tính để bàn</string>
+    <string name="desktop_grid_rows_title">Hàng biểu tượng trên màn hình</string>
+    <string name="desktop_icon_size_large">Lớn</string>
+    <string name="desktop_icon_size_medium">Vừa</string>
+    <string name="desktop_icon_size_small">Nhỏ</string>
+    <string name="desktop_icon_size_title">Kích thước biểu tượng máy tính để bàn</string>
+    <string name="desktop_paste_failed">Không thể dán một số mục. Hãy thử lại.</string>
+    <string name="desktop_paste_label">Dán</string>
+    <string name="drawer_default_view_title">Mở ngăn kéo ứng dụng trong</string>
+    <string name="handoff_suggestion_label">%1$s trên %2$s</string>
+    <string name="icon_edit_change_icon">Thay đổi biểu tượng</string>
+    <string name="icon_edit_image_failed">Không thể sử dụng hình ảnh này.</string>
+    <string name="icon_edit_label">Chỉnh sửa</string>
+    <string name="icon_edit_name_hint">Tên</string>
+    <string name="icon_edit_pack_empty">Không tìm thấy biểu tượng nào.</string>
+    <string name="icon_edit_pack_search">Biểu tượng tìm kiếm</string>
+    <string name="icon_edit_pick_title">Chọn biểu tượng</string>
+    <string name="icon_edit_reset">Đặt lại</string>
+    <string name="icon_edit_save">Lưu</string>
+    <string name="icon_edit_source_app">Biểu tượng ứng dụng</string>
+    <string name="icon_edit_source_gallery">Thư viện hoặc tệp</string>
+    <string name="icon_edit_title">Chỉnh sửa ứng dụng</string>
+    <string name="icon_pack_system_default">Theo chế độ mặc định của hệ thống</string>
+    <string name="icon_pack_title">Gói biểu tượng</string>
+    <string name="manage_windows_icon_text">Mở cửa sổ %1$d</string>
+    <string name="minimize_app_taskbar">Thu nhỏ</string>
+    <string name="move_to_new_desk_taskbar">Chuyển đến bàn làm việc mới</string>
+    <string name="mtrl_button_overflow_icon_content_description">Trình đơn mục bổ sung</string>
+    <string name="open_in_new_desk_taskbar">Mở trong bàn làm việc mới</string>
+    <string name="overview_desk_drop_label">Máy tính để bàn ảo %1$d</string>
+    <string name="pc_bar_menu_settings">Cài đặt thanh tác vụ</string>
+    <string name="pc_bar_menu_task_manager">Trình quản lý tác vụ</string>
+    <string name="pc_hide_bar">Ẩn thẻ</string>
+    <string name="pc_phone_hub_away">Barq Connect: điện thoại không được kết nối</string>
+    <string name="pc_phone_hub_battery">Barq Connect: điện thoại lúc %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: đã kết nối điện thoại</string>
+    <string name="pc_show_bar">Tiếp tục hiển thị thanh tác vụ</string>
+    <string name="remove_from_desktop_label">Xóa khỏi màn hình</string>
+    <string name="send_to_desktop_label">Gửi đến desktop</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Người dùng cuối</item>
+        <item>Thể loại</item>
+        <item>Gạch cài đặt nhanh</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

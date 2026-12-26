@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Programos informacija</string>
+    <string name="action_key_mapper">Klaviatūros spausdinimas žaidimams</string>
+    <string name="action_play">Leisti</string>
+    <string name="action_uninstall">Pašalinti</string>
+    <string name="app_name">Žaidimai</string>
+    <string name="cannot_open">%1$s nepavyko atidaryti.</string>
+    <string name="channel_notices">Išsaugoti įrašai</string>
+    <string name="channel_recording">Įrašomos paskutinės akimirkos</string>
+    <string name="empty_library">Žaidimai, kuriuos įdiegiate iš „Play Store“ arba „Linux“ talpyklos, rodomi čia.</string>
+    <string name="empty_search">Nėra žaidimo atitikmenų „%1$s“.</string>
+    <string name="hint_options">Parinktys</string>
+    <string name="hint_search">Ieškoti</string>
+    <string name="length_minutes">%1$d min.</string>
+    <string name="length_seconds">%1$d sekundžių</string>
+    <string name="replay_chip_off">Paskutinių akimirkų išjungimas</string>
+    <string name="replay_chip_on">Paskutinių akimirkų įrašymas</string>
+    <string name="replay_failed">Iš naujo paleiskite. Įjunkite jį dar kartą, kad išsaugotumėte įrašą.</string>
+    <string name="replay_length">Trukmė</string>
+    <string name="replay_length_capped">Atmintis nemokama šioje rezoliucijoje leidžia iki %1$s, todėl atkūrimas išlaiko %1$s.</string>
+    <string name="replay_length_custom">Kitas ilgis (1:30 arba 1,5)</string>
+    <string name="replay_length_min">Greičiausias pakartojimas yra %1$d sekundės.</string>
+    <string name="replay_length_wrong">Įveskite minutes ir sekundes, pvz., 1:30, arba minutes, pvz., 1,5.</string>
+    <string name="replay_max_length">Šioje rezoliucijoje atkūrimas gali išlikti iki %1$s.</string>
+    <string name="replay_no_encoder">Replay reikia grafikos kortelės vaizdo kodavimo įrenginio, kurio šis kompiuteris neturi arba išjungtas.</string>
+    <string name="replay_recording_text">Išlaikyti paskutinį %1$s.</string>
+    <string name="replay_recording_title">Paskutinių akimirkų įrašymas įjungtas</string>
+    <string name="replay_resolution">Skyra</string>
+    <string name="replay_restarted">Replay prasidėjo su naujais nustatymais.</string>
+    <string name="replay_save">Išsaugoti įrašą</string>
+    <string name="replay_save_failed">Atkūrimo nepavyko išsaugoti. Bandykite dar kartą.</string>
+    <string name="replay_saved">Atkūrimas išsaugotas filmuose/atkūriniuose.</string>
+    <string name="replay_status_off">Įrašomos paskutinės akimirkos.</string>
+    <string name="replay_status_recording">Replay įjungtas. Išsaugoti jį iš čia arba iš jo pranešimo.</string>
+    <string name="replay_summary">Palaikomos paskutinės ekrano ir garso akimirkos, paruoštos išsaugoti filmuose / atkūrimuose.</string>
+    <string name="replay_title">Paskutinių akimirkų įrašymas</string>
+    <string name="replay_turn_off">Išjungti</string>
+    <string name="replay_turn_on">Įjungti</string>
+    <string name="resolution_screen">Ekranas</string>
+    <string name="search_hint">Žaidimo pavadinimas</string>
+    <string name="shelf_android">„Android“ žaidimai</string>
+    <string name="shelf_linux">Linux žaidimai</string>
+    <string name="source_linux">„Linux“, %1$s</string>
+</resources>

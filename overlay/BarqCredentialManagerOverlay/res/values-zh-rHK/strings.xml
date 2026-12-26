@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="manage_windows_icon_text">打開窗口“%1$d”</string>
+</resources>

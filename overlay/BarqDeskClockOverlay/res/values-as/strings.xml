@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_label">লেবেল যোগ কৰক</string>
+    <string name="alarm_missed_channel">মিস কৰা এলাৰ্ম</string>
+    <string name="alarm_snooze_channel">ঘুমোৱা এলাৰ্ম</string>
+    <string name="alarm_upcoming_channel">বৰ্ধিত এলাৰ্ম</string>
+    <string name="bold_text_title">গাঢ় ঘড়ীৰ পাঠ</string>
+    <string name="clock_color_title">ৰং</string>
+    <string name="dialog_permissions_ask">আকৌ সোধক</string>
+    <string name="dialog_permissions_dismiss">অগ্ৰাহ্য কৰক</string>
+    <string name="dialog_permissions_no_permission">প্ৰয়োজনীয় অনুমতি নাকচ কৰা হৈছে, সিহতক ছেটিঙৰ এপ্‌ৰ পৰা সামৰ্থবান কৰক</string>
+    <string name="dialog_permissions_post_notifications">এই এপ্‌টো জাননীৰ ওপৰত নিৰ্ভৰ কৰে। সিহতৰ বাহিৰে এইটো চলাব নোৱাৰে!</string>
+    <string name="dialog_permissions_power_off_alarm">এই অনুমতি ছাড়া আপোনাৰ ডিভাইচটো এলাৰ্মত সক্ষম হ’ব নোৱাৰিব</string>
+    <string name="dialog_permissions_settings">ছেটিং</string>
+    <string name="dialog_permissions_title">অনুমতিসমূহ</string>
+    <string name="firing_alarms_timers_channel">এলাৰ্ম আৰু টাইমাৰ ফিয়াৰ কৰি থকা</string>
+    <string name="flip_action_title">ডিভাইচ ফ্লেপ কৰাৰ কাৰ্য</string>
+    <string name="more_options">অধিক বিকল্প</string>
+    <string name="night_mode_brightness_text_title">উজ্জ্বলতা</string>
+    <string name="night_mode_dnd_summary">ৰাতি ম’ডে পাছত অসুবিধা নিদিব</string>
+    <string name="night_mode_dnd_title">DNDৰ স্থিতি অনুসৰণ কৰক</string>
+    <string name="night_mode_enabled_title">সক্ষম কৰা আছে</string>
+    <string name="screensaver_change_settings">ছেটিং</string>
+    <string name="screensaver_change_settings_summary">ঘড়ীৰ স্ক্ৰীন ছেভাৰৰ ছেটিংসমূহ খোলে</string>
+    <string name="screensaver_daydream_settings">স্ক্ৰীন ছেভাৰ বাছনি কৰক/সামৰ্থবান কৰক</string>
+    <string name="screensaver_daydream_settings_summary">মূখ্য স্ক্ৰীন ছেভাৰৰ ছেটিংসমূহ খোলে</string>
+    <string name="screensaver_preview">পূৰ্বদৰ্শন কৰক</string>
+    <string name="screensaver_preview_summary">স্ক্ৰিন ছেভাৰ তৎক্ষনাত আৰম্ভ কৰে</string>
+    <string name="screensaver_settings_title">স্ক্ৰীণ ছেভাৰ</string>
+    <string name="selected">বাছনি কৰা হৈছে</string>
+    <string name="shake_action_title">ডিভাইচৰ ক্ৰেপ কাৰ্য</string>
+    <string name="show_ampm_title">AM/PM সূচক দেখুৱাওক</string>
+    <string name="stopwatch_channel">স্টপৱাচ্চ</string>
+    <string name="timer_channel">টাইমাৰ</string>
+    <string name="widget_choice_title">আপোনাৰ শৈলী বাছনি কৰক</string>
+    <string name="widget_name_solid">পিছলৈ থোৱা</string>
+    <string name="widget_name_transparent">অসামঞ্জস্যপূৰ্ণ</string>
+    <string-array name="action_setting_entries">
+        <item>স্নুজ কৰক</item>
+        <item>অগ্ৰাহ্য কৰক</item>
+        <item>একোৱেই নাই</item>
+    </string-array>
+    <string-array name="clock_color_entries">
+        <item>বগা</item>
+        <item>ৰঙা</item>
+        <item>সেউজীয়া</item>
+        <item>নীলা</item>
+    </string-array>
+</resources>

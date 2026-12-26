@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_label">Додај етикета</string>
+    <string name="alarm_missed_channel">Промашени аларми</string>
+    <string name="alarm_snooze_channel">Скнузирани аларми</string>
+    <string name="alarm_upcoming_channel">Претстојни аларми</string>
+    <string name="bold_text_title">Храбар текст на часовникот</string>
+    <string name="clock_color_title">Во боја</string>
+    <string name="dialog_permissions_ask">Прашај повторно</string>
+    <string name="dialog_permissions_dismiss">Отфрли</string>
+    <string name="dialog_permissions_no_permission">Потребните дозволи беа одбиени, овозможени од апликацијата Поставки</string>
+    <string name="dialog_permissions_post_notifications">Апликацијата се потпира на известувања. Без нив не може да се стартува!</string>
+    <string name="dialog_permissions_power_off_alarm">Без оваа дозвола вашиот уред нема да може да се напојува себеси за да отпушти аларм</string>
+    <string name="dialog_permissions_settings">Поставки</string>
+    <string name="dialog_permissions_title">Дозволи</string>
+    <string name="firing_alarms_timers_channel">Аларми и тајмери за отпуштање</string>
+    <string name="flip_action_title">Акција за флип на уред</string>
+    <string name="more_options">Повеќе опции</string>
+    <string name="night_mode_brightness_text_title">Осветленост</string>
+    <string name="night_mode_dnd_summary">Ноќен режим следи Не вознемирувај ја состојбата</string>
+    <string name="night_mode_dnd_title">Следете ја состојбата на DND</string>
+    <string name="night_mode_enabled_title">Овозможено</string>
+    <string name="screensaver_change_settings">Поставки</string>
+    <string name="screensaver_change_settings_summary">Ги отвора поставките на чуварот на екранот на часовникот</string>
+    <string name="screensaver_daydream_settings">Изберете/овозможи чувар на екранот</string>
+    <string name="screensaver_daydream_settings_summary">Ги отвора поставките за зачувување на главниот екран</string>
+    <string name="screensaver_preview">Преглед</string>
+    <string name="screensaver_preview_summary">Го стартува чуварот на екранот веднаш</string>
+    <string name="screensaver_settings_title">Заштитник</string>
+    <string name="selected">Избрано</string>
+    <string name="shake_action_title">Акција за тресење на уредот</string>
+    <string name="show_ampm_title">Прикажи AM/PM индикатор</string>
+    <string name="stopwatch_channel">Стоперка</string>
+    <string name="timer_channel">Тајмер</string>
+    <string name="widget_choice_title">Изберете го вашиот стил</string>
+    <string name="widget_name_solid">Поддржано</string>
+    <string name="widget_name_transparent">Неподдржано</string>
+    <string-array name="action_setting_entries">
+        <item>Одложи аларм</item>
+        <item>Отфрли</item>
+        <item>Ништо</item>
+    </string-array>
+    <string-array name="clock_color_entries">
+        <item>Бела</item>
+        <item>Црвена</item>
+        <item>Зелена</item>
+        <item>Сина</item>
+    </string-array>
+</resources>

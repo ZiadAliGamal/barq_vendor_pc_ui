@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analogno biranje s velikim brojevima</string>
+    <string name="clock_bignum_name">Veliki brojevi</string>
+    <string name="clock_calligraphy_description">Talijanske serifne znamenke</string>
+    <string name="clock_calligraphy_name">Kaligrafija</string>
+    <string name="clock_growth_description">Visoke znamenke s rezovima šablona</string>
+    <string name="clock_growth_name">Stil matrice</string>
+    <string name="clock_inflate_description">Okrugle znamenke</string>
+    <string name="clock_inflate_name">Stil balona</string>
+    <string name="clock_metro_description">Znamenke izvučene kao tranzitne linije</string>
+    <string name="clock_metro_name">Javni prijevoz</string>
+    <string name="clock_numoverlap_description">Velike znamenke u dvije boje</string>
+    <string name="clock_numoverlap_name">Preklapanje</string>
+    <string name="clock_weather_description">Vrijeme s datumom i vremenom</string>
+    <string name="clock_weather_name">Vrijeme</string>
+</resources>

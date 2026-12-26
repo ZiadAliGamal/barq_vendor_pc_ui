@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">বড় সংখ্যার সাথে এনালগ ডায়াল করুন</string>
+    <string name="clock_bignum_name">বড় সংখ্যা</string>
+    <string name="clock_calligraphy_description">ইটালিক সার্ফের সংখ্যা</string>
+    <string name="clock_calligraphy_name">ক্যালিগ্রাফি</string>
+    <string name="clock_growth_description">স্টেনসিল কাট সহ সংখ্যাগুলি লম্বা করুন</string>
+    <string name="clock_growth_name">স্টেন্সিল স্টাইল</string>
+    <string name="clock_inflate_description">বৃত্তাকার ওভারল্যাপিং সংখ্যা</string>
+    <string name="clock_inflate_name">বেলুন শৈলী</string>
+    <string name="clock_metro_description">ট্রানজিট লাইন হিসেবে আঁকা ডিজিট</string>
+    <string name="clock_metro_name">গণপরিবহন</string>
+    <string name="clock_numoverlap_description">দুটি রঙে বড় ওভারল্যাপিং সংখ্যা</string>
+    <string name="clock_numoverlap_name">ওভারল্যাপিং</string>
+    <string name="clock_weather_description">তারিখ এবং আবহাওয়ার সাথে সময়</string>
+    <string name="clock_weather_name">আবহাওয়া</string>
+</resources>

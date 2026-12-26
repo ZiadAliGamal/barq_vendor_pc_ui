@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fido_ble_connecting">Connessione al dispositivo…</string>
+    <string name="fido_ble_generating">In attesa di connessione…</string>
+    <string name="fido_qr_code_body">Usa lo smartphone o il tablet per scansionare questo codice QR e completare l\'accesso</string>
+</resources>

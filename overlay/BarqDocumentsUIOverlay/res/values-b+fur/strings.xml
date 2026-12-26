@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="copy_completed">Copiât</string>
+    <string name="downloading_description_m3">Scaricamento...</string>
+    <string name="empty_trash_banner_button">Disvuede scovacere</string>
+    <string name="file_name_hint">Nome file</string>
+    <string name="file_open_in_trash_dialog_restore_action_button">Ripristine</string>
+    <string name="file_operation_rejected_m3">Azion no supuartade</string>
+    <string name="get_info_unknown_file_type">No cognossût</string>
+    <string name="job_progress_item_byte_progress">%1$s di %2$s</string>
+    <string name="job_progress_item_canceled">Annullata</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="menu_move_to_trash">Sposte te scovacere</string>
+    <string name="menu_refresh">Inzorne</string>
+    <string name="menu_restore_from_trash">Ripristine</string>
+    <string name="metadata_address">Posizion</string>
+    <string name="metadata_camera">Fotocjamare</string>
+    <string name="metadata_dimensions">Dimensioni</string>
+    <string name="metadata_duration">Durade</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="new_archive_file_name_2">Archivi</string>
+    <string name="no_results_m3">Nessun risultato corrispondente</string>
+    <string name="overwrite_file_confirmation_positive_button">Sostituìs</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="peek_metadata_date_modified">Data modificata</string>
+    <string name="peek_metadata_header_title">Detais</string>
+    <string name="root_trash">Scovacere</string>
+    <string name="sort_dimension_summary">Descrizion</string>
+    <string name="summary_consent_ok_button">Ative</string>
+    <string name="summary_consent_remind_later_button">No cumò</string>
+    <string name="sync_error_description_m3">Impossibile sincronizzare</string>
+    <string name="synced_description_m3">Sinçe</string>
+    <string name="upload_description_m3">Disponibili per la sincronizzazione</string>
+    <string name="uploading_description_m3">Caricamento...</string>
+</resources>

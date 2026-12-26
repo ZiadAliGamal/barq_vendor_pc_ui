@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download">Laadi alla</string>
+    <string name="download_error">Viga faili allalaadimisel</string>
+    <string name="download_successful">Lae edukas</string>
+    <string name="find_in_page">Leia lehelt</string>
+    <string name="open_with">Ava…</string>
+    <string name="pdf_document">PDF-dokument</string>
+    <string name="print">Prindi</string>
+    <string name="share">Jaga</string>
+</resources>

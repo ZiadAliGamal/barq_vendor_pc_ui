@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+</resources>

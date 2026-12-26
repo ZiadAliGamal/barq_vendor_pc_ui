@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Bedienungshilfen</string>
+    <string name="all_apps_library_accessibility_short">Bedienungshilfen</string>
+    <string name="all_apps_library_audio">Musik &amp; Audio</string>
+    <string name="all_apps_library_audio_short">Musik</string>
+    <string name="all_apps_library_edit">Bearbeiten</string>
+    <string name="all_apps_library_edit_done">Fertig</string>
+    <string name="all_apps_library_edit_hint">Halte eine App gedrückt und leg sie auf eine andere, um einen Ordner zu erstellen</string>
+    <string name="all_apps_library_folder_hint">Ziehe eine App, um sie aus dem Ordner zu entfernen</string>
+    <string name="all_apps_library_games">Spiele</string>
+    <string name="all_apps_library_games_short">Spiele</string>
+    <string name="all_apps_library_images">Fotos &amp; Bilder</string>
+    <string name="all_apps_library_images_short">Fotos</string>
+    <string name="all_apps_library_linux">Linux-Apps</string>
+    <string name="all_apps_library_maps">Karten &amp; Navigation</string>
+    <string name="all_apps_library_mode_categories">Kategorien</string>
+    <string name="all_apps_library_mode_tiles">Kacheln für schnelle Einstellungen</string>
+    <string name="all_apps_library_news">Nachrichten &amp; Lesen</string>
+    <string name="all_apps_library_news_short">Aktuelles</string>
+    <string name="all_apps_library_other">Sonstige</string>
+    <string name="all_apps_library_other_short">Sonstige</string>
+    <string name="all_apps_library_productivity">Produktivität &amp; Finanzen</string>
+    <string name="all_apps_library_productivity_short">Effizienz</string>
+    <string name="all_apps_library_recent">Kürzlich hinzugefügt</string>
+    <string name="all_apps_library_recent_short">Kürzlich geöffnet</string>
+    <string name="all_apps_library_social">Soziale Netzwerke &amp; Kommunikation</string>
+    <string name="all_apps_library_social_short">Soziale Netzwerke</string>
+    <string name="all_apps_library_stores">App-Stores</string>
+    <string name="all_apps_library_stores_short">App-Stores</string>
+    <string name="all_apps_library_utilities">Dienstprogramme</string>
+    <string name="all_apps_library_utilities_short">Dienstprogramme</string>
+    <string name="all_apps_library_video">Filme &amp; Videos</string>
+    <string name="all_apps_search_files">Dateien</string>
+    <string name="all_apps_search_settings">Einstellungen</string>
+    <string name="desktop_arrange_label">Nach Name anordnen</string>
+    <string name="desktop_change_wallpaper_label">Hintergrund ändern</string>
+    <string name="desktop_empty_trash_label">Papierkorb leeren</string>
+    <string name="desktop_files_cut_label">Ausschneiden</string>
+    <string name="desktop_files_no_app">Keine App öffnet diese Datei.</string>
+    <string name="desktop_files_open_with_label">Öffnen mit</string>
+    <string name="desktop_files_show_in_files_label">In Dateien anzeigen</string>
+    <string name="desktop_grid_automatic">Automatisch</string>
+    <string name="desktop_grid_columns_title">Spalten von Symbolen auf dem Desktop</string>
+    <string name="desktop_grid_rows_title">Zeilen mit Symbolen auf dem Desktop</string>
+    <string name="desktop_icon_size_large">Groß</string>
+    <string name="desktop_icon_size_medium">Mittel</string>
+    <string name="desktop_icon_size_small">Klein</string>
+    <string name="desktop_icon_size_title">Desktop-Symbolgröße</string>
+    <string name="desktop_paste_failed">Einige Elemente konnten nicht eingefügt werden. Versuche es noch einmal.</string>
+    <string name="desktop_paste_label">Einfügen</string>
+    <string name="drawer_default_view_title">App in der Schublade öffnen</string>
+    <string name="handoff_suggestion_label">%1$s bei %2$s</string>
+    <string name="icon_edit_change_icon">Symbol ändern</string>
+    <string name="icon_edit_image_failed">Dieses Bild konnte nicht verwendet werden.</string>
+    <string name="icon_edit_label">Bearbeiten</string>
+    <string name="icon_edit_pack_empty">Keine Symbole gefunden.</string>
+    <string name="icon_edit_pack_search">Symbole suchen</string>
+    <string name="icon_edit_pick_title">Symbol auswählen</string>
+    <string name="icon_edit_reset">Zurücksetzen</string>
+    <string name="icon_edit_save">Speichern</string>
+    <string name="icon_edit_source_app">App-Symbol</string>
+    <string name="icon_edit_source_gallery">Galerie oder Dateien</string>
+    <string name="icon_edit_title">App bearbeiten</string>
+    <string name="icon_pack_system_default">Standardeinstellung des Systems</string>
+    <string name="icon_pack_title">Symbolpackung</string>
+    <string name="manage_windows_icon_text">Fenster %1$d öffnen</string>
+    <string name="minimize_app_taskbar">Minimieren</string>
+    <string name="move_to_new_desk_taskbar">Auf neuen Schreibtisch verschieben</string>
+    <string name="mtrl_button_overflow_icon_content_description">Dreipunkt-Menü</string>
+    <string name="open_in_new_desk_taskbar">In neuem Schreibtisch öffnen</string>
+    <string name="overview_desk_drop_label">Virtueller Desktop %1$d</string>
+    <string name="pc_bar_menu_settings">Taskleiste-Einstellungen</string>
+    <string name="pc_bar_menu_task_manager">Task-Manager</string>
+    <string name="pc_hide_bar">Taskleiste ausblenden</string>
+    <string name="pc_phone_hub_away">Barq Connect: Smartphone nicht verbunden</string>
+    <string name="pc_phone_hub_battery">Barq Connect: Smartphone mit %1$d %%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: Smartphone verbunden</string>
+    <string name="pc_show_bar">Taskleiste anzeigen</string>
+    <string name="pref_show_hotseat_qsb_summary">Am unteren Rand des Startbildschirms</string>
+    <string name="pref_show_hotseat_qsb_title">Suchleiste anzeigen</string>
+    <string name="remove_from_desktop_label">Vom Desktop entfernen</string>
+    <string name="send_to_desktop_label">An den Desktop senden</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Die letzte verwendet</item>
+        <item>Kategorien</item>
+        <item>Kacheln für schnelle Einstellungen</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

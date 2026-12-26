@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">મોટી સંખ્યામાં એનાલોગ ડાયલ કરો</string>
+    <string name="clock_bignum_name">મોટી સંખ્યા</string>
+    <string name="clock_calligraphy_description">ઇટાલિક સેરિફ અંકો</string>
+    <string name="clock_calligraphy_name">કેલિગ્રાફી</string>
+    <string name="clock_growth_description">સ્ટેન્સિલ કટ્સ સાથે આંકડાની ગણતરી કરો</string>
+    <string name="clock_growth_name">સ્ટેન્સિલ સ્ટાઇલ</string>
+    <string name="clock_inflate_description">રાઉન્ડ ક્રમાંકન અંકો</string>
+    <string name="clock_inflate_name">બલૂનની શૈલી</string>
+    <string name="clock_metro_description">ટ્રાન્ઝિટ લાઇન્સ તરીકે દોરવામાં આવેલા આંકડા</string>
+    <string name="clock_metro_name">જાહેર પરિવહન</string>
+    <string name="clock_numoverlap_description">બે રંગોમાં મોટા લંબચોરસ</string>
+    <string name="clock_numoverlap_name">ઓવરલેપિંગ</string>
+    <string name="clock_weather_description">તારીખ અને હવામાન સાથેનો સમય</string>
+    <string name="clock_weather_name">હવામાન</string>
+</resources>

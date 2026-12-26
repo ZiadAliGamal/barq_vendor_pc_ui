@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavendel</string>
+    <string name="fruit1_color_name">Gul og rød tofarvet palet</string>
+    <string name="fruit2_color_name">Grøn og orange tofarvet palet</string>
+    <string name="fruit3_color_name">Blå og grøn tofarvet palet</string>
+    <string name="fruit4_color_name">Lys lilla og blå tofarvet palet</string>
+    <string name="fruit5_color_name">Lyserød og indigofarvepalet</string>
+    <string name="lemongrass_color_name">Citrongræs</string>
+    <string name="moonstone_color_name">Månesten</string>
+    <string name="porcelain_color_name">Porcelæn</string>
+    <string name="red_color_name">Bærrød</string>
+    <string name="wht_color_name">Tåge</string>
+</resources>

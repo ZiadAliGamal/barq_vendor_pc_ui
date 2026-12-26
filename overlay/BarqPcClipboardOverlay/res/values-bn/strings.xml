@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ক্লিপবোর্ড</string>
+    <string name="back">ফিরুন</string>
+    <string name="clear_all">সব মুছে দিন</string>
+    <string name="copied">কপি করা হয়েছে। Ctrl+V দিয়ে এটি পেস্ট করুন।</string>
+    <string name="empty_hint">একটি টেক্সট বা একটি ছবি কপি করুন এবং এটি এখানে প্রদর্শিত হবে।</string>
+    <string name="empty_title">এখনও কোনও কপি করা হয়নি</string>
+    <string name="history_size">ক্লিপবোর্ডের ইতিহাসের আকার</string>
+    <string name="history_size_hint">ইতিহাস পূর্ণ হলে পুরনো আইটেম সরিয়ে ফেলা হয়।</string>
+    <string name="history_size_items">%1$dটি আইটেম</string>
+    <string name="image">ছবি</string>
+    <string name="panel_title">ক্লিপবোর্ড</string>
+    <string name="remove">সরান</string>
+    <string name="settings">সেটিংস</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bundle1_color_name">Hiili</string>
+    <string name="bundle2_color_name">Paperi</string>
+    <string name="bundle3_color_name">Aurinko</string>
+    <string name="default_color_name">Perinteinen</string>
+    <string name="fruit1_color_name">Keltainen ja punainen kaksivärinen kotelo</string>
+    <string name="fruit2_color_name">Vihreä ja oranssi kaksivärinen kotelo</string>
+    <string name="fruit3_color_name">Sininen ja vihreä kaksivärinen kotelo</string>
+    <string name="fruit4_color_name">Vaaleanvioletti ja sininen kaksivärinen kotelo</string>
+    <string name="fruit5_color_name">Vaaleanpunainen ja indigo</string>
+    <string name="lemongrass_color_name">Sitruunaruoho</string>
+    <string name="porcelain_color_name">Posliini</string>
+    <string name="red_color_name">Marjanpunainen</string>
+    <string name="wht_color_name">Sumu</string>
+</resources>

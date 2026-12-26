@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Info aplikasi</string>
+    <string name="action_key_mapper">Pemetaan keyboard untuk game</string>
+    <string name="action_play">Putar</string>
+    <string name="action_uninstall">Uninstal</string>
+    <string name="app_name">Game</string>
+    <string name="cannot_open">%1$s tidak dapat dibuka.</string>
+    <string name="channel_notices">Rekaman tersimpan</string>
+    <string name="channel_recording">Perekaman saat-saat terakhir sedang berjalan</string>
+    <string name="empty_library">Belum ada game. Game yang Anda instal dari Play Store atau di wadah Linux muncul di sini.</string>
+    <string name="empty_search">Tidak ada game yang cocok \"%1$s\".</string>
+    <string name="hint_options">Opsi</string>
+    <string name="hint_search">Telusuri</string>
+    <string name="length_minutes">%1$d mnt</string>
+    <string name="length_seconds">%1$d detik</string>
+    <string name="replay_chip_off">Perekaman saat terakhir nonaktif</string>
+    <string name="replay_chip_on">Perekaman saat terakhir aktif</string>
+    <string name="replay_failed">Replay dihentikan. Aktifkan lagi untuk terus merekam.</string>
+    <string name="replay_length">Durasi</string>
+    <string name="replay_length_capped">Memori gratis pada resolusi ini memungkinkan hingga %1$s, sehingga replay terus %1$s.</string>
+    <string name="replay_length_custom">Panjang (1:30 atau 1.5)</string>
+    <string name="replay_length_min">Pengulangan terpendek adalah %1$d detik.</string>
+    <string name="replay_length_wrong">Ketik menit dan detik, seperti 1:30, atau menit, seperti 1.5.</string>
+    <string name="replay_max_length">Pada resolusi ini, replay dapat mengimbangi %1$s.</string>
+    <string name="replay_no_encoder">Replay memerlukan penyandian video kartu grafis, yang tidak dimiliki atau dinonaktifkan PC ini.</string>
+    <string name="replay_recording_text">Menjaga %1$s terakhir.</string>
+    <string name="replay_recording_title">Perekaman saat-saat terakhir aktif</string>
+    <string name="replay_resolution">Resolusi</string>
+    <string name="replay_restarted">Pemutaran dimulai dengan setelan baru.</string>
+    <string name="replay_save">Simpan rekaman</string>
+    <string name="replay_save_failed">Pemutaran tidak dapat disimpan. Coba lagi.</string>
+    <string name="replay_saved">Replay disimpan di Film/Playan.</string>
+    <string name="replay_status_off">Perekaman saat-saat terakhir nonaktif.</string>
+    <string name="replay_status_recording">Replay aktif. Simpan dari sini atau dari notifikasinya.</string>
+    <string name="replay_summary">Menyimpan saat-saat terakhir layar dan suara, siap disimpan di Film/Replay.</string>
+    <string name="replay_title">Merekam saat-saat terakhir</string>
+    <string name="replay_turn_off">Nonaktifkan</string>
+    <string name="replay_turn_on">Aktifkan</string>
+    <string name="resolution_screen">Layar</string>
+    <string name="search_hint">Nama permainan</string>
+    <string name="shelf_android">Game Android</string>
+    <string name="shelf_linux">Permainan Linux</string>
+</resources>

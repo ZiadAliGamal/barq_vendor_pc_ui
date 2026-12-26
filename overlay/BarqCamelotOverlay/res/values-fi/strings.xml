@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF-katselu</string>
+    <string name="download">Lataa</string>
+    <string name="download_error">Virhe tiedoston lataamisessa</string>
+    <string name="download_successful">Lataa onnistunut</string>
+    <string name="find_in_page">Etsi sivulta</string>
+    <string name="open_with">Avaa…</string>
+    <string name="pdf_document">PDF-asiakirja</string>
+    <string name="print">Tulosta</string>
+    <string name="share">Jaa</string>
+</resources>

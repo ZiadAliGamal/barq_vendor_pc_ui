@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Zenbaki handien arteko elkarrizketa-koadro analogikoa</string>
+    <string name="clock_bignum_name">Zenbaki handiak</string>
+    <string name="clock_calligraphy_description">Italiako serif digituak</string>
+    <string name="clock_calligraphy_name">Kaligrafia</string>
+    <string name="clock_growth_description">Diapositiba altuak, txantiloi-murriztapenekin</string>
+    <string name="clock_growth_name">Stencils</string>
+    <string name="clock_inflate_description">Biribiltzen ari diren digituak</string>
+    <string name="clock_inflate_name">Errebote-estiloa</string>
+    <string name="clock_metro_description">digituak trantsitu-lerro gisa marraztu dira</string>
+    <string name="clock_metro_name">Garraio publikoa</string>
+    <string name="clock_numoverlap_description">Handitze-diagramak bi koloretan</string>
+    <string name="clock_numoverlap_name">Gainjartzen</string>
+    <string name="clock_weather_description">Ordua data eta eguraldiarekin</string>
+    <string name="clock_weather_name">Eguraldia</string>
+</resources>

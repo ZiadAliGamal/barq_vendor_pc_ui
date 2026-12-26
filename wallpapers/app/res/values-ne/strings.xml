@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq वालपेपरहरू</string>
+    <string name="aurora_ice">उत्तरी रोशनी, बरफ</string>
+    <string name="aurora_night">उत्तरी लाइटहरू, रातो</string>
+    <string name="aurora_sea">उत्तरी रोशनी, समुद्र</string>
+    <string name="bolt_day">उज्यालोको उज्यालो, दिन</string>
+    <string name="bolt_night">उज्यालोको उज्यालो, रातको</string>
+    <string name="bolt_sky">प्रकाशको फ्ल्यास, आकाश</string>
+    <string name="calm_day">शान्त, दिन</string>
+    <string name="calm_night">शान्त, रात</string>
+    <string name="calm_sky">शान्त, आकाश</string>
+    <string name="folds_day">दिन</string>
+    <string name="folds_night">रात</string>
+    <string name="folds_sea">समुद्र</string>
+    <string name="folds_sunrise">सूर्योदय</string>
+    <string name="glass_day">ग्लास, दिन</string>
+    <string name="glass_night">ग्लास, रात</string>
+    <string name="glass_sky">ग्लास, आकाश</string>
+    <string name="lines_day">कन्भर्टर लाइनहरू, दिन</string>
+    <string name="lines_night">कन्भर्टर लाइनहरू, रात</string>
+    <string name="lines_sky">कन्टूर लाइनहरू, आकाश</string>
+    <string name="logo_day">लोगो, दिन</string>
+    <string name="logo_night">लोगो, रातो</string>
+    <string name="set_1">चट्याङ</string>
+    <string name="set_2">उत्तरी रोशनी</string>
+    <string name="set_3">कन्टूर लाइनहरू</string>
+    <string name="set_4">ग्लासको सामग्री</string>
+    <string name="set_5">क्रिस्टल स्टोन</string>
+    <string name="set_6">शान्तता</string>
+    <string name="stone_day">क्रिस्टल, दिन</string>
+    <string name="stone_night">क्रिस्टल, रातो</string>
+    <string name="stone_sky">क्रिस्टल, आकाश</string>
+</resources>

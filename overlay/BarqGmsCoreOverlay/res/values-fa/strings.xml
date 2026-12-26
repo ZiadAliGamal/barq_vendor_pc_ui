@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fido_ble_connecting">درحال متصل شدن به دستگاه…</string>
+    <string name="fido_ble_generating">درانتظار اتصال…</string>
+    <string name="fido_qr_code_body">از تلفن یا رایانه لوحی تان برای اسکن این رمزینه پاسخ سریع و تکمیل ورود به سیستم استفاده کنید</string>
+    <string name="fido_transport_selection_hybrid">استفاده از دستگاه دیگری</string>
+    <string name="pref_auth_allow_find_devices_summary">وقتی فعال باشد، دستگاه می تواند به اعلان های «پیدا کردن دستگاهم» از Google پاسخ دهد (پیام رسانی ابری لازم است).</string>
+    <string name="pref_auth_allow_find_devices_title">پاسخ دادن به Google Device Finder</string>
+    <string name="pref_device_attestation_app_allow_requests_summary">به برنامه اجازه داده شود گواهی دستگاه را درخواست کند</string>
+    <string name="pref_device_attestation_app_allow_requests_title">اجازه دادن به درخواست ها</string>
+    <string name="pref_location_timeline_summary">به طور خلاصه اطلاعات مکانتان را ضبط کنید و آن را در قالب بندی Google Maps دردسترس قرار دهید.</string>
+    <string name="pref_location_timeline_title">فعال کردن سابقه مکان</string>
+    <string name="pref_location_timeline_upload_summary">همگام سازی سابقه مکان به سرورهای Google، بنابراین می توان آن را در دستگاه های دیگر نمایش داد.</string>
+    <string name="pref_location_timeline_upload_title">همگام سازی با حساب Google</string>
+    <string name="prefcat_device_attestation_apps_title">برنامه هایی که از گواهی دستگاه استفاده می کنند</string>
+    <string name="prefcat_location_timeline_title">زمان بندی نقشه های گوگل</string>
+    <string name="service_name_device_attestation">گواهی دستگاه</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_select_all">Tagh na h-uile</string>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="contact_item_email_icon_content_description">Post-d</string>
+    <string name="contacts_picker_top_bar_more_options_content_description">Barrachd roghainnean</string>
+    <string name="contacts_picker_top_bar_search_arrow_back_content_description">Dùin lorg</string>
+    <string name="contacts_picker_top_bar_search_placeholder_hint">Lorg</string>
+    <string name="default_popup_window_title">Uinneag Pop- suas</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="m3c_search_bar_search">Lorg</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="preview_screen_title">Ro-sheall</string>
+    <string name="privacy_banner_dismiss">Leig seachad</string>
+    <string name="privacy_details_data_field_name_header">Ainm</string>
+    <string name="selected">_Tagh</string>
+    <string name="selection_bottom_bar_back_button_label">Air ais</string>
+    <string name="selection_bottom_bar_done_button_label">Deiseil</string>
+    <string name="selection_bottom_bar_preview_button_label">Ro-sheall</string>
+    <string name="state_empty">Falamh</string>
+    <string name="state_off">Dheth</string>
+    <string name="state_on">Air</string>
+    <string name="switch_role">Gearr leum</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+    <string name="title_top_bar_back_button_content_description">Air ais</string>
+</resources>

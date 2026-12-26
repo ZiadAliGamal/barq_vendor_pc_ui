@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Սեղմատախտակ</string>
+    <string name="back">Հետ</string>
+    <string name="clear_all">Մաքրել բոլորը</string>
+    <string name="copied">Պատճենվեց։ Սեղմեք Chromium-ի հետ։</string>
+    <string name="empty_hint">Պատճենել տեքստը կամ պատկերը եւ ցուցադրել այստեղ։</string>
+    <string name="empty_title">Ոչինչ դեռ չի պատճենվել</string>
+    <string name="history_size">Սեղմատախտակի պատմությունը</string>
+    <string name="history_size_hint">Տարրերը հեռացվել են, երբ պատմությունը լրիվ հասանելի է:</string>
+    <string name="history_size_items">%1$d տարր</string>
+    <string name="image">Պատկեր</string>
+    <string name="panel_title">Սեղմատախտակ</string>
+    <string name="remove">Հեռացնել</string>
+    <string name="settings">Կարգավորումներ</string>
+</resources>

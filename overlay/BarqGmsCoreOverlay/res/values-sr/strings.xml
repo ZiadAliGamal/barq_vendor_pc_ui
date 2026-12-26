@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="family_management_input_pwd">Унесите лозинку</string>
+    <string name="fido_ble_connecting">Повезује се са уређајем…</string>
+    <string name="fido_ble_generating">Чека се веза…</string>
+    <string name="fido_qr_code_body">Користите телефон или таблет да бисте скенирали овај QR кôд и довршили пријављивање</string>
+    <string name="fido_sign_in_selection_continue">да бисте наставили да користите %1$s</string>
+    <string name="fido_sign_in_selection_description">Приступни кључ</string>
+    <string name="fido_sign_in_selection_title">Изаберите налог</string>
+    <string name="fido_transport_selection_hybrid">Користи други уређај</string>
+    <string name="pref_auth_allow_find_devices_summary">Када је омогућен, уређај може да одговори на обавештења Пронађи мој уређај са Google-а (потребно је да се објави у облаку).</string>
+    <string name="pref_auth_allow_find_devices_title">Дозволи одговор на Google покретача уређаја</string>
+    <string name="pref_device_attestation_app_allow_requests_summary">Дозволите апликацији да затражи потврду о уређају</string>
+    <string name="pref_device_attestation_app_allow_requests_title">Дозволите захтеве</string>
+    <string name="pref_location_timeline_summary">Повремено снимајте информације о локацији и учините их доступним у хронологији Google мапа.</string>
+    <string name="pref_location_timeline_title">Омогућите историју локација</string>
+    <string name="pref_location_timeline_upload_summary">Синхронизација историје локација на Google серверима, тако да се може приказати на другим уређајима.</string>
+    <string name="pref_location_timeline_upload_title">Синхронизација на Google налог</string>
+    <string name="prefcat_device_attestation_apps_title">Апликације које користе атестацију уређаја</string>
+    <string name="prefcat_location_timeline_title">Временски оквир за Google мапе</string>
+    <string name="service_name_device_attestation">Атестација уређаја</string>
+</resources>

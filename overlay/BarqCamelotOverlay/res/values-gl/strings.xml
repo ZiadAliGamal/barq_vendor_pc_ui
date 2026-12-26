@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visor de PDF</string>
+    <string name="download">Descargar</string>
+    <string name="download_error">Produciuse un erro ao descargar o ficheiro</string>
+    <string name="download_successful">Descargar con éxito</string>
+    <string name="find_in_page">Procurar na páxina</string>
+    <string name="open_with">Abrir con…</string>
+    <string name="pdf_document">Documento PDF</string>
+    <string name="print">Imprimir</string>
+    <string name="share">Compartir</string>
+</resources>

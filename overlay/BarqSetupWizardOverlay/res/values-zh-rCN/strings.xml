@@ -1,10 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pc_google_title">Google Play</string>
-    <string name="pc_google_subtitle">Play 商店和 Google 服务，按需安装，也可以稍后再添加。</string>
-    <string name="pc_google_installed">重启后即可使用 Google Play：请先完成设置，然后重启计算机。</string>
-    <string name="pc_google_offline">您可以稍后在 App center 中安装。</string>
-    <string name="pc_google_error_offline">请连接互联网后再安装，或稍后在 App center 中安装。</string>
-    <string name="pc_google_error_no_room">可用空间不足，请清理空间后稍后在 App center 中重试。</string>
-    <string name="pc_google_error_other">无法安装。您可以稍后在 App center 中重试。</string>
+    <string name="any_boolean_type_description">布林值。</string>
+    <string name="any_int_type_description">整数值。</string>
+    <string name="any_string_type_description">字符串值。</string>
+    <string name="display_id_type_description">系统显示标识符(可以是内部或外部基于配置)。</string>
+    <string name="installed_package_name_type_description">设备上安装的任何软件包。</string>
+    <string name="int_in_range_type_description_between">在给定范围中的整数 [%1$d, %2$d],加上 %3$d 步。</string>
+    <string name="int_in_range_type_description_from">整数大于或等于 %1$d,带有 %2$d 步。</string>
+    <string name="int_in_range_type_description_to">整数小于或等于 %1$d,带有 %2$d 步。</string>
+    <string name="manage_windows_icon_text">打开窗口“%1$d”</string>
+    <string name="mtrl_button_collapsed_content_description">闩埋咗</string>
+    <string name="mtrl_button_expanded_content_description">打开咗</string>
+    <string name="mtrl_button_overflow_icon_content_description">展开式菜单</string>
+    <string name="nav_rail_collapsed_a11y_label">闩埋咗</string>
+    <string name="nav_rail_expanded_a11y_label">打开咗</string>
+    <string name="settingslib_action_label_pause">暂停</string>
+    <string name="settingslib_action_label_resume">继续</string>
+    <string name="settingslib_illustration_content_description">动画</string>
+    <string name="sim_slot_id_type_description">有效的 SIM 槽号。</string>
+    <string name="subscription_id_type_description">有效的订阅 ID。</string>
+    <string name="time_of_day_type_description">由 24 小时格式 HH:mm 定义的一天时间。</string>
+    <string name="wifi_ssid_type_description">Wi-Fi 网络的 SSID。</string>
 </resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="double_tap_to_seek_enabled_description">Trokit në anën e majtë ose të djathtë të videos për të rrëshqitur prapa ose përpara</string>
+    <string name="double_tap_to_seek_enabled_title">Aktivizo trokitjen e dyfishtë për të kërkuar</string>
+    <string name="double_tap_to_seek_seconds_description">Sekonda për të kaluar kur trokitja e dyfishtë e videos</string>
+    <string name="double_tap_to_seek_seconds_title">Trokitja e dyfishtë për të kërkuar kohëzgjatjen e kalimit</string>
+    <string name="edge_tap_navigation_enable_title">Zhvendos navigimin e trokitjes</string>
+    <string name="edge_tap_navigation_enabled_description">Trokit majtas ose djathtas buzën e ekranit për të lundruar mes medias</string>
+    <string name="general_header">Të përgjithshme</string>
+    <string name="hide_native_seek_buttons_description">Fshih butonat e rimbushjes dhe të përcjelljes së shpejtë nga kontrollet e lojtarëve të videos</string>
+    <string name="hide_native_seek_buttons_title">Fshih butonat e kërkimit vendas</string>
+    <string name="remember_video_playback_position_enabled_description">Rifillo videot nga pozicioni i fundit i ndaluar</string>
+    <string name="remember_video_playback_position_enabled_title">Mos harroni pozicionin e kthimit të lojës</string>
+    <string name="title_activity_settings">Cilësimet</string>
+    <string name="warning_bin_time_period">Dosjet do të fshihen përgjithmonë pas 30 ditësh.</string>
+</resources>

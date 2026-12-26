@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_remote_input_hint">Paired 手机可以使用权限将指针移到此处输入。请在借用手机时将其关闭。</string>
+    <string name="settings_remote_input_switch">从手机控制此电脑</string>
+</resources>

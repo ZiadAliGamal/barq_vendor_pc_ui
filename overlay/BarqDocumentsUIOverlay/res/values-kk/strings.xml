@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Жүктеп алынып жатыр…</string>
+    <string name="file_operation_rejected_m3">Әрекет қарастырылмаған</string>
+    <string name="menu_add_shortcut">Іске қосу таймерін қосу</string>
+    <string name="no_results_m3">Сәйкес нәтижелер табылмады.</string>
+    <string name="sync_error_description_m3">Синхрондау мүмкін болмады</string>
+    <string name="synced_description_m3">Синхрондалған</string>
+    <string name="upload_description_m3">Синхрондау үшін қолжетімді</string>
+    <string name="uploading_description_m3">Жүктеп салынуда…</string>
+</resources>

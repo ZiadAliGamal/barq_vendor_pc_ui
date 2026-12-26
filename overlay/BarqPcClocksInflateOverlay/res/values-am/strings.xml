@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">በትልልቅ ቁጥሮች የተነጠፈ ሰላምታ</string>
+    <string name="clock_bignum_name">ታላላቅ ቁጥሮች</string>
+    <string name="clock_calligraphy_description">የጽሑፍ አሃዞች</string>
+    <string name="clock_calligraphy_name">ካሊግራፊ</string>
+    <string name="clock_growth_description">በቁጥጥር ሥር በማዋል ላይ ያሉ አሃዞች</string>
+    <string name="clock_growth_name">የአሰሳ ስልት</string>
+    <string name="clock_inflate_description">የተጣመሩ አሃዞች</string>
+    <string name="clock_inflate_name">የባሉን ቅጥያ</string>
+    <string name="clock_metro_description">Digts እንደ የትራፊክ መገናኛ መስመር ተጭነዋል</string>
+    <string name="clock_metro_name">የሕዝብ መጓጓዣ</string>
+    <string name="clock_numoverlap_description">በሁለት ቀለማት ውስጥ ትልቅ የተጣመሩ አሃዞች</string>
+    <string name="clock_numoverlap_name">ማጉላት</string>
+    <string name="clock_weather_description">ጊዜው እና አየሩ</string>
+    <string name="clock_weather_name">የአየር ሁኔታ</string>
+</resources>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Абраныя</string>
+    <string name="album_photos">Фотаздымкі</string>
+    <string name="album_reels">Слупы</string>
+    <string name="album_trash">Сметніца</string>
+    <string name="album_videos">Відэа</string>
+    <string name="albums_title">Альбомы</string>
+    <string name="app_name">Галерэя</string>
+    <string name="app_permissions_toast">Дазволы, якія не прадастаўляюцца карыстальнікам.</string>
+    <string name="categories_title">Катэгорыі</string>
+    <string name="double_tap_to_seek_enabled_description">Двойчы націсніце на левую або правую частку відэа, каб прапусціць назад або наперад</string>
+    <string name="double_tap_to_seek_enabled_title">Уключыць двайны націск для пошуку</string>
+    <string name="double_tap_to_seek_seconds_description">секунд, каб прапусціць пры падвойным націску на відэа</string>
+    <string name="double_tap_to_seek_seconds_title">Двойчы націсніце, каб шукаць працягласць прапускання</string>
+    <string name="edge_tap_navigation_enable_title">Навігацыя па краі</string>
+    <string name="edge_tap_navigation_enabled_description">Націсніце на левы ці правы край экрана, каб перамяшчацца паміж СМІ</string>
+    <string name="file_action_add_to_favorites">Дадаць у абранае</string>
+    <string name="file_action_delete_forever">Выдаліць назаўсёды</string>
+    <string name="file_action_edit">Рэдагаваць</string>
+    <string name="file_action_empty_trash">Ачысціць сметніцу</string>
+    <string name="file_action_information">Інфармацыя</string>
+    <string name="file_action_move_to_trash">Перамясціць у сметніцу</string>
+    <string name="file_action_remove_from_favorites">Выдаліць з фаварытаў</string>
+    <string name="file_action_restore_from_trash">Аднавіць са сметніцы</string>
+    <string name="file_action_share">Абагуліць</string>
+    <string name="file_action_undo_action">Адрабіць</string>
+    <string name="file_action_use_as">Выкарыстоўваць як</string>
+    <string name="general_header">Агульныя</string>
+    <string name="hide_native_seek_buttons_description">Схаваць перамотванне і хуткія кнопкі ад кіравання відэаплэерам</string>
+    <string name="hide_native_seek_buttons_title">Схаваць родную кнопку пошуку</string>
+    <string name="intent_action_not_supported">Дзеянне не падтрымліваецца</string>
+    <string name="intent_media_not_found">Не знойдзена сродкаў масавай інфармацыі</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Няма сістэмы круп\'е даступна</string>
+    <string name="intent_wallpaper_cannot_be_changed">Шпалеры нельга змяняць</string>
+    <string name="library_title">Бібліятэка</string>
+    <string name="manage_media_permission_message">Каб лепш кіраваць выявамі і відэа, дазвольце праграме кіраваць вашымі медыя-файламі</string>
+    <string name="manage_media_permission_title">Кіраванне дазволам СМІ</string>
+    <string name="media_info_add_description_hint">Дадаць апісанне</string>
+    <string name="media_info_location_loading_placeholder">Загрузка...</string>
+    <string name="media_info_location_open_with">Праглядзець месцазнаходжанне</string>
+    <string name="media_info_unknown">Невядома</string>
+    <string name="media_info_write_description_failed">Не ўдалося змяніць апісанне СМІ</string>
+    <string name="motion_photo_show_photo">Паказаць фота</string>
+    <string name="motion_photo_show_video">Паказаць відэа</string>
+    <string name="no_media">Няма сродкаў масавай інфармацыі</string>
+    <string name="pick_a_media">Выберыце медыя</string>
+    <string name="pick_a_photo">Выберыце фатаграфію</string>
+    <string name="pick_a_video">Выберыце відэа</string>
+    <string name="picker_done">Гатова</string>
+    <string name="reels_title">Слупы</string>
+    <string name="remember_video_playback_position_enabled_description">Аднавіць відэа з апошняй пазіцыі</string>
+    <string name="remember_video_playback_position_enabled_title">Запомніць пазіцыю прайгравання</string>
+    <string name="set_wallpaper">Наладзіць шпалеры</string>
+    <string name="set_wallpaper_both">Галоўная і блакіроўка экрана</string>
+    <string name="set_wallpaper_dialog_title">Задаць у якасці шпалер</string>
+    <string name="set_wallpaper_home_screen">Галоўны экран</string>
+    <string name="set_wallpaper_label">Шпалеры</string>
+    <string name="set_wallpaper_lock_screen">Экран блакіроўкі</string>
+    <string name="title_activity_settings">Налады</string>
+    <string name="video_header">Відэа</string>
+    <string name="warning_bin_time_period">Файлы будуць выдалены праз 30 дзён.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d элемент</item>
+        <item quantity="other">%d элемента</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Вы ўпэўненыя, што хочаце назаўсёды выдаліць гэты файл?</item>
+        <item quantity="other">Вы ўпэўненыя, што хочаце назаўсёды выдаліць файлы \"%d\"?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Файл назаўсёды выдалены</item>
+        <item quantity="other">Файлы \"%d\" пастаянна выдаляюцца</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Файл не можа быць выдалены назаўсёды</item>
+        <item quantity="other">Файлы \"%d\" не могуць быць выдалены</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Вы ўпэўненыя, што хочаце перамясціць адзін файл у сметніцу?</item>
+        <item quantity="other">Вы ўпэўненыя, што хочаце перамясціць файлы \"%d\" у сметніцу?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Файл перамешчаны ў сметніцу</item>
+        <item quantity="other">Файлы %d перамешчаныя ў сметніцу</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Файл не можа быць перамешчаны ў сметніцу</item>
+        <item quantity="other">Файлы \"%d\" не могуць быць перанесены ў сметніцу</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Вы ўпэўненыя, што хочаце аднавіць адзін файл з нуля?</item>
+        <item quantity="other">Вы ўпэўненыя, што жадаеце аднавіць файлы \"%d\" з смецця?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Файл адноўлены з смецця</item>
+        <item quantity="other">Файлы \"%d\" адноўленыя з смецця</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Файл не можа быць адноўлены з смецця</item>
+        <item quantity="other">Файлы \"%d\" не ўдалося аднавіць з смецця</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Выбрана: %d</item>
+        <item quantity="other">Выбрана: %d</item>
+    </plurals>
+</resources>

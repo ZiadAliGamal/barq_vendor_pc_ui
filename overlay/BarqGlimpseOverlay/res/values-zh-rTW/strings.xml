@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="double_tap_to_seek_enabled_description">雙擊影片左側或右側即可快進或快退</string>
+    <string name="double_tap_to_seek_enabled_title">啟用雙擊尋找</string>
+    <string name="double_tap_to_seek_seconds_description">雙擊影片可跳過的秒數</string>
+    <string name="double_tap_to_seek_seconds_title">雙擊即可跳過時長</string>
+    <string name="edge_tap_navigation_enable_title">邊緣單擊導航</string>
+    <string name="edge_tap_navigation_enabled_description">單擊螢幕左側或右側邊緣即可在媒體之間導航</string>
+    <string name="general_header">常規</string>
+    <string name="hide_native_seek_buttons_description">從影片播放器控制元件中隱藏倒帶和快進按鈕</string>
+    <string name="hide_native_seek_buttons_title">隱藏原生尋找按鈕</string>
+    <string name="library_title">庫</string>
+    <string name="motion_photo_show_photo">顯示照片</string>
+    <string name="motion_photo_show_video">顯示影片</string>
+    <string name="remember_video_playback_position_enabled_description">從上次停止的位置繼續播放影片</string>
+    <string name="remember_video_playback_position_enabled_title">記住播放位置</string>
+    <string name="title_activity_settings">設定</string>
+    <string name="video_header">影片</string>
+</resources>

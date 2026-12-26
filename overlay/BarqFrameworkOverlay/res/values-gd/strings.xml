@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_autoclick_scroll">Sgrola</string>
+    <string name="accessibility_dialog_button_uninstall">Christchurch</string>
+    <string name="accessibility_shortcut_menu_item_status_on">Air</string>
+    <string name="accessibility_system_action_menu_label">Clàr-taice</string>
+    <string name="app_lock_permission_review_continue_button">Lean air adhart</string>
+    <string name="bg_user_sound_notification_button_mute">Mùch</string>
+    <string name="bg_user_sound_notification_button_switch_user">Gearr leum dhan chleachdaiche</string>
+    <string name="call_notification_answer_action">Freagairt</string>
+    <string name="color_inversion_feature_name">Ais-thionndadh nan dathan</string>
+    <string name="content_description_collapsed">Lùghdaichte</string>
+    <string name="content_description_expanded">Fàgadh</string>
+    <string name="dismiss_action">Leig seachad</string>
+    <string name="face_error_vendor_unknown">Dh’fhalbh rud mícheart. Feuch ris a-rithist.</string>
+    <string name="fingerprint_error_vendor_unknown">Dh’fhalbh rud mícheart. Feuch ris a-rithist.</string>
+    <string name="global_action_feedback">Aiseolas</string>
+    <string name="global_action_unrestricted_lock">Glas</string>
+    <string name="guest_name">Cuiridhe</string>
+    <string name="hearing_device_notification_switch_button">Gearr leum</string>
+    <string name="hearing_device_status_connected">Ceangailte</string>
+    <string name="hearing_device_status_disconnected">Gun cheangal</string>
+    <string name="input_method_ime_switch_button_desc">Geàrr leum gu modh ion-chuir eile</string>
+    <string name="keyboard_shortcut_group_applications_email">Post-d</string>
+    <string name="keyboard_shortcut_group_applications_files">Faidhlichean</string>
+    <string name="keyboard_shortcut_group_applications_music">Ceòl</string>
+    <string name="miniresolver_switch">Gearr leum</string>
+    <string name="mouse_keys_feature_name">Eochracha na luchaige</string>
+    <string name="news_notification_channel_label">Nuacht</string>
+    <string name="open_app_name">Fosgail %1$s</string>
+    <string name="permgrouplab_storage">Faidhlichean</string>
+    <string name="review_notification_settings_dismiss">Leig seachad</string>
+    <string name="satellite_manual_selection_state_popup_cancel">Air ais</string>
+    <string name="social_notification_channel_label">An t-Seiseal</string>
+    <string name="system_locale_title">Bun-roghainn an t-siostaim</string>
+    <string name="unnamed_user_name">Cleachdaiche</string>
+    <string name="usb_apm_usb_plugged_in_when_locked_notification_silence_action_text">Tost</string>
+    <string name="zen_mode_implicit_activated">Air</string>
+</resources>

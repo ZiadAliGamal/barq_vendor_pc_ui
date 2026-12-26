@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq వాల్‌పేపర్‌లు</string>
+    <string name="aurora_ice">నార్తర్న్ లైట్స్, ఐస్</string>
+    <string name="aurora_night">నార్తర్న్ లైట్స్, రాత్రి</string>
+    <string name="aurora_sea">నార్తర్న్ లైట్స్, సముద్రం</string>
+    <string name="bolt_day">మెరుపు ఫ్లాష్, రోజు</string>
+    <string name="bolt_night">మెరుపు ఫ్లాష్, రాత్రి</string>
+    <string name="bolt_sky">మెరుపు ఫ్లాష్, ఆకాశం</string>
+    <string name="calm_day">ప్రశాంతత, రోజు</string>
+    <string name="calm_night">ప్రశాంతత, రాత్రి</string>
+    <string name="calm_sky">ప్రశాంతంగా, ఆకాశం</string>
+    <string name="folds_day">పగలు</string>
+    <string name="folds_night">రాత్రి</string>
+    <string name="folds_sea">సముద్రం</string>
+    <string name="folds_sunrise">సూర్యోదయం</string>
+    <string name="glass_day">గ్లాస్, రోజు</string>
+    <string name="glass_night">గ్లాస్, రాత్రి</string>
+    <string name="glass_sky">గ్లాస్, స్కై</string>
+    <string name="lines_day">కాంటర్ పంక్తులు, రోజు</string>
+    <string name="lines_night">కాంటౌర్ లైన్స్, నైట్</string>
+    <string name="lines_sky">ఆకృతి రేఖలు, ఆకాశం</string>
+    <string name="logo_day">లోగో, రోజు</string>
+    <string name="logo_night">చిహ్నం, రాత్రి</string>
+    <string name="set_1">మెరుపు</string>
+    <string name="set_2">నార్తర్న్ లైట్స్</string>
+    <string name="set_3">కాంటౌర్ లైన్స్</string>
+    <string name="set_4">గ్లాస్ మెటీరియల్</string>
+    <string name="set_5">క్రిస్టల్ రాయి</string>
+    <string name="set_6">ప్రశాంతత</string>
+    <string name="stone_day">క్రిస్టల్, రోజు</string>
+    <string name="stone_night">క్రిస్టల్, రాత్రి</string>
+    <string name="stone_sky">క్రిస్టల్, స్కై</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ایپ کی معلومات</string>
+    <string name="action_key_mapper">گیمز کے لیے کی بورڈ کی بورڈ</string>
+    <string name="action_play">چلائیں</string>
+    <string name="action_uninstall">اَن انسٹال کریں</string>
+    <string name="app_name">گیمز</string>
+    <string name="cannot_open">%1$s نہیں کھولی جا سکی۔</string>
+    <string name="channel_notices">محفوظ کردہ ریکارڈنگز</string>
+    <string name="channel_recording">آخری لمحات کی ریکارڈنگ چل رہی ہے</string>
+    <string name="empty_library">ابھی تک کوئی کھیل نہیں ہے۔ آپ جو گیمز Play Store سے یا Linux کنٹینر میں انسٹال کرتے ہیں وہ یہاں ظاہر ہوتے ہیں۔</string>
+    <string name="empty_search">کوئی گیم \"%1$s\" سے مماثل نہیں ہے۔</string>
+    <string name="hint_options">اختیارات</string>
+    <string name="hint_search">تلاش کریں</string>
+    <string name="length_minutes">%1$d منٹ</string>
+    <string name="length_seconds">%1$d سیکنڈ</string>
+    <string name="replay_chip_off">آخری لمحات کی ریکارڈنگ آف ہے</string>
+    <string name="replay_chip_on">آخری لمحات کی ریکارڈنگ آن ہے</string>
+    <string name="replay_failed">ری پلے رک گیا۔ ریکارڈنگ جاری رکھنے کے لیے اسے دوبارہ آن کریں۔</string>
+    <string name="replay_length">دورانیہ</string>
+    <string name="replay_length_capped">اس قرارداد میں میموری خالی ہے جس سے %1$s تک کی اجازت ملتی ہے، لہذا ریفرینس %1$s کو برقرار رکھتا ہے۔</string>
+    <string name="replay_length_custom">دیگر لمبائی (1:30 یا 15)</string>
+    <string name="replay_length_min">سب سے کم تعدد %1$d سیکنڈ ہے۔</string>
+    <string name="replay_length_wrong">منٹ اور سیکنڈ ٹائپ کریں، جیسے 1:30، یا منٹ، جیسے 1,500۔</string>
+    <string name="replay_max_length">اس قرارداد میں، ریفری %1$s تک برقرار رکھ سکتا ہے۔</string>
+    <string name="replay_no_encoder">ری پلے کو گرافکس کارڈ کے ویڈیو انکوڈر کی ضرورت ہے، جس کے پاس یہ PC نہیں ہے یا اس نے آف کر دیا ہے۔</string>
+    <string name="replay_recording_text">آخری %1$s کو برقرار رکھنا۔</string>
+    <string name="replay_recording_title">آخری لمحات کی ریکارڈنگ آن ہے</string>
+    <string name="replay_resolution">ریزولیوشن</string>
+    <string name="replay_restarted">انسٹالیشن نئی ترتیبات کے ساتھ شروع ہو گئی۔</string>
+    <string name="replay_save">ریکارڈنگ محفوظ کریں</string>
+    <string name="replay_save_failed">کیپشن محفوظ نہیں کیا جا سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="replay_saved">فلموں/ری پلےس میں ری پلے محفوظ ہے۔</string>
+    <string name="replay_status_off">آخری لمحات کی ریکارڈنگ آف ہے۔</string>
+    <string name="replay_status_recording">ری پلے آن ہے۔ اسے یہاں سے یا اس کی اطلاع سے محفوظ کریں۔</string>
+    <string name="replay_summary">اسکرین کے آخری لمحات اور آواز کو برقرار رکھتا ہے، فلموں/ری پلےس میں محفوظ کرنے کے لیے تیار ہے۔</string>
+    <string name="replay_title">آخری لمحات کی ریکارڈنگ</string>
+    <string name="replay_turn_off">آف کریں</string>
+    <string name="replay_turn_on">آن کریں</string>
+    <string name="resolution_screen">اسکرین</string>
+    <string name="search_hint">گیم کا نام</string>
+    <string name="shelf_android">Android گیمز</string>
+    <string name="shelf_linux">Linux گیمز</string>
+    <string name="source_linux">لینکس، %1$s</string>
+</resources>

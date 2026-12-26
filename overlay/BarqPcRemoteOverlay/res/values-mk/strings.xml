@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Пристап до правата</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Откажи</string>
+    <string name="action_copy">Копирај</string>
+    <string name="action_disconnect">Прекини врска</string>
+    <string name="action_save">Зачувај</string>
+    <string name="app_name">Далечинска работна површина</string>
+    <string name="channel_connected">Далечински врски на работната површина</string>
+    <string name="channel_listening">Далечинскиот десктоп е вклучен</string>
+    <string name="client_unknown">Непозната адреса</string>
+    <string name="client_user">Како %1$s</string>
+    <string name="clients_none">Никој не е поврзан.</string>
+    <string name="clients_title">Поврзано сега</string>
+    <string name="connect_no_network">Компјутерот не е поврзан со мрежа.</string>
+    <string name="connect_text">Во апликација за далечинска работна површина на другиот компјутер, напишете една од овие адреси, а потоа корисникот и лозинката подолу.</string>
+    <string name="connect_title">Како да се поврзете</string>
+    <string name="label_address">Адреса</string>
+    <string name="label_password">Лозинка</string>
+    <string name="label_password_again">Лозинка повторно</string>
+    <string name="label_port">Порта</string>
+    <string name="label_user">Корисник</string>
+    <string name="notification_connected">Некој го користи овој компјутер од далечина</string>
+    <string name="notification_no_network">Чекајќи мрежа</string>
+    <string name="notification_on">Далечинскиот десктоп е вклучен</string>
+    <string name="notification_on_text">Поврзи се со %1$s</string>
+    <string name="password_not_set">Не е поставено. Поставете еден за да го вклучите далечинскиот десктоп.</string>
+    <string name="password_set">Постави</string>
+    <string name="password_text">Користете барем %1$d карактери. Секој со оваа лозинка и адресата може да го користи овој компјутер.</string>
+    <string name="password_title">Лозинка за далечински пристап</string>
+    <string name="password_yours">Оној што сте го поставиле за далечински пристап</string>
+    <string name="status_connected">Некој е поврзан сега.</string>
+    <string name="status_failed">Не можеше да се вклучи. Обидете се со друго пристаниште.</string>
+    <string name="status_listening">Чекајќи врска.</string>
+    <string name="status_off">Другите компјутери не можат да се поврзат.</string>
+    <string name="status_starting">Се вклучува…</string>
+    <string name="switch_title">Далечинска работна површина</string>
+</resources>

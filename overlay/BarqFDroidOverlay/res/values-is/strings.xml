@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_log_error">Villa við að vista logcat</string>
+    <string name="export_log_success">Logcat bjargaðist</string>
+    <string name="pref_export_log_summary">Búa til skrá með logcat framleiðsla gagnlegt fyrir kembiforrit. Varlega, það gæti innihaldið viðkvæmar upplýsingar!</string>
+    <string name="zxing_app_name">Strikamerkisskanni</string>
+    <string name="zxing_msg_camera_framework_bug">Því miður kom upp vandamál í Android-myndavélinni. Þú gætir þurft að endurræsa tækið.</string>
+    <string name="zxing_msg_default_status">Settu strikamerki inn í leitargluggann til að skanna það.</string>
+</resources>

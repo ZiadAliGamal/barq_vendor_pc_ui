@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_cancel_button_text">Sguir dheth</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="selected">_Tagh</string>
+    <string name="state_empty">Falamh</string>
+    <string name="state_off">Dheth</string>
+    <string name="state_on">Air</string>
+    <string name="switch_role">Gearr leum</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+</resources>

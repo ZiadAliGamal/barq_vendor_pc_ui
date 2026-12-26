@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Про додатки</string>
+    <string name="action_key_mapper">Карта клавіатури для ігор</string>
+    <string name="action_play">Відтворити</string>
+    <string name="action_uninstall">Видалити</string>
+    <string name="app_name">Ігри</string>
+    <string name="cannot_open">%1$s не вдалося відкрити.</string>
+    <string name="channel_notices">Збережені записи</string>
+    <string name="channel_recording">Запис останніх моментів запущено</string>
+    <string name="empty_library">Немає ігор. Ігри, які ви встановлюєте з Play Маркета або в контейнері Linux, з’являються тут.</string>
+    <string name="empty_search">Немає ігрових матчів \"%1$s\".</string>
+    <string name="hint_options">Опції</string>
+    <string name="hint_search">Пошук</string>
+    <string name="length_minutes">%1$d хв</string>
+    <string name="length_seconds">%1$d секунди</string>
+    <string name="replay_chip_off">Запис останніх моментів вимкнено</string>
+    <string name="replay_chip_on">Запис останніх моментів увімкнено</string>
+    <string name="replay_failed">Повторити зупинено. Увімкнути його, щоб продовжити запис.</string>
+    <string name="replay_length">Тривалість</string>
+    <string name="replay_length_capped">Безкоштовна пам’ять в цій роздільній здатності дозволяє зберігати %1$s до %1$s.</string>
+    <string name="replay_length_custom">Інша довжина (1:30 або 1,5)</string>
+    <string name="replay_length_min">Найкоротше відтворення: %1$d секунди.</string>
+    <string name="replay_length_wrong">Введіть хвилини й секунди, наприклад 1:30, або хвилини, наприклад 1,5.</string>
+    <string name="replay_max_length">При такій роздільній здатності відтворення може зберігатись до %1$s.</string>
+    <string name="replay_no_encoder">Повторно відтворювати потрібен відеокодер відеокарти, який у цього комп’ютера немає або вимкнено.</string>
+    <string name="replay_recording_text">Зберігає останній %1$s.</string>
+    <string name="replay_recording_title">Запис останніх моментів увімкнено</string>
+    <string name="replay_resolution">Роздільна здатність</string>
+    <string name="replay_restarted">Повторне відтворення почалося з нових налаштувань.</string>
+    <string name="replay_save">Зберегти запис</string>
+    <string name="replay_save_failed">Повторне відтворення не вдалося зберегти. Повторіть спробу.</string>
+    <string name="replay_saved">Повторити збережене в фільмах/переграваннях.</string>
+    <string name="replay_status_off">Запис останніх моментів вимкнено.</string>
+    <string name="replay_status_recording">Повторне відтворення ввімкнено. Збережіть його звідси або з його сповіщення.</string>
+    <string name="replay_summary">Зберігає останні моменти екрана й звуку, готових зберігати їх у фільмах/респлеях.</string>
+    <string name="replay_title">Запис останніх моментів</string>
+    <string name="replay_turn_off">Вимкнути</string>
+    <string name="replay_turn_on">Увімкнути</string>
+    <string name="resolution_screen">Екран</string>
+    <string name="search_hint">Назва гри</string>
+    <string name="shelf_android">Ігри на Андроїд</string>
+    <string name="shelf_linux">Ігри Linux</string>
+</resources>

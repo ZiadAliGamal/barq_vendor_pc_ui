@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm">Vahvista</string>
+    <string name="confirm_result_message">Haluatko käyttää viimeistä tallennetta?</string>
+    <string name="confirm_result_title">Käytätkö tallennetta?</string>
+    <string name="delete_all">Poista kaikki</string>
+    <string name="delete_all_message">Haluatko varmasti poistaa kaikki tietueet? Tätä ei voi kumota</string>
+    <string name="delete_all_title">Poista kaikki</string>
+    <string name="delete_selected">Poista valittu</string>
+    <string name="delete_selected_message">Haluatko varmasti poistaa valitut kansiot? Tätä ei voi kumota</string>
+    <string name="delete_selected_title">Poista valittu</string>
+    <string name="dialog_permissions_mic_notifications">Tallentimen mikrofonin käyttö edellyttää ääni- ja ilmoituslupaa</string>
+    <string name="dialog_permissions_mic_phone_notifications">Tallentimeen tarvitaan mikrofonin äänityslupa, puhelimen tilan käyttömahdollisuus, jotta tämä sovellus ei pääse nauhoittamaan soitettaessa, ja ilmoitusoikeus tallennussäätimien näyttämiseen</string>
+    <string name="dialog_permissions_notifications">Tallenteen ohjausobjektien näyttämiseen tarvitaan ilmoituslupa</string>
+    <string name="dialog_permissions_phone_notifications">Tallentimeen tarvitaan puhelimen tilan käyttömahdollisuus, jotta tämä sovellus ei pääse nauhoittamaan, kun soitat ja ilmoitat luvan tallentaa ohjaimia</string>
+    <string name="discard">Hylkää</string>
+    <string name="record_again">Tallenna uudelleen</string>
+    <string name="share_selected">Jaa valittu</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d valittu</item>
+        <item quantity="other">%d valittu</item>
+    </plurals>
+</resources>

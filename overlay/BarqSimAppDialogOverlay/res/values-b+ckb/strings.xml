@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_notification_answer_action">وەڵامدانەوە</string>
+    <string name="call_notification_answer_video_action">ڤیدیۆ</string>
+    <string name="call_notification_decline_action">ڕەتکردنەوە</string>
+    <string name="call_notification_hang_up_action">داخستنی پەیوەندی</string>
+    <string name="call_notification_incoming_text">پەیوەندیی هاتوو</string>
+    <string name="call_notification_ongoing_text">پەیوەندیی بەردەوام</string>
+    <string name="call_notification_screening_text">پشکنینی پەیوەندیی هاتوو لەرانسی ڕوونما</string>
+    <string name="suw_back_button_label">گەڕانەوە</string>
+    <string name="suw_more_button_label">زیاتر</string>
+    <string name="suw_next_button_label">دواتر</string>
+</resources>

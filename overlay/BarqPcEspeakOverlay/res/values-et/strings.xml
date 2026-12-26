@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Hääled on installitud</string>
+    <string name="current_tts_locale">Vaikehääl</string>
+    <string name="engine_settings">eSpeak TTS-i seaded</string>
+    <string name="error_message">Vabandust, eSpeak ei alustanud.</string>
+    <string name="installing_voice_data">Kõneandmete installimine…</string>
+    <string name="loading">Laadimine, palun oodake…</string>
+    <string name="sample_text">See on tekstinäidis, mida räägitakse tekstis %s</string>
+    <string name="set_default_message">eSpeak ei ole määratud teie vaiketekstiks kõnemootoriks.</string>
+    <string name="setting_default_pitch">Helikõrgus</string>
+    <string name="setting_default_rate">Kõnekiirus</string>
+    <string name="tts_settings">Üldised TTS-i seaded</string>
+    <string name="tts_settings_label">eSpeak TTS-i seaded</string>
+    <string name="voice_data_failed_message">eSpeak ei installinud hääleandmeid. Palun kontrollige oma SD-kaarti.</string>
+</resources>

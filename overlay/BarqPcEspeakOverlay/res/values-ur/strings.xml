@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">آوازیں انسٹال ہو گئیں</string>
+    <string name="current_tts_locale">ڈیفالٹ آواز</string>
+    <string name="engine_settings">‫TTS کی سیٹنگز eSpeak کریں</string>
+    <string name="error_message">معذرت، eSpeak شروع کرنے میں ناکام ہو گیا۔</string>
+    <string name="installing_voice_data">صوتی ڈیٹا کو دوبارہ ترتیب دیں…</string>
+    <string name="loading">ڈاؤن لوڈ ہو رہا ہے، براہ کرم انتظار کریں…</string>
+    <string name="sample_text">یہ %s میں بولے گئے ٹیکسٹ کا ایک نمونہ ہے</string>
+    <string name="set_default_message">eSpeak آپ کے ڈیفالٹ ٹیکسٹ ٹو اسپیچ انجن کے طور پر سیٹ نہیں ہے۔</string>
+    <string name="setting_default_pitch">پچ</string>
+    <string name="setting_default_rate">اسپیچ کی شرح</string>
+    <string name="tts_settings">جنرل TTS کی ترتیبات</string>
+    <string name="tts_settings_label">‫TTS سیٹنگز کو eSpeak کریں</string>
+    <string name="voice_data_failed_message">eSpeak صوتی ڈیٹا انسٹال کرنے میں ناکام ہو گیا۔ براہ کرم اپنا SD کارڈ چیک کریں۔</string>
+</resources>

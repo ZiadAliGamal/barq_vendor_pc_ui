@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqSimAppDialogOverlay",
+    product_specific: true,
+}

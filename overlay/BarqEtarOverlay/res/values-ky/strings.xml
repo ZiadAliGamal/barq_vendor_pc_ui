@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">Тастыктама кошуу</string>
+    <string name="accessibility_add_reminder">Эскертме кошуу</string>
+    <string name="accessibility_all_day">Күнүгө</string>
+    <string name="accessibility_pick_end_date">Качан аяктайт</string>
+    <string name="accessibility_pick_end_time">Качан аяктайт:</string>
+    <string name="accessibility_pick_recurrence">Кайталоо</string>
+    <string name="accessibility_pick_start_date">Баштоо күнү</string>
+    <string name="accessibility_pick_start_time">Качан башталат:</string>
+    <string name="accessibility_pick_time_zone">Убакыт алкагы</string>
+    <string name="accessibility_reminder_privacy">Купуялык</string>
+    <string name="accessibility_reminder_showmeas">Жөндөм катары көрсөтүү</string>
+    <string name="accessibility_reminder_time">Эскертме убакыты</string>
+    <string name="accessibility_reminder_type">Эскертме түрү</string>
+    <string name="accessibility_remove_attendee">Тапшырманы өчүрүү</string>
+    <string name="accessibility_remove_reminder">Аккаунтту алып салуу</string>
+    <string name="acessibility_recurrence_choose_end_date_description">Акыркы күнү өзгөртүлдү</string>
+    <string name="acessibility_selected_marker_description">Тандалган иш-чара</string>
+    <string name="add_calendar">Жылнаама кошуу</string>
+    <string name="after_start_of_event">Иш-чара башталгандан кийин</string>
+    <string name="agenda_today">Бүгүн, %1$s</string>
+    <string name="agenda_tomorrow">Эртең, %1$s</string>
+    <string name="agenda_view">Уруксат берүү</string>
+    <string name="agenda_yesterday">Кечээки күнкү саат %1$s</string>
+    <string name="alert_title">Жылнаама билдирмелери</string>
+    <string name="app_copyright">© 2015-%1$s. Port-%1$s түзмөгү. © Android коду</string>
+    <string name="app_label">Жылнаама</string>
+    <string name="authors">Авторлар</string>
+    <string name="cal_export_calendar_summary">Жылнаамадагы бардык окуяларды файлга экспорттоо</string>
+    <string name="cal_export_calendar_title">Жылнааманы экспорттоо</string>
+    <string name="cal_export_error">Кулпуланган иш-чара</string>
+    <string name="cal_export_event_title">Уруксатти экспорттоо</string>
+    <string name="cal_export_select_calendar_title">Кубатталуу үчүн календарды тандаңыз</string>
+    <string name="cal_export_succ_msg">Иш-чара ийгиликтүү экспортталды</string>
+    <string name="cal_export_success">Иш-чара ийгиликтүү экспортталды</string>
+    <string name="cal_import_error_date_msg">Тапшырылган күнү белгисиз: %s</string>
+    <string name="cal_import_error_msg">Жылнаамага импорттау жок</string>
+    <string name="cal_import_error_time_zone_msg">Убакыт алкагы берилген жок: %s</string>
+    <string name="cal_import_menu_title">Өтмөктү импорттау</string>
+    <string name="cal_nothing_to_import">Кошумча эч нерсе</string>
+    <string name="cal_pick_ics">Импорттоо үчүн файлды тандаңыз</string>
+    <string name="cal_share_intent_title">Иш-чараны жөнөтүү:</string>
+    <string name="calendar_color_picker_dialog_title">Жылнаама</string>
+    <string name="calendar_permission_not_granted">Шайкештирилген уруксаттар жокко чыгарылды, аларды параметрлер колдонмосунан түзөтүү мүмкүнчүлүгүн берет</string>
+    <string name="calendar_refresh">Жаңыртуу</string>
+    <string name="calendar_square_color_picker_description">Түс тандагыч</string>
+    <string name="calendars">Жылнаамалар</string>
+    <string name="call_label">Чалуу</string>
+    <string name="cancel">Жокко чыгаруу</string>
+    <string name="change_response_title">Жоопту өзгөртүү</string>
+    <string name="changelog">Өзгөртүү</string>
+    <string name="chips_action_cancel">Жокко чыгаруу</string>
+    <string name="choose_event_color_label">Иш-чаранын түсүн тандоо</string>
+    <string name="color_picker_default_title">Түс тандоо</string>
+    <string name="color_swatch_description">Түс: %1$d</string>
+    <string name="copy_db">Маалыматты жөнөтүү</string>
+    <string name="create_event_dialog_save">Сактоо</string>
+    <string name="creating_event">Иш-чара түзүлдү.</string>
+    <string name="creating_event_with_guest">Чалуулар жөнөтүлөт.</string>
+    <string name="custom">Өзгөчө (фондо өзгөрбөйт)</string>
+    <string name="custom_reminder_label">Өзгөчө…</string>
+    <string name="custom_reminder_title">Эскертме убакытын тууралоо</string>
+    <string name="day_view">Күн</string>
+    <string name="day_view_new_event_hint">+ жаңы иш-чара</string>
+    <string name="default_start_last">Мурун колдонулган көрүнүш</string>
+    <string name="default_start_title">Демейки көрүнүш</string>
+    <string name="delete_label">Өчүрүү</string>
+    <string name="delete_recurring_event_title">%s өчүрүлсүнбү?</string>
+    <string name="delete_this_event_title">Бул иш-чара өчүрүлсүнбү?</string>
+    <string name="directory_searching_fmt">%s изделүүдө…</string>
+    <string name="discard">Жоюу</string>
+    <string name="discard_event_changes">Өзгөрүүлөрдү өчүрөсүзбү?</string>
+    <string name="discard_label">Жокко чыгаруу</string>
+    <string name="dismiss_all_label">Баарын жабуу</string>
+    <string name="display_location">Жайгашкан жерди көрсөтүү</string>
+    <string name="display_options">Көрүнүш параметрлери</string>
+    <string name="display_time">Убакыт</string>
+    <string name="does_not_repeat">Бир убакытка таандык иш-чара</string>
+    <string name="duplicate_label">Көчүрмөлөө</string>
+    <string name="edit_event_all_day_label">Күнү бою</string>
+    <string name="edit_event_calendar_label">Жылнаама</string>
+    <string name="edit_event_label">Чоо-жайы</string>
+    <string name="edit_label">Өзгөртүү</string>
+    <string name="email_guests_label">Электрондук почта</string>
+    <string name="email_organizer_label">Электрондук почтаны түзөтүү</string>
+    <string name="email_picker_label">Электрондук почта менен</string>
+    <string name="empty_event">Тапшырылган жок.</string>
+    <string name="endByDate">; %s чейин</string>
+    <string name="error_generating_ics">Бөлүшүүдө маселелер ачылды</string>
+    <string name="event_color_picker_dialog_title">Иш-чаранын түсү</string>
+    <string name="event_color_set_to_default">Демейки календардын түсүн коюу</string>
+    <string name="event_create">Жаңы иш такта</string>
+    <string name="event_delete">Иш-чараны өчүрүү</string>
+    <string name="event_edit">Иш-чараны түзөтүү</string>
+    <string name="event_info_organizer">Уюм:</string>
+    <string name="event_info_reminders_label">Эстеткичтер</string>
+    <string name="event_info_title">Иш-чараны көрүү</string>
+    <string name="event_info_title_invite">Шайкештирүү</string>
+    <string name="event_not_found">Иш-чара табылган жок.</string>
+    <string name="event_status_canceled">Жокко чыгарылды</string>
+    <string name="event_status_confirmed">Ырасталды</string>
+    <string name="event_status_label">Абал</string>
+    <string name="event_status_none">Шайкеши жок</string>
+    <string name="event_status_tentative">Аккаунт</string>
+    <string name="event_view">Иш-чараны көрүү</string>
+    <string name="every_weekday">Жыл сайын (Mon/Fri)</string>
+    <string name="fifteen_minutes">15 мүнөт</string>
+    <string name="five_days">5 күн</string>
+    <string name="foreground_notification_channel_description">Ички шайкештирүү үчүн билдирмелер талап кылынат. Бул kanalду коопсуз жашыра аласыз.</string>
+    <string name="foreground_notification_channel_name">Фондук тапшырмалар</string>
+    <string name="foreground_notification_title">Жаңы эскертмелерди текшерүү…</string>
+    <string name="four_days">4 күн</string>
+    <string name="gadget_no_events">Келе турган календарь иш-чаралары жок</string>
+    <string name="goto_date">Аткарылууда…</string>
+    <string name="goto_today">Бүгүн</string>
+    <string name="hide_controls">Башкаруу элементтерин жашыруу</string>
+    <string name="hint_attendees">Конокдор</string>
+    <string name="hint_description">Учкай маалымат</string>
+    <string name="hint_what">Иш-чаранын аталышы</string>
+    <string name="hint_where">Жайгашкан жер</string>
+    <string name="license">Уруксаттама</string>
+    <string name="loading">Жүктөлүүдө…</string>
+    <string name="map_label">Карта</string>
+    <string name="maximum_number_of_lines">Иш-чараларда саптардын саны</string>
+    <string name="menu_info">Маалымат</string>
+    <string name="menu_preferences">Параметрлер</string>
+    <string name="modify_all">Тизмедеги бардык окуяларды өзгөртүү</string>
+    <string name="modify_all_following">Бул жана келечектеги бардык окуяларды өзгөртүү</string>
+    <string name="modify_event">Бул иш-чараны гана өзгөртүү</string>
+    <string name="month_view">Ай</string>
+    <string name="month_widget_description">Учурдагы айдагы иш-чараларды көрсөтүү</string>
+    <string name="month_widget_label">Жылнаама</string>
+    <string name="monthly">Ай сайын</string>
+    <string name="mtrl_button_collapsed_content_description">Жыйыштырылды</string>
+    <string name="mtrl_button_expanded_content_description">Жайылып көрсөтүлдү</string>
+    <string name="mtrl_button_overflow_icon_content_description">Кошумча меню</string>
+    <string name="nav_rail_collapsed_a11y_label">Жыйыштырылды</string>
+    <string name="nav_rail_expanded_a11y_label">Жайылып көрсөтүлдү</string>
+    <string name="new_event_dialog_label">Жаңы иш такта</string>
+    <string name="new_event_dialog_option">Жаңы иш такта</string>
+    <string name="no_calendars_found">Бир аздан кийин түзмөгүңүзгө бир календарды кошуңуз</string>
+    <string name="no_map">Карталар орнотулган эмес</string>
+    <string name="no_reminder_label">Жок</string>
+    <string name="no_snooze_label">Жок</string>
+    <string name="no_syncable_calendars">Жылнаамалар жок</string>
+    <string name="no_title_label">(Аталышы жок)</string>
+    <string name="offline_account_name">Офлайн календары</string>
+    <string name="one_and_a_half_hours">1.5 саат</string>
+    <string name="one_hour">1 саат</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">Демейки кечигүүнү ар дайым колдонуңуз</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">Аккаунтуңуздан кечигүүнү сураныңыз</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Аккаунтуңуздан кечигүүнү сураныңыз</string>
+    <string name="preferences_alerts_popup_title">Кошумча билдирме</string>
+    <string name="preferences_alerts_ringtone_title">Үн</string>
+    <string name="preferences_alerts_title">Билдирмелер</string>
+    <string name="preferences_alerts_vibrateWhen_title">Дирилдейт</string>
+    <string name="preferences_black_theme">Кара</string>
+    <string name="preferences_build_version">Колдонмонун версиясы</string>
+    <string name="preferences_calendar_account">%1$s аккаунту</string>
+    <string name="preferences_calendar_account_local">Офлайн календары</string>
+    <string name="preferences_calendar_color">Түстүү</string>
+    <string name="preferences_calendar_color_warning_button">Тышкы экран</string>
+    <string name="preferences_calendar_color_warning_message">Жылнаама кайра шайкештирилгенде, түстү өзгөртө алат. DAVx5 календарынын өңү өчүрүлөт.</string>
+    <string name="preferences_calendar_color_warning_title">Эскертүү</string>
+    <string name="preferences_calendar_configure_account">Жылнаама %1$s</string>
+    <string name="preferences_calendar_delete">Жылнааманы өчүрүү</string>
+    <string name="preferences_calendar_delete_cancel">Жокко чыгаруу</string>
+    <string name="preferences_calendar_delete_delete">Жылнааманы өчүрүү</string>
+    <string name="preferences_calendar_delete_message">Бул календарды чын эле өчүрөсүзбү?</string>
+    <string name="preferences_calendar_display_name">Аталышын өзгөртүү</string>
+    <string name="preferences_calendar_info_category">Жылнаама жөнүндө маалымат</string>
+    <string name="preferences_calendar_no_display_name">Аталышы жок календар</string>
+    <string name="preferences_calendar_number_of_events">%1$d иш-чара</string>
+    <string name="preferences_calendar_synchronize">Бул календарды шайкештирүү</string>
+    <string name="preferences_calendar_visible">Иш-чараларды көрсөтүү</string>
+    <string name="preferences_clear_search_history_summary">Жүктөлгөн издөөлөрүңүздү алып салуу</string>
+    <string name="preferences_clear_search_history_title">Издөө таржымалын тазалоо</string>
+    <string name="preferences_color">Негизги түс</string>
+    <string name="preferences_color_pick">Негизги түс</string>
+    <string name="preferences_dark_theme">Караңгы</string>
+    <string name="preferences_days_per_week_dialog">Жума сайын</string>
+    <string name="preferences_days_per_week_title">Жума сайын</string>
+    <string name="preferences_default_event_duration_title">Демейки иш-чара</string>
+    <string name="preferences_default_reminder_dialog">Демейки эскертүү убакыты</string>
+    <string name="preferences_default_reminder_title">Демейки эскертүү убакыты</string>
+    <string name="preferences_default_snooze_delay_dialog">Демейки серепчи</string>
+    <string name="preferences_default_snooze_delay_title">Демейки серептөө убакыты</string>
+    <string name="preferences_do_not_check_battery_optimization">Батареянын оптималдуулугу текшерилмесін</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">Өзүңүзгө коркунуч туулсун! Билдирмелер мындан ары иштебейт, виджеттер жаңыртылбайт. Арипти иштетесизби, суралбайсыз.</string>
+    <string name="preferences_experimental_category">Сынамык</string>
+    <string name="preferences_general_title">Жылнааманы көрүү параметри</string>
+    <string name="preferences_hide_declined_title">Уруксат берилбейт</string>
+    <string name="preferences_home_tz_title">Үйдөгү убакыт аймагы</string>
+    <string name="preferences_issues">Билдирмелер</string>
+    <string name="preferences_light_theme">Жеңил</string>
+    <string name="preferences_list_add_offline">Офлайн календары кошуу</string>
+    <string name="preferences_list_add_offline_button">Жылнаама кошуу</string>
+    <string name="preferences_list_add_offline_cancel">Жокко чыгаруу</string>
+    <string name="preferences_list_add_offline_error_empty">Жылнааманын аталышын киргизиңиз!</string>
+    <string name="preferences_list_add_offline_message">Офлайн календары булут кызматына жана компьютериңизде гана жеткиликтүү эмес.</string>
+    <string name="preferences_list_add_offline_name">Аты-жөнү</string>
+    <string name="preferences_list_add_offline_title">Офлайн календары кошуу</string>
+    <string name="preferences_list_add_remote">CalDAV календарын кошуу</string>
+    <string name="preferences_list_add_remote_etesync">EteSync календарын кошуу</string>
+    <string name="preferences_list_calendar_summary_invisible">Иш-чаралар көрсөтүлбөйт</string>
+    <string name="preferences_list_calendar_summary_sync_off">Кыскартылган жок</string>
+    <string name="preferences_list_general">Жалпы параметрлер</string>
+    <string name="preferences_manage_notifications">Билдирмелерди тескөө</string>
+    <string name="preferences_menu_about">Ear жөнүндө</string>
+    <string name="preferences_menu_about_lineage">Жылнаама жөнүндө</string>
+    <string name="preferences_month_view_landscape">Ай ыкчам баскычы (Landcape)</string>
+    <string name="preferences_month_view_portrait">Ай ыкчам көрүнүшү (топ)</string>
+    <string name="preferences_pure_black_night_mode">Таза караңгы түн режими</string>
+    <string name="preferences_real_event_colors">Чыныгы иш-чараны колдонуу</string>
+    <string name="preferences_reminder_title">Билдирмелер жана эскертүүлөр</string>
+    <string name="preferences_reminders_responded_dialog">Аккаунттарды күйгүзүү</string>
+    <string name="preferences_reminders_responded_label">Аккаунттарды күйгүзүү</string>
+    <string name="preferences_show_week_num_title">Апта номерин көрсөтүү</string>
+    <string name="preferences_staggered_display_summary">Жүктөлүп алынган иш-чараларды көрсөтүү</string>
+    <string name="preferences_staggered_display_title">Күйгүзүлгөн дисплей</string>
+    <string name="preferences_system_theme">Системанын демейки параметрлери</string>
+    <string name="preferences_theme">Тема</string>
+    <string name="preferences_title">Параметрлер</string>
+    <string name="preferences_use_home_tz_descrip">Убакыт таржымалды жана иш-чараларды үйүңүздө көрсөтүү</string>
+    <string name="preferences_use_home_tz_title">Үйдөгү убакыт алкагын колдонуу</string>
+    <string name="preferences_view_switch_buttons">Куралдар тилкесиндеги баскычтарды көрүү</string>
+    <string name="preferences_view_switch_buttons_summary">Бир айга, апта менен айдын ортосунда которулуу</string>
+    <string name="preferences_week_start_day_dialog">Тапшырма башталат</string>
+    <string name="preferences_week_start_day_title">Тапшырма башталат</string>
+    <string name="presence_label">Жөндөм катары көрсөтүү</string>
+    <string name="privacy_label">Купуялык</string>
+    <string name="quick_response_custom_msg">Өзүңүз жазыңыз…</string>
+    <string name="quick_response_dialog_title">Ыкчам жооп тандоо</string>
+    <string name="quick_response_email_failed">Электрондук почта программасы табылган жок</string>
+    <string name="quick_response_settings">Ыкчам жооп</string>
+    <string name="quick_response_settings_edit_title">Ыкчам жооп</string>
+    <string name="quick_response_settings_summary">Коноктордун демейки жообун түзөтүү</string>
+    <string name="recurrence_end_continously">Түзмөк</string>
+    <string name="recurrence_end_count_label">Бир нече окуя үчүн</string>
+    <string name="recurrence_end_date">%s чейин</string>
+    <string name="recurrence_end_date_label">Бир күнгө чейин</string>
+    <string name="recurrence_month_pattern_by_day">Ай сайын бир күн</string>
+    <string name="reminder_after">%1$s андан кийин</string>
+    <string name="reminder_alarm">Ойготкуч</string>
+    <string name="reminder_before">%1$s мурун</string>
+    <string name="reminder_email">Электрондук почта</string>
+    <string name="reminder_email_suffix">Электрондук почта катары</string>
+    <string name="reminder_notification">Эскертме</string>
+    <string name="reminder_unit_days">Күндөр</string>
+    <string name="reminder_unit_hours">саат</string>
+    <string name="reminder_unit_minutes">Минут</string>
+    <string name="reminder_unit_weeks">апталар</string>
+    <string name="reminders_label">Эскертме кошуу</string>
+    <string name="response_maybe">балким</string>
+    <string name="response_no">Жок</string>
+    <string name="response_yes">Ооба</string>
+    <string name="rsvp_accepted">Ооба, жооп берди.</string>
+    <string name="rsvp_declined">Жооп берилген жок.</string>
+    <string name="rsvp_tentative">Сунушталды.</string>
+    <string name="save_label">Бүттү</string>
+    <string name="saving_event">Иш-чара сакталды.</string>
+    <string name="saving_event_with_guest">Жаңыртуулар жөнөтүлөт.</string>
+    <string name="search">Издөө</string>
+    <string name="search_history_cleared">Издөө таржымалы тазаланды.</string>
+    <string name="search_title">Жылнаамаларды издөө</string>
+    <string name="select_synced_calendars_button">Жылнаамаларды шайкештирүү</string>
+    <string name="seven_days">7 күн</string>
+    <string name="share_label">Бөлүшүү</string>
+    <string name="show_controls">Башкаруу элементтерин көрсөтүү</string>
+    <string name="show_day_view">Күндү көрсөтүү</string>
+    <string name="show_newer_events">%1$s өткөндөн кийин окуяларды көрүү</string>
+    <string name="show_older_events">Өтмөктөрдү %1$s чейин көрүү</string>
+    <string name="show_time_no">Убакыт көрсөтүлбөсүн</string>
+    <string name="show_time_start">Убакыт гана</string>
+    <string name="show_time_start_end">Убакыт баштап бүтөт</string>
+    <string name="show_time_start_end_below">Аккаунттун астындагы убакыт жана бүтүрүү</string>
+    <string name="six_days">6 күн</string>
+    <string name="snooze_delay_dialog_title">Тапшырма коюңуз</string>
+    <string name="snooze_label">Тындыруу</string>
+    <string name="source_code">Булак</string>
+    <string name="template_announce_item_index">%2$s тарыхы %1$s.</string>
+    <string name="thirty_minutes">30 мүнөт</string>
+    <string name="three_days">3 күн</string>
+    <string name="today">Бүгүн</string>
+    <string name="today_at_time_fmt">Бүгүн %s</string>
+    <string name="tomorrow">Эртең</string>
+    <string name="tomorrow_at_time_fmt">Эртең %s</string>
+    <string name="two_days">2 күн</string>
+    <string name="two_hours">2 саат</string>
+    <string name="user_rejected_calendar_write_permission">Жакшы иштетүүгө аппараттык уруксаттар талап кылынат. Кайталап көрүңүз.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Жылнаама туура иштеши үчүн календарды окуп, жазыңыз. Кайталап көрүңүз.</string>
+    <string name="view_event_calendar_label">Жылнаама:</string>
+    <string name="view_event_organizer_label">Уюм:</string>
+    <string name="view_event_response_label">Кошулуудасызбы?</string>
+    <string name="view_settings">Параметрлерди көрүү</string>
+    <string name="visibility_confidential">Сырсөз</string>
+    <string name="visibility_default">Демейки</string>
+    <string name="visibility_private">Жеке</string>
+    <string name="visibility_public">Жалпы</string>
+    <string name="week_start_locale_default">Демейки</string>
+    <string name="week_view">апта</string>
+    <string name="week_widget_description">Учурдагы аптада иш-чаралар жана чоо-жай</string>
+    <string name="week_widget_label">Жылнаама аптасы</string>
+    <string name="when_label">Уруксат</string>
+    <string name="widget_configure_description">Бул виджеттерде көрүнүшү керек болгон календарды тандаңыз:</string>
+    <string name="widget_configure_save">Сактоо</string>
+    <string name="widget_configure_title">Виджеттер</string>
+    <string name="widget_event_overflow">Дагы %d</string>
+    <string name="widget_no_title">(Аталышы жок)</string>
+    <string name="yearly_plain">Жыл сайын</string>
+    <string name="zero_minutes">0 мүнөт</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 иш такта</item>
+        <item quantity="other">%d иш-чаралары</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">1 күн</item>
+        <item quantity="other">%d күн</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">1 иш такта</item>
+        <item quantity="other">%d иш-чара</item>
+    </plurals>
+    <plurals name="Nhours">
+        <item quantity="one">1 саат</item>
+        <item quantity="other">%d саат</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="one">1 мин</item>
+        <item quantity="other">%d мүн.</item>
+    </plurals>
+    <plurals name="Nminutes">
+        <item quantity="one">1 мүнөт</item>
+        <item quantity="other">%d мүнөт</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">1 апта</item>
+        <item quantity="other">%d жума</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">Күнүгө</item>
+        <item quantity="other">%d күн сайын</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">; бир жолу</item>
+        <item quantity="other">; %d убакыт</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">%d өтмөк үчүн</item>
+        <item quantity="other">%d иш тактасы үчүн</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">%d күн сайын</item>
+        <item quantity="other">%d күн сайын</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">%d ай сайын</item>
+        <item quantity="other">%d ай сайын</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">%d жума сайын</item>
+        <item quantity="other">%d жума сайын</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="one">%d жыл сайын</item>
+        <item quantity="other">%d жыл сайын</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">Апта %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">Жума сайын %2$s</item>
+        <item quantity="other">%2$s ичинен %1$d жума</item>
+    </plurals>
+    <string-array name="availability">
+        <item>Бош эмес</item>
+        <item>Жеткиликтүү</item>
+        <item>Аккаунт</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>Күн</item>
+        <item>апта</item>
+        <item>Ай</item>
+        <item>Уруксат берүү</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Бул иш гана</item>
+        <item>Тизмедеги бардык окуялар</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Бул иш гана</item>
+        <item>Бул жана келечектеги окуялар</item>
+        <item>Бардык нерселер</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>Күйгүзүлсө гана</item>
+        <item>Сунушталбаса же жооп берсе,</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>Бир нече мүнөткө кечигүү.</item>
+        <item>10 мүнөткө созулат.</item>
+        <item>Алдыга өтүү жана менсиз баштоо.</item>
+        <item>Кечире албайм. Кайра пландаштырышыбыз керек.</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>PEATIMALY</item>
+        <item>PEAT WEKLY</item>
+        <item>PEAT MONT</item>
+        <item>PEATI</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>Эскертме</item>
+        <item>Электрондук почта</item>
+        <item>Ойготкуч</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Жооп жок</item>
+        <item>Ооба</item>
+        <item>балким</item>
+        <item>Жок</item>
+    </string-array>
+</resources>

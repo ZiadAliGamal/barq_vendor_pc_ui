@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ស្រដៀង គ្នា</string>
+    <string name="bundle1_color_name">កាបូន</string>
+    <string name="bundle2_color_name">ក្រដាស</string>
+    <string name="bundle3_color_name">ព្រះ អាទិត្យ</string>
+    <string name="default_color_name">ធម្មតា</string>
+    <string name="fruit1_color_name">ក្ដារ លាយ ពណ៌ លឿង និង ក្រហម ២</string>
+    <string name="fruit2_color_name">ពណ៌ បៃតង និង ក្ដារ លាយ ពណ៌ ពីរ</string>
+    <string name="fruit3_color_name">ពណ៌ ខៀវ និង ក្ដារ លាយ ពណ៌ ពីរ</string>
+    <string name="fruit4_color_name">ក្ដារ លាយ ពណ៌ ស្វាយ និង ពណ៌ ពីរ ពណ៌</string>
+    <string name="fruit5_color_name">ពណ៌ ទឹកក្រូច និង ក្ដារ លាយ ពណ៌ ពីរ</string>
+    <string name="indigo_color_name">ទឹកប៊ិក</string>
+    <string name="jade_color_name">ថ្ម</string>
+    <string name="lemongrass_color_name">ត្បាល់ បុក</string>
+    <string name="moonstone_color_name">ព្រះចន្ទ</string>
+    <string name="obsidian_color_name">ពណ៌ស៊ីម</string>
+    <string name="peony_color_name">វែង</string>
+    <string name="porcelain_color_name">ប៉ប៉ត</string>
+    <string name="red_color_name">ពណ៌ ក្រហម</string>
+    <string name="wht_color_name">អ័ព្វ</string>
+</resources>

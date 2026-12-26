@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Altris opzions</string>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_activity_chooser_view_see_all">Viôt dut</string>
+    <string name="abc_activitychooserview_choose_application">Sielç une aplicazion</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="abc_slice_more">Altri</string>
+    <string name="abc_slice_permission_allow">Permet</string>
+    <string name="abc_slice_permission_deny">Dinee</string>
+    <string name="bottomsheet_state_collapsed">Strenzût</string>
+    <string name="bottomsheet_state_expanded">Slargjât</string>
+    <string name="call_notification_answer_action">Rispuint</string>
+    <string name="call_notification_decline_action">Refude</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menù di overflow</string>
+    <string name="material_slider_value">Valore</string>
+    <string name="mtrl_button_collapsed_content_description">Strenzût</string>
+    <string name="mtrl_button_expanded_content_description">Slargjât</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menù di overflow</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="mtrl_picker_cancel">Anule</string>
+    <string name="mtrl_picker_save">Salve</string>
+    <string name="mtrl_timepicker_cancel">Anule</string>
+    <string name="nav_rail_collapsed_a11y_label">Strenzût</string>
+    <string name="nav_rail_expanded_a11y_label">Slargjât</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="search_menu_title">Cîr</string>
+    <string name="searchview_navigation_content_description">Indaûr</string>
+</resources>

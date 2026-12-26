@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_up_description">بڕۆ بەرەو سەرەوە</string>
+    <string name="abc_action_mode_done">تەواو</string>
+    <string name="abc_capital_off">ناچالاک</string>
+    <string name="abc_capital_on">چالاک</string>
+    <string name="abc_menu_delete_shortcut_label">سڕینەوە</string>
+    <string name="abc_menu_enter_shortcut_label">چوونەژوورەوە</string>
+    <string name="abc_menu_space_shortcut_label">بۆشایی</string>
+    <string name="abc_search_hint">گەڕان…</string>
+    <string name="abc_searchview_description_clear">سڕینەوەی دەقی گەڕان</string>
+    <string name="abc_searchview_description_search">گەڕان</string>
+    <string name="abc_searchview_description_submit">ناردنی داواکاری</string>
+    <string name="abc_searchview_description_voice">گەڕانی دەنگی</string>
+    <string name="abc_toolbar_collapse_description">کۆکردنەوە</string>
+    <string name="bottomsheet_action_collapse">کۆکردنەوە</string>
+    <string name="bottomsheet_action_expand">بڵاوکردنەوە</string>
+    <string name="bottomsheet_drag_handle_content_description">دەسکی کێشان</string>
+    <string name="clear_text_end_icon_content_description">پاککردنەوەی دەق</string>
+    <string name="error_icon_content_description">هەڵە</string>
+    <string name="file_operation_rejected_m3">فرمانەکە پاڵپشتی ناکرێت</string>
+    <string name="m3_loading_indicator_content_description">باردەکرێت</string>
+    <string name="mtrl_checkbox_state_description_checked">دیاریکراوە</string>
+    <string name="mtrl_checkbox_state_description_unchecked">دیاری نەکراوە</string>
+    <string name="mtrl_chip_close_icon_content_description">سڕینەوەی %1$s</string>
+    <string name="password_toggle_content_description">پیشاندانی تێپەڕەوشە</string>
+</resources>

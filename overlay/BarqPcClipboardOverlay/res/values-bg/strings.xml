@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Буферна памет</string>
+    <string name="back">Назад</string>
+    <string name="clear_all">Изчистване на всички</string>
+    <string name="copied">Копиран. Поставете го с Ctrl+V.</string>
+    <string name="empty_hint">Копирайте текст или изображение и се показва тук.</string>
+    <string name="empty_title">Нищо не е копирано още</string>
+    <string name="history_size">Размер на историята на клипборда</string>
+    <string name="history_size_hint">По-старите елементи се отстраняват, когато историята е пълна.</string>
+    <string name="history_size_items">%1$d елемента</string>
+    <string name="image">Изображение</string>
+    <string name="panel_title">Буферна памет</string>
+    <string name="remove">Премахване</string>
+    <string name="settings">Настройки</string>
+</resources>

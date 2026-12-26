@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Skupljeno</string>
+    <string name="mtrl_button_expanded_content_description">Prošireno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Preklopni meni</string>
+    <string name="nav_rail_collapsed_a11y_label">Skupljeno</string>
+    <string name="nav_rail_expanded_a11y_label">Prošireno</string>
+</resources>

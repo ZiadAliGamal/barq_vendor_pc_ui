@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Pristup pravima</string>
+    <string name="action_back">Nazad</string>
+    <string name="action_cancel">Otkaži</string>
+    <string name="action_copy">Kopiraj</string>
+    <string name="action_disconnect">Prekini vezu</string>
+    <string name="action_save">Sačuvaj</string>
+    <string name="app_name">Udaljena radna površina</string>
+    <string name="channel_connected">Udaljene radne površine</string>
+    <string name="channel_listening">Daljinski desktop je uključen</string>
+    <string name="client_unknown">Nepoznata adresa</string>
+    <string name="client_user">Kao %1$s</string>
+    <string name="clients_none">Niko nije povezan.</string>
+    <string name="clients_title">Povezano je sada</string>
+    <string name="connect_no_network">Ovaj računar nije povezan sa mrežom.</string>
+    <string name="connect_text">U udaljenoj aplikaciji za računare na drugom računaru unesite jednu od ovih adresa, zatim korisnika i lozinku ispod.</string>
+    <string name="connect_title">Kako se povezati</string>
+    <string name="label_address">Adresa</string>
+    <string name="label_password">Lozinka</string>
+    <string name="label_password_again">Lozinka ponovo</string>
+    <string name="label_port">Port</string>
+    <string name="label_user">Korisnik</string>
+    <string name="notification_connected">Neko koristi ovaj računar na daljinu</string>
+    <string name="notification_no_network">Čeka se mreža</string>
+    <string name="notification_on">Daljinski desktop je uključen</string>
+    <string name="notification_on_text">Povezivanje na profil %1$s</string>
+    <string name="password_not_set">Nije podešeno. Podesite jedan da biste uključili udaljenu radnu površinu.</string>
+    <string name="password_set">Podesi</string>
+    <string name="password_text">Koristite bar %1$d znakove. Svako sa ovom lozinkom i adresom može da koristi ovaj računar.</string>
+    <string name="password_title">Lozinka za daljinski pristup</string>
+    <string name="password_yours">Onaj koji ste podesili za daljinski pristup</string>
+    <string name="status_connected">Neko je sada povezan.</string>
+    <string name="status_failed">Nisam mogao da uključim. Probajte drugi port.</string>
+    <string name="status_listening">Čeka se veza.</string>
+    <string name="status_off">Isključeno. Ostali računari ne mogu da se povežu.</string>
+    <string name="status_starting">Uključuje se…</string>
+    <string name="switch_title">Udaljena radna površina</string>
+</resources>

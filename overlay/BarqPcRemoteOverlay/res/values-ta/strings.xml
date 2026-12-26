@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">அணுகல் உரிமைகள்</string>
+    <string name="action_back">பின்செல்</string>
+    <string name="action_cancel">ரத்துசெய்</string>
+    <string name="action_copy">நகலெடு</string>
+    <string name="action_disconnect">துண்டி</string>
+    <string name="action_save">சேமி</string>
+    <string name="app_name">தொலைநிலை டெஸ்க்டாப்</string>
+    <string name="channel_connected">ரிமோட் டெஸ்க்டாப் இணைப்புகள்</string>
+    <string name="channel_listening">ரிமோட் டெஸ்க்டாப் உள்ளது</string>
+    <string name="client_unknown">தெரியாத முகவரி</string>
+    <string name="client_user">%1$s ஆக</string>
+    <string name="clients_none">யாருக்கும் தொடர்பு இல்லை.</string>
+    <string name="clients_title">இப்போது இணைக்கப்பட்டுள்ளது</string>
+    <string name="connect_no_network">இந்த கம்ப்யூட்டர் நெட்வொர்க்குடன் இணைக்கப்படவில்லை.</string>
+    <string name="connect_text">மற்றொரு கணினியில் ரிமோட் டெஸ்க்டாப் பயன்பாட்டில், இந்த முகவரிகளில் ஒன்றைத் தட்டச்சு செய்யுங்கள், பின்னர் கீழே உள்ள பயனர் மற்றும் கடவுச்சொல்.</string>
+    <string name="connect_title">எப்படி இணைப்பது</string>
+    <string name="label_address">முகவரி</string>
+    <string name="label_password">கடவுச்சொல்</string>
+    <string name="label_password_again">கடவுச்சொல் மீண்டும்</string>
+    <string name="label_port">போர்ட்</string>
+    <string name="label_user">பயனர்</string>
+    <string name="notification_connected">யாரோ இந்த கணினியை தொலைதூரத்தில் பயன்படுத்துகிறார்கள்</string>
+    <string name="notification_no_network">வலையமைப்புக்காகக் காத்திரு</string>
+    <string name="notification_on">ரிமோட் டெஸ்க்டாப் உள்ளது</string>
+    <string name="notification_on_text">%1$s உடன் இணை</string>
+    <string name="password_not_set">அமைக்கப்படவில்லை. ரிமோட் டெஸ்க்டாப்பை இயக்க ஒன்றை அமைக்கவும்.</string>
+    <string name="password_set">அமை</string>
+    <string name="password_text">குறைந்தபட்சம் %1$d எழுத்துக்களைப் பயன்படுத்துங்கள். இந்த கடவுச்சொல் மற்றும் முகவரியைக் கொண்ட எவரும் இந்த கணினியைப் பயன்படுத்தலாம்.</string>
+    <string name="password_title">தொலைநிலை அணுகலுக்கான கடவுச்சொல்</string>
+    <string name="password_yours">தொலைநிலை அணுகலுக்கு நீங்கள் அமைத்துள்ள ஒன்று</string>
+    <string name="status_connected">இப்போது யாரோ ஒருவர் இணைக்கப்பட்டுள்ளார்.</string>
+    <string name="status_failed">ஆன் செய்ய முடியவில்லை. மற்றொரு போர்ட்டை முயலவும்.</string>
+    <string name="status_listening">இணைப்புக்காகக் காத்திருக்கிறது.</string>
+    <string name="status_off">ஆஃப். பிற கணினிகள் இணைக்க முடியாது</string>
+    <string name="status_starting">… ஐ இயக்குகிறது</string>
+    <string name="switch_title">தொலைநிலை டெஸ்க்டாப்</string>
+</resources>

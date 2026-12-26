@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Salli \"microG Companion\" asentaa sovelluksia, jotka on ladattu \"%1$s\"</string>
+    <string name="app_install_needs_permissions_title">Sovellusten asennusohjelma</string>
+    <string name="app_install_not_remind_again">Säilytä tämä valinta äläkä kysy uudelleen</string>
+    <string name="app_install_permission_allowed">Salli</string>
+    <string name="app_install_refuse_permission_remind">Jos kieltäydyt, sovelluksen asennus epäonnistuu.</string>
+    <string name="app_install_refuse_permission_remind_sub">Voit muokata käyttöoikeusoikeuksia milloin tahansa microG-palveluasetuksissa.</string>
+    <string name="billing_permission_desc">Sallii käyttäjän ostaa kohteita Google Playn kautta tästä sovelluksesta.</string>
+    <string name="billing_permission_label">Google Playn laskutuspalvelu</string>
+    <string name="download_notification_attachment_file">Lisätiedostot: %s</string>
+    <string name="error_retry">Yritä uudelleen</string>
+    <string name="installer_dependency_noun">Tarvittavat komponentit %s</string>
+    <string name="installer_notification_channel_description">Näyttää sovelluksen ja komponentin asennuksen edistymisen, menestyksen ja epäonnistumisen viestit.</string>
+    <string name="installer_notification_channel_name">Sovellusten ja komponenttien asennus</string>
+    <string name="installer_notification_progress_commiting">Asennetaan \"%s\"</string>
+    <string name="installer_notification_progress_complete">Asennettu \"%s\"</string>
+    <string name="installer_notification_progress_downloading">Ladataan %s</string>
+    <string name="installer_notification_progress_failed">\"%s\" epäonnistui</string>
+    <string name="installer_notification_progress_splitinstall_click_install">Asenna komponentit napsauttamalla %s</string>
+    <string name="installer_notification_progress_splitinstall_commiting">Pakollisten komponenttien asentaminen %s</string>
+    <string name="installer_notification_progress_splitinstall_downloading">Ladataan vaaditut komponentit %s</string>
+    <string name="license_notification_body">Jos sovellus käyttäytyy huonosti, kirjaudu sisään Google-tilille, jolla olet ostanut sovelluksen.</string>
+    <string name="vending_activity_name">Työsovelluskauppa</string>
+    <string name="vending_overview_enterprise_no_apps_available">Järjestelmänvalvojasi ei ole asettanut sovelluksia saataville.</string>
+    <string name="vending_overview_enterprise_no_apps_available_wait">Työprofiilin määrittämisen jälkeen voi kestää muutaman tunnin, ennen kuin sovellukset ovat ladattavissa.</string>
+    <string name="vending_overview_enterprise_row_mandatory">Asennus vaaditaan</string>
+    <string name="vending_overview_enterprise_row_mandatory_hint">Järjestelmänvalvoja edellyttää, että nämä sovellukset asennetaan hallittuun profiiliin.</string>
+    <string name="vending_overview_enterprise_row_mandatory_missing_hint">Laitteelta puuttuu järjestelmänvalvojan valitsemia pakollisia sovelluksia.</string>
+    <string name="vending_overview_enterprise_row_offered">Käytettävissä olevat sovellukset</string>
+    <string name="vending_overview_enterprise_row_offered_hint">Nämä ovat kaikki yrityksesi tarjoamia sovelluksia.</string>
+    <string name="vending_overview_row_action_install">Asenna</string>
+    <string name="vending_overview_row_action_uninstall">Poista</string>
+    <string name="vending_overview_row_action_update">Muuta</string>
+    <string name="vending_overview_row_installed">Asennetut sovellukset</string>
+    <string name="vending_overview_row_update_available">Päivitys saatavilla</string>
+</resources>

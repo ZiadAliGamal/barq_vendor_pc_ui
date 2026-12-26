@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Appinformation</string>
+    <string name="action_key_mapper">Tangentbordsmappning för spel</string>
+    <string name="action_play">Spela upp</string>
+    <string name="action_uninstall">Avinstallera</string>
+    <string name="app_name">Spel</string>
+    <string name="cannot_open">%1$s kunde inte öppnas.</string>
+    <string name="channel_notices">Sparade inspelningar</string>
+    <string name="channel_recording">Inspelning av de sista stunderna pågår</string>
+    <string name="empty_library">Inga spel ännu. Spel som du installerar från Play Store eller i en Linux-behållare visas här.</string>
+    <string name="empty_search">Inget spel matchar %1$s.</string>
+    <string name="hint_options">Alternativ</string>
+    <string name="hint_search">Sök</string>
+    <string name="length_minutes">%1$d minuter</string>
+    <string name="length_seconds">%1$d sekunder</string>
+    <string name="replay_chip_off">Inspelning av de sista ögonblicken</string>
+    <string name="replay_chip_on">Inspelning av de sista ögonblicken</string>
+    <string name="replay_failed">Spela upp igen. Aktivera igen för att fortsätta spela in.</string>
+    <string name="replay_length">Längd</string>
+    <string name="replay_length_capped">Det fria minnet i den här resolutionen tillåter upp till %1$s, så återspelet håller %1$s.</string>
+    <string name="replay_length_custom">Annan längd (1:30 eller 1,5)</string>
+    <string name="replay_length_min">Det kortaste återspelet är %1$d sekunder.</string>
+    <string name="replay_length_wrong">Skriv minuter och sekunder, typ 1:30, eller minuter, ungefär 1,5.</string>
+    <string name="replay_max_length">Vid den här upplösningen kan reprisspelet hålla upp till %1$s.</string>
+    <string name="replay_no_encoder">Återuppspelning behöver grafikkortets videokodare, som den här datorn inte har eller har inaktiverat.</string>
+    <string name="replay_recording_text">Behåller den sista %1$s.</string>
+    <string name="replay_recording_title">Inspelning av de sista stunderna är på</string>
+    <string name="replay_resolution">Upplösning</string>
+    <string name="replay_restarted">Returspelet började om med de nya inställningarna.</string>
+    <string name="replay_save">Spara inspelningen</string>
+    <string name="replay_save_failed">Repris kunde inte sparas. Försök igen.</string>
+    <string name="replay_saved">Spela upp sparat i Filmer/Återspel.</string>
+    <string name="replay_status_off">Inspelningen av de sista stunderna är av.</string>
+    <string name="replay_status_recording">Spela upp den igen. Spara den härifrån eller från aviseringen.</string>
+    <string name="replay_summary">Håller de sista ögonblicken på skärmen och ljudet redo att spara i Filmer/Respel.</string>
+    <string name="replay_title">Inspelning av de sista stunderna</string>
+    <string name="replay_turn_off">Inaktivera</string>
+    <string name="replay_turn_on">Aktivera</string>
+    <string name="resolution_screen">Skärm</string>
+    <string name="search_hint">Spelnamn</string>
+    <string name="shelf_android">Android-spel</string>
+    <string name="shelf_linux">Linuxspel</string>
+</resources>

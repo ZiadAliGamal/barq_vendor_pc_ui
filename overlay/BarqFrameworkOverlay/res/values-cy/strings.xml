@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_system_action_menu_label">Dewislen</string>
+    <string name="app_lock_permission_review_continue_button">Parhau</string>
+    <string name="bg_user_sound_notification_button_mute">Distewi</string>
+    <string name="bg_user_sound_notification_button_switch_user">Newid y defnyddiwr</string>
+    <string name="global_action_feedback">Adborth</string>
+    <string name="global_action_unrestricted_lock">Clo</string>
+    <string name="keyboard_shortcut_group_applications_email">Ebost</string>
+    <string name="keyboard_shortcut_group_applications_maps">Mapiau</string>
+    <string name="keyboard_shortcut_group_applications_music">Cerddoriaeth</string>
+    <string name="mouse_keys_feature_name">Bysellau llygoden</string>
+    <string name="news_notification_channel_label">Newyddion</string>
+    <string name="open_app_name">Agor %1$s</string>
+    <string name="satellite_manual_selection_state_popup_cancel">Mynd yn ôl</string>
+    <string name="social_notification_channel_label">cymdeithasol</string>
+    <string name="unnamed_user_name">Defnyddiwr</string>
+    <string name="usb_apm_usb_plugged_in_when_locked_notification_silence_action_text">Distawrwydd</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Δικαιώματα πρόσβασης</string>
+    <string name="action_back">Πίσω</string>
+    <string name="action_cancel">Ακύρωση</string>
+    <string name="action_copy">Αντιγραφή</string>
+    <string name="action_disconnect">Αποσύνδεση</string>
+    <string name="action_save">Αποθήκευση</string>
+    <string name="app_name">Απομακρυσμένη επιφάνεια εργασίας</string>
+    <string name="channel_connected">Απομακρυσμένες συνδέσεις επιφάνειας εργασίας</string>
+    <string name="channel_listening">Η απομακρυσμένη επιφάνεια εργασίας είναι ενεργή</string>
+    <string name="client_unknown">άγνωστη διεύθυνση</string>
+    <string name="client_user">Όπως %1$s</string>
+    <string name="clients_none">Κανείς δεν είναι συνδεδεμένος.</string>
+    <string name="clients_title">Συνδέθηκε τώρα</string>
+    <string name="connect_no_network">Αυτός ο υπολογιστής δεν είναι συνδεδεμένος σε δίκτυο.</string>
+    <string name="connect_text">Σε μια εφαρμογή απομακρυσμένης επιφάνειας εργασίας στον άλλο υπολογιστή, πληκτρολογήστε μια από αυτές τις διευθύνσεις, έπειτα τον παρακάτω χρήστη και τον κωδικό πρόσβασης.</string>
+    <string name="connect_title">Τρόπος σύνδεσης</string>
+    <string name="label_address">Διεύθυνση</string>
+    <string name="label_password">Κωδικός πρόσβασης</string>
+    <string name="label_password_again">Κωδικός πρόσβασης ξανά</string>
+    <string name="label_port">Θύρα</string>
+    <string name="label_user">Χρήστης</string>
+    <string name="notification_connected">Κάποιος χρησιμοποιεί αυτόν τον υπολογιστή εξ αποστάσεως</string>
+    <string name="notification_no_network">Αναμονή δικτύου</string>
+    <string name="notification_on">Η απομακρυσμένη επιφάνεια εργασίας είναι ενεργή</string>
+    <string name="notification_on_text">Σύνδεση στο προφίλ %1$s</string>
+    <string name="password_not_set">Δεν έχει οριστεί. Ρυθμίστε ένα για να ενεργοποιήσετε την απομακρυσμένη επιφάνεια εργασίας.</string>
+    <string name="password_set">Ορισμός</string>
+    <string name="password_text">Χρησιμοποιήστε τουλάχιστον %1$d χαρακτήρες. Οποιοσδήποτε με αυτόν τον κωδικό πρόσβασης και τη διεύθυνση μπορεί να χρησιμοποιήσει αυτόν τον υπολογιστή.</string>
+    <string name="password_title">Κωδικός πρόσβασης για απομακρυσμένη πρόσβαση</string>
+    <string name="password_yours">Αυτό που ορίσατε για απομακρυσμένη πρόσβαση</string>
+    <string name="status_connected">Κάποιος συνδέεται τώρα.</string>
+    <string name="status_failed">Δεν ήταν δυνατή η ενεργοποίηση. Δοκιμάστε άλλη θύρα.</string>
+    <string name="status_listening">Περιμένω σύνδεση.</string>
+    <string name="status_off">Εκτός λειτουργίας. Δεν μπορούν να συνδεθούν άλλοι υπολογιστές.</string>
+    <string name="status_starting">Ενεργοποίηση…</string>
+    <string name="switch_title">Απομακρυσμένη επιφάνεια εργασίας</string>
+</resources>

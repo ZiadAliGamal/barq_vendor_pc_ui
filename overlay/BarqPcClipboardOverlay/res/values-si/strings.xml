@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">පසුරු පුවරුව</string>
+    <string name="back">ආපසු</string>
+    <string name="clear_all">සියල්ල හිස් කරන්න</string>
+    <string name="copied">පිටපත් කර ඇත. Ctrl+V සමඟ එය අලවන්න.</string>
+    <string name="empty_hint">පෙළ හෝ රූපයක් පිටපත් කර එය මෙහි පෙන්වයි.</string>
+    <string name="empty_title">කිසිවක් තවම පිටපත් කර නැත</string>
+    <string name="history_size">ක්ලිප්බෝඩ් ඉතිහාසයේ ප් රමාණය</string>
+    <string name="history_size_hint">ඉතිහාසය පිරී ඇති විට පැරණි අයිතම ඉවත් කරනු ලැබේ.</string>
+    <string name="history_size_items">අයිතම %1$d</string>
+    <string name="image">රූපය</string>
+    <string name="panel_title">පසුරු පුවරුව</string>
+    <string name="remove">ඉවත් කරන්න</string>
+    <string name="settings">සැකසීම්</string>
+</resources>

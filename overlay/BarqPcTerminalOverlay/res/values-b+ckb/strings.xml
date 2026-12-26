@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">گەڕانەوە</string>
+    <string name="action_cancel">پاشگەزبوونەوە</string>
+    <string name="action_delete">سڕینەوە</string>
+    <string name="action_rename">ناولێنانەوە</string>
+    <string name="action_retry">دووبارە هەوڵ بدەرەوە</string>
+    <string name="action_settings">ڕێکخستنەکان</string>
+    <string name="action_share_with">هاوبەشکردن لەگەڵ %1$s</string>
+    <string name="action_start">دەستپێکردن</string>
+    <string name="action_stop">ڕاگرتن</string>
+    <string name="action_stop_sharing">وەستانی هاوبەشکردن</string>
+    <string name="devices_usb_heading">ئامێرەکان</string>
+    <string name="error_generic">هەڵەیەک ڕوویدا. دووبارە هەوڵ بدەرەوە.</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="install_button">دامەزراندن</string>
+    <string name="menu_copy">کۆپی</string>
+    <string name="menu_paste">لکاندن</string>
+    <string name="menu_select_all">دیاریکردنی هەموو</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="settings_title">ڕێکخستنەکان</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="state_running">کاراکان</string>
+    <string name="state_stopped">وەستێنرا</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="terminal_space">بۆشایی</string>
+</resources>

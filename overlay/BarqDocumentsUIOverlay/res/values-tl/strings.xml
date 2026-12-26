@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Dina-download...</string>
+    <string name="file_operation_rejected_m3">Hindi sinusuportahan ang pagkilos</string>
+    <string name="menu_add_shortcut">Magdagdag ng shortcut</string>
+    <string name="no_results_m3">Walang tumutugmang resulta</string>
+    <string name="sync_error_description_m3">Hindi ma-sync</string>
+    <string name="synced_description_m3">Na-synced</string>
+    <string name="upload_description_m3">Makukuha sa pag-sync</string>
+    <string name="uploading_description_m3">Ina-upload...</string>
+</resources>

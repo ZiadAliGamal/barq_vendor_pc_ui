@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">색상 선택</string>
+    <string name="color_swatch_description">%1$d 색상</string>
+    <string name="color_swatch_description_selected">색상 %1$d 선택됨</string>
+    <string name="mtrl_button_collapsed_content_description">접힘</string>
+    <string name="mtrl_button_expanded_content_description">펼쳐짐</string>
+    <string name="mtrl_button_overflow_icon_content_description">더보기 메뉴</string>
+    <string name="nav_rail_collapsed_a11y_label">접힘</string>
+    <string name="nav_rail_expanded_a11y_label">펼쳐짐</string>
+</resources>

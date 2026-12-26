@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">analog dialog med store tal</string>
+    <string name="clock_bignum_name">Store tal</string>
+    <string name="clock_calligraphy_description">Vising av vareverdiar</string>
+    <string name="clock_calligraphy_name">Kalligrafi</string>
+    <string name="clock_growth_description">Tallister med stikkprøvar</string>
+    <string name="clock_growth_name">Stacil stil</string>
+    <string name="clock_inflate_description">Rundetal</string>
+    <string name="clock_inflate_name">Ballon-stil</string>
+    <string name="clock_metro_description">Digitalar teikna som overgangslinjer</string>
+    <string name="clock_metro_name">Offentleg transport</string>
+    <string name="clock_numoverlap_description">Store grafiske figurar i to fargar</string>
+    <string name="clock_numoverlap_name">Overlapping</string>
+    <string name="clock_weather_description">Tida med dato og vêr</string>
+    <string name="clock_weather_name">Vêret</string>
+</resources>

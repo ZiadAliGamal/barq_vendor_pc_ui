@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_network_permissions_toast">உள்ளூர் நெட்வொர்க்கில் சேவையகங்களுக்கான அணுகலை அனுமதிக்கவும்.</string>
+</resources>

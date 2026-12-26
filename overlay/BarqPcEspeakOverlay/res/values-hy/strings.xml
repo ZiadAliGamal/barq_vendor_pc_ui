@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Ձայները տեղադրված են</string>
+    <string name="current_tts_locale">Կանխադրված ձայն</string>
+    <string name="engine_settings">eSpeak ՏՏ-ի կարգավորումներ</string>
+    <string name="error_message">Չհաջողվեց սկսել eSpeak-ը։</string>
+    <string name="installing_voice_data">Ձայնի տվյալները տեղադրվում են…</string>
+    <string name="loading">Բեռնում, սպասեք…</string>
+    <string name="sample_text">Սա %s-ում տեքստային տեքստի կրկնօրինակն է</string>
+    <string name="set_default_message">eSpeak հավելվածը ձեր կանխադրված տեքստը կարգավորված չէ:</string>
+    <string name="setting_default_pitch">Ձայնի բարձրությունը</string>
+    <string name="setting_default_rate">Խոսքի արագությունը</string>
+    <string name="tts_settings">Ընդհանուր ՏՏ-ի կարգավորումներ</string>
+    <string name="tts_settings_label">eSpeak ՏՏ Կարգավորումներ</string>
+</resources>

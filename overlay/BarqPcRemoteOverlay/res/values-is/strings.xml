@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Réttur til aðgangs</string>
+    <string name="action_back">Til baka</string>
+    <string name="action_cancel">Hætta við</string>
+    <string name="action_copy">Afrita</string>
+    <string name="action_disconnect">Aftengja</string>
+    <string name="action_save">Vista</string>
+    <string name="app_name">Fjarskjáborð</string>
+    <string name="channel_connected">Fjarlægar skjáborðstengingar</string>
+    <string name="channel_listening">Fjartengt skjáborð er á</string>
+    <string name="client_unknown">Óþekkt heimilisfang</string>
+    <string name="client_user">Sem %1$s</string>
+    <string name="clients_none">Enginn er tengdur.</string>
+    <string name="clients_title">Tengdur núna</string>
+    <string name="connect_no_network">Þessi tölva er ekki tengd við netkerfi.</string>
+    <string name="connect_text">Í fjarlægu skjáborðsforriti á hinni tölvunni skaltu slá inn eitt þessara heimilisfönga, síðan notandann og aðgangsorðið hér að neðan.</string>
+    <string name="connect_title">Hvernig á að tengjast</string>
+    <string name="label_address">Heimilisfang</string>
+    <string name="label_password">Aðgangsorð</string>
+    <string name="label_password_again">Lykilorð aftur</string>
+    <string name="label_port">Gátt</string>
+    <string name="label_user">Notandi</string>
+    <string name="notification_connected">Einhver er að nota þessa tölvu sjálfkrafa</string>
+    <string name="notification_no_network">Bíða eftir neti</string>
+    <string name="notification_on">Fjartengt skjáborð er á</string>
+    <string name="notification_on_text">Tengjast %1$s</string>
+    <string name="password_not_set">Ekki stillt. Stilltu einn til að kveikja á ytra skjáborði.</string>
+    <string name="password_set">Velja</string>
+    <string name="password_text">Notaðu að minnsta kosti %1$d-tákn. Allir með þetta aðgangsorð og heimilisfang geta notað þessa tölvu.</string>
+    <string name="password_title">Lykilorð fyrir fjaraðgang</string>
+    <string name="password_yours">Sá sem þú stilltir fyrir fjaraðgang</string>
+    <string name="status_connected">Einhver er tengdur núna.</string>
+    <string name="status_failed">Ekki tókst að kveikja á. Prófaðu aðra höfn.</string>
+    <string name="status_listening">Bíða eftir tengingu.</string>
+    <string name="status_off">Slökkt. Aðrar tölvur geta ekki tengst.</string>
+    <string name="status_starting">Virkjar…</string>
+    <string name="switch_title">Fjarskjáborð</string>
+</resources>

@@ -17,6 +17,23 @@ import org.junit.Test
 
 class CoreTest {
     @Test
+    fun `what the test program says becomes numbers beside Android's`() {
+        fun of(vararg lines: String) = lines.fold(Speeds()) { speeds, line -> speeds.with(line) }
+        val android = of("@single 400", "@multi 1600", "@video 200", "@files yes", "@files 4", "@64 yes", "@opengl slow", "MESA: warning", "@done", "@memory nan", "@start 0")
+        assertEquals(mapOf("files" to Answer.YES, "64" to Answer.YES, "opengl" to Answer.SLOW), android.works)
+        assertEquals(setOf(Measure.SINGLE, Measure.MULTI, Measure.VIDEO, Measure.FILES), android.speeds.keys)
+        val windows = of("@single 200\r", "@multi 3200", "@video 200", "@files 0.04")
+        assertEquals(0.5f, windows.beside(android, Measure.SINGLE)!!, 0.001f)
+        assertNull(windows.beside(android, Measure.MEMORY))
+        // Half as fast in one, twice in another; the many small files do not count.
+        assertEquals(1f, windows.beside(android)!!, 0.001f)
+        assertNull(of("@single 200").beside(android))
+        val all = mapOf(Host.ANDROID to android, Host.WINDOWS to windows)
+        assertEquals(all, SpeedsText.read(SpeedsText.of(all)))
+        assertEquals(emptyMap<Host, Speeds>(), SpeedsText.read(""))
+    }
+
+    @Test
     fun `the script's own lines and apt's percentages are understood, the rest is not`() {
         assertEquals(Line.Step("windows_folder"), Line.of("@step windows_folder\r"))
         assertEquals(Line.Failed("offline"), Line.of("@fail offline"))
@@ -136,6 +153,7 @@ class CoreTest {
         assertEquals(Kind.DEB, Names.kindOf("code_1.99_amd64.deb"))
         assertEquals(Kind.OTHER, Names.kindOf("exe"))
         assertEquals(Kind.MAC, Names.kindOf("Firefox 146.dmg"))
+        assertEquals(Kind.APPIMAGE, Names.kindOf("Shotcut-26.11.AppImage"))
         assertEquals("evil", Names.safe("../../.evil"))
         assertEquals("file", Names.safe("..."))
     }

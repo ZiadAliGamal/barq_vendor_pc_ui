@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analog dial na may malalaking numero</string>
+    <string name="clock_bignum_name">Malalaking numero</string>
+    <string name="clock_calligraphy_description">Mga serif digit ng italiko</string>
+    <string name="clock_calligraphy_name">Calligrapiya</string>
+    <string name="clock_growth_description">Mga matataas na digit na may mga stencil na hiwa</string>
+    <string name="clock_growth_name">I-setcil ang estilo</string>
+    <string name="clock_inflate_description">Mga Round conversion digit</string>
+    <string name="clock_inflate_name">Istilo ng pag-vigate</string>
+    <string name="clock_metro_description">Hinango ang mga digit bilang mga linya ng transit</string>
+    <string name="clock_metro_name">Transportasyon sa publiko</string>
+    <string name="clock_numoverlap_description">Malalaking nakadugtong na digit sa dalawang kulay</string>
+    <string name="clock_numoverlap_name">Labis na Pag-scroll</string>
+    <string name="clock_weather_description">Oras sa petsa at lagay ng panahon</string>
+    <string name="clock_weather_name">Lagay ng Panahon</string>
+</resources>

@@ -23,16 +23,17 @@ sealed interface Opening {
     data object Looking : Opening
 
     /** What it needs is not turned on. */
-    data class Missing(val part: Part, val file: String) : Opening
+    data class Missing(val part: Part, val file: String, val isAppImage: Boolean = false) : Opening
 
-    data class Deb(val fields: Map<String, String>, val isWorking: Boolean = false, val done: Float = 0f) : Opening
+    /** A program for Ubuntu that can be installed. [about] and [version] are only in a .deb. */
+    data class Package(val name: String, val about: String?, val version: String?, val isWorking: Boolean = false, val done: Float = 0f) : Opening
 
     data class Installed(val name: String) : Opening
 
     data class Failed(val reason: String) : Opening
 }
 
-/** Opens a Windows program, or shows what a .deb is and installs it. From Files, from Downloads and from the page of this app. */
+/** Opens a Windows or Mac program, or shows what a .deb or an AppImage is and installs it. From Files, from Downloads and from the page of this app. */
 class OpenActivity : ComponentActivity() {
     private val opening = MutableStateFlow<Opening>(Opening.Looking)
     private var container: Container? = null
@@ -61,12 +62,12 @@ class OpenActivity : ComponentActivity() {
         val kind = Names.kindOf(name)
         val part = when (intent.getStringExtra(EXTRA_PART)?.let(Part::valueOf) ?: kind) {
             Part.MAC, Kind.MAC -> Part.MAC
-            Kind.DEB -> Part.UBUNTU
+            Kind.DEB, Kind.APPIMAGE -> Part.UBUNTU
             else -> Part.WINDOWS
         }
         withContext(Dispatchers.IO) { Setup.look(applicationContext) }
         if (Setup.states.value[part]?.isUsable != true) {
-            opening.value = Opening.Missing(part, name)
+            opening.value = Opening.Missing(part, name, kind == Kind.APPIMAGE)
             return
         }
         val inside = withContext(Dispatchers.IO) {
@@ -79,7 +80,7 @@ class OpenActivity : ComponentActivity() {
             return
         }
         path = inside
-        val failure = runCatching { if (part == Part.UBUNTU) showDeb(its, inside) else openProgram(part, its, inside, name) }.exceptionOrNull() ?: return
+        val failure = runCatching { if (part == Part.UBUNTU) show(its, inside, name, kind) else openProgram(part, its, inside, name) }.exceptionOrNull() ?: return
         opening.value = Opening.Failed((failure as? SetupFailure)?.reason ?: "service")
     }
 
@@ -87,6 +88,7 @@ class OpenActivity : ComponentActivity() {
         withContext(Dispatchers.IO) {
             Containers.start(this@OpenActivity, container.name)
             if (part == Part.WINDOWS) runCatching { Windows.tellSystem(this@OpenActivity, container) }
+            if (part == Part.MAC) runCatching { SystemLook.tellMac(container, SystemLook.of(this@OpenActivity)) }
             if (part == Part.MAC) Containers.open(container.name, listOf("barq-mac", "open", path))
         }
         if (part == Part.WINDOWS) Windows.open(container, "open", path)
@@ -95,19 +97,21 @@ class OpenActivity : ComponentActivity() {
         finish()
     }
 
-    private suspend fun showDeb(container: Container, path: String) {
+    private suspend fun show(container: Container, path: String, name: String, kind: Kind) {
         withContext(Dispatchers.IO) { Containers.start(this@OpenActivity, container.name) }
-        opening.value = Programs.describe(container, path)?.let { Opening.Deb(it) } ?: Opening.Failed("unreadable")
+        opening.value = if (kind == Kind.APPIMAGE) Opening.Package(name.substringBeforeLast('.'), null, null)
+        else Programs.describe(container, path)?.let { Opening.Package(it.getValue("package"), it["about"], it["version"]) } ?: Opening.Failed("unreadable")
     }
 
     private fun install() {
-        val deb = opening.value as? Opening.Deb ?: return
-        val its = container ?: return
+        val its = opening.value as? Opening.Package ?: return
+        val where = container ?: return
         val file = path ?: return
-        opening.value = deb.copy(isWorking = true)
+        opening.value = its.copy(isWorking = true)
         lifecycleScope.launch {
-            val failure = runCatching { Programs.installDeb(applicationContext, its, file) { opening.value = deb.copy(isWorking = true, done = it) } }.exceptionOrNull()
-            opening.value = if (failure == null) Opening.Installed(deb.fields.getValue("package")) else Opening.Failed((failure as? SetupFailure)?.reason ?: "service")
+            val script = if (its.version == null) "appimage" else "deb"
+            val failure = runCatching { Programs.installFile(applicationContext, where, script, file) { opening.value = its.copy(isWorking = true, done = it) } }.exceptionOrNull()
+            opening.value = if (failure == null) Opening.Installed(its.name) else Opening.Failed((failure as? SetupFailure)?.reason ?: "service")
         }
     }
 

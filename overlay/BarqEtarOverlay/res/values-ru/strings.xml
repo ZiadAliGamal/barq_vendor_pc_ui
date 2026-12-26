@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">Выбрать цвет</string>
+    <string name="color_swatch_description">Цвет %1$d</string>
+    <string name="color_swatch_description_selected">Цвет: %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Свернуто</string>
+    <string name="mtrl_button_expanded_content_description">Развернуто</string>
+    <string name="mtrl_button_overflow_icon_content_description">Дополнительное меню</string>
+    <string name="nav_rail_collapsed_a11y_label">Свернуто</string>
+    <string name="nav_rail_expanded_a11y_label">Развернуто</string>
+</resources>

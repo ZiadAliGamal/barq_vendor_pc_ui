@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Se descarcă…</string>
+    <string name="file_operation_rejected_m3">Acțiune neacceptată</string>
+    <string name="no_results_m3">Niciun rezultat</string>
+    <string name="sync_error_description_m3">Nu s-a putut sincroniza</string>
+    <string name="synced_description_m3">Sincronizat</string>
+    <string name="upload_description_m3">Disponibil pentru sincronizare</string>
+    <string name="uploading_description_m3">Se încarcă...</string>
+</resources>

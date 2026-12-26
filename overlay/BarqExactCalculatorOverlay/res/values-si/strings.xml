@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">දෙමාපිය</string>
+    <string name="mtrl_button_collapsed_content_description">හකුළන ලදි</string>
+    <string name="mtrl_button_expanded_content_description">දිග හරින ලදි</string>
+    <string name="mtrl_button_overflow_icon_content_description">පිටාර මෙනුව</string>
+    <string name="nav_rail_collapsed_a11y_label">හකුළන ලදි</string>
+    <string name="nav_rail_expanded_a11y_label">දිග හරින ලදි</string>
+</resources>

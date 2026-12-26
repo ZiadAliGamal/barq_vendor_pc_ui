@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">О приложении</string>
+    <string name="action_key_mapper">Картирование клавиатуры</string>
+    <string name="action_play">Воспроизвести</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="app_name">Игры</string>
+    <string name="cannot_open">Не удалось открыть %1$s.</string>
+    <string name="channel_notices">Сохраненные записи</string>
+    <string name="channel_recording">Запись последних моментов запущена</string>
+    <string name="empty_library">Игр пока нет. Игры, которые вы установили из Play Store или в контейнере Linux, появляются здесь.</string>
+    <string name="empty_search">Нет совпадений \"%1$s\".</string>
+    <string name="hint_options">Параметры</string>
+    <string name="hint_search">Поиск</string>
+    <string name="length_minutes">на %1$d минуты</string>
+    <string name="length_seconds">%1$d секунды</string>
+    <string name="replay_chip_off">Запись последних моментов отключена</string>
+    <string name="replay_chip_on">Запись последних моментов</string>
+    <string name="replay_failed">Воспроизведение остановлено. Чтобы продолжить запись, включите снова.</string>
+    <string name="replay_length">Продолжительность</string>
+    <string name="replay_length_capped">Свободное разрешение позволяет использовать %1$s, поэтому повторное воспроизведение оставляет %1$s.</string>
+    <string name="replay_length_custom">Другая длина (1:30 или 15)</string>
+    <string name="replay_length_min">Самый короткий повтор: %1$d сек.</string>
+    <string name="replay_length_wrong">Введите минуты и секунды, например 1:30 или 1,5.</string>
+    <string name="replay_max_length">При этом решении воспроизведение может продолжаться до %1$s.</string>
+    <string name="replay_no_encoder">Воспроизведение нуждается в видеонакопителе карты, который не имеется и не отключен.</string>
+    <string name="replay_recording_text">Осталось %1$s.</string>
+    <string name="replay_recording_title">Запись последних моментов включена</string>
+    <string name="replay_resolution">Разрешение</string>
+    <string name="replay_restarted">Воспроизведение началось с новых настроек.</string>
+    <string name="replay_save">Сохранить запись</string>
+    <string name="replay_save_failed">Воспроизвести не удалось. Повторите попытку.</string>
+    <string name="replay_saved">Воспроизведение сохранено в кино/репликах.</string>
+    <string name="replay_status_off">Запись последних моментов отключена.</string>
+    <string name="replay_status_recording">Воспроизведение включено. Сохраните его отсюда или из уведомления.</string>
+    <string name="replay_summary">Сохраняет последние мгновения экрана и звука, чтобы сохранить их в кино/репликах.</string>
+    <string name="replay_title">Запись последних моментов</string>
+    <string name="replay_turn_off">Отключить</string>
+    <string name="replay_turn_on">Включить</string>
+    <string name="resolution_screen">Экран</string>
+    <string name="search_hint">Название игры</string>
+    <string name="shelf_android">Игры Android</string>
+    <string name="shelf_linux">Игры Linux</string>
+</resources>

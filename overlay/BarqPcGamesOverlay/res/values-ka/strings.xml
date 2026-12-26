@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">აპის შესახებ</string>
+    <string name="action_key_mapper">თამაშის კლავიატურის შექმნა</string>
+    <string name="action_play">დაკვრა</string>
+    <string name="action_uninstall">დეინსტალაცია</string>
+    <string name="app_name">თამაშები</string>
+    <string name="cannot_open">%1$s ვერ გახსნა.</string>
+    <string name="channel_notices">შენახული ჩანაწერები</string>
+    <string name="channel_recording">გაშვებულია ბოლო წუთების ჩანაწერი</string>
+    <string name="empty_library">ხელახლა არ არის თამაშები. თითის ინსტალაცია Play Store-იდან ან Linux კონტენერში აქ გამოჩნდება.</string>
+    <string name="empty_search">თამაში არ არის „%1$s“.</string>
+    <string name="hint_options">ვარიანტები</string>
+    <string name="hint_search">ძიება</string>
+    <string name="length_minutes">%1$d წთ</string>
+    <string name="length_seconds">%1$d წამი</string>
+    <string name="replay_chip_off">გათიშული ბოლო წუთების ჩანაწერი</string>
+    <string name="replay_chip_on">ჩართული ბოლო წუთების ჩაწერა</string>
+    <string name="replay_failed">ხელახლა დაკვრა. ჩანაწერის შენარჩუნებლად ხელახლა ჩართეთ.</string>
+    <string name="replay_length">ხანგრძლივობა</string>
+    <string name="replay_length_capped">მეხსიერების გათავისუფლება შეუძლებელია %1$s-ზე, რადგან ხელმისაწვდომია %1$s.</string>
+    <string name="replay_length_custom">სხვა ხანგრძლივობა (1:30 ან 1,5)</string>
+    <string name="replay_length_min">ყველაზე მცირე ხელმისაწვდომია %1$d წამი.</string>
+    <string name="replay_length_wrong">შეიყვანეთ წუთები და წუთები, როგორც 1:30, ან წუთები, როგორც 1,5.</string>
+    <string name="replay_max_length">ამ რეჟიმში ხელმისაწვდომი შეუძლებელია %1$s-ზე.</string>
+    <string name="replay_no_encoder">ხელმისაწვდომი საჭიროა დრაფიული ბარათის ვიდეოკოდერი, რომელიც ამ PC არ არის ან გამორთული.</string>
+    <string name="replay_recording_text">ბოლო %1$s-ის შენარჩუნება.</string>
+    <string name="replay_recording_title">ჩართულია ბოლო წამების ჩანაწერი</string>
+    <string name="replay_resolution">გარჩევადობა</string>
+    <string name="replay_restarted">ხელახლა დაკვრა დაიწყო ახალი პარამეტრებით.</string>
+    <string name="replay_save">ჩანაწერის შენახვა</string>
+    <string name="replay_save_failed">ხელახლა დაკვრა ვერ მოხერხდა. ცადეთ ხელახლა.</string>
+    <string name="replay_saved">ხელახლა დაკვრა ფილმებში/ხელახლა დაკვრა.</string>
+    <string name="replay_status_off">ბოლო წუთების ჩაწერა გამორთულია.</string>
+    <string name="replay_status_recording">ხელმისაწვდომი ჩართულია. შენახვა აქიდან ან შეტყობინებიდან.</string>
+    <string name="replay_summary">ეკრანისა და ხმის ბოლო წუთების შენახვა, მზადა ფილმებში/ხელოვნების შენახვა.</string>
+    <string name="replay_title">ბოლო წუთების ჩაწერა</string>
+    <string name="replay_turn_off">გამორთვა</string>
+    <string name="replay_turn_on">ჩართვა</string>
+    <string name="resolution_screen">ეკრანი</string>
+    <string name="search_hint">თამაშის სახელი</string>
+    <string name="shelf_android">Android-ის თამაში</string>
+    <string name="shelf_linux">Linux-ის თამაშები</string>
+</resources>

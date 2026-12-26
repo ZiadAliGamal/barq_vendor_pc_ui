@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Instalatu dira ahotsak</string>
+    <string name="current_tts_locale">Ahots lehenetsia</string>
+    <string name="engine_settings">eSpeak TTS-ren ezarpenak</string>
+    <string name="error_message">Ezin izan da eSpeak abiarazi.</string>
+    <string name="installing_voice_data">Ahots-datuak eguneratzen…</string>
+    <string name="loading">Kargatzen, itxaron…</string>
+    <string name="sample_text">%s hizkuntzan hitz egiten den testuaren adibidea da hau</string>
+    <string name="set_default_message">eSpeak ez dago testutik hizketarako motor lehenetsi gisa ezarrita.</string>
+    <string name="setting_default_pitch">Tonua</string>
+    <string name="setting_default_rate">Hizketaren abiadura</string>
+    <string name="tts_settings">TTS ezarpen orokorrak</string>
+    <string name="tts_settings_label">eSpeak TTS-ren ezarpenak</string>
+    <string name="voice_data_failed_message">Ezin izan da instalatu eSpeak ahots-datuak. Egiaztatu SD txartela.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">parthesis</string>
+    <string name="mtrl_button_collapsed_content_description">Palosur</string>
+    <string name="mtrl_button_expanded_content_description">Zgjeruar</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menyja e tejkalimit</string>
+    <string name="nav_rail_collapsed_a11y_label">Palosur</string>
+    <string name="nav_rail_expanded_a11y_label">Zgjeruar</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Жүктөлүп алынууда...</string>
+    <string name="file_operation_rejected_m3">Бул аракет колдоого алынбайт</string>
+    <string name="menu_add_shortcut">Жүргүзгүч баскычын кошуу</string>
+    <string name="no_results_m3">Эч нерсе табылган жок</string>
+    <string name="sync_error_description_m3">Шайкештирилген жок</string>
+    <string name="synced_description_m3">Шайкештирилди</string>
+    <string name="upload_description_m3">Шайкештирүү жеткиликтүү</string>
+    <string name="uploading_description_m3">Жүктөлүп берилүүдө…</string>
+</resources>

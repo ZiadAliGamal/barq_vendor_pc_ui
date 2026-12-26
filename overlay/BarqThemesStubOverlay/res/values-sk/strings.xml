@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Rozpúšťadlo</string>
+    <string name="bundle1_color_name">Uhlík</string>
+    <string name="bundle2_color_name">Papier</string>
+    <string name="bundle3_color_name">Slnko</string>
+    <string name="default_color_name">Klasický</string>
+    <string name="fruit1_color_name">Žltá a červená dvojfarebná paleta</string>
+    <string name="fruit2_color_name">Zelená a oranžová dvojfarebná paleta</string>
+    <string name="fruit3_color_name">Modrá a zelená dvojfarebná paleta</string>
+    <string name="fruit4_color_name">Svetlofialová a modrá dvojfarebná paleta</string>
+    <string name="fruit5_color_name">Ružová a indigová dvojfarebná paleta</string>
+    <string name="indigo_color_name">Indigová</string>
+    <string name="lemongrass_color_name">Citrónová tráva</string>
+    <string name="peony_color_name">Pivoň</string>
+    <string name="porcelain_color_name">Porcelán</string>
+    <string name="red_color_name">Bobule červené</string>
+    <string name="wht_color_name">Hmla</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF দৰ্শকName</string>
+    <string name="download">ডাউনল’ড কৰক</string>
+    <string name="download_error">ফাইল ডাউনল’ড কৰোতে ত্ৰুটি</string>
+    <string name="download_successful">ডাউনল’ড সফল হ’ল</string>
+    <string name="find_in_page">পৃষ্ঠাটোত সন্ধান কৰক</string>
+    <string name="open_with">ইয়াৰ জৰিয়তে খোলক…</string>
+    <string name="pdf_document">PDF নথি</string>
+    <string name="print">প্ৰিণ্ট কৰক</string>
+    <string name="share">শ্বেয়াৰ কৰক</string>
+</resources>

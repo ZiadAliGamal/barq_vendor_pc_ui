@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_bluetooth_device_battery">%1$s: baterija %2$s</string>
+    <string name="accessibility_clipboard_history">Zgodovina podatkov v odložišču</string>
+    <string name="accessibility_linux_tray_overflow">Več pladnjev</string>
+    <string name="clock_default_name">Privzeto</string>
+    <string name="global_action_switch_user">Preklop uporabnika</string>
+    <string name="group_system_access_clipboard_history">Ogled zgodovine odložišča</string>
+    <string name="group_system_open_game_hub">Odpri igre</string>
+    <string name="group_system_save_game_replay">Shrani predvajanje igre</string>
+    <string name="handle_menu_always_on_top_text">Vedno na vrhu</string>
+    <string name="handle_menu_new_desk_text">Premik na novo namizje</string>
+    <string name="manage_windows_icon_text">Odpri okno %1$d</string>
+    <string name="pc_media_open_app">Odpri %1$s</string>
+    <string name="pc_media_output_headphones">Slušalke</string>
+    <string name="pc_media_output_speakers">Zvočniki</string>
+    <string name="pc_media_queue">Čakalna vrsta</string>
+    <string name="pc_media_queue_less">Pokaži manj čakalne vrste</string>
+    <string name="pc_media_queue_more">Prikaz več čakalne vrste</string>
+    <string name="pc_media_show_session">Pokaži %1$s</string>
+    <string name="phone_hub_answer">Sprejmi</string>
+    <string name="phone_hub_call_ringing">Klic iz %1$s</string>
+    <string name="phone_hub_call_talking">V klicu z %1$s</string>
+    <string name="phone_hub_connecting">Povezava z Barq Connect…</string>
+    <string name="phone_hub_decline">Zavrni</string>
+    <string name="phone_hub_disconnected">Povezava ni vzpostavljena</string>
+    <string name="phone_hub_disconnected_hint">Barq Connect odprite v telefonu, v istem omrežju kot ta računalnik.</string>
+    <string name="phone_hub_dismiss">Opusti</string>
+    <string name="phone_hub_hang_up">Prekini</string>
+    <string name="phone_hub_install_text">Namestite Barq Connect v telefon in ga odprite v istem omrežju.</string>
+    <string name="phone_hub_install_title">Povežite telefon</string>
+    <string name="phone_hub_messages">Sporočila</string>
+    <string name="phone_hub_messages_all">Pokaži vse</string>
+    <string name="phone_hub_next">Naprej</string>
+    <string name="phone_hub_notifications">Obvestila</string>
+    <string name="phone_hub_open_link">Odpiranje zadnje povezave</string>
+    <string name="phone_hub_pause">Začasna zaustavitev</string>
+    <string name="phone_hub_photos">Nedavne fotografije</string>
+    <string name="phone_hub_play">Predvajaj</string>
+    <string name="phone_hub_previous">Nazaj</string>
+    <string name="phone_hub_qr_description">QR koda za namestitev Barq Connect v telefonu</string>
+    <string name="phone_hub_reply">Odgovori</string>
+    <string name="phone_hub_reply_hint">Napiši odgovor</string>
+    <string name="phone_hub_ring">Obroč za telefon</string>
+    <string name="phone_hub_save_photo">Shrani</string>
+    <string name="phone_hub_send">Pošlji</string>
+    <string name="phone_hub_send_clipboard">Pošiljanje kopiranega besedila</string>
+    <string name="phone_hub_send_files">Pošiljanje datotek</string>
+    <string name="phone_hub_settings">Nastavitve</string>
+    <string name="phone_hub_silence">Utišaj</string>
+    <string name="quick_settings_ime_label">Tipkovnica</string>
+    <string name="quick_settings_pc_mobile_mode_label">Način telefona</string>
+    <string name="quick_settings_pc_mobile_mode_this_pc">Ta računalnik</string>
+    <string name="quick_settings_pc_tablet_mode_label">Način tablete</string>
+    <string name="settingslib_action_label_pause">začasno zaustavi</string>
+    <string name="settingslib_action_label_resume">nadaljuj</string>
+    <string name="settingslib_illustration_content_description">Animacija</string>
+    <string name="status_bar_calendar_all_day_event">%1$s, ves dan</string>
+    <string name="status_bar_calendar_no_events">Ni prihajajočih dogodkov</string>
+    <string name="status_bar_calendar_open">Odpri koledar</string>
+    <string name="status_bar_calendar_untitled_event">(Brez naslova)</string>
+    <string name="system_desktop_mode_toggle_always_on_top_window">Okno imejte vedno na vrhu</string>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one">iz ^1</item>
+        <item quantity="other">^1 +^2 več</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="one">ki vsebujejo »^1«</item>
+        <item quantity="other">ki vsebujejo »^1« +^2 več</item>
+    </plurals>
+    <plurals name="pc_media_sessions">
+        <item quantity="one">%1$s · %2$d seja</item>
+        <item quantity="other">%1$s · %2$d seje</item>
+    </plurals>
+</resources>

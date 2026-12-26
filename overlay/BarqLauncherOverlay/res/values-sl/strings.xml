@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Dostopnost</string>
+    <string name="all_apps_library_accessibility_short">Dostopnost</string>
+    <string name="all_apps_library_audio">Glasba in zvok</string>
+    <string name="all_apps_library_audio_short">Glasba</string>
+    <string name="all_apps_library_edit">Uredi</string>
+    <string name="all_apps_library_edit_done">Končano</string>
+    <string name="all_apps_library_edit_hint">Pridržite aplikacijo in jo spustite v drugo, če želite ustvariti mapo</string>
+    <string name="all_apps_library_folder_hint">Povlecite aplikacijo ven, da jo vzamete iz mape</string>
+    <string name="all_apps_library_games">Igre</string>
+    <string name="all_apps_library_games_short">Igre</string>
+    <string name="all_apps_library_images">Fotografije in slike</string>
+    <string name="all_apps_library_images_short">Fotografije</string>
+    <string name="all_apps_library_linux">Aplikacije za Linux</string>
+    <string name="all_apps_library_maps">Zemljevidi in navigacija</string>
+    <string name="all_apps_library_maps_short">Zemljevidi</string>
+    <string name="all_apps_library_mode_categories">Kategorije</string>
+    <string name="all_apps_library_mode_tiles">Ploščice za hitre nastavitve</string>
+    <string name="all_apps_library_news">Novice in branje</string>
+    <string name="all_apps_library_news_short">Novice</string>
+    <string name="all_apps_library_other">Drugo</string>
+    <string name="all_apps_library_other_short">Drugo</string>
+    <string name="all_apps_library_productivity">Učinkovitost in finance</string>
+    <string name="all_apps_library_productivity_short">Storilnost</string>
+    <string name="all_apps_library_recent">Nedavno dodano</string>
+    <string name="all_apps_library_recent_short">Nedavno</string>
+    <string name="all_apps_library_social">Druženje in komuniciranje</string>
+    <string name="all_apps_library_social_short">Družbeno</string>
+    <string name="all_apps_library_stores">Trgovine z aplikacijami</string>
+    <string name="all_apps_library_stores_short">Trgovine z aplikacijami</string>
+    <string name="all_apps_library_system">Sistem</string>
+    <string name="all_apps_library_system_short">Sistem</string>
+    <string name="all_apps_library_utilities">Orodja</string>
+    <string name="all_apps_library_utilities_short">Orodja</string>
+    <string name="all_apps_library_video">Filmi in videoposnetki</string>
+    <string name="all_apps_search_files">Datoteke</string>
+    <string name="all_apps_search_settings">Nastavitve</string>
+    <string name="desktop_arrange_label">Uredi po imenu</string>
+    <string name="desktop_change_wallpaper_label">Spreminjanje ozadja</string>
+    <string name="desktop_empty_trash_label">Izprazni smetnjak</string>
+    <string name="desktop_files_cut_label">Izreži</string>
+    <string name="desktop_files_no_app">Nobena aplikacija ne odpre te datoteke.</string>
+    <string name="desktop_files_open_with_label">Odpiranje z aplikacijo</string>
+    <string name="desktop_files_show_in_files_label">Prikaz v datotekah</string>
+    <string name="desktop_grid_automatic">Samodejno</string>
+    <string name="desktop_grid_columns_title">Stolpci ikon na namizju</string>
+    <string name="desktop_grid_rows_title">Vrstice ikon na namizju</string>
+    <string name="desktop_icon_size_large">Veliko</string>
+    <string name="desktop_icon_size_medium">Srednje</string>
+    <string name="desktop_icon_size_small">Majhno</string>
+    <string name="desktop_icon_size_title">Velikost ikone namizja</string>
+    <string name="desktop_paste_failed">Nekaterih elementov ni bilo mogoče prilepiti. Poskusite znova.</string>
+    <string name="desktop_paste_label">Prilepi</string>
+    <string name="drawer_default_view_title">Odpiranje predala aplikacije v</string>
+    <string name="handoff_suggestion_label">%1$s v pasu %2$s</string>
+    <string name="icon_edit_change_icon">Spremeni ikono</string>
+    <string name="icon_edit_image_failed">Te slike ni bilo mogoče uporabiti.</string>
+    <string name="icon_edit_label">Uredi</string>
+    <string name="icon_edit_name_hint">Ime</string>
+    <string name="icon_edit_pack_empty">Nobenih ikon ni bilo mogoče najti.</string>
+    <string name="icon_edit_pack_search">Ikone iskanja</string>
+    <string name="icon_edit_pick_title">Izberite ikono</string>
+    <string name="icon_edit_reset">Ponastavi</string>
+    <string name="icon_edit_save">Shrani</string>
+    <string name="icon_edit_source_app">Ikona aplikacije</string>
+    <string name="icon_edit_source_gallery">Galerija ali datoteke</string>
+    <string name="icon_edit_title">Urejanje aplikacije</string>
+    <string name="icon_pack_system_default">Sistemsko privzeto</string>
+    <string name="icon_pack_title">Ikonski paket</string>
+    <string name="manage_windows_icon_text">Odpri okno %1$d</string>
+    <string name="minimize_app_taskbar">Minimiraj</string>
+    <string name="move_to_new_desk_taskbar">Premik na novo namizje</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meni z dodatnimi elementi</string>
+    <string name="open_in_new_desk_taskbar">Odpri v novi mizi</string>
+    <string name="overview_desk_drop_label">Virtualno namizje %1$d</string>
+    <string name="pc_bar_menu_settings">Nastavitve opravilne vrstice</string>
+    <string name="pc_bar_menu_task_manager">Upravitelj opravil</string>
+    <string name="pc_hide_bar">Skrij opravilno vrstico</string>
+    <string name="pc_phone_hub_away">Barq Connect: telefon ni povezan</string>
+    <string name="pc_phone_hub_battery">Barq Connect: telefon pri %1$d %%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: telefon je povezan</string>
+    <string name="pc_show_bar">Obdržite prikazano opravilno vrstico</string>
+    <string name="remove_from_desktop_label">Odstrani z namizja</string>
+    <string name="send_to_desktop_label">Pošlji na namizje</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Zadnja uporabljena</item>
+        <item>Kategorije</item>
+        <item>Ploščice za hitre nastavitve</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

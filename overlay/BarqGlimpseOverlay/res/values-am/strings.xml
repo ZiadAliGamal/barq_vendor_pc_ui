@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">ተወዳጆች</string>
+    <string name="album_photos">ፎቶዎች</string>
+    <string name="album_reels">መነሻ</string>
+    <string name="album_trash">መጣያ</string>
+    <string name="album_videos">ቪዲዮዎች</string>
+    <string name="albums_title">አልበሞች</string>
+    <string name="app_name">ገፅ</string>
+    <string name="app_permissions_toast">ፈቃዶች በጠቃሚው አልተሰጡም።</string>
+    <string name="categories_title">ምድቦች</string>
+    <string name="double_tap_to_seek_enabled_description">ወደኋላ ወይም ወደፊት ለመዝለል የቪድዮውን ግራ ወይም ቀኝ እጥፍ ያድርጉ</string>
+    <string name="double_tap_to_seek_enabled_title">ለመፈለግ ድርብ መታ ያድርጉ</string>
+    <string name="double_tap_to_seek_seconds_description">ቪዲዮውን ሁለት ጊዜ ሲነጥቁ ለመዝለል የሚጠቀሱ ሰከንዶች</string>
+    <string name="double_tap_to_seek_seconds_title">የዝለል ጊዜ ለመፈለግ ሁለቴ መታ ያድርጉ</string>
+    <string name="edge_tap_navigation_enable_title">የአሰሳ መዳረሻ</string>
+    <string name="edge_tap_navigation_enabled_description">በመገናኛ ብዙኃን መካከል ለመንሸራተት በግራ ወይም በቀኝ ነጥብ ላይ መታ ያድርጉ</string>
+    <string name="file_action_add_to_favorites">ወደ ወዳጆች ያክሉ</string>
+    <string name="file_action_delete_forever">ለዘላለም ሰርዝ</string>
+    <string name="file_action_edit">አርትዕ</string>
+    <string name="file_action_empty_trash">መጣያውን አጽዳ</string>
+    <string name="file_action_information">መረጃ</string>
+    <string name="file_action_move_to_trash">ወደ መጣያ ያንቀሳቅሱ</string>
+    <string name="file_action_remove_from_favorites">ከአፍቃሪዎች አስወግድ</string>
+    <string name="file_action_restore_from_trash">ከመጣያ ወደነበረበት መልስ</string>
+    <string name="file_action_share">አጋራ</string>
+    <string name="file_action_undo_action">ቀልብስ</string>
+    <string name="file_action_use_as">እንደ</string>
+    <string name="general_header">አጠቃላይ</string>
+    <string name="hide_native_seek_buttons_description">ከቪዲዮ ተጫዋች መቆጣጠሪያዎች ወደነበረበት ተመልሰው የሚሄዱትን አዝራሮች ይደብቁ</string>
+    <string name="hide_native_seek_buttons_title">የአፍ መፍቻ ቁልፎችን ይደብቁ</string>
+    <string name="intent_action_not_supported">እርምጃ አይደገፍም።</string>
+    <string name="intent_media_not_found">አውታረ መረብ አልተገኘም</string>
+    <string name="intent_no_system_wallpaper_cropper_available">ምንም የሥርዓት አቅራቢ አይገኝም</string>
+    <string name="intent_wallpaper_cannot_be_changed">ልጣፍ ሊለወጥ አይችልም</string>
+    <string name="library_title">ቤተ-መጽሐፍት</string>
+    <string name="manage_media_permission_message">የእርስዎን ምስሎች እና ቪዲዮዎች በተሻለ ሁኔታ ለማስተዳደር መተግበሪያው የእርስዎን የመገናኛ ፋይሎች እንዲያስተዳድር ይፍቀዱ</string>
+    <string name="manage_media_permission_title">የመገናኛ ብዙኃን ፈቃዶችን ያስተዳድሩ</string>
+    <string name="media_info_add_description_hint">መግለጫ ያክሉ</string>
+    <string name="media_info_location_loading_placeholder">በመጫን ላይ…</string>
+    <string name="media_info_location_open_with">አካባቢውን ተመልከቱ</string>
+    <string name="media_info_unknown">አይታወቅም</string>
+    <string name="media_info_write_description_failed">የመገናኛ ቋንቋ መግለጫን መቀየር አልተሳካም</string>
+    <string name="motion_photo_show_photo">ፎቶ አሳይ</string>
+    <string name="motion_photo_show_video">ቪዲዮ አሳይ</string>
+    <string name="no_media">ምንም ሚዲያ የለም</string>
+    <string name="pick_a_media">ሚዲያ ይምረጡ</string>
+    <string name="pick_a_photo">ፎቶ ምረጥ</string>
+    <string name="pick_a_video">ቪዲዮ ይምረጡ</string>
+    <string name="picker_done">ተከናውኗል</string>
+    <string name="reels_title">መነሻ</string>
+    <string name="remember_video_playback_position_enabled_description">ከመጨረሻው አቁም ቪዲዮዎችን እንደገና ይጀምሩ</string>
+    <string name="remember_video_playback_position_enabled_title">የቅንጥብ አቀማመጥን አስታውሱ</string>
+    <string name="set_wallpaper">ልጣፍ አዘጋጅ</string>
+    <string name="set_wallpaper_both">ገዛ እና መቆለፊያ</string>
+    <string name="set_wallpaper_dialog_title">እንደ ልጣፍ ያቀናብሩ</string>
+    <string name="set_wallpaper_home_screen">መነሻ ገፅ</string>
+    <string name="set_wallpaper_label">ልጣፍ</string>
+    <string name="set_wallpaper_lock_screen">ማያ ገጽ ቁልፍ</string>
+    <string name="title_activity_settings">ቅንብሮች</string>
+    <string name="video_header">ቪዲዮ</string>
+    <string name="warning_bin_time_period">ፋይሎች ከ30 ቀናት በኋላ ለዘለቄታው ይሰረዛሉ።</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ንጥል</item>
+        <item quantity="other">%d ንጥሎች</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ይህን ፋይል በቋሚነት መሰረዝ እንደሚፈልጉ እርግጠኛ ነን?</item>
+        <item quantity="other">%d ፋይሎችን በቋሚነት መሰረዝ እንደሚፈልጉ እርግጠኛ ነዎት?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ፋይል በቋሚነት ተወግዷል</item>
+        <item quantity="other">%d ፋይሎች በቋሚነት ተወግደዋል</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ፋይል ለዘለቄታው ሊሰረዝ አልቻለም</item>
+        <item quantity="other">%d ፋይሎች በቋሚነት መሰረዝ አይችሉም</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">አንድ ፋይል ወደ ቆሻሻ ማንቀሳቀስ እንደሚፈልጉ እርግጠኛ ነን?</item>
+        <item quantity="other">%d ፋይሎችን ወደ ቆሻሻ ማንቀሳቀስ እንደሚፈልጉ እርግጠኛ ነዎት?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ፋይል ወደ ቆሻሻ ተንቀሳቅሷል</item>
+        <item quantity="other">%d ፋይሎች ወደ ቆሻሻ ተቀይረዋል</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ፋይል ወደ መጣያ መንቀሳቀስ አልተቻለም</item>
+        <item quantity="other">%d ፋይሎች ወደ ቆሻሻ መንቀሳቀስ አልተቻለም</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">አንድ ፋይል ከቆሻሻ መመለስ እንደሚፈልጉ እርግጠኛ ነዎት?</item>
+        <item quantity="other">%d ፋይሎችን ከቆሻሻ መመለስ እንደሚፈልጉ እርግጠኛ ነዎት?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ፋይል ከቆሻሻ ተመልሳለች</item>
+        <item quantity="other">%d ፋይሎች ከቆሻሻ ተመልሰዋል</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ፋይል ከቆሻሻ ሊመለስ አልቻለም</item>
+        <item quantity="other">%d ፋይሎች ከቆሻሻ ሊመለሱ አልቻሉም</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ተመርጧል</item>
+        <item quantity="other">%d ተመርጧል</item>
+    </plurals>
+</resources>

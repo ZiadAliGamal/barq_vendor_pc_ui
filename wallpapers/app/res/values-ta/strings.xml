@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq வால்பேப்பர்கள்</string>
+    <string name="aurora_ice">வடக்கு விளக்குகள், ஐஸ்</string>
+    <string name="aurora_night">வடக்கு விளக்குகள், இரவு</string>
+    <string name="aurora_sea">வடக்கு விளக்குகள், கடல்</string>
+    <string name="bolt_day">ஒளிர்வு, நாள்</string>
+    <string name="bolt_night">மின்னலின் ஒளி, இரவு</string>
+    <string name="bolt_sky">மின்னலின் ஒளி, வானம்</string>
+    <string name="calm_day">அமைதியான, நாள்</string>
+    <string name="calm_night">அமைதியான இரவு</string>
+    <string name="calm_sky">அமைதியான வானம்</string>
+    <string name="folds_day">பகல்</string>
+    <string name="folds_night">இரவு</string>
+    <string name="folds_sea">கடல்</string>
+    <string name="folds_sunrise">சூரிய உதயம்</string>
+    <string name="glass_day">கண்ணாடி, நாள்</string>
+    <string name="glass_night">கண்ணாடி, இரவு</string>
+    <string name="glass_sky">கண்ணாடி, வானம்</string>
+    <string name="lines_day">சூழல் கோடுகள், நாள்</string>
+    <string name="lines_night">சூழல் கோடுகள், இரவு</string>
+    <string name="lines_sky">சூழல் கோடுகள், வானம்</string>
+    <string name="logo_day">லோகோ, நாள்</string>
+    <string name="logo_night">லோகோ, இரவு</string>
+    <string name="set_1">மின்னல்</string>
+    <string name="set_2">வடக்கு விளக்குகள்</string>
+    <string name="set_3">சூழல் கோடுகள்</string>
+    <string name="set_4">கண்ணாடி பொருள்</string>
+    <string name="set_5">படிகக் கல்</string>
+    <string name="set_6">அமைதி</string>
+    <string name="stone_day">கிரிஸ்டல், நாள்</string>
+    <string name="stone_night">கிரிஸ்டல், இரவு</string>
+    <string name="stone_sky">கிரிஸ்டல், வானம்</string>
+</resources>

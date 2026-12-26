@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Dozvoli da se „microG vebmaster“ instalira iz aplikacije „%1$s“</string>
+    <string name="app_install_needs_permissions_title">Installer aplikacija</string>
+    <string name="app_install_not_remind_again">Zadrži ovaj izbor i ne pitaj ponovo</string>
+    <string name="app_install_permission_allowed">Dozvoli</string>
+    <string name="app_install_refuse_permission_remind">Ako odbijete, instalacija aplikacije neće uspeti.</string>
+    <string name="app_install_refuse_permission_remind_sub">Statusnu dozvolu za ovlašćenje možete da izmenite u bilo kom trenutku u podešavanjima microG Service.</string>
+</resources>

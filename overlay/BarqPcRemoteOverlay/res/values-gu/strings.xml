@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ઍક્સેસ અધિકારો</string>
+    <string name="action_back">પાછળ</string>
+    <string name="action_cancel">રદ કરો</string>
+    <string name="action_copy">કૉપિ કરો</string>
+    <string name="action_disconnect">ડિસ્કનેક્ટ કરો</string>
+    <string name="action_save">સાચવો</string>
+    <string name="app_name">રિમોટ ડેસ્કટૉપ</string>
+    <string name="channel_connected">દૂરસ્થ ડેસ્કટોપ કનેક્શન્સ</string>
+    <string name="channel_listening">રિમોટ ડેસ્કટોપ ચાલુ છે</string>
+    <string name="client_unknown">અજ્ઞાત સરનામું</string>
+    <string name="client_user">%1$s તરીકે</string>
+    <string name="clients_none">કોઈ કનેક્ટેડ નથી.</string>
+    <string name="clients_title">હવે કનેક્ટ કર્યું છે</string>
+    <string name="connect_no_network">આ કમ્પ્યુટર કોઈ નેટવર્કથી કનેક્ટ થયેલું નથી.</string>
+    <string name="connect_text">અન્ય કમ્પ્યુટર પરની રિમોટ ડેસ્કટૉપ ઍપમાં, આમાંના એક સરનામાં લખો, પછી વપરાશકર્તા અને પાસવર્ડ નીચે લખો.</string>
+    <string name="connect_title">કેવી રીતે કનેક્ટ કરવું</string>
+    <string name="label_address">સરનામું</string>
+    <string name="label_password">પાસવર્ડ</string>
+    <string name="label_password_again">ફરીથી પાસવર્ડ</string>
+    <string name="label_port">પોર્ટ</string>
+    <string name="label_user">વપરાશકર્તા</string>
+    <string name="notification_connected">કોઈ દૂરસ્થ આ કમ્પ્યુટરનો ઉપયોગ કરી રહ્યું છે</string>
+    <string name="notification_no_network">નેટવર્કની રાહ જોઈ રહ્યા છીએ</string>
+    <string name="notification_on">રિમોટ ડેસ્કટોપ ચાલુ છે</string>
+    <string name="notification_on_text">%1$s સાથે કનેક્ટ કરો</string>
+    <string name="password_not_set">સેટ કરેલું નથી. રિમોટ ડેસ્કટોપ ચાલુ કરવા માટે એક સેટ કરો.</string>
+    <string name="password_set">સેટ કરો</string>
+    <string name="password_text">ઓછામાં ઓછા %1$d અક્ષરોનો ઉપયોગ કરો. આ પાસવર્ડ અને સરનામું ધરાવનાર કોઈપણ આ કમ્પ્યુટરનો ઉપયોગ કરી શકે છે.</string>
+    <string name="password_title">રિમોટ ઍક્સેસ માટે પાસવર્ડ</string>
+    <string name="password_yours">જે તમે રિમોટ ઍક્સેસ માટે સેટ કર્યું છે</string>
+    <string name="status_connected">હવે કોઈ જોડે છે.</string>
+    <string name="status_failed">ચાલુ કરી શક્યા નથી. બીજું પોર્ટ અજમાવી જુઓ</string>
+    <string name="status_listening">કનેક્શનની રાહ જોઈ રહ્યાં છીએ</string>
+    <string name="status_off">અન્ય કમ્પ્યુટર્સ કનેક્ટ કરી શકતા નથી.</string>
+    <string name="status_starting">ચાલુ કરી રહ્યાં છીએ…</string>
+    <string name="switch_title">રિમોટ ડેસ્કટૉપ</string>
+</resources>

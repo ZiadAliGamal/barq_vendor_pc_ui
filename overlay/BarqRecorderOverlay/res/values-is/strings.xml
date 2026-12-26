@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pause">Hlé</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d valin(n)</item>
+        <item quantity="other">%d valin(n)</item>
+    </plurals>
+</resources>

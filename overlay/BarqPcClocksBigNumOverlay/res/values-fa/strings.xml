@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">شماره گیری آنالوگ با اعداد بزرگ</string>
+    <string name="clock_bignum_name">اعداد بزرگ</string>
+    <string name="clock_calligraphy_description">ارقام serif ایتالیک</string>
+    <string name="clock_calligraphy_name">خوشنویسی</string>
+    <string name="clock_growth_description">رقم های بلند با کاهش استنسیل</string>
+    <string name="clock_growth_name">سبکStencil</string>
+    <string name="clock_inflate_description">رقم های هم پوشانی گرد</string>
+    <string name="clock_inflate_name">سبک بالون</string>
+    <string name="clock_metro_description">رقم های کشیده شده به عنوان خطوط ترانزیت</string>
+    <string name="clock_metro_name">حمل ونقل عمومی</string>
+    <string name="clock_numoverlap_description">رقم های درشت هم پوشانی در دو رنگ</string>
+    <string name="clock_numoverlap_name">همپوشانی</string>
+    <string name="clock_weather_description">زمان با تاریخ و آب و هوا</string>
+    <string name="clock_weather_name">آب‌وهوا</string>
+</resources>

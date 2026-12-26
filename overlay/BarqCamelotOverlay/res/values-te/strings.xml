@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF వ్యూయర్</string>
+    <string name="download">డౌన్‌లోడ్ చేయండి</string>
+    <string name="download_error">ఫైల్ ను డౌన్ లోడ్ చేస్తున్నప్పుడు దోషము</string>
+    <string name="download_successful">విజయవంతమైన డౌన్లోడ్</string>
+    <string name="find_in_page">పేజీలో కనుగొనండి</string>
+    <string name="open_with">తో తెరవండి…</string>
+    <string name="pdf_document">PDF డాక్యుమెంట్‌</string>
+    <string name="print">ప్రింట్ చేయండి</string>
+    <string name="share">షేర్</string>
+</resources>

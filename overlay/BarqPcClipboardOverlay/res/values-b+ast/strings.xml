@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cartafueyu</string>
+    <string name="back">Atrás</string>
+    <string name="clear_all">Borrar too</string>
+    <string name="copied">Copiada. Apegala con Ctrl+V.</string>
+    <string name="empty_hint">Copia un testu o una imaxe y amuesa equí.</string>
+    <string name="empty_title">Entá nun se copia nada</string>
+    <string name="history_size">Tamañu del historial del portapapeles</string>
+    <string name="history_size_hint">Los elementos más antiguos desaniciáronse cuando la historia ta completa.</string>
+    <string name="history_size_items">%1$d elementos</string>
+    <string name="image">Imaxe</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="panel_title">Cartafueyu</string>
+    <string name="remove">Quitar</string>
+    <string name="selected">Na seleición</string>
+    <string name="settings">Configuración</string>
+    <string name="state_empty">Balero</string>
+    <string name="state_off">Desactivaes</string>
+    <string name="state_on">Sí</string>
+    <string name="switch_role">Cambiar</string>
+    <string name="tab">Tabulador</string>
+</resources>

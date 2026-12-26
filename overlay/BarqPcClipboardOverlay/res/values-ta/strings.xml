@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">கிளிப்போர்டு</string>
+    <string name="back">பின்செல்</string>
+    <string name="clear_all">அனைத்தையும் அழி</string>
+    <string name="copied">நகலெடுக்கப்பட்டது. Ctrl+V உடன் ஒட்டவும்.</string>
+    <string name="empty_hint">ஒரு உரை அல்லது படத்தை நகலெடு, அது இங்கே காட்டுகிறது.</string>
+    <string name="empty_title">இதுவரை எதுவும் நகலெடுக்கப்படவில்லை</string>
+    <string name="history_size">கிளிப்போர்டின் வரலாற்றின் அளவு</string>
+    <string name="history_size_hint">வரலாறு முழுமையடையும்போது பழைய பொருள்கள் அகற்றப்படும்.</string>
+    <string name="history_size_items">%1$d உருப்படிகள்</string>
+    <string name="image">படம்</string>
+    <string name="panel_title">கிளிப்போர்டு</string>
+    <string name="remove">அகற்று</string>
+    <string name="settings">அமைப்பு</string>
+</resources>

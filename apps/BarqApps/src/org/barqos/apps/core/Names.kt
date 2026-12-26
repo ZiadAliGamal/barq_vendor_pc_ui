@@ -1,7 +1,7 @@
 package org.barqos.apps.core
 
 /** What a file is to this app, by its name; the type that comes with it says no more than "a program". */
-enum class Kind { WINDOWS, MAC, DEB, OTHER }
+enum class Kind { WINDOWS, MAC, DEB, APPIMAGE, OTHER }
 
 object Names {
     private val WINDOWS = setOf("exe", "msi", "bat", "cmd")
@@ -11,6 +11,7 @@ object Names {
         in WINDOWS -> Kind.WINDOWS
         in MAC -> Kind.MAC
         "deb" -> Kind.DEB
+        "appimage" -> Kind.APPIMAGE
         else -> Kind.OTHER
     }
 

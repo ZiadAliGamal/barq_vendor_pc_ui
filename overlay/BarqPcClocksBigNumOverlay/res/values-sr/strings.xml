@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Аналогни број са великим бројем</string>
+    <string name="clock_bignum_name">Велики бројеви</string>
+    <string name="clock_calligraphy_description">Цифре италијанског серифа</string>
+    <string name="clock_calligraphy_name">Калиграфија</string>
+    <string name="clock_growth_description">Високе цифре са резовима шаблона</string>
+    <string name="clock_growth_name">Стил шаблона</string>
+    <string name="clock_inflate_description">Ограничавање округлог споја</string>
+    <string name="clock_inflate_name">Стил балона</string>
+    <string name="clock_metro_description">Цифре нацртане као транзитне линије</string>
+    <string name="clock_metro_name">Јавни превоз</string>
+    <string name="clock_numoverlap_description">Велики размак у две боје</string>
+    <string name="clock_numoverlap_name">Преклапање</string>
+    <string name="clock_weather_description">Време са датумом и временом</string>
+    <string name="clock_weather_name">Време</string>
+</resources>

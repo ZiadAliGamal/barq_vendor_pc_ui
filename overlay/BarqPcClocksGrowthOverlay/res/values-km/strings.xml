@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ទូរស័ព្ទ អាណាឡូក ដោយប្រើ លេខ ធំ</string>
+    <string name="clock_bignum_name">លេខ ធំ</string>
+    <string name="clock_calligraphy_description">តួ លេខ ទ្រេត</string>
+    <string name="clock_calligraphy_name">អក្សរស្ទាប</string>
+    <string name="clock_growth_description">តួ លេខ Tall ជាមួយការកាត់មុខ</string>
+    <string name="clock_growth_name">រចនា ប័ទ្ម Stencil</string>
+    <string name="clock_inflate_description">តួ លេខគ្នាគ្នា</string>
+    <string name="clock_inflate_name">រចនាប័ទ្ម បាល់</string>
+    <string name="clock_metro_description">បានគូរ តួលេខ ជា បន្ទាត់ បញ្ជូន</string>
+    <string name="clock_metro_name">ការ បញ្ជូន សាធារណៈ</string>
+    <string name="clock_numoverlap_description">លេខគ្នាធំ នៅក្នុង ពណ៌ពីរ</string>
+    <string name="clock_numoverlap_name">កំពុងចុចសំឡេង</string>
+    <string name="clock_weather_description">ពេលវេលា ជាមួយ កាលបរិច្ឆេទ និង អាកាសធាតុ</string>
+    <string name="clock_weather_name">អាកាសធាតុ</string>
+</resources>

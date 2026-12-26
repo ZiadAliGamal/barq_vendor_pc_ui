@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">înapoi</string>
+    <string name="accessibility_close_overlay_box_description">înapoi</string>
+    <string name="clock_default_name">Implicit</string>
+    <string name="dest_title">titlul de destinație</string>
+    <string name="manage_windows_icon_text">Deschide fereastra %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Restrânsă</string>
+    <string name="mtrl_button_expanded_content_description">Extinsă</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meniu suplimentar</string>
+    <string name="nav_rail_collapsed_a11y_label">Restrânsă</string>
+    <string name="nav_rail_expanded_a11y_label">Extinsă</string>
+</resources>

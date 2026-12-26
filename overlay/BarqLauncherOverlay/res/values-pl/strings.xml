@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Ułatwienia dostępu</string>
+    <string name="all_apps_library_accessibility_short">Ułatwienia dostępu</string>
+    <string name="all_apps_library_audio">Muzyka i nagrania audio</string>
+    <string name="all_apps_library_audio_short">Muzyka</string>
+    <string name="all_apps_library_edit">Edytuj</string>
+    <string name="all_apps_library_edit_done">Gotowe</string>
+    <string name="all_apps_library_edit_hint">Przytrzymaj aplikację i upuść ją na innej, aby utworzyć folder</string>
+    <string name="all_apps_library_folder_hint">Przeciągnij aplikację, aby wyciągnąć ją z folderu</string>
+    <string name="all_apps_library_games">Gry</string>
+    <string name="all_apps_library_games_short">Gry</string>
+    <string name="all_apps_library_images">Zdjęcia i obrazy</string>
+    <string name="all_apps_library_images_short">Zdjęcia</string>
+    <string name="all_apps_library_linux">Aplikacje na Linuksa</string>
+    <string name="all_apps_library_maps">Mapy i nawigacja</string>
+    <string name="all_apps_library_maps_short">Mapy</string>
+    <string name="all_apps_library_mode_categories">Kategorie</string>
+    <string name="all_apps_library_mode_tiles">Płytki Quick settings</string>
+    <string name="all_apps_library_news">Wiadomości i odczyt</string>
+    <string name="all_apps_library_news_short">Wiadomości</string>
+    <string name="all_apps_library_other">Inny</string>
+    <string name="all_apps_library_other_short">Inny</string>
+    <string name="all_apps_library_productivity">Wydajność i finansowanie</string>
+    <string name="all_apps_library_productivity_short">Produktywność</string>
+    <string name="all_apps_library_recent">Ostatnio dodane</string>
+    <string name="all_apps_library_recent_short">Najnowsze</string>
+    <string name="all_apps_library_social">Społeczności i komunikacja</string>
+    <string name="all_apps_library_social_short">Społecznościowe</string>
+    <string name="all_apps_library_stores">Sklepy aplikacji</string>
+    <string name="all_apps_library_stores_short">Sklepy aplikacji</string>
+    <string name="all_apps_library_utilities">Narzędzia</string>
+    <string name="all_apps_library_utilities_short">Narzędzia</string>
+    <string name="all_apps_library_video">Filmy i materiały wideo</string>
+    <string name="all_apps_library_video_short">Wideo</string>
+    <string name="all_apps_search_files">Pliki</string>
+    <string name="all_apps_search_settings">Ustawienia</string>
+    <string name="desktop_arrange_label">Uporządkuj według nazwy</string>
+    <string name="desktop_change_wallpaper_label">Zmień tapetę</string>
+    <string name="desktop_empty_trash_label">Opróżnij kosz</string>
+    <string name="desktop_files_cut_label">Wytnij</string>
+    <string name="desktop_files_no_app">Brak aplikacji otwiera ten plik.</string>
+    <string name="desktop_files_open_with_label">Otwórz w aplikacji</string>
+    <string name="desktop_files_show_in_files_label">Pokaż w plikach</string>
+    <string name="desktop_grid_automatic">Automatyczny</string>
+    <string name="desktop_grid_columns_title">kolumny ikon na pulpicie</string>
+    <string name="desktop_grid_rows_title">Wiersze ikon na pulpicie</string>
+    <string name="desktop_icon_size_large">Duży</string>
+    <string name="desktop_icon_size_medium">Średni</string>
+    <string name="desktop_icon_size_small">Mały</string>
+    <string name="desktop_icon_size_title">Rozmiar ikon</string>
+    <string name="desktop_paste_failed">Nie można wkleić niektórych elementów. Spróbuj ponownie.</string>
+    <string name="desktop_paste_label">Wklej</string>
+    <string name="drawer_default_view_title">Otwórz szufladę aplikacji</string>
+    <string name="handoff_suggestion_label">%2$s: %1$s</string>
+    <string name="icon_edit_change_icon">Zmień ikonę</string>
+    <string name="icon_edit_image_failed">Nie udało się użyć tego obrazu.</string>
+    <string name="icon_edit_label">Edytuj</string>
+    <string name="icon_edit_name_hint">Imię i nazwisko</string>
+    <string name="icon_edit_pack_empty">Nie znaleziono ikon.</string>
+    <string name="icon_edit_pack_search">Szukaj ikon</string>
+    <string name="icon_edit_pick_title">Wybierz ikonę</string>
+    <string name="icon_edit_reset">Resetuj</string>
+    <string name="icon_edit_save">Zapisz</string>
+    <string name="icon_edit_source_app">Ikona aplikacji</string>
+    <string name="icon_edit_source_gallery">Galeria lub pliki</string>
+    <string name="icon_edit_title">Edytuj aplikację</string>
+    <string name="icon_pack_system_default">Ustawienie domyślne systemu</string>
+    <string name="icon_pack_title">Pakiet ikon</string>
+    <string name="manage_windows_icon_text">Otwórz okno %1$d</string>
+    <string name="minimize_app_taskbar">Minimalizuj</string>
+    <string name="move_to_new_desk_taskbar">Przenieś na nowe biurko</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozszerzone menu</string>
+    <string name="open_in_new_desk_taskbar">Otwórz w nowym biurku</string>
+    <string name="overview_desk_drop_label">Pulpit wirtualny %1$d</string>
+    <string name="pc_bar_menu_settings">Ustawienia paska narzędzi</string>
+    <string name="pc_bar_menu_task_manager">Menedżer zadań</string>
+    <string name="pc_hide_bar">Ukryj pasek</string>
+    <string name="pc_phone_hub_away">Barq Connect: telefon nie jest połączony</string>
+    <string name="pc_phone_hub_connected">Barq Connect: połączenie z telefonem</string>
+    <string name="pc_show_bar">Zachowaj wyświetlany pasek</string>
+    <string name="remove_from_desktop_label">Usuń z ekranu</string>
+    <string name="send_to_desktop_label">Wyślij na pulpit</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Ostatnie</item>
+        <item>Kategorie</item>
+        <item>Płytki Quick settings</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

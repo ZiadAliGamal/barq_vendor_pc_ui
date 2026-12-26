@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Чоң сандар менен Analog чалуу</string>
+    <string name="clock_bignum_name">Чоң сандар</string>
+    <string name="clock_calligraphy_description">Графикалык сандар</string>
+    <string name="clock_calligraphy_name">Каллифик</string>
+    <string name="clock_growth_description">Түзмөктүн тырмактары бар сандар</string>
+    <string name="clock_growth_name">Байланыш стили</string>
+    <string name="clock_inflate_description">Уруксат берилген сандар</string>
+    <string name="clock_inflate_name">Байланыштын стили</string>
+    <string name="clock_metro_description">Трафик катары тандалган сандар</string>
+    <string name="clock_metro_name">Кошумча трафик</string>
+    <string name="clock_numoverlap_description">Бийик сандар эки түстө</string>
+    <string name="clock_numoverlap_name">Ыңгайлатуу</string>
+    <string name="clock_weather_description">Күнү жана аба ырайы</string>
+    <string name="clock_weather_name">Аба ырайы</string>
+</resources>

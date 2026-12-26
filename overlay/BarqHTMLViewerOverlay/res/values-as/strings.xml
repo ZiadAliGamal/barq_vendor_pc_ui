@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">HTML দৰ্শক</string>
+    <string name="cannot_open_link">কোনো এপ্লিকেচনে এই লিংকটো খুলিব নোৱাৰে।</string>
+</resources>

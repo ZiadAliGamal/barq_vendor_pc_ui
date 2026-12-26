@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">מוריד...</string>
+    <string name="file_operation_rejected_m3">הפעולה אינה נתמכת</string>
+    <string name="no_results_m3">לא נמצאו תוצאות תואמות</string>
+    <string name="sync_error_description_m3">לא ניתן לסנכרן</string>
+    <string name="synced_description_m3">מסונכרנים</string>
+    <string name="upload_description_m3">זמין לסנכרון</string>
+    <string name="uploading_description_m3">ההעלאה מתבצעת...</string>
+</resources>

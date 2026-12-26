@@ -1,0 +1,9 @@
+--- !tapi-tbd
+tbd-version: 4
+targets: [ x86_64-macos ]
+install-name: '/usr/lib/libobjc.A.dylib'
+exports:
+  - targets: [ x86_64-macos ]
+    symbols: [ __objc_empty_cache, _objc_msgSend, _objc_msgSend_stret, _objc_msgSendSuper2, _objc_alloc, _objc_alloc_init, _objc_opt_new, _objc_autorelease, _objc_release, _objc_retain, _objc_getClass, _object_getClass, _class_copyMethodList, _sel_getName, _method_getName, _method_getImplementation, _method_setImplementation, _imp_implementationWithBlock, _sel_registerName, _class_getInstanceMethod, _class_getClassMethod, _class_addMethod, _method_getTypeEncoding, _objc_allocateClassPair, _objc_registerClassPair, _objc_setAssociatedObject, _objc_getAssociatedObject, _method_getReturnType, _method_copyReturnType, _method_getNumberOfArguments, _method_getArgumentType, _class_replaceMethod, _object_getClassName, _class_getInstanceVariable, _ivar_getOffset, _objc_initWeakOrNil, _objc_destroyWeak ]
+    objc-classes: [ NSObject ]
+...

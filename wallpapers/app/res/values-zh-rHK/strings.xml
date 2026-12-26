@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq 壁紙</string>
+    <string name="aurora_ice">北極光，冰</string>
+    <string name="aurora_night">北方燈光，夜晚</string>
+    <string name="aurora_sea">北極光，海</string>
+    <string name="bolt_day">閃電，白天</string>
+    <string name="bolt_night">夜間閃電</string>
+    <string name="bolt_sky">閃電，天空</string>
+    <string name="calm_day">平靜的一天</string>
+    <string name="calm_night">冷靜，晚上</string>
+    <string name="calm_sky">平靜，天空</string>
+    <string name="folds_day">日間</string>
+    <string name="folds_night">夜間</string>
+    <string name="folds_sea">大海</string>
+    <string name="folds_sunrise">日出</string>
+    <string name="glass_day">Glass, 天</string>
+    <string name="glass_night">玻璃，夜晚</string>
+    <string name="glass_sky">玻璃，天空</string>
+    <string name="lines_day">線線，天</string>
+    <string name="lines_night">圍繞線，夜晚</string>
+    <string name="lines_sky">天空線線</string>
+    <string name="logo_day">logo, 天</string>
+    <string name="logo_night">夜間標籤</string>
+    <string name="set_1">閃電</string>
+    <string name="set_2">北極光</string>
+    <string name="set_3">輪廓線</string>
+    <string name="set_4">平板玻璃</string>
+    <string name="set_5">水晶石</string>
+    <string name="set_6">平靜</string>
+    <string name="stone_day">Crystal, 天</string>
+    <string name="stone_night">水晶，夜晚</string>
+    <string name="stone_sky">天空水晶</string>
+</resources>

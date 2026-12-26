@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bundle1_color_name">Karbonoa</string>
+    <string name="bundle2_color_name">Papera</string>
+    <string name="bundle3_color_name">Eguzkia</string>
+    <string name="default_color_name">Klasikoa</string>
+    <string name="fruit1_color_name">Bi koloreko paleta horia eta gorria</string>
+    <string name="fruit2_color_name">Bi koloreko paleta berdea eta laranja</string>
+    <string name="fruit3_color_name">Bi koloreko paleta urdin eta berdea</string>
+    <string name="fruit4_color_name">Bi koloreko paleta more eta urdina</string>
+    <string name="fruit5_color_name">Kolore biko paleta arrosa eta indigoa</string>
+    <string name="indigo_color_name">Indigoa</string>
+    <string name="jade_color_name">Jaia</string>
+    <string name="lemongrass_color_name">Limoia</string>
+    <string name="peony_color_name">Peny</string>
+    <string name="porcelain_color_name">portzelana</string>
+    <string name="red_color_name">Berry gorria</string>
+    <string name="wht_color_name">Lainoa</string>
+</resources>

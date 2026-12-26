@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">បាន ដំឡើង សំឡេង</string>
+    <string name="current_tts_locale">សំឡេងលំនាំដើម</string>
+    <string name="engine_settings">ការកំណត់ eSpeak</string>
+    <string name="error_message">សូម ទោស eSpeak បាន បរាជ័យ ក្នុងការ ចាប់ផ្ដើម។</string>
+    <string name="installing_voice_data">កំពុងដំឡើងទិន្នន័យ សំឡេង…</string>
+    <string name="loading">កំពុង ផ្ទុក សូម រង់ចាំ…</string>
+    <string name="sample_text">នេះជាគំរូនៃអត្ថបទដែលបាននិយាយនៅក្នុង %s</string>
+    <string name="set_default_message">eSpeak មិន បាន កំណត់ ជា ម៉ាស៊ីន អត្ថបទ ដែល ត្រូវ និយាយ លំនាំដើមរបស់អ្នក។</string>
+    <string name="setting_default_pitch">សំឡេងទាបខ្ពស់</string>
+    <string name="setting_default_rate">ល្បឿននិយាយ</string>
+    <string name="tts_settings">ការកំណត់ OGCFestivalVoiceName</string>
+    <string name="tts_settings_label">ការកំណត់ eSpeak</string>
+    <string name="voice_data_failed_message">eSpeak បាន បរាជ័យ ក្នុងការ ដំឡើង ទិន្នន័យសំឡេង។ សូម ពិនិត្យមើល កាត SD របស់អ្នក។</string>
+</resources>

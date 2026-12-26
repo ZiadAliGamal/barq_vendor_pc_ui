@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_default_name">Padrão</string>
+    <string name="manage_windows_icon_text">Abrir janela %1$d</string>
+    <string name="settingslib_action_label_pause">pausar</string>
+    <string name="settingslib_action_label_resume">retomar</string>
+    <string name="settingslib_illustration_content_description">Animação</string>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one">de ^1</item>
+        <item quantity="other">de ^1 +^2 mais</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="one">que contêm “^1”</item>
+        <item quantity="other">que contêm “^1” +^2 a mais</item>
+    </plurals>
+</resources>

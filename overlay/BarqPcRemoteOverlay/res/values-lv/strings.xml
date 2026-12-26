@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Piekļuves tiesības</string>
+    <string name="action_back">Atpakaļ</string>
+    <string name="action_cancel">Atcelt</string>
+    <string name="action_copy">Kopēt</string>
+    <string name="action_disconnect">Atvienot</string>
+    <string name="action_save">Saglabāt</string>
+    <string name="app_name">Attālā darbvirsma</string>
+    <string name="channel_connected">Attālinātie darbvirsmas savienojumi</string>
+    <string name="channel_listening">Attālā darbvirsma ir ieslēgta</string>
+    <string name="client_unknown">Nezināma adrese</string>
+    <string name="client_user">Kā %1$s</string>
+    <string name="clients_none">Neviens nav savienots.</string>
+    <string name="clients_title">Savienots tūlīt</string>
+    <string name="connect_no_network">Šis dators nav savienots ar tīklu.</string>
+    <string name="connect_text">Attālajā datora lietotnē citā datorā ierakstiet vienu no šīm adresēm, pēc tam izmantojiet tālāk norādīto lietotāju un paroli.</string>
+    <string name="connect_title">Kā izveidot savienojumu</string>
+    <string name="label_address">Adrese</string>
+    <string name="label_password">Parole</string>
+    <string name="label_password_again">Parole vēlreiz</string>
+    <string name="label_port">Ports</string>
+    <string name="label_user">Lietotājs</string>
+    <string name="notification_connected">Kāds izmanto šo datoru attālināti</string>
+    <string name="notification_no_network">Tīkla gaidīšana</string>
+    <string name="notification_on">Attālā darbvirsma ir ieslēgta</string>
+    <string name="notification_on_text">Savienojuma izveide ar %1$s</string>
+    <string name="password_not_set">Nav iestatīts. Iestatīt vienu, lai ieslēgtu attālo darbvirsmu.</string>
+    <string name="password_set">Iestatīt</string>
+    <string name="password_text">Izmantojiet vismaz %1$d rakstzīmes. Ikviens ar šo paroli un adresi var izmantot šo datoru.</string>
+    <string name="password_title">Parole attālinātai piekļuvei</string>
+    <string name="password_yours">Attālinātai piekļuvei iestatītais</string>
+    <string name="status_connected">Tagad kāds ir savienots.</string>
+    <string name="status_failed">Neizdevās ieslēgt. Izmēģiniet citu portu.</string>
+    <string name="status_listening">Tiek gaidīts savienojums.</string>
+    <string name="status_off">Nav izslēgts. Citi datori nevar izveidot savienojumu.</string>
+    <string name="status_starting">Notiek ieslēgšana…</string>
+    <string name="switch_title">Attālā darbvirsma</string>
+</resources>

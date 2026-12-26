@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="copy">Copie</string>
+    <string name="exo_controls_next_description">Indenant</string>
+    <string name="exo_controls_play_description">Riprodûs</string>
+    <string name="exo_controls_playback_speed">Velocità</string>
+    <string name="exo_controls_previous_description">Precedent</string>
+    <string name="exo_controls_settings_description">Impostazions</string>
+    <string name="exo_track_selection_none">Nissune</string>
+    <string name="exo_track_unknown">No cognossût</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="not_set">No configurât</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+</resources>

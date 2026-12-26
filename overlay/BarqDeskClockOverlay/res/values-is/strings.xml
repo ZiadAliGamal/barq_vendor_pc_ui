@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_missed_channel">Vantar viðvaranir</string>
+    <string name="alarm_snooze_channel">Snoozed viðvörun</string>
+    <string name="bold_text_title">feitletrað letur</string>
+    <string name="clock_color_title">Í lit</string>
+    <string name="night_mode_brightness_text_title">Birtustig</string>
+    <string name="night_mode_dnd_summary">Næturstilling fylgir Ekki trufla ástand</string>
+    <string name="night_mode_dnd_title">Fylgdu DND-ástandi</string>
+    <string name="night_mode_enabled_title">Kveikt</string>
+    <string name="screensaver_change_settings_summary">Opnar stillingar skjásvæfu</string>
+    <string name="screensaver_daydream_settings">Velja/virkja skjásvæfu</string>
+    <string name="screensaver_daydream_settings_summary">Opnar stillingar skjásvæfu</string>
+    <string name="screensaver_preview">Forskoðun</string>
+    <string name="screensaver_preview_summary">Ræsir skjásvæfann strax</string>
+    <string name="screensaver_settings_title">Skjávari</string>
+    <string name="show_ampm_title">Sýna AM/PM-vísi</string>
+    <string name="widget_name_solid">Afritað</string>
+    <string name="widget_name_transparent">Óbakað</string>
+    <string-array name="clock_color_entries">
+        <item>Hvítur</item>
+        <item>Rauður</item>
+        <item>Grænn</item>
+        <item>Blár</item>
+    </string-array>
+</resources>

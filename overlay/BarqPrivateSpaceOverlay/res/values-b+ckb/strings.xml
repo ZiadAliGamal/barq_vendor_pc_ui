@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">تەواو</string>
+    <string name="abc_capital_off">ناچالاک</string>
+    <string name="abc_capital_on">چالاک</string>
+    <string name="abc_search_hint">گەڕان…</string>
+    <string name="abc_searchview_description_clear">سڕینەوەی دەقی گەڕان</string>
+    <string name="abc_searchview_description_search">گەڕان</string>
+    <string name="abc_searchview_description_submit">ناردنی داواکاری</string>
+    <string name="abc_searchview_description_voice">گەڕانی دەنگی</string>
+    <string name="abc_toolbar_collapse_description">کۆکردنەوە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="state_empty">خاڵی</string>
+</resources>

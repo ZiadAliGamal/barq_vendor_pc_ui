@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">פרטי האפליקציה</string>
+    <string name="action_key_mapper">מקלדת למשחקים</string>
+    <string name="action_play">הפעלה</string>
+    <string name="action_uninstall">הסרה</string>
+    <string name="app_name">משחקים</string>
+    <string name="cannot_open">לא ניתן היה לפתוח את %1$s.</string>
+    <string name="channel_notices">הקלטות שנשמרו</string>
+    <string name="channel_recording">ההקלטה של הרגעים האחרונים פועלת</string>
+    <string name="empty_library">עדיין אין משחקים. משחקים שמתקינים מחנות Play או במיכל Linux מופיעים כאן.</string>
+    <string name="empty_search">אין התאמה למשחק \"%1$s\".</string>
+    <string name="hint_options">אפשרויות</string>
+    <string name="hint_search">חיפוש</string>
+    <string name="length_minutes">%1$d דקות</string>
+    <string name="length_seconds">%1$d שניות</string>
+    <string name="replay_chip_off">הקלטה של הרגעים האחרונים כבויים</string>
+    <string name="replay_chip_on">הקלטה של הרגעים האחרונים</string>
+    <string name="replay_failed">הפעלה מחדש הופסקה. אפשר להפעיל אותה שוב כדי להמשיך להקליט.</string>
+    <string name="replay_length">משך</string>
+    <string name="replay_length_capped">הזיכרון הפנוי ברזולוציה הזו מאפשר עד %1$s, כך שההשמעה החוזרת שומרת על %1$s.</string>
+    <string name="replay_length_custom">אורך אחר (1:30 או 1,5)</string>
+    <string name="replay_length_min">ההשמעה הקצרה ביותר היא %1$d שניות.</string>
+    <string name="replay_length_wrong">הקלד דקות ושניות, כמו 1: 30, או דקות, כמו 1,5.</string>
+    <string name="replay_max_length">ברזולוציה הזו, ההשמעה החוזרת יכולה להימשך עד %1$s.</string>
+    <string name="replay_no_encoder">הפעלה חוזרת זקוקה למקודד הווידאו של הכרטיס הגרפי, שלמחשב הזה אין או הוא כבוי.</string>
+    <string name="replay_recording_text">שמירה על %1$s האחרון.</string>
+    <string name="replay_recording_title">ההקלטה של הרגעים האחרונים מופעלת</string>
+    <string name="replay_resolution">רזולוציה</string>
+    <string name="replay_restarted">ההפעלה החוזרת החלה עם ההגדרות החדשות.</string>
+    <string name="replay_save">שמירת ההקלטה</string>
+    <string name="replay_save_failed">לא ניתן היה לשמור את ההשמעה החוזרת. אפשר לנסות שוב.</string>
+    <string name="replay_saved">הפעלה מחדש נשמרה בסרטים/השמעה חוזרת.</string>
+    <string name="replay_status_off">ההקלטה של הרגעים האחרונים מבוטלת.</string>
+    <string name="replay_status_recording">ההפעלה החוזרת מופעלת. אפשר לשמור אותה מכאן או מההודעה שלה.</string>
+    <string name="replay_summary">שומר את הרגעים האחרונים של המסך ואת הצליל, מוכן לשמור בסרטים/השמעה חוזרת.</string>
+    <string name="replay_title">הקלטה של הרגעים האחרונים</string>
+    <string name="replay_turn_off">כיבוי</string>
+    <string name="replay_turn_on">אני רוצה להפעיל</string>
+    <string name="resolution_screen">מסך</string>
+    <string name="search_hint">שם המשחק</string>
+    <string name="shelf_android">משחקי אנדרואיד</string>
+    <string name="shelf_linux">משחקי לינוקס</string>
+    <string name="source_linux">לינוקס, %1$s</string>
+</resources>

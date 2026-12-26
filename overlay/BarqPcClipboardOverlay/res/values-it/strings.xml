@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Appunti</string>
+    <string name="back">Indietro</string>
+    <string name="clear_all">Cancella tutto</string>
+    <string name="copied">Copiata. Incolla con Ctrl+V.</string>
+    <string name="empty_hint">Copia un testo o un\'immagine e viene visualizzato qui.</string>
+    <string name="empty_title">Ancora nulla copiato</string>
+    <string name="history_size">Dimensioni della cronologia degli appunti</string>
+    <string name="history_size_hint">Gli elementi più vecchi vengono rimossi quando la cronologia è completa.</string>
+    <string name="history_size_items">%1$d elementi</string>
+    <string name="image">Immagine</string>
+    <string name="panel_title">Appunti</string>
+    <string name="remove">Rimuovi</string>
+    <string name="settings">Impostazioni</string>
+</resources>

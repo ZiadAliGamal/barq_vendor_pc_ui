@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Informacioni mbi aplikacionin</string>
+    <string name="action_key_mapper">Parametrat e tastierës për lojëra</string>
+    <string name="action_play">Luaj</string>
+    <string name="action_uninstall">Çinstalo</string>
+    <string name="app_name">Lojërat</string>
+    <string name="cannot_open">%1$s nuk mund të hapet.</string>
+    <string name="channel_notices">Rishikimet e ruajtura</string>
+    <string name="channel_recording">Regjistrimi i momenteve të fundit po funksionon</string>
+    <string name="empty_library">Nuk ka ende lojëra. Lojra që instaloni nga Play Store ose në një enë Linux shfaqen këtu.</string>
+    <string name="empty_search">Nuk ka ndeshje loje \"%1$s\".</string>
+    <string name="hint_options">Opsionet</string>
+    <string name="hint_search">Kërko</string>
+    <string name="length_minutes">%1$d minuta</string>
+    <string name="length_seconds">%1$d sekonda</string>
+    <string name="replay_chip_off">Regjistrimi i momenteve të fundit</string>
+    <string name="replay_chip_on">Regjistrimi i momenteve të fundit</string>
+    <string name="replay_failed">Replay u ndal. Aktivizo përsëri për të vazhduar regjistrimin.</string>
+    <string name="replay_length">Kohëzgjatja</string>
+    <string name="replay_length_capped">Kujtesa falas në këtë rezolutë lejon deri në %1$s, kështu që përsëritja mban %1$s.</string>
+    <string name="replay_length_custom">Gjatësia tjetër (1:30 ose 1.5)</string>
+    <string name="replay_length_min">Përsëritja më e shkurtër është %1$d sekonda.</string>
+    <string name="replay_length_wrong">Shtypni minuta dhe sekonda, si 1:30 ose minuta, si 1.5.</string>
+    <string name="replay_max_length">Në këtë rezolutë, përsëritja mund të vazhdojë deri në %1$s.</string>
+    <string name="replay_no_encoder">Replay ka nevojë për koduesin e kartës grafike, të cilin ky kompjuter nuk e ka ose nuk e ka çaktivizuar.</string>
+    <string name="replay_recording_text">Ruaj %1$s-in e fundit.</string>
+    <string name="replay_recording_title">Regjistrimi i momenteve të fundit është në</string>
+    <string name="replay_resolution">Rezolucioni</string>
+    <string name="replay_restarted">Përsëritja filloi me cilësimet e reja.</string>
+    <string name="replay_save">Ruaj regjistrimin</string>
+    <string name="replay_save_failed">Përsëritja nuk mund të shpëtohej. Provo përsëri.</string>
+    <string name="replay_saved">Përsëritja u ruajt në filma/replays.</string>
+    <string name="replay_status_off">Regjistrimi i momenteve të fundit është ndërprerë.</string>
+    <string name="replay_status_recording">Rifillo. Ruaje nga këtu ose nga njoftimi i tij.</string>
+    <string name="replay_summary">Mban momentet e fundit të ekranit dhe tingullit, gati për të ruajtur në Filma / Replays.</string>
+    <string name="replay_title">Regjistrimi i momenteve të fundit</string>
+    <string name="replay_turn_off">Çaktivizo</string>
+    <string name="replay_turn_on">Aktivizo</string>
+    <string name="resolution_screen">Ekrani</string>
+    <string name="search_hint">Emri i lojës</string>
+    <string name="shelf_android">Lojërat Android</string>
+    <string name="shelf_linux">Lojërat Linux</string>
+</resources>

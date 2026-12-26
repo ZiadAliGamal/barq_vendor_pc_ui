@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">နံပါတ်အများအပြားပါသော Annalog call</string>
+    <string name="clock_bignum_name">နံပါတ်</string>
+    <string name="clock_calligraphy_description">နံပါတ်များ</string>
+    <string name="clock_calligraphy_name">ခလုတ်</string>
+    <string name="clock_growth_description">stencil လှီးဖြတ်သည့် ဂဏန်းအကြီးအကျယ်</string>
+    <string name="clock_growth_name">စက်ပုံ</string>
+    <string name="clock_inflate_description">ကွင်းဆက်ခြင်း ဂဏန်းများ</string>
+    <string name="clock_inflate_name">ဘလူးတုသ်</string>
+    <string name="clock_metro_description">ဂဏန်းများကို ပို့ဆောင်ရန် လိုင်းများအဖြစ် ဆွဲထားသည်</string>
+    <string name="clock_metro_name">လူထု ပို့ဆောင်မှု</string>
+    <string name="clock_numoverlap_description">ကြီးစွာသော ဂဏန်းများကို အရောင်နှစ်မျိုးဖြင့် ချိတ်ဆက်ထားသည်</string>
+    <string name="clock_numoverlap_name">အသံချဲ့ခြင်း ကျော်သွားသည်</string>
+    <string name="clock_weather_description">ရက်နှင့် ရာသီ</string>
+    <string name="clock_weather_name">မိုးလေဝသ</string>
+</resources>

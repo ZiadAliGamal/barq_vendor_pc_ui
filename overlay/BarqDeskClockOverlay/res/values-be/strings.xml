@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bold_text_title">Адважны тэкст гадзінніка</string>
+    <string name="clock_color_title">Колер</string>
+    <string name="dialog_permissions_ask">Спытаць зноў</string>
+    <string name="dialog_permissions_no_permission">Неабходныя дазволы былі адхіленыя, дазволілі іх з праграмы \"Настройкі\"</string>
+    <string name="dialog_permissions_post_notifications">Гэта дадатак залежыць ад апавяшчэнняў. Без іх нельга запускаць!</string>
+    <string name="more_options">Дадатковыя параметры</string>
+    <string name="night_mode_brightness_text_title">Яркасць</string>
+    <string name="night_mode_dnd_summary">Начны рэжым: Не турбаваць стан</string>
+    <string name="night_mode_dnd_title">Выконвайце стан DND</string>
+    <string name="night_mode_enabled_title">Уключана</string>
+    <string name="screensaver_change_settings_summary">Адкрывае налады застаўкі гадзінніка</string>
+    <string name="screensaver_daydream_settings">Выбраць/уключыць застаўку экрана</string>
+    <string name="screensaver_daydream_settings_summary">Адкрывае асноўныя налады застаўкі экрана</string>
+    <string name="screensaver_preview">Перадпрагляд</string>
+    <string name="screensaver_preview_summary">Запусціце застаўку экрана адразу</string>
+    <string name="screensaver_settings_title">Экранная застаўка</string>
+    <string name="selected">Выбрана</string>
+    <string name="show_ampm_title">Паказаць індыкатар AM/PM</string>
+    <string name="widget_choice_title">Выберыце стыль</string>
+    <string name="widget_name_solid">Падтрымліваецца</string>
+    <string name="widget_name_transparent">Неадэкватны</string>
+    <string-array name="clock_color_entries">
+        <item>Белы</item>
+        <item>Чырвоны</item>
+        <item>Зялёны</item>
+        <item>Сіні</item>
+    </string-array>
+</resources>

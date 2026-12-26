@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">Een kleur selecteren</string>
+    <string name="color_swatch_description">Kleur %1$d</string>
+    <string name="color_swatch_description_selected">Kleur %1$d geselecteerd</string>
+    <string name="custom_reminder_label">Aangepast…</string>
+    <string name="custom_reminder_title">Herinneringstijd instellen</string>
+    <string name="event_status_canceled">Geannuleerd</string>
+    <string name="event_status_confirmed">Bevestigd</string>
+    <string name="event_status_none">Geen status</string>
+    <string name="event_status_tentative">Voorlopig</string>
+    <string name="mtrl_button_collapsed_content_description">Samengevouwen</string>
+    <string name="mtrl_button_expanded_content_description">Uitgevouwen</string>
+    <string name="mtrl_button_overflow_icon_content_description">Overloopmenu</string>
+    <string name="nav_rail_collapsed_a11y_label">Samengevouwen</string>
+    <string name="nav_rail_expanded_a11y_label">Uitgevouwen</string>
+    <string name="reminder_after">%1$s na</string>
+    <string name="reminder_alarm">Wekker</string>
+    <string name="reminder_before">%1$s voor</string>
+    <string name="reminder_email">E-mail</string>
+    <string name="reminder_email_suffix">als e-mail</string>
+    <string name="reminder_notification">Melding</string>
+    <string name="reminder_unit_days">Dagen</string>
+    <string name="reminder_unit_hours">uren</string>
+    <string name="reminder_unit_minutes">Minuten</string>
+    <string name="reminder_unit_weeks">weken</string>
+</resources>

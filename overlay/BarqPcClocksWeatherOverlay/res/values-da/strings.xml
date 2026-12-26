@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analog urskive med store tal</string>
+    <string name="clock_bignum_name">Store tal</string>
+    <string name="clock_calligraphy_description">Kursive serif-tal</string>
+    <string name="clock_calligraphy_name">Kalligrafi</string>
+    <string name="clock_growth_description">Høje cifre med stencilsnit</string>
+    <string name="clock_growth_name">Stencilstil</string>
+    <string name="clock_inflate_description">Rundt overlappende cifre</string>
+    <string name="clock_inflate_name">Ballonstil</string>
+    <string name="clock_metro_description">Grave tegnet som transitlinjer</string>
+    <string name="clock_metro_name">Offentlig transport</string>
+    <string name="clock_numoverlap_description">Store overlappende cifre i to farver</string>
+    <string name="clock_numoverlap_name">Overlapning</string>
+    <string name="clock_weather_description">Tid med dato og vejr</string>
+    <string name="clock_weather_name">Vejr</string>
+</resources>

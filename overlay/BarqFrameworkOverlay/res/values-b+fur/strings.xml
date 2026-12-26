@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_autoclick_scroll">Pergamene</string>
+    <string name="global_action_feedback">Opinion</string>
+    <string name="global_action_unrestricted_lock">Lochet</string>
+    <string name="hearing_device_status_connected">Conetût</string>
+    <string name="hearing_device_status_disconnected">Disconetût</string>
+    <string name="mouse_keys_feature_name">Tascj pal mouse</string>
+    <string name="open_app_name">Vierç %1$s</string>
+    <string name="unnamed_user_name">Utent</string>
+    <string name="usb_apm_usb_plugged_in_when_locked_notification_silence_action_text">Cidin</string>
+</resources>

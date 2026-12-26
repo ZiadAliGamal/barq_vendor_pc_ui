@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mtazamaji wa PDF</string>
+    <string name="download">Pakua</string>
+    <string name="download_error">Hitilafu wakati wa kufuta faili</string>
+    <string name="download_successful">Pakua mafanikio</string>
+    <string name="find_in_page">Pata kwenye ukurasa</string>
+    <string name="open_with">Fungua na…</string>
+    <string name="pdf_document">Hati ya PDF</string>
+    <string name="print">Chapisha</string>
+    <string name="share">Shiriki</string>
+</resources>

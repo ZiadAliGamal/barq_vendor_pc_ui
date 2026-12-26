@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">ຢຸດຊົ່ວຄາວ</string>
+    <string name="settingslib_action_label_resume">ດຳເນີນການຕໍ່</string>
+    <string name="settingslib_illustration_content_description">ອະນິເມຊັນ</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Zërat e instaluar</string>
+    <string name="current_tts_locale">Zëri i parazgjedhur</string>
+    <string name="engine_settings">eSpeak Cilësimet e TTS</string>
+    <string name="error_message">Na vjen keq, eSpeak nuk filloi.</string>
+    <string name="installing_voice_data">Instalimi i të dhënave të zërit…</string>
+    <string name="loading">Ngarkesë, të lutem prit…</string>
+    <string name="sample_text">Ky është një shembull i tekstit të folur në %s</string>
+    <string name="set_default_message">eSpeak nuk është vendosur si motori yt i parazgjedhur i tekstit për të folur.</string>
+    <string name="setting_default_pitch">Tonaliteti</string>
+    <string name="setting_default_rate">Shpejtësia e të folurit</string>
+    <string name="tts_settings">Cilësimet e përgjithshme të TTS</string>
+    <string name="tts_settings_label">eSpeak Cilësimet e TTS</string>
+    <string name="voice_data_failed_message">eSpeak dështoi instalimi i të dhënave të zërit. Ju lutemi kontrolloni kartën tuaj SD.</string>
+</resources>

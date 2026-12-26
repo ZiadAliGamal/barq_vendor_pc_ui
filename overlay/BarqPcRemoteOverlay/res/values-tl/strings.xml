@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Mga karapatan sa pagkuha</string>
+    <string name="action_back">Bumalik</string>
+    <string name="action_cancel">Kanselahin</string>
+    <string name="action_copy">Kopyahin</string>
+    <string name="action_disconnect">Idiskonekta</string>
+    <string name="action_save">I-save</string>
+    <string name="channel_connected">Mga remote na koneksyon sa desktop</string>
+    <string name="channel_listening">Naka-on ang remote desktop</string>
+    <string name="client_unknown">Di-kilalang address</string>
+    <string name="client_user">Bilang %1$s.</string>
+    <string name="clients_none">Walang nakakonekta.</string>
+    <string name="clients_title">Nakakonekta na ngayon</string>
+    <string name="connect_no_network">Hindi nakakonekta ang computer na ito sa isang network.</string>
+    <string name="connect_text">Sa isang remote desktop app sa kabilang computer, i-type ang isa sa mga address na ito, pagkatapos ay ang user at password sa ibaba.</string>
+    <string name="connect_title">Kung paano mag-uugnay</string>
+    <string name="label_password_again">Password ulit</string>
+    <string name="notification_connected">May gumagamit ng computer na ito nang remote</string>
+    <string name="notification_no_network">Naghihintay ng network</string>
+    <string name="notification_on">Naka-on ang remote desktop</string>
+    <string name="notification_on_text">Kumonekta sa %1$s</string>
+    <string name="password_not_set">Hindi nakatakda. Magtakda ng isa na i-on ang remote desktop.</string>
+    <string name="password_set">Itakda</string>
+    <string name="password_text">Gamitin ang hindi bababa sa mga character ng %1$d . Puwedeng gamitin ng sinumang may password na ito at ng address ang computer na ito.</string>
+    <string name="password_title">Password para sa remote access</string>
+    <string name="password_yours">Ang isa na itinalaga mo para sa remote access</string>
+    <string name="status_connected">May nakakonekta ngayon.</string>
+    <string name="status_failed">Hindi maka-on. Subukan ang ibang port.</string>
+    <string name="status_listening">On. Naghihintay ng koneksyon.</string>
+    <string name="status_off">Hindi makakonekta ang ibang computer.</string>
+    <string name="status_starting">Ino-on…</string>
+</resources>

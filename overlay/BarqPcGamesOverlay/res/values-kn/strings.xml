@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ಆ್ಯಪ್ ಮಾಹಿತಿ</string>
+    <string name="action_key_mapper">ಗೇಮ್ ಗಳಿಗೆ ಕೀಬೋರ್ಡ್ ಮ್ಯಾಪಿಂಗ್</string>
+    <string name="action_play">ಪ್ಲೇ ಮಾಡು</string>
+    <string name="action_uninstall">ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ</string>
+    <string name="app_name">ಗೇಮ್‌ಗಳು</string>
+    <string name="cannot_open">%1$s ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="channel_notices">ಉಳಿಸಿದ ರೆಕಾರ್ಡಿಂಗ್ ಗಳು</string>
+    <string name="channel_recording">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್ ಚಾಲನೆಯಲ್ಲಿದೆ</string>
+    <string name="empty_library">ಇನ್ನೂ ಯಾವುದೇ ಗೇಮ್ಗಳಿಲ್ಲ. ನೀವು Play Store ನಿಂದ ಅಥವಾ Linux ಕಂಟೇನರ್ ನಲ್ಲಿ ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿರುವ ಗೇಮ್ ಗಳು ಇಲ್ಲಿ ತೋರಿಸುತ್ತವೆ.</string>
+    <string name="empty_search">ಯಾವುದೇ ಆಟವು \"%1$s\" ಗೆ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ.</string>
+    <string name="hint_options">ಆಯ್ಕೆಗಳು</string>
+    <string name="hint_search">ಹುಡುಕಿ</string>
+    <string name="length_minutes">%1$d ನಿಮಿಷ</string>
+    <string name="length_seconds">%1$d ಸೆಕೆಂಡುಗಳು</string>
+    <string name="replay_chip_off">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್</string>
+    <string name="replay_chip_on">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್</string>
+    <string name="replay_failed">ಮರುಪಂದ್ಯವನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ರೆಕಾರ್ಡಿಂಗ್ ಮುಂದುವರಿಸಲು ಅದನ್ನು ಮತ್ತೆ ಆನ್ ಮಾಡಿ.</string>
+    <string name="replay_length">ಅವಧಿ</string>
+    <string name="replay_length_capped">ಈ ರೆಸೊಲ್ಯೂಶನ್ ನಲ್ಲಿ ಮೆಮೊರಿಯು %1$s ವರೆಗೆ ಅನುಮತಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ರೀಪ್ಲೇ %1$s ಅನ್ನು ಇರಿಸುತ್ತದೆ.</string>
+    <string name="replay_length_custom">ಇತರ ಉದ್ದ (1:30 ಅಥವಾ 1,5)</string>
+    <string name="replay_length_min">ಕಡಿಮೆ ಮರುಪಂದ್ಯ %1$d ಸೆಕೆಂಡುಗಳು.</string>
+    <string name="replay_length_wrong">ನಿಮಿಷಗಳು ಮತ್ತು ಸೆಕೆಂಡುಗಳನ್ನು ಟೈಪ್ ಮಾಡಿ, ಉದಾಹರಣೆಗೆ 1:30, ಅಥವಾ ನಿಮಿಷಗಳು, 1,5 ನಂತಹ.</string>
+    <string name="replay_max_length">ಈ ರೆಸೊಲ್ಯೂಶನ್ ನಲ್ಲಿ, ಮರುಪಂದ್ಯವು %1$s ವರೆಗೆ ಮುಂದುವರಿಯಬಹುದು.</string>
+    <string name="replay_no_encoder">ರೀಪ್ಲೇಗೆ ಗ್ರಾಫಿಕ್ಸ್ ಕಾರ್ಡ್ನ ವೀಡಿಯೊ ಎನ್ಕೋಡರ್ ಅಗತ್ಯವಿರುತ್ತದೆ, ಇದು ಈ ಪಿಸಿ ಹೊಂದಿಲ್ಲ ಅಥವಾ ಆಫ್ ಮಾಡಿಲ್ಲ.</string>
+    <string name="replay_recording_text">ಕೊನೆಯ %1$s ಅನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="replay_recording_title">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="replay_resolution">ರೆಸಲ್ಯೂಷನ್</string>
+    <string name="replay_restarted">ಹೊಸ ಸೆಟ್ಟಿಂಗ್ಗಳೊಂದಿಗೆ ರೀಪ್ಲೇ ಪ್ರಾರಂಭವಾಯಿತು.</string>
+    <string name="replay_save">ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಉಳಿಸಿ</string>
+    <string name="replay_save_failed">ಮರುಪಂದ್ಯವನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="replay_saved">ಚಲನಚಿತ್ರಗಳು/ಮರುಪಂದ್ಯಗಳಲ್ಲಿ ಸೇವ್ ಮಾಡಿ.</string>
+    <string name="replay_status_off">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್ ಮುಗಿದಿದೆ.</string>
+    <string name="replay_status_recording">ಮರುಪಾವತಿ ಆನ್ ಆಗಿದೆ. ಇದನ್ನು ಇಲ್ಲಿಂದ ಅಥವಾ ಅದರ ಅಧಿಸೂಚನೆಯಿಂದ ಸೇವ್ ಮಾಡಿ.</string>
+    <string name="replay_summary">ಪರದೆಯ ಕೊನೆಯ ಕ್ಷಣಗಳನ್ನು ಮತ್ತು ಧ್ವನಿಯನ್ನು ಇರಿಸುತ್ತದೆ, ಚಲನಚಿತ್ರಗಳು / ಮರುಪಂದ್ಯಗಳಲ್ಲಿ ಉಳಿಸಲು ಸಿದ್ಧವಾಗಿದೆ.</string>
+    <string name="replay_title">ಕೊನೆಯ ಕ್ಷಣಗಳ ರೆಕಾರ್ಡಿಂಗ್</string>
+    <string name="replay_turn_off">ಆಫ್ ಮಾಡಿ</string>
+    <string name="replay_turn_on">ಆನ್ ಮಾಡಿ</string>
+    <string name="resolution_screen">ಸ್ಕ್ರೀನ್</string>
+    <string name="search_hint">ಗೇಮ್ ಹೆಸರು</string>
+    <string name="shelf_android">Android ಆಟಗಳು</string>
+    <string name="shelf_linux">ಲಿನಕ್ಸ್ ಆಟಗಳು</string>
+    <string name="source_linux">ಲಿನಕ್ಸ್, %1$s</string>
+</resources>

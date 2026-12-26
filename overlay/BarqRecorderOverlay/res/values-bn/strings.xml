@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="confirm">কনফার্ম করুন</string>
+    <string name="confirm_result_message">আপনি সর্বশেষ রেকর্ডিং ব্যবহার করতে চান?</string>
+    <string name="confirm_result_title">রেকর্ডিং ব্যবহার করবেন?</string>
+    <string name="delete">মুছুন</string>
+    <string name="delete_all">সব মুছুন</string>
+    <string name="delete_all_message">আপনি কি নিশ্চিত যে আপনি সমস্ত রেকর্ডিং মুছে ফেলতে চান? এটি মুছে ফেলা যাবে না</string>
+    <string name="delete_all_title">সব মুছুন</string>
+    <string name="delete_recording_message">আপনি কি নিশ্চিত যে আপনি এই রেকর্ডিং মুছে ফেলতে চান? এটি মুছে ফেলা যাবে না</string>
+    <string name="delete_selected">বেছে নেওয়া হয়েছে</string>
+    <string name="delete_selected_message">আপনি কি নিশ্চিত যে আপনি নির্বাচিত রেকর্ডিং মুছে ফেলতে চান? এটি মুছে ফেলা যাবে না</string>
+    <string name="delete_selected_title">বেছে নেওয়া হয়েছে</string>
+    <string name="delete_title">রেকর্ড মুছে ফেলা হচ্ছে</string>
+    <string name="dialog_permissions_ask">আবার জিজ্ঞাসা করুন</string>
+    <string name="dialog_permissions_dismiss">খারিজ করুন</string>
+    <string name="dialog_permissions_location">আপনাকে সংগঠিত করতে সহায়তা করার জন্য রেকর্ডারের লোকেশনের অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_mic">অডিও রেকর্ড করার জন্য রেকর্ডারের মাইক্রোফোনের অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_mic_notifications">রেকর্ডিং নিয়ন্ত্রণগুলি দেখানোর জন্য রেকর্ডারের মাইক্রোফোনের অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_mic_phone">আপনি কল করার সময় এই অ্যাপকে রেকর্ডিং থেকে আটকাতে রেকর্ডারের অডিও ও ফোনের স্ট্যাটাস অ্যাক্সেস রেকর্ড করার জন্য মাইক্রোফোনের অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_mic_phone_notifications">আপনি কল করার সময় এই অ্যাপটিকে রেকর্ড করা থেকে আটকাতে এবং রেকর্ডিং নিয়ন্ত্রণগুলি দেখানোর অনুমতি দেওয়ার জন্য রেকর্ডারের মাইক্রোফোনের অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_notifications">রেকর্ডিং নিয়ন্ত্রণ দেখানোর জন্য রেকর্ডারের বিজ্ঞপ্তির অনুমতি প্রয়োজন</string>
+    <string name="dialog_permissions_phone">আপনি কল করার সময় এই অ্যাপটি রেকর্ড করা থেকে আটকাতে রেকর্ডারের ফোন স্ট্যাটাস অ্যাক্সেস প্রয়োজন</string>
+    <string name="dialog_permissions_phone_notifications">রেকর্ডিং নিয়ন্ত্রণ দেখানোর জন্য আপনি কল করছেন এবং বিজ্ঞপ্তি দেওয়ার সময় এই অ্যাপকে রেকর্ড করা থেকে আটকাতে রেকর্ডারের ফোন স্ট্যাটাস অ্যাক্সেস প্রয়োজন</string>
+    <string name="dialog_permissions_title">অনুমতিগুলি</string>
+    <string name="discard">বাতিল করুন</string>
+    <string name="list_edit_title">রেকর্ডিং নাম সম্পাদনা করুন</string>
+    <string name="list_error_empty">আপনার সমস্ত রেকর্ডিং এখানে দেখানো হবে</string>
+    <string name="list_item_menu">আরও অ্যাকশন</string>
+    <string name="list_title">আমার রেকর্ডিং</string>
+    <string name="main_sound_action">সাউন্ড রেকর্ড করুন</string>
+    <string name="pause">পজ করুন</string>
+    <string name="play">প্লে করুন</string>
+    <string name="record_again">আবার রেকর্ড করুন</string>
+    <string name="resume">আবার চালু করুন</string>
+    <string name="settings_location_message">আপনার বর্তমান অবস্থানের সাথে আপনার রেকর্ডিং ট্যাগ করুন</string>
+    <string name="settings_quality_high">উচ্চ মানের রেকর্ড</string>
+    <string name="share">শেয়ার করুন</string>
+    <string name="share_selected">বেছে নেওয়া শেয়ার করুন</string>
+    <string name="snack_permissions_no_permission">প্রয়োজনীয় অনুমতিগুলি অস্বীকার করা হয়েছে, রেকর্ডিং শুরু করতে সেটিংস অ্যাপ থেকে সেগুলি সক্ষম করুন</string>
+    <string name="snack_permissions_no_permission_location">লোকেশন অনুমতি অস্বীকার করা হয়েছে, আপনার রেকর্ডিং ট্যাগ করতে সেটিংস অ্যাপ থেকে এটি সক্ষম করুন</string>
+    <string name="sound_channel_desc">এটি সম্পূর্ণ হওয়ার পরে শব্দ এবং বিজ্ঞপ্তি রেকর্ড করার সময় ক্রমাগত বিজ্ঞপ্তি</string>
+    <string name="sound_channel_title">সাউন্ড রেকর্ডিং</string>
+    <string name="sound_last_title">সর্বশেষ রেকর্ড</string>
+    <string name="sound_notification_message">অডিওর দৈর্ঘ্য: %1$s</string>
+    <string name="sound_notification_title">সাউন্ড রেকর্ডার</string>
+    <string name="sound_recording_title_paused">বিরাম দেওয়া হয়েছে</string>
+    <string name="sound_recording_title_working">রেকর্ড করা হচ্ছে</string>
+    <string name="stop">থামান</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d-কে বেছে নেওয়া হয়েছে</item>
+        <item quantity="other">%d-কে বেছে নেওয়া হয়েছে</item>
+    </plurals>
+</resources>

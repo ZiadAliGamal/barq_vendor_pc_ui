@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq ханын зураг</string>
+    <string name="aurora_ice">Өмнөх гэрэл, мөр</string>
+    <string name="aurora_night">Өмнөх гэрэл, шөнийн шөнө</string>
+    <string name="aurora_sea">Өмнөх гэрэл, далай</string>
+    <string name="bolt_day">Сүлжээний түвшин, өдөр</string>
+    <string name="bolt_night">Шөнийн дууны түгжээ, шөнө</string>
+    <string name="bolt_sky">Сүлжээний түлхүүр, тэнгэр</string>
+    <string name="calm_day">Амралттай, өдөр</string>
+    <string name="calm_night">Амар, шөнө шөнө</string>
+    <string name="calm_sky">Аюултай, тэнгэр</string>
+    <string name="folds_day">Өдөр</string>
+    <string name="folds_night">Шөнө</string>
+    <string name="folds_sea">Далай</string>
+    <string name="folds_sunrise">Нар мандах</string>
+    <string name="glass_day">Сүлжээ, өдөр</string>
+    <string name="glass_night">Шөнө, шөнө</string>
+    <string name="glass_sky">Сүлжээ, тэнгэр</string>
+    <string name="lines_day">Төвлөрөлтийн мөр, өдөр</string>
+    <string name="lines_night">Төвлөрөх мөр, шөнө шөнө</string>
+    <string name="lines_sky">Сүлжээний мөр, тэнгэр</string>
+    <string name="logo_day">Лого, өдөр</string>
+    <string name="logo_night">Logo, шөнийн шөнө</string>
+    <string name="set_0">Barq OS}</string>
+    <string name="set_1">Гэрэлтүүлэг</string>
+    <string name="set_2">Өмнөх гэрэлт</string>
+    <string name="set_3">Товчлолын мөр</string>
+    <string name="set_4">Сүлжээний материал</string>
+    <string name="set_5">Кристал долуу</string>
+    <string name="set_6">Амралттай байдал</string>
+    <string name="stone_day">Кристал, өдөр</string>
+    <string name="stone_night">Crystal, шөнийн шөнө</string>
+    <string name="stone_sky">Кристал, тэнгэр</string>
+</resources>

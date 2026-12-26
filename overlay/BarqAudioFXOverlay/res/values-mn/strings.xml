@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Бас</string>
+    <string name="classical">Классик</string>
+    <string name="custom">Тусгай</string>
+    <string name="custom_n">Захиалгат %1$d</string>
+    <string name="dance">Тах</string>
+    <string name="device_headset">Чихэвч</string>
+    <string name="device_line_out">Нууцлал гарах</string>
+    <string name="device_speaker">Чанга яригч</string>
+    <string name="devices">Төхөөрөмжүүд</string>
+    <string name="effect_unavalable_for_speaker">Яригчийн горимд эффект боломжгүй байна.</string>
+    <string name="electronic">Электрон</string>
+    <string name="flat">Сүлжээний цэг</string>
+    <string name="folk">Фолк</string>
+    <string name="heavy_metal">Хүчирхэг метал</string>
+    <string name="hip_hop">Hip Hop Hop</string>
+    <string name="jazz">Джаз</string>
+    <string name="multimedia">Мультимедиа</string>
+    <string name="normal">Энгийн</string>
+    <string name="picker_title">Хөгжимийн түлхүүрийн хяналтpanel</string>
+    <string name="remove_custom_preset_warning_message">Та %1$s-г устгахыг итгэлтэй байна уу?</string>
+    <string name="rename">Нэр өөрчлөх</string>
+    <string name="reverb">Үргэлжлүүлэх</string>
+    <string name="rock">Рок</string>
+    <string name="small_speakers">Жижиг яригч</string>
+    <string name="snack_bar_not_default">AudioFX таны өгөгдмөл түлхүүрийн хяналтpanela биш байна.</string>
+    <string name="snack_bar_not_default_not_now">Одоо биш</string>
+    <string name="snack_bar_not_default_set">Өгөгдмөлөөр тохируулах</string>
+    <string name="virtualizer">Виртуализатор</string>
+</resources>

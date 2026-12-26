@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavanda</string>
+    <string name="fruit1_color_name">Tavolozze giallo e rosso a due colori</string>
+    <string name="fruit2_color_name">Palette a due colori verde e arancione</string>
+    <string name="fruit3_color_name">Blu e verde tavolozze a due colori</string>
+    <string name="fruit4_color_name">Palette a due colori viola e blu chiaro</string>
+    <string name="fruit5_color_name">Palette a due colori rosa e indaco</string>
+    <string name="red_color_name">Rosso di bacche</string>
+    <string name="wht_color_name">Fumate</string>
+</resources>

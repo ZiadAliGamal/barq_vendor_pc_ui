@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lõikelaud</string>
+    <string name="back">Tagasi</string>
+    <string name="clear_all">Tühjenda kõik</string>
+    <string name="copied">Kopeeritud. Kleepige see Ctrl+V-ga.</string>
+    <string name="empty_hint">Kopeerige tekst või pilt ja see kuvatakse siin.</string>
+    <string name="empty_title">Midagi pole veel kopeeritud</string>
+    <string name="history_size">Lõikepuhvri ajaloo suurus</string>
+    <string name="history_size_hint">Vanemad üksused eemaldatakse, kui ajalugu on täis.</string>
+    <string name="history_size_items">%1$d üksust</string>
+    <string name="image">Pilt</string>
+    <string name="panel_title">Lõikelaud</string>
+    <string name="remove">Eemalda</string>
+    <string name="settings">Seaded</string>
+</resources>

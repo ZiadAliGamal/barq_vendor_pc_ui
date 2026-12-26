@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Буфер абмену</string>
+    <string name="back">Назад</string>
+    <string name="clear_all">Ачысціць усё</string>
+    <string name="copied">Скапіявана. Устаўце яго з дапамогай Ctrl+V.</string>
+    <string name="empty_hint">Скапіруйце тэкст або малюнак, і ён з\'явіцца тут.</string>
+    <string name="empty_title">Нічога не скапіравана</string>
+    <string name="history_size">Памер гісторыі буфера абмену</string>
+    <string name="history_size_hint">Старыя прадметы выдаляюцца, калі гісторыя завершана.</string>
+    <string name="history_size_items">%1$d элемента</string>
+    <string name="image">Відарыс</string>
+    <string name="panel_title">Буфер абмену</string>
+    <string name="remove">Выдалiць</string>
+    <string name="settings">Налады</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">eiti atgal</string>
+    <string name="accessibility_close_overlay_box_description">atgal</string>
+    <string name="clock_default_name">Numatytasis</string>
+    <string name="dest_title">paskirties pavadinimas</string>
+    <string name="manage_windows_icon_text">Atidaryti langą %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Sutraukta</string>
+    <string name="mtrl_button_expanded_content_description">Išskleista</string>
+    <string name="mtrl_button_overflow_icon_content_description">Perpildymo meniu</string>
+    <string name="nav_rail_collapsed_a11y_label">Sutraukta</string>
+    <string name="nav_rail_expanded_a11y_label">Išskleista</string>
+</resources>

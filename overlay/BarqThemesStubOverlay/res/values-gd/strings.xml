@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Lavennóir</string>
+    <string name="default_color_name">Clasaigeach</string>
+    <string name="fruit1_color_name">Buí is dearg dhá dhath</string>
+    <string name="fruit2_color_name">Uaine is orain dhá dhath</string>
+    <string name="fruit3_color_name">Gorm is uaine dà-dhath</string>
+    <string name="fruit4_color_name">Corcra is gorm dhá-dath</string>
+    <string name="fruit5_color_name">Pingeal agus Indision dà-color</string>
+    <string name="rainbow_color_name_blue">Gorm</string>
+    <string name="rainbow_color_name_green">Uaine</string>
+    <string name="rainbow_color_name_red">Dearg</string>
+    <string name="rainbow_color_name_yellow">Buidhe</string>
+    <string name="red_color_name">Briochear dearg</string>
+    <string name="wht_color_name">Ceò</string>
+</resources>

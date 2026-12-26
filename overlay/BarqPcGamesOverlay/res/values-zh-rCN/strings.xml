@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">应用程序数据</string>
+    <string name="action_key_mapper">游戏键盘映射</string>
+    <string name="action_play">播放</string>
+    <string name="action_uninstall">卸载</string>
+    <string name="app_name">游戏</string>
+    <string name="cannot_open">无法打开 %1$s。</string>
+    <string name="channel_notices">已保存录音</string>
+    <string name="channel_recording">记录最后时刻正在运行</string>
+    <string name="empty_library">还没有游戏。您在 Play 商店或 Linux 容器中安装的游戏显示在这里。</string>
+    <string name="empty_search">游戏不匹配“%1$s”。</string>
+    <string name="hint_options">选项</string>
+    <string name="hint_search">搜索</string>
+    <string name="length_minutes">%1$d 分钟</string>
+    <string name="length_seconds">%1$d 秒</string>
+    <string name="replay_chip_off">正在录制最后一刻</string>
+    <string name="replay_chip_on">正在录制最后时刻</string>
+    <string name="replay_failed">重放已停止。请重新开启此功能以便继续录制。</string>
+    <string name="replay_length">持续时间</string>
+    <string name="replay_length_capped">此分辨率上的内存允许高达 %1$s,因此重播保留 %1$s。</string>
+    <string name="replay_length_custom">其他长度 (1:30 或 1,500)</string>
+    <string name="replay_length_min">最短重播时间为 %1$d 秒。</string>
+    <string name="replay_length_wrong">输入分钟和秒，如 1:30,或分钟，如 1,500。</string>
+    <string name="replay_max_length">在此分辨率上，重播可以跟上 %1$s。</string>
+    <string name="replay_no_encoder">重播需要图形卡的视频编码器，而此 PC 并没有或已关闭。</string>
+    <string name="replay_recording_text">正在保留上一个 %1$s 。</string>
+    <string name="replay_recording_title">已开启最后时刻的录制</string>
+    <string name="replay_resolution">分辨率</string>
+    <string name="replay_restarted">重播已随着新设置而开始。</string>
+    <string name="replay_save">保存录音</string>
+    <string name="replay_save_failed">无法保存重播。请重试。</string>
+    <string name="replay_saved">重放已保存在电影/重放中。</string>
+    <string name="replay_status_off">录制最后一刻已关闭。</string>
+    <string name="replay_status_recording">重放已开启。请从这里或从通知中保存此功能。</string>
+    <string name="replay_summary">保留屏幕的最后时刻和声音，准备在电影/播放中保存。</string>
+    <string name="replay_title">正在录制最后时刻</string>
+    <string name="replay_turn_off">关闭</string>
+    <string name="replay_turn_on">打开</string>
+    <string name="resolution_screen">屏幕</string>
+    <string name="search_hint">游戏名称</string>
+    <string name="shelf_android">Android 游戏</string>
+    <string name="shelf_linux">Linux 游戏</string>
+</resources>

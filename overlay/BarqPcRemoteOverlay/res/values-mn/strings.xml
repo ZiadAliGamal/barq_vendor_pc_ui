@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Хандах эрхтэй эрх</string>
+    <string name="action_back">Буцах</string>
+    <string name="action_cancel">Цуцлах</string>
+    <string name="action_copy">Хуулах</string>
+    <string name="action_disconnect">Салгах</string>
+    <string name="action_save">Хадгалах</string>
+    <string name="app_name">Алсын дэлгэц</string>
+    <string name="channel_connected">Удаан дэлгэцийн холболт</string>
+    <string name="channel_listening">Удаан дэлгэц асаалттай байна</string>
+    <string name="client_unknown">Тодорхойгүй хаяг</string>
+    <string name="client_user">%1$s-р %1$s</string>
+    <string name="clients_none">Ямар ч холбогдсонгүй.</string>
+    <string name="clients_title">Одоо холбогдсон</string>
+    <string name="connect_no_network">Энэ компьютер сүлжээнд холбогдсонгүй.</string>
+    <string name="connect_text">Бусад компьютер дээрх холбоотой дэлгэцийн апп дээр эдгээр хаягийг бичих, дараа нь хэрэглэгч болон нууц үгийг доор бичнэ үү.</string>
+    <string name="connect_title">Яаж холбогдох</string>
+    <string name="label_address">Хаяг</string>
+    <string name="label_password">Нууц үг</string>
+    <string name="label_password_again">Дахин нууц үг</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Хэрэглэгч</string>
+    <string name="notification_connected">Хэн нэг нь энэ компьютерийг дахин ашиглаж байна</string>
+    <string name="notification_no_network">Сүлжээг хүлээж байна</string>
+    <string name="notification_on">Удаан дэлгэц асаалттай байна</string>
+    <string name="notification_on_text">%1$s руу холбогдох</string>
+    <string name="password_not_set">Тохиргоогүй байна. Удаан дэлгэцийг асаахын тулд нэгийг тохируулна уу.</string>
+    <string name="password_set">Тохируулах</string>
+    <string name="password_text">Хамгийн бага %1$d тэмдэгтийг ашиглах. Энэ нууц үг болон хаягтай хүн энэ компьютерыг ашиглах боломжтой.</string>
+    <string name="password_title">Удаан хандалтын хандалтын нууц үг</string>
+    <string name="password_yours">Та удаан хандалтад тохируулсан нэг</string>
+    <string name="status_connected">Ямар нэг нь одоо холбогдсон байна.</string>
+    <string name="status_failed">Үргэлжлүүлж чадсангүй. Өөр порт оролдоно уу.</string>
+    <string name="status_listening">Асаалттай. Холболт хүлээж байна.</string>
+    <string name="status_off">Унтраалттай. Бусад компьютер холбогдох боломжгүй.</string>
+    <string name="status_starting">Асааж байна…</string>
+    <string name="switch_title">Алсын дэлгэц</string>
+</resources>

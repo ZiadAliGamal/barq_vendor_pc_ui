@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Ընտրանի</string>
+    <string name="album_photos">Լուսանկարներ</string>
+    <string name="album_reels">Սխալներ</string>
+    <string name="album_trash">Աղբարկղ</string>
+    <string name="album_videos">Տեսանյութեր</string>
+    <string name="albums_title">Ալբերտ</string>
+    <string name="app_name">Գաղտնաբառ</string>
+    <string name="app_permissions_toast">Թույլտվություններ՝ օգտատիրոջ կողմից:</string>
+    <string name="categories_title">Կատեգորիաներ</string>
+    <string name="double_tap_to_seek_enabled_description">Կրկնակի հպեք տեսանյութի աջ կամ ձախ կողմին՝ հետ գնալու կամ առաջ գնալու համար</string>
+    <string name="double_tap_to_seek_enabled_title">Միացնել կրկնակի հպումը՝ որոնելու համար</string>
+    <string name="double_tap_to_seek_seconds_description">Վիճակագրության կրկնակի հպում</string>
+    <string name="double_tap_to_seek_seconds_title">Կրկնակի հպեք՝ սահեցնելու համար</string>
+    <string name="edge_tap_navigation_enable_title">Էլեկտրական նավիգացիա</string>
+    <string name="edge_tap_navigation_enabled_description">Հպեք ձախ կամ աջ</string>
+    <string name="file_action_add_to_favorites">Ավելացրեք սիրելիներ</string>
+    <string name="file_action_delete_forever">Ընդմիշտ ջնջել</string>
+    <string name="file_action_edit">Խմբագրել</string>
+    <string name="file_action_empty_trash">Դատարկել աղբարկղը</string>
+    <string name="file_action_information">Տեղեկություններ</string>
+    <string name="file_action_move_to_trash">Ուղարկել աղբարկղ</string>
+    <string name="file_action_remove_from_favorites">Հեռացնել սիրելիներից</string>
+    <string name="file_action_restore_from_trash">Վերականգնել աղբարկղից</string>
+    <string name="file_action_share">Կիսվել</string>
+    <string name="file_action_undo_action">Հետարկել</string>
+    <string name="file_action_use_as">Օգտագործել որպես</string>
+    <string name="general_header">Ընդհանուր</string>
+    <string name="hide_native_seek_buttons_description">Թաքցնել եւ արագ սեղմել տեսախցիկի կառավարման կոճակները</string>
+    <string name="hide_native_seek_buttons_title">Թաքցնել ռեժիմը</string>
+    <string name="intent_action_not_supported">Գործողությունը չի աջակցվում։</string>
+    <string name="intent_media_not_found">Մեդիա չի գտնվել</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Համակարգն անհասանելի է</string>
+    <string name="intent_wallpaper_cannot_be_changed">Գաղտնաբառը հնարավոր չէ փոխել</string>
+    <string name="library_title">Դարան</string>
+    <string name="manage_media_permission_message">Ձեր պատկերները եւ տեսանյութերը կառավարելու համար թույլ տվեք հավելվածին կառավարել ձեր մեդիա ֆայլերը</string>
+    <string name="manage_media_permission_title">Կառավարել մեդիա թույլտվությունը</string>
+    <string name="media_info_add_description_hint">Ավելացնել նկարագրություն</string>
+    <string name="media_info_location_loading_placeholder">Բեռնում...</string>
+    <string name="media_info_location_open_with">Դիտել տեղադրությունը</string>
+    <string name="media_info_unknown">Անհայտ</string>
+    <string name="media_info_write_description_failed">Չհաջողվեց փոխել մեդիա նկարագրությունը</string>
+    <string name="motion_photo_show_photo">Ցույց տալ լուսանկարը</string>
+    <string name="motion_photo_show_video">Ցույց տալ տեսանյութը</string>
+    <string name="no_media">Ոչ մի մեդիա</string>
+    <string name="pick_a_media">Փոխել մեդիա ֆայլը</string>
+    <string name="pick_a_photo">Փոխել լուսանկարը</string>
+    <string name="pick_a_video">Թաքցնել տեսանյութը</string>
+    <string name="picker_done">Պատրաստ է</string>
+    <string name="reels_title">Սխալներ</string>
+    <string name="remember_video_playback_position_enabled_description">Վերսկսել տեսանյութերը վերջինից</string>
+    <string name="remember_video_playback_position_enabled_title">Հիշել նվագարկման դիրքը</string>
+    <string name="set_wallpaper">Սահմանել պաստառ</string>
+    <string name="set_wallpaper_both">Տան եւ կողպէկրան</string>
+    <string name="set_wallpaper_dialog_title">Որտեղ օգտագործել որպես պաստառ</string>
+    <string name="set_wallpaper_home_screen">Հիմնական էկրան</string>
+    <string name="set_wallpaper_label">Պաստառ</string>
+    <string name="set_wallpaper_lock_screen">Կողպէկրան</string>
+    <string name="title_activity_settings">Կարգավորումներ</string>
+    <string name="video_header">Տեսազանգ</string>
+    <string name="warning_bin_time_period">30 օր անց ֆայլերը վերջնականապես կջնջվեն:</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d տարր</item>
+        <item quantity="other">%d տարր</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Իսկապե՞ս ուզում եք ջնջել այս ֆայլը:</item>
+        <item quantity="other">Իսկապե՞ս ուզում եք ջնջել %d ֆայլը:</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Ֆայլը վերջնականապես ջնջվեց</item>
+        <item quantity="other">%d ֆայլերը ընդմիշտ ջնջվեցին</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Չհաջողվեց վերջնականապես ջնջել</item>
+        <item quantity="other">Չհաջողվեց վերջնականապես ջնջել %d ֆայլը</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Իսկապե՞ս ուզում եք տեղափոխել մեկ ֆայլ աղբարկղ։</item>
+        <item quantity="other">Իսկապե՞ս ուզում եք տեղափոխել %d ֆայլ՝ աղբարկղը հպելու համար</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Ֆայլը տեղափոխվեց աղբարկղ</item>
+        <item quantity="other">%d ֆայլը տեղափոխվեց աղբարկղ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Իսկապե՞ս ուզում եք վերականգնել մեկ ֆայլ աղբարկղից</item>
+        <item quantity="other">Իսկապե՞ս ուզում եք վերականգնել %d ֆայլը աղբարկղից:</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Ընտրված կոնտակտ՝ %d</item>
+        <item quantity="other">Ընտրված կոնտակտ՝ %d</item>
+    </plurals>
+</resources>

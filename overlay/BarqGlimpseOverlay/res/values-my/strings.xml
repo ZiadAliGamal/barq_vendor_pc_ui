@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">စိတ်ကြိုက်များ</string>
+    <string name="album_photos">ဓာတ်ပုံများ</string>
+    <string name="album_reels">ကြိုးများ</string>
+    <string name="album_trash">အမှိုက်ပုံး</string>
+    <string name="album_videos">ဗီဒီယိုများ</string>
+    <string name="albums_title">အယ်လ်ဘမ်များ</string>
+    <string name="app_name">စုစုပေါင်း</string>
+    <string name="app_permissions_toast">အသုံးပြုသူက ခွင့်ပြုမထားပါ။</string>
+    <string name="categories_title">အမျိုးအစားများ</string>
+    <string name="double_tap_to_seek_enabled_description">နောက်ပြန် (သို့) ရှေ့သို့ ကျော်သွားရန် ဗီဒီယို၏ ဘယ် (သို့) ညာဘက်ကို နှစ်ကြိမ်ဆွဲပါ</string>
+    <string name="double_tap_to_seek_enabled_title">နှစ်ချက်ကို ရှာရန် ခွင့်ပြုသည်</string>
+    <string name="double_tap_to_seek_seconds_description">ဤဗီဒီယိုကို နှစ်ကြိမ်သုံးသောအခါ ကျော်သွားရန် စက္ကန့်</string>
+    <string name="double_tap_to_seek_seconds_title">ကြာချိန်ကို ရှာရန် နှစ်ချက်တို့ပါ</string>
+    <string name="edge_tap_navigation_enable_title">ဘက်ထရီ ကူးပြောင်းခြင်း</string>
+    <string name="edge_tap_navigation_enabled_description">မီဒီယာအကြား ကူးပြောင်းရန် စခရင်၏ ဘယ် (သို့) ညာအစွန်းကို တို့ပါ</string>
+    <string name="file_action_add_to_favorites">နှစ်သက်ရာများသို့ ထည့်ရန်</string>
+    <string name="file_action_delete_forever">အပြီးဖျက်ရန်</string>
+    <string name="file_action_edit">ပြင်ဆင်ရန်</string>
+    <string name="file_action_empty_trash">အမှိုက်ပုံး ရှင်းရန်</string>
+    <string name="file_action_information">အချက်အလက်များ</string>
+    <string name="file_action_move_to_trash">အမှိုက်ပုံးသို့ ရွှေ့ရန်</string>
+    <string name="file_action_remove_from_favorites">နှစ်သက်ရာများမှ ဖယ်ရှားရန်</string>
+    <string name="file_action_restore_from_trash">အမှိုက်ပုံးမှ ပြန်ယူရန်</string>
+    <string name="file_action_share">မျှဝေရန်</string>
+    <string name="file_action_undo_action">နောက်ပြန်ရန်</string>
+    <string name="file_action_use_as">အသုံးပြုရန်</string>
+    <string name="general_header">ယေဘုယျ</string>
+    <string name="hide_native_seek_buttons_description">ဗီဒီယိုဖွင့်စက်ကိရိယာ၏ အစီရင်ခံစာနှင့် အမြန်ဆုံးခလုတ်များကို ဝှက်ရန်</string>
+    <string name="hide_native_seek_buttons_title">မူလရှာဖွေရန်ခလုတ်များကို ဝှက်ထားရန်</string>
+    <string name="intent_action_not_supported">လုပ်ဆောင်ချက် ပံ့ပိုးမထားပါ။</string>
+    <string name="intent_media_not_found">မီဒီယာကို မတွေ့ပါ</string>
+    <string name="intent_no_system_wallpaper_cropper_available">စနစ်စခရင် မရနိုင်ပါ</string>
+    <string name="intent_wallpaper_cannot_be_changed">နောက်ခံကို ပြောင်း၍မရပါ</string>
+    <string name="library_title">ဒစ်ဂျစ်တိုက်</string>
+    <string name="manage_media_permission_message">သင့်ပုံနှင့် ဗီဒီယိုများကို ပိုမိုခန့်ခွဲရန် အက်ပ်ကို သင်၏မီဒီယာဖိုင်များ စီမံရန်</string>
+    <string name="manage_media_permission_title">မီဒီယာခွင့်ပြုချက် စီမံရန်</string>
+    <string name="media_info_add_description_hint">ရှင်းလင်းချက် ထည့်ရန်</string>
+    <string name="media_info_location_loading_placeholder">တင်နေ…</string>
+    <string name="media_info_location_open_with">တည်နေရာကိုဖြင့် ကြည့်ရန်</string>
+    <string name="media_info_unknown">မသိ</string>
+    <string name="media_info_write_description_failed">မီဒီယာအချက်အလက်ကို ပြောင်း၍မရပါ</string>
+    <string name="motion_photo_show_photo">ဓာတ်ပုံ ပြရန်</string>
+    <string name="motion_photo_show_video">ဗီဒီယိုပြရန်</string>
+    <string name="no_media">မီဒီယာ မရှိပါ</string>
+    <string name="pick_a_media">မီဒီယာရွေးရန်</string>
+    <string name="pick_a_photo">ဓာတ်ပုံရွေးရန်</string>
+    <string name="pick_a_video">ဗီဒီယို ရွေးရန်</string>
+    <string name="picker_done">ပြီးပြီ</string>
+    <string name="reels_title">ကြိုးများ</string>
+    <string name="remember_video_playback_position_enabled_description">နောက်ဆုံးပိတ်ထားသော နေရာမှ ဗီဒီယိုများ ပြန်ယူရန်</string>
+    <string name="remember_video_playback_position_enabled_title">နောက်ခံကို သတိရရန်</string>
+    <string name="set_wallpaper">နောက်ခံအား သတ်မှတ်ရန်</string>
+    <string name="set_wallpaper_both">အိမ်နှင့် လော့ခ် ဖန်သားပြင်</string>
+    <string name="set_wallpaper_dialog_title">နောက်ခံ သတ်မှတ်ရန်</string>
+    <string name="set_wallpaper_home_screen">ပင်မစာမျက်နှာ</string>
+    <string name="set_wallpaper_label">နောက်ခံ</string>
+    <string name="set_wallpaper_lock_screen">လော့ခ်စခရင်</string>
+    <string name="title_activity_settings">ဆက်တင်များ</string>
+    <string name="video_header">ဗီဒီယို</string>
+    <string name="warning_bin_time_period">ဖိုင်များကို ၃၀ ရက်ကြာပြီးလျှင် အပြီးသတ် ဖျက်လိုက်ပါမည်။</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d အကြောင်းအရာ</item>
+        <item quantity="other">%d ခု</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ဤဖိုင်ကို အပြီးသတ် ဖျက်လိုပါသလား။</item>
+        <item quantity="other">ဖိုင် %d ကို အပြီး ဖျက်လိုပါသလား။</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ဖိုင်ကို အပြီး ဖျက်လိုက်သည်</item>
+        <item quantity="other">%d ဖိုင်များကို အပြီးသတ် ဖျက်လိုက်သည်</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ဖိုင်ကို အပြီး ဖျက်၍မရပါ</item>
+        <item quantity="other">%d ဖိုင်များကို အမြဲဖျက်၍မရပါ</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">၎င်းကို အမှိုက်ပုံးသို့ ရွှေ့လိုပါသလား။</item>
+        <item quantity="other">ဖိုင် %d ကို အမှိုက်ပုံးသို့ ရွှေ့လိုပါသလား။</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ဖိုင်သည် အမှိုက်ပုံးသို့ ရွှေ့ရန်</item>
+        <item quantity="other">%d ဖိုင်များကို အမှိုက်ပုံးများသို့ ရွှေ့ထားသည်</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ဖိုင်ကို အမှိုက်ပုံးသို့ ရွှေ့၍မရပါ</item>
+        <item quantity="other">%d ဖိုင်များကို အမှိုက်ပုံးသို့ ရွှေ့၍မရပါ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">အမှိုက်ပုံးမှ ဖိုင်တစ်ခုကို ပြန်ယူလိုပါသလား။</item>
+        <item quantity="other">အမှိုက်ပုံးများမှ %d ဖိုင်ကို ပြန်ယူလိုပါသလား။</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">အမှိုက်ပုံးမှ ဖိုင် ပြန်ယူရန်</item>
+        <item quantity="other">အမှိုက်ပုံးမှ %d ဖိုင်များ ပြန်ယူရန်</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ဖိုင်ကို အမှိုက်ပုံးများမှ ပြန်မယူနိုင်ပါ</item>
+        <item quantity="other">%d ဖိုင်များကို အမှိုက်ပုံးများမှ ပြန်မယူနိုင်ပါ</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ကို ရွေးထားသည်</item>
+        <item quantity="other">%d ကို ရွေးထားသည်</item>
+    </plurals>
+</resources>

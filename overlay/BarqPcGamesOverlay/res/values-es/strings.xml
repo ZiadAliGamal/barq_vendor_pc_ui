@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Información de la aplicación</string>
+    <string name="action_key_mapper">Mapeo de teclado para juegos</string>
+    <string name="action_play">Reproducir</string>
+    <string name="action_uninstall">Desinstalar</string>
+    <string name="app_name">Juegos</string>
+    <string name="cannot_open">No se ha podido abrir %1$s.</string>
+    <string name="channel_notices">Grabaciones guardadas</string>
+    <string name="channel_recording">Se está grabando el último momento</string>
+    <string name="empty_library">Aún no hay juegos. Los juegos que instalas desde Play Store o en un contenedor de Linux se muestran aquí.</string>
+    <string name="empty_search">No hay partidos que coincidan con \"%1$s\".</string>
+    <string name="hint_options">Opciones</string>
+    <string name="hint_search">Buscar</string>
+    <string name="length_seconds">%1$d segundos</string>
+    <string name="replay_chip_off">Grabación de los últimos momentos desactivados</string>
+    <string name="replay_chip_on">Grabación de los últimos momentos</string>
+    <string name="replay_failed">Se ha detenido la reproducción. Vuelve a activarla para seguir grabando.</string>
+    <string name="replay_length">Duración</string>
+    <string name="replay_length_capped">La memoria libre en esta resolución permite hasta %1$s, por lo que la repetición mantiene %1$s.</string>
+    <string name="replay_length_custom">Otra longitud (1:30 o 1,5)</string>
+    <string name="replay_length_min">La repetición más corta es de %1$d segundos.</string>
+    <string name="replay_length_wrong">Escribe minutos y segundos, como 1:30, o minutos, como 1,5.</string>
+    <string name="replay_max_length">En esta resolución, la repetición puede mantenerse hasta %1$s.</string>
+    <string name="replay_no_encoder">La reproducción necesita el codificador de vídeo de la tarjeta de gráficos, que este PC no tiene o ha desactivado.</string>
+    <string name="replay_recording_text">Manteniendo el último %1$s.</string>
+    <string name="replay_recording_title">La grabación de los últimos momentos está activada</string>
+    <string name="replay_resolution">Resolución</string>
+    <string name="replay_restarted">La repetición comenzó con los nuevos ajustes.</string>
+    <string name="replay_save">Guardar la grabación</string>
+    <string name="replay_save_failed">No se ha podido guardar la repetición. Inténtalo de nuevo.</string>
+    <string name="replay_saved">Volver a reproducir en películas o reproducciones.</string>
+    <string name="replay_status_off">Se ha desactivado la grabación de los últimos momentos.</string>
+    <string name="replay_status_recording">La repetición está activada. Guárdala desde aquí o desde su notificación.</string>
+    <string name="replay_summary">Mantiene los últimos momentos de la pantalla y el sonido, listos para guardarlos en Movies/Replays.</string>
+    <string name="replay_title">Grabación de los últimos momentos</string>
+    <string name="replay_turn_off">Desactivar</string>
+    <string name="replay_turn_on">Activar</string>
+    <string name="resolution_screen">Pantalla</string>
+    <string name="search_hint">Nombre del juego</string>
+    <string name="shelf_android">Juegos de Android</string>
+    <string name="shelf_linux">Juegos de Linux</string>
+</resources>

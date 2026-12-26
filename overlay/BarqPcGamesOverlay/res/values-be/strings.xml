@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Звесткі аб праграме</string>
+    <string name="action_key_mapper">Клавіятура клавіятуры для гульняў</string>
+    <string name="action_play">Прайграць</string>
+    <string name="action_uninstall">Выдаліць</string>
+    <string name="app_name">Гульні</string>
+    <string name="cannot_open">Не ўдалося адкрыць %1$s.</string>
+    <string name="channel_notices">Захаваныя запісы</string>
+    <string name="channel_recording">Запіс апошніх момантаў працягваецца</string>
+    <string name="empty_library">Няма гульняў яшчэ.Гульні, якія вы ўсталюеце з Play Store або ў кантэйнеры Linux, з\'явяцца тут.</string>
+    <string name="empty_search">Няма гульнявых матчаў \"%1$s\".</string>
+    <string name="hint_options">Варыянты</string>
+    <string name="hint_search">Пошук</string>
+    <string name="length_minutes">%1$d хв</string>
+    <string name="length_seconds">%1$d секунды</string>
+    <string name="replay_chip_off">Запіс апошніх момантаў выключаны</string>
+    <string name="replay_chip_on">Запіс апошніх момантаў</string>
+    <string name="replay_failed">Перазапусціць. Уключыць яго яшчэ раз, каб працягнуць запіс.</string>
+    <string name="replay_length">Працягласць</string>
+    <string name="replay_length_capped">Бясплатная памяць пры гэтым дазволе дазваляе да %1$s, таму паўтор захоўвае %1$s.</string>
+    <string name="replay_length_custom">Іншая даўжыня (1:30 або 1,5)</string>
+    <string name="replay_length_min">Самы кароткі паўтор - гэта секунда \"%1$d.\"</string>
+    <string name="replay_length_wrong">Тыпавыя хвіліны і секунды, напрыклад, 1:30 або хвіліны, напрыклад, 1,5.</string>
+    <string name="replay_max_length">У гэтым дазволе рэпетыцыя можа працягвацца да %1$s.</string>
+    <string name="replay_no_encoder">Replay мае патрэбу ў відэакодары, які гэты кампутар не мае або выключыў.</string>
+    <string name="replay_recording_text">Трымаеце апошні %1$s.</string>
+    <string name="replay_recording_title">Запіс апошніх момантаў</string>
+    <string name="replay_resolution">Раздзяляльнасць</string>
+    <string name="replay_restarted">Перазагрузка пачалася з новых налад.</string>
+    <string name="replay_save">Захаваць запіс</string>
+    <string name="replay_save_failed">Перазапуск не ўдалося захаваць. Паўтарыце спробу.</string>
+    <string name="replay_saved">Replay захаваны ў фільмах / рэпетыцыях.</string>
+    <string name="replay_status_off">Запіс апошніх момантаў выключаны.</string>
+    <string name="replay_status_recording">Прайграванне ўключана. Захаваць яго адсюль або з яго апавяшчэння.</string>
+    <string name="replay_summary">Захоўвае апошнія моманты экрана і гуку, гатовыя захоўваць у фільмах / рэпетыцыях.</string>
+    <string name="replay_title">Запіс апошніх момантаў</string>
+    <string name="replay_turn_off">Выключыць</string>
+    <string name="replay_turn_on">Уключыць</string>
+    <string name="resolution_screen">Экран</string>
+    <string name="search_hint">Назва гульні</string>
+    <string name="shelf_android">Гульні для Android</string>
+    <string name="shelf_linux">Гульні Linux</string>
+    <string name="source_linux">Лінейка, %1$s</string>
+</resources>

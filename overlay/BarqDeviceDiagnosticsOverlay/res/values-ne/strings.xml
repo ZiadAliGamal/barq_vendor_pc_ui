@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">पज गर्नुहोस्</string>
+    <string name="settingslib_action_label_resume">सुचारु गर्नुहोस्</string>
+    <string name="settingslib_illustration_content_description">एनिमेसन</string>
+</resources>

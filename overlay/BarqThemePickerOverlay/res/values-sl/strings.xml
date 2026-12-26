@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">nazaj</string>
+    <string name="accessibility_close_overlay_box_description">nazaj</string>
+    <string name="clock_default_name">Privzeto</string>
+    <string name="dest_title">naslov destinacije</string>
+    <string name="manage_windows_icon_text">Odpri okno %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Strnjeno</string>
+    <string name="mtrl_button_expanded_content_description">Razširjeno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meni z dodatnimi elementi</string>
+    <string name="nav_rail_collapsed_a11y_label">Strnjeno</string>
+    <string name="nav_rail_expanded_a11y_label">Razširjeno</string>
+</resources>

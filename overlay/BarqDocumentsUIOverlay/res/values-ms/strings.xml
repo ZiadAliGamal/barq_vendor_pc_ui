@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Memuat turun...</string>
+    <string name="file_operation_rejected_m3">Tindakan tidak disokong</string>
+    <string name="menu_add_shortcut">Tambah pintasan penjadualan</string>
+    <string name="no_results_m3">Tiada hasil carian yang sepadan</string>
+    <string name="sync_error_description_m3">Tidak dapat disegerakkan</string>
+    <string name="synced_description_m3">Disinkronkan</string>
+    <string name="upload_description_m3">Tersedia untuk disegerakkan</string>
+    <string name="uploading_description_m3">Memuat naik...</string>
+</resources>

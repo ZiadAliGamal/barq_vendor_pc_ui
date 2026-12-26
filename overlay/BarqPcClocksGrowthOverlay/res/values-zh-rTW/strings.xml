@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">帶大號數字的指標錶盤</string>
+    <string name="clock_bignum_name">大數字</string>
+    <string name="clock_calligraphy_description">斜體襯線數字</string>
+    <string name="clock_calligraphy_name">書法</string>
+    <string name="clock_growth_description">帶鏤空切口的修長數字</string>
+    <string name="clock_growth_name">鏤空</string>
+    <string name="clock_inflate_description">圓潤重疊的數字</string>
+    <string name="clock_inflate_name">蓬鬆</string>
+    <string name="clock_metro_description">地鐵線路風格的數字</string>
+    <string name="clock_metro_name">軌道</string>
+    <string name="clock_numoverlap_description">雙色大號重疊數字</string>
+    <string name="clock_numoverlap_name">疊影</string>
+    <string name="clock_weather_description">顯示時間、日期與天氣</string>
+    <string name="clock_weather_name">天氣</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ເຄື່ອງ ແຕະ</string>
+    <string name="bundle1_color_name">ກາໂບນ</string>
+    <string name="bundle2_color_name">ເນື້ອຫາ</string>
+    <string name="bundle3_color_name">ວັນເວລາ</string>
+    <string name="default_color_name">ຄລາສສິກ</string>
+    <string name="fruit1_color_name">ສີສີສີ ແລະ ສີສີສີ</string>
+    <string name="fruit2_color_name">ແຕະສີສີສີສີສີສີ ແລະ ສີມ</string>
+    <string name="fruit3_color_name">Palet ສີ ສີສີ ສີ ສີ ແລະ ສີຂີ້ນ</string>
+    <string name="fruit4_color_name">ແຕະ ສີ ສີ ສີ ສີ ສີ ສີ ສີ ສີ</string>
+    <string name="fruit5_color_name">ແຜງພື້ນ ສອງ ສີສີພິມລິ້ງ ແລະ ແຕະເພື່ອ</string>
+    <string name="indigo_color_name">ສີຄາມ</string>
+    <string name="iris_color_name">ኢຣິສ</string>
+    <string name="jade_color_name">ຮອດ</string>
+    <string name="lemongrass_color_name">ເລມໂຣສ</string>
+    <string name="moonstone_color_name">ໂມງstone</string>
+    <string name="obsidian_color_name">ໂບເຊດຍຽນ</string>
+    <string name="peony_color_name">ເປໂອນິ</string>
+    <string name="porcelain_color_name">ໂປຣເຊລານ</string>
+    <string name="red_color_name">ສີ ດາວ</string>
+    <string name="wht_color_name">ໄມ້</string>
+</resources>

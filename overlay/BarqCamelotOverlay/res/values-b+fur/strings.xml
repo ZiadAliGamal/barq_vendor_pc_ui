@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="action_edit">Modifica file</string>
+    <string name="button_cancel">Anule</string>
+    <string name="button_open">Vierç</string>
+    <string name="close_button_description">Siere</string>
+    <string name="desc_password_incorrect_message">Password sbaliade. Torne prove.</string>
+    <string name="label_password_incorrect">Password sbaliade. Torne prove.</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="match_status_description">%1$d di %2$d</string>
+    <string name="message_no_match_status">Nessun risultato corrispondente</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="next_button_description">Indenant</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="previous_button_description">Precedent</string>
+    <string name="share">Condivît</string>
+    <string name="title_dialog_password">Questo file è protetto</string>
+</resources>

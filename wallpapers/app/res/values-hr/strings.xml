@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq pozadine</string>
+    <string name="aurora_ice">Sjeverna svjetla, led</string>
+    <string name="aurora_night">Sjeverna svjetla, noć</string>
+    <string name="aurora_sea">Sjeverna svjetla, more</string>
+    <string name="bolt_day">Bljesak munje, dan</string>
+    <string name="bolt_night">Bljesak munje, noć</string>
+    <string name="bolt_sky">Bljesak munje, nebo</string>
+    <string name="calm_day">Mirno, dan</string>
+    <string name="calm_night">Mirno, noć</string>
+    <string name="calm_sky">Mirno, nebo</string>
+    <string name="folds_day">Dan</string>
+    <string name="folds_night">Noć</string>
+    <string name="folds_sea">More</string>
+    <string name="folds_sunrise">Izlazak sunca</string>
+    <string name="glass_day">Staklo, dan</string>
+    <string name="glass_night">Staklo, noć</string>
+    <string name="glass_sky">Staklo, nebo</string>
+    <string name="lines_day">Konturne linije, dan</string>
+    <string name="lines_night">Conturn linije, noć</string>
+    <string name="lines_sky">Konturne linije, nebo</string>
+    <string name="logo_day">Logotip, dan</string>
+    <string name="logo_night">Logotip, noć</string>
+    <string name="set_1">Munja</string>
+    <string name="set_2">Sjeverna svjetla</string>
+    <string name="set_3">Konturne linije</string>
+    <string name="set_4">Stakleni materijal</string>
+    <string name="set_5">Kristalni kamen</string>
+    <string name="set_6">Smirenost</string>
+    <string name="stone_day">Kristal, dan</string>
+    <string name="stone_night">Kristal, noć</string>
+    <string name="stone_sky">Kristal, nebo</string>
+</resources>

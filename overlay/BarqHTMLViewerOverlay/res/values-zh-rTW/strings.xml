@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cannot_open_link">沒有任何應用程式可開啟此連結。</string>
+</resources>

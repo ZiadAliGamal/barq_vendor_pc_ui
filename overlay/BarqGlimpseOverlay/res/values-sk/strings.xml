@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Obľúbené</string>
+    <string name="album_photos">Fotky</string>
+    <string name="album_reels">Valce</string>
+    <string name="album_trash">Kôš</string>
+    <string name="album_videos">Videá</string>
+    <string name="albums_title">Albumy</string>
+    <string name="app_name">Galéria</string>
+    <string name="app_permissions_toast">Obmedzenia, ktoré používateľ neudelil.</string>
+    <string name="categories_title">Kategórie</string>
+    <string name="double_tap_to_seek_enabled_description">Dvakrát ťuknite na ľavú alebo pravú stranu videa a preskočte dozadu alebo dopredu</string>
+    <string name="double_tap_to_seek_enabled_title">Ak chcete vyhľadávať, povoľte dvojité ťuknutie</string>
+    <string name="double_tap_to_seek_seconds_description">Sekundy na preskočenie pri dvojitom klepnutí videa</string>
+    <string name="double_tap_to_seek_seconds_title">Dvojitým klepnutím vyhľadajte trvanie preskočenia</string>
+    <string name="edge_tap_navigation_enable_title">Navigácia okrajom</string>
+    <string name="edge_tap_navigation_enabled_description">Klepnutím na ľavý alebo pravý okraj obrazovky prejdite medzi médiami</string>
+    <string name="file_action_add_to_favorites">Pridať k obľúbeným</string>
+    <string name="file_action_delete_forever">Navždy odstrániť</string>
+    <string name="file_action_edit">Upraviť</string>
+    <string name="file_action_empty_trash">Vysypať kôš</string>
+    <string name="file_action_information">Informácie</string>
+    <string name="file_action_move_to_trash">Presunúť do koša</string>
+    <string name="file_action_remove_from_favorites">Odstrániť z obľúbených</string>
+    <string name="file_action_restore_from_trash">Obnoviť z koša</string>
+    <string name="file_action_share">Zdieľať</string>
+    <string name="file_action_undo_action">Späť</string>
+    <string name="file_action_use_as">Používať ako</string>
+    <string name="general_header">Všeobecné</string>
+    <string name="hide_native_seek_buttons_description">Skryť tlačidlá prevíjania a presmerovania z ovládacích prvkov prehrávača videa</string>
+    <string name="hide_native_seek_buttons_title">Skryť natívne vyhľadávacie tlačidlá</string>
+    <string name="intent_action_not_supported">Akcia nie je podporovaná</string>
+    <string name="intent_media_not_found">Médiá neboli nájdené</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Nie je k dispozícii žiadny orezávač systému</string>
+    <string name="intent_wallpaper_cannot_be_changed">Tapeta sa nedá zmeniť</string>
+    <string name="library_title">Knižnica</string>
+    <string name="manage_media_permission_message">Ak chcete lepšie spravovať obrázky a videá, povoľte aplikácii spravovať mediálne súbory</string>
+    <string name="manage_media_permission_title">Spravovať povolenie médií</string>
+    <string name="media_info_add_description_hint">Pridať popis</string>
+    <string name="media_info_location_loading_placeholder">Načítava sa…</string>
+    <string name="media_info_location_open_with">Zobraziť umiestnenie s</string>
+    <string name="media_info_unknown">Bez názvu</string>
+    <string name="media_info_write_description_failed">Nepodarilo sa zmeniť popis médií</string>
+    <string name="motion_photo_show_photo">Zobraziť fotografiu</string>
+    <string name="motion_photo_show_video">Zobraziť video</string>
+    <string name="no_media">Žiadne médiá</string>
+    <string name="pick_a_media">Vybrať médiá</string>
+    <string name="pick_a_photo">Vyberte fotografiu</string>
+    <string name="pick_a_video">Vyberte video</string>
+    <string name="picker_done">Hotovo</string>
+    <string name="reels_title">Valce</string>
+    <string name="remember_video_playback_position_enabled_description">Obnoviť videá z poslednej zastavenej polohy</string>
+    <string name="remember_video_playback_position_enabled_title">Zapamätať si pozíciu prehrávania</string>
+    <string name="set_wallpaper">Nastaviť tapetu</string>
+    <string name="set_wallpaper_both">Domovská a uzamknutá obrazovka</string>
+    <string name="set_wallpaper_dialog_title">Nastavenie tapety</string>
+    <string name="set_wallpaper_home_screen">Plocha</string>
+    <string name="set_wallpaper_label">Tapeta</string>
+    <string name="set_wallpaper_lock_screen">Uzamknutá obrazovka</string>
+    <string name="title_activity_settings">Nastavenia</string>
+    <string name="warning_bin_time_period">Súbory sa po 30 dňoch natrvalo odstránia.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">Položka %d</item>
+        <item quantity="other">%d položiek</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Naozaj chcete tento súbor natrvalo odstrániť?</item>
+        <item quantity="other">Ste si istý, že chcete natrvalo odstrániť súbory %d?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Súbor bol natrvalo odstránený</item>
+        <item quantity="other">Súbory %d sa natrvalo odstránia</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Súbor sa nedá natrvalo odstrániť</item>
+        <item quantity="other">Súbory %d sa nepodarilo natrvalo odstrániť</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ste si istý, že chcete presunúť jeden súbor, aby ste ho odložili?</item>
+        <item quantity="other">Ste si istý, že chcete presunúť súbory %d, aby ste ich odložili?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Súbor bol presunutý do koša</item>
+        <item quantity="other">Súbory %d sa presunuli na odpad</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Súbor sa nepodarilo premiestniť</item>
+        <item quantity="other">Súbory %d sa nepodarilo premiestniť</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Naozaj chcete obnoviť jeden súbor z odpadkov?</item>
+        <item quantity="other">Ste si istý, že chcete obnoviť súbory %d z odpadu?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Súbor bol obnovený z odpadkov</item>
+        <item quantity="other">Súbory %d boli obnovené z odpadkov</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Súbor sa nepodarilo obnoviť z odpadkov</item>
+        <item quantity="other">Súbory %d sa nedali obnoviť z odpadu</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Vybrané (%d)</item>
+        <item quantity="other">Vybrané (%d)</item>
+    </plurals>
+</resources>

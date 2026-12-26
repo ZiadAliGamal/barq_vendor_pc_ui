@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq-taustakuvat</string>
+    <string name="aurora_ice">Revontuli, jää</string>
+    <string name="aurora_night">Revontulet, yö</string>
+    <string name="aurora_sea">Revontulet, meri</string>
+    <string name="bolt_day">Salaman välähdys, päivä</string>
+    <string name="bolt_night">Salama, yö</string>
+    <string name="bolt_sky">Salaman salama, taivas</string>
+    <string name="calm_day">Rauhallinen päivä</string>
+    <string name="calm_night">Rauhallinen, yö</string>
+    <string name="calm_sky">Rauhallinen, taivas</string>
+    <string name="folds_day">Päivä</string>
+    <string name="folds_night">Yö</string>
+    <string name="folds_sea">Meri</string>
+    <string name="folds_sunrise">Auringonnousu</string>
+    <string name="glass_day">Lasi, päivä</string>
+    <string name="glass_night">Lasi, yö</string>
+    <string name="glass_sky">Lasi, taivas</string>
+    <string name="lines_day">Muotoviivat, päivä</string>
+    <string name="lines_night">Muotoviivat, yö</string>
+    <string name="lines_sky">Muotoviivat, taivas</string>
+    <string name="logo_day">Logo, päivä</string>
+    <string name="logo_night">Logo, yö</string>
+    <string name="set_1">Salama</string>
+    <string name="set_2">Revontulet</string>
+    <string name="set_3">Muotoviivat</string>
+    <string name="set_4">Lasimateriaali</string>
+    <string name="set_5">Kristallikivi</string>
+    <string name="set_6">Rauhallisuus</string>
+    <string name="stone_day">Kristalli, päivä</string>
+    <string name="stone_night">Kristalli, yö</string>
+    <string name="stone_sky">Kristalli, taivas</string>
+</resources>

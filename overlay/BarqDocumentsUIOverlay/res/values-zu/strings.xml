@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Iyadawuniloda...</string>
+    <string name="file_operation_rejected_m3">Isenzo asisekelwe</string>
+    <string name="menu_add_shortcut">Engeza isinqamuleli</string>
+    <string name="no_results_m3">Ayikho imiphumela efanayo</string>
+    <string name="sync_error_description_m3">Ayikwazanga ukuxhumanisa</string>
+    <string name="synced_description_m3">Kuvumelanisiwe</string>
+    <string name="upload_description_m3">Itholakala ukuze ivumelanise</string>
+    <string name="uploading_description_m3">Kulayishwa...</string>
+</resources>

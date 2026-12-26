@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">უკან დაბრუნება</string>
+    <string name="accessibility_close_overlay_box_description">უკან</string>
+    <string name="clock_default_name">ნაგულისხმევი</string>
+    <string name="dest_title">მიმდინარეობის სათაური</string>
+    <string name="manage_windows_icon_text">ფანჯრის გახსნა %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">ჩაკეცილი</string>
+    <string name="mtrl_button_expanded_content_description">გაშლილი</string>
+    <string name="mtrl_button_overflow_icon_content_description">გადავსების მენიუ</string>
+    <string name="nav_rail_collapsed_a11y_label">ჩაკეცილი</string>
+    <string name="nav_rail_expanded_a11y_label">გაშლილი</string>
+</resources>

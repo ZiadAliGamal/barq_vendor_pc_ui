@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ਵੱਡੇ ਨੰਬਰਾਂ ਨਾਲ ਐਨਾਲਾਗ ਡਾਇਲ</string>
+    <string name="clock_bignum_name">ਵੱਡਾ ਨੰਬਰ</string>
+    <string name="clock_calligraphy_description">ਇਤਾਲਵੀ ਸਰੀਫ ਅੰਕਾਂ</string>
+    <string name="clock_calligraphy_name">ਕਾਲੀਗ੍ਰਾਫ਼ੀ</string>
+    <string name="clock_growth_description">Stencil ਕੱਟਣ ਵਾਲੀਆਂ ਸਾਰੀਆਂ ਅੰਕਾਂ</string>
+    <string name="clock_growth_name">Stenc ਸਟਾਈਲ</string>
+    <string name="clock_inflate_description">ਓਵਰਲਿਪਿੰਗ ਅੰਕਾਂ</string>
+    <string name="clock_inflate_name">ਬਾਲੂਨ ਸਟਾਈਲ</string>
+    <string name="clock_metro_description">ਅੰਤਰਰਾਸ਼ਟਰੀ ਲਾਈਨਾਂ ਦੇ ਤੌਰ \'ਤੇ ਬਣਾਇਆ ਗਿਆ ਅੰਕ</string>
+    <string name="clock_metro_name">ਪਬਲਿਕ ਟਰਾਂਸਪੋਰਟ</string>
+    <string name="clock_numoverlap_description">ਦੋ ਰੰਗਾਂ ਵਿੱਚ ਵੱਡਾ ਅੰਕਾਂ ਨੂੰ ਉਜਾਗਰ ਕਰੋ</string>
+    <string name="clock_numoverlap_name">ਓਵਰਪੈਪਿੰਗ</string>
+    <string name="clock_weather_description">ਤਾਰੀਖ ਅਤੇ ਮੌਸਮ ਨਾਲ ਸਮਾਂ</string>
+    <string name="clock_weather_name">ਮੌਸਮ</string>
+</resources>

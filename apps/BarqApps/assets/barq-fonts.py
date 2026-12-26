@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The fonts that Windows programs ask for by name, made here out of free ones: barq-fonts.py FONTS_FOLDER_OF_WINDOWS
+"""The fonts that Windows programs ask for by name, made here out of free ones: barq-fonts.py FONTS_FOLDER_OF_WINDOWS [added]
+With "added" it only takes over the fonts that the person added for all programs, which come before those of the same name.
 
 Windows joins Arabic letters only with a font that has the letters and the rules for them, and its own Arial, Segoe UI, Tahoma
 and the rest have both. The free fonts of the same widths have Latin letters only. So each gets the Arabic and Hebrew letters of
@@ -12,7 +13,7 @@ from pathlib import Path
 
 from fontTools import subset
 from fontTools.merge import Merger
-from fontTools.ttLib import TTFont
+from fontTools.ttLib import TTCollection, TTFont, TTLibError
 from fontTools.ttLib.scaleUpem import scale_upem
 
 FREE = Path('/usr/share/fonts/truetype')
@@ -54,6 +55,10 @@ LINES = (('hhea', 'ascent'), ('hhea', 'descent'), ('hhea', 'lineGap'), ('OS/2', 
 DROPPED = ('kern', 'hdmx', 'VDMX', 'LTSH', 'DSIG', 'meta', 'PCLT', 'EBDT', 'EBLC', 'EBSC', 'GDEF', 'BASE', 'JSTF', 'FFTM', 'TeX ', 'MATH')
 
 
+def full_name(name, style):
+    return name if style == 0 else f'{name} {STYLES[style]}'
+
+
 def part(font, letters, size, smaller=1.0):
     """The letters of a font with the rules that belong to them, on a grid of the given size."""
     options = subset.Options(layout_features=['*'], glyph_names=False, notdef_outline=False, hinting=False, drop_tables=['DSIG', 'meta', 'STAT', 'BASE'])
@@ -86,7 +91,7 @@ def make(file, folder):
     font = Merger().merge(streams)
     for table, value, was in lines:
         setattr(font[table], value, was)
-    full = name if style == 0 else f'{name} {STYLES[style]}'
+    full = full_name(name, style)
     keep = [n for n in font['name'].names if n.nameID in (0, 13, 14)]
     font['name'].names = keep
     for number, text in ((1, name), (2, STYLES[style]), (3, f'Barq OS {full}'), (4, full), (5, 'Version 99.0'), (6, full.replace(' ', ''))):
@@ -99,12 +104,66 @@ def make(file, folder):
     return file
 
 
+# Where the App center puts what the person adds (fonts.sh), those first that win.
+ADDED = [Path('/usr/local/share/fonts/barq') / kind for kind in ('own', 'windows', 'microsoft')]
+
+
+def names_of(file):
+    """The full names of the fonts in a file, as Windows' registry has them: a family's plain style is the family itself."""
+    try:
+        fonts = TTCollection(file, lazy=True).fonts if file.suffix.lower() == '.ttc' else [TTFont(file, lazy=True)]
+        names = [(font['name'].getDebugName(4) or '').removesuffix(' Regular').strip() for font in fonts]
+    except (TTLibError, OSError, KeyError, AssertionError):
+        return []
+    return [n for n in names if n]
+
+
+def take_over(folder):
+    """Links to the added fonts. A made one of the same name steps aside, and comes back when the added one goes."""
+    aside = folder / '.made'
+    aside.mkdir(exist_ok=True)
+    for file in folder.iterdir():
+        if file.is_symlink() and any(place in file.readlink().parents for place in ADDED):
+            file.unlink()
+    for file in aside.iterdir():
+        file.rename(folder / file.name)
+    made = {}
+    for line in (folder / '.barq').read_text().splitlines():
+        name, file = line.strip('"').split(' (TrueType)"="')
+        made[name] = file
+    added = {}
+    for file in [f for place in ADDED for f in sorted(place.glob('*'))]:
+        new = [n for n in names_of(file) if n not in added]
+        if not new:
+            continue
+        for gone in {made[n] for n in new if n in made} | {file.name}:
+            if (folder / gone).exists() and not (folder / gone).is_symlink():
+                (folder / gone).rename(aside / gone)
+        made = {n: f for n, f in made.items() if (folder / f).exists()}
+        if not (folder / file.name).is_symlink():
+            (folder / file.name).symlink_to(file)
+        added |= dict.fromkeys(new, file.name)
+    lines = {}
+    for name, file in (made | added).items():
+        lines.setdefault(file, []).append(name)
+    now = {f'"{" & ".join(names)} (TrueType)"': file for file, names in lines.items()}
+    # A name that is not there any more has to leave the registry.
+    known = folder / '.names'
+    before = [line.partition('=')[0] for line in known.read_text().splitlines()] if known.exists() else []
+    known.write_text(''.join(f'{name}=-\n' for name in before if name not in now) + ''.join(f'{name}="{file}"\n' for name, file in now.items()))
+
+
 def main():
     folder = Path(sys.argv[1])
+    if sys.argv[2:] == ['added']:
+        return take_over(folder)
     folder.mkdir(parents=True, exist_ok=True)
     with ProcessPoolExecutor() as pool:
         for file in pool.map(make, FONTS, [folder] * len(FONTS)):
             print(file, flush=True)  # each is a step of the setup
+    # What Windows' registry says about its fonts (barq-windows, `fonts`), and the sign that they are all there. Programs that draw
+    # with DirectWrite, such as all made with Qt, know a font only from there.
+    (folder / '.barq').write_text(''.join(f'"{full_name(name, style)} (TrueType)"="{file}"\n' for file, (name, style, *_) in FONTS.items()))
 
 
 if __name__ == '__main__':

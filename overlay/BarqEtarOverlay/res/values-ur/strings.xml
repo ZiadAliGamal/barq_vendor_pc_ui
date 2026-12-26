@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">حاضری شامل کریں</string>
+    <string name="accessibility_pick_end_date">تاریخ اختتام</string>
+    <string name="accessibility_pick_end_time">وقت اختتام</string>
+    <string name="accessibility_pick_start_date">تاریخ آغاز</string>
+    <string name="accessibility_pick_start_time">وقت آغاز</string>
+    <string name="accessibility_reminder_privacy">رازداری</string>
+    <string name="accessibility_remove_attendee">حاضری ہٹائیں</string>
+    <string name="accessibility_remove_reminder">یاد دہانی ہٹائیں</string>
+    <string name="acessibility_recurrence_choose_end_date_description">اختتام کی تاریخ تبدیل کریں</string>
+    <string name="add_calendar">کیلنڈر شامل کریں</string>
+    <string name="after_start_of_event">ایونٹ کے آغاز کے بعد</string>
+    <string name="agenda_today">آج، %1$s</string>
+    <string name="agenda_tomorrow">آئندہ کل، %1$s</string>
+    <string name="agenda_view">ایجنڈا</string>
+    <string name="agenda_yesterday">گزشتہ کل، %1$s</string>
+    <string name="app_copyright">© 2015- %1$s The Etar Project. سیکشنز © 2005-%1$s Android اوپن سورس پروجیکٹ۔</string>
+    <string name="authors">مصنفین</string>
+    <string name="cal_export_calendar_summary">کیلنڈر سے لے کر ایک .ics فائل تک تمام ایونٹس برآمد کریں</string>
+    <string name="cal_export_calendar_title">کیلنڈر برآمد کریں</string>
+    <string name="cal_export_error">ایونٹ برآمد کرنے میں ناکام</string>
+    <string name="cal_export_event_title">ایکسپورٹ ایونٹ</string>
+    <string name="cal_export_select_calendar_title">برآمد کرنے کیلئے کیلنڈر منتخب کریں</string>
+    <string name="cal_export_succ_msg">ایونٹ کو کامیابی کے ساتھ برآمد کیا گیا</string>
+    <string name="cal_export_success">ایونٹ کو کامیابی کے ساتھ برآمد کیا گیا</string>
+    <string name="cal_import_error_date_msg">دی گئی تاریخ کو سمجھنے سے قاصر: %s</string>
+    <string name="cal_import_error_msg">کیلنڈر پر درآمد ناکام ہو گیا</string>
+    <string name="cal_import_error_time_zone_msg">دی گئی ٹائم زون کو سمجھنے سے قاصر: %s</string>
+    <string name="cal_import_menu_title">ایونٹ درآمد کریں</string>
+    <string name="cal_nothing_to_import">درآمد کرنے کے لیے کچھ نہیں ہے</string>
+    <string name="cal_pick_ics">درآمد کرنے کیلئے فائل منتخب کریں</string>
+    <string name="cal_share_intent_title">ایونٹ کو بھیجیں:</string>
+    <string name="calendar_permission_not_granted">ضروری اجازتوں کو مسترد کر دیا گیا، انہیں ایونٹس میں ترمیم کرنے کے لیے سیٹنگز ایپ سے فعال کریں</string>
+    <string name="calendar_refresh">ریفریش کریں</string>
+    <string name="calendar_square_color_picker_description">رنگ چنندہ</string>
+    <string name="calendars">کیلنڈرز</string>
+    <string name="call_label">کال کریں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="changelog">تبدیل کریں</string>
+    <string name="chips_action_cancel">منسوخ کریں</string>
+    <string name="color_picker_default_title">رنگ منتخب کریں</string>
+    <string name="color_swatch_description">رنگ %1$d</string>
+    <string name="color_swatch_description_selected">رنگ %1$d منتخب کیا گیا</string>
+    <string name="copy_db">ڈیٹا بیس بھیجیں</string>
+    <string name="custom">حسب ضرورت (فون پر حسب ضرورت نہیں کیا جا سکتا)</string>
+    <string name="custom_reminder_label">حسب ضرورت…</string>
+    <string name="custom_reminder_title">یاد دہانی کا وقت سیٹ کریں</string>
+    <string name="default_start_last">پہلے سے استعمال شدہ منظر</string>
+    <string name="default_start_title">ڈیفالٹ منظر</string>
+    <string name="delete_label">حذف کریں</string>
+    <string name="discard">مسترد کریں</string>
+    <string name="discard_event_changes">کیا آپ تبدیلیاں حذف کرنا چاہتے ہیں؟</string>
+    <string name="discard_label">منسوخ کریں</string>
+    <string name="dismiss_all_label">سبھی کو برخاست کریں</string>
+    <string name="display_location">ڈسپلے کا مقام</string>
+    <string name="display_options">ڈسپلے کے اختیارات</string>
+    <string name="display_time">ڈسپلے کا وقت</string>
+    <string name="does_not_repeat">ایک وقت کا واقعہ</string>
+    <string name="duplicate_label">ڈپلیکیٹ</string>
+    <string name="edit_event_calendar_label">کیلنڈر</string>
+    <string name="endByDate">%s تک</string>
+    <string name="error_generating_ics">ایونٹ کا اشتراک کرتے وقت درپیش مسائل</string>
+    <string name="event_info_organizer">منتظم:</string>
+    <string name="event_info_reminders_label">یاد دہانیاں</string>
+    <string name="event_status_canceled">منسوخ کردہ</string>
+    <string name="event_status_confirmed">تصدیق شدہ</string>
+    <string name="event_status_label">اسٹیٹس</string>
+    <string name="event_status_none">کوئی اسٹیٹس نہیں ہے</string>
+    <string name="event_status_tentative">وقتی</string>
+    <string name="every_weekday">ہر ہفتہ (مون فری)</string>
+    <string name="fifteen_minutes">15 منٹ</string>
+    <string name="five_days">5 دن</string>
+    <string name="foreground_notification_channel_description">داخلی مطابقت پذیری کے لیے درکار اطلاعات۔ آپ اس چینل کو محفوظ طریقے سے چھپا سکتے ہیں۔</string>
+    <string name="foreground_notification_channel_name">پس منظر کے ٹاسکس</string>
+    <string name="foreground_notification_title">نئی یاد دہانیاں شیڈول کی جا رہی ہیں…</string>
+    <string name="four_days">4 دن</string>
+    <string name="gadget_no_events">کوئی آنے والا کیلنڈر ایونٹس نہیں ہیں</string>
+    <string name="goto_date">پر جائیں…</string>
+    <string name="goto_today">آج</string>
+    <string name="hide_controls">کنٹرولز چھپائیں</string>
+    <string name="hint_attendees">مہمان</string>
+    <string name="license">لائسنس</string>
+    <string name="maximum_number_of_lines">ایونٹ میں لائنوں کی زیادہ سے زیادہ تعداد</string>
+    <string name="menu_info">معلومات</string>
+    <string name="menu_preferences">ترتیبات</string>
+    <string name="month_widget_description">ایونٹ کے اشاروں کے ساتھ موجودہ مہینہ دکھاتا ہے</string>
+    <string name="month_widget_label">کیلنڈر مہینہ دیکھیں</string>
+    <string name="monthly">ماہانہ</string>
+    <string name="mtrl_button_collapsed_content_description">سکیڑی گئی</string>
+    <string name="mtrl_button_expanded_content_description">پھیلائی گئی</string>
+    <string name="mtrl_button_overflow_icon_content_description">اوورفلو مینیو</string>
+    <string name="nav_rail_collapsed_a11y_label">سکیڑی گئی</string>
+    <string name="nav_rail_expanded_a11y_label">پھیلائی گئی</string>
+    <string name="no_calendars_found">کسی ایونٹ کو شامل کرنے سے پہلے، آپ کو اپنے آلے میں کم از کم ایک کیلنڈر شامل کرنا ہوگا</string>
+    <string name="no_map">کوئی نقشوں کی ایپ انسٹال نہیں ہے</string>
+    <string name="no_reminder_label">کوئی نہیں</string>
+    <string name="no_snooze_label">کوئی نہیں</string>
+    <string name="offline_account_name">ترجیحی کیلنڈر</string>
+    <string name="one_and_a_half_hours">1.5 گھنٹے</string>
+    <string name="one_hour">1 گھنٹہ</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">ہمیشہ ڈیفالٹ سنوز کی تاخیر کا استعمال کریں</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">جب بھی اسنوز کرتے وقت اسنوز کی تاخیر طلب کریں</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">یاد دہانی میں تاخیر طلب کریں</string>
+    <string name="preferences_alerts_popup_title">پاپ اپ کی اطلاع</string>
+    <string name="preferences_black_theme">سیاہ</string>
+    <string name="preferences_build_version">ورژن کی تعمیر کریں</string>
+    <string name="preferences_calendar_account">%1$s اکاؤنٹ</string>
+    <string name="preferences_calendar_account_local">ماڈیولر کیلنڈر</string>
+    <string name="preferences_calendar_color">رنگ</string>
+    <string name="preferences_calendar_color_warning_button">میں سمجھتا ہوں</string>
+    <string name="preferences_calendar_color_warning_message">کیلنڈر کو دوبارہ ری سٹارٹ ہونے پر رنگ تبدیل کیا جا سکتا ہے۔ اس کو روکنے کے لیے DAVx5 \' کیلنڈر رنگوں کا نظم کریں\' میں غیر فعال کیا جا سکتا ہے۔</string>
+    <string name="preferences_calendar_color_warning_title">وارننگ</string>
+    <string name="preferences_calendar_configure_account">کیلنڈر کو %1$s میں کنفیگر کریں</string>
+    <string name="preferences_calendar_delete">کیلنڈر حذف کریں</string>
+    <string name="preferences_calendar_delete_cancel">منسوخ کریں</string>
+    <string name="preferences_calendar_delete_delete">کیلنڈر حذف کریں</string>
+    <string name="preferences_calendar_delete_message">کیا آپ واقعی اس کیلنڈر کو حذف کرنا چاہتے ہیں؟</string>
+    <string name="preferences_calendar_display_name">نام تبدیل کریں</string>
+    <string name="preferences_calendar_info_category">کیلنڈر کی معلومات</string>
+    <string name="preferences_calendar_no_display_name">نامعلوم کیلنڈر</string>
+    <string name="preferences_calendar_number_of_events">%1$d ایونٹس</string>
+    <string name="preferences_calendar_synchronize">اس کیلنڈر کو نیویگیٹ کریں</string>
+    <string name="preferences_calendar_visible">ڈسپلے کے واقعات</string>
+    <string name="preferences_color">بنیادی رنگ</string>
+    <string name="preferences_color_pick">بنیادی رنگ</string>
+    <string name="preferences_dark_theme">گہرا</string>
+    <string name="preferences_days_per_week_dialog">ہفتہ میں دن</string>
+    <string name="preferences_days_per_week_title">ہفتہ میں دن</string>
+    <string name="preferences_default_event_duration_title">ڈیفالٹ ایونٹ کا دورانیہ</string>
+    <string name="preferences_default_snooze_delay_dialog">ڈیفالٹ سنوز میں تاخیر</string>
+    <string name="preferences_default_snooze_delay_title">ڈیفالٹ سنوز میں تاخیر کا وقت</string>
+    <string name="preferences_do_not_check_battery_optimization">بیٹری کی اصلاح کو چیک نہ کریں</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">اپنے خطرے پر استعمال کریں! اطلاعات اب کام نہیں کریں گی، ویجیٹ کو مزید اپ ڈیٹ نہیں کیا جائے گا اور پس منظر کی سروسز کریش ہو جائیں گی۔ لیکن اگر آپ پس منظر کی سروس کو فعال کرنا چاہتے ہیں تو آپ کو دوبارہ نہیں پوچھا جائے گا۔</string>
+    <string name="preferences_experimental_category">تجرباتی</string>
+    <string name="preferences_issues">مسائل کی اطلاع دیں</string>
+    <string name="preferences_light_theme">کم</string>
+    <string name="preferences_list_add_offline">آف لائن کیلنڈر شامل کریں</string>
+    <string name="preferences_list_add_offline_button">کیلنڈر شامل کریں</string>
+    <string name="preferences_list_add_offline_cancel">منسوخ کریں</string>
+    <string name="preferences_list_add_offline_error_empty">کیلنڈر کا نام درج کریں!</string>
+    <string name="preferences_list_add_offline_message">کیلنڈرز کو کلاؤڈ سروس پر ری ڈائریکٹ نہیں کیا جاتا ہے اور صرف آپ کے کمپیوٹر پر دستیاب ہے۔</string>
+    <string name="preferences_list_add_offline_name">نام</string>
+    <string name="preferences_list_add_offline_title">آف لائن کیلنڈر شامل کریں</string>
+    <string name="preferences_list_add_remote">CalDAV کیلنڈر شامل کریں</string>
+    <string name="preferences_list_add_remote_etesync">EteSync کیلنڈر شامل کریں</string>
+    <string name="preferences_list_calendar_summary_invisible">ایونٹس دکھائی نہیں دے رہے ہیں</string>
+    <string name="preferences_list_calendar_summary_sync_off">متصل نہیں ہے</string>
+    <string name="preferences_list_general">عمومی ترتیبات</string>
+    <string name="preferences_manage_notifications">اطلاعات کا نظم کریں</string>
+    <string name="preferences_menu_about">‫Etar کے بارے میں</string>
+    <string name="preferences_menu_about_lineage">کیلنڈر کے بارے میں</string>
+    <string name="preferences_month_view_landscape">ماہ کا منظر لے آؤٹ (زمین کی تزئین کی)</string>
+    <string name="preferences_month_view_portrait">ماہ کا منظر لے آؤٹ (پورٹریٹ)</string>
+    <string name="preferences_pure_black_night_mode">خالص سیاہ نائٹ موڈ</string>
+    <string name="preferences_real_event_colors">اصل ایونٹ کے رنگوں کا استعمال کریں</string>
+    <string name="preferences_reminders_responded_dialog">یادیں ہٹائیں</string>
+    <string name="preferences_reminders_responded_label">یادیں ہٹائیں</string>
+    <string name="preferences_show_week_num_title">ہفتہ کا نمبر دکھائیں</string>
+    <string name="preferences_staggered_display_summary">حیرت انگیز لے آؤٹ میں اوورلوڈنگ ایونٹس ڈسپلے کریں</string>
+    <string name="preferences_staggered_display_title">سجا ہوا ڈسپلے</string>
+    <string name="preferences_system_theme">سسٹم ڈیفالٹ</string>
+    <string name="preferences_theme">تھیم</string>
+    <string name="preferences_view_switch_buttons">ٹول بار میں بٹنز دیکھیں</string>
+    <string name="preferences_view_switch_buttons_summary">ایک نل میں دن، ہفتہ اور ماہ کے نظارے کے درمیان سوئچ کریں (مہنوں کو عنوان میں تبدیل کر دیا گیا ہے)</string>
+    <string name="preferences_week_start_day_dialog">ہفتہ شروع ہوتا ہے</string>
+    <string name="preferences_week_start_day_title">ہفتہ شروع ہوتا ہے</string>
+    <string name="recurrence_end_continously">ہمیشہ کیلئے</string>
+    <string name="recurrence_end_count_label">متعدد واقعات کے لیے</string>
+    <string name="recurrence_end_date">%s تک</string>
+    <string name="recurrence_end_date_label">تاریخ تک</string>
+    <string name="recurrence_month_pattern_by_day">ہر ماہ ایک ہی دن</string>
+    <string name="reminder_after">%1$s کے بعد</string>
+    <string name="reminder_alarm">الارم</string>
+    <string name="reminder_before">%1$s سے پہلے</string>
+    <string name="reminder_email">ای میل</string>
+    <string name="reminder_email_suffix">بطور ای میل</string>
+    <string name="reminder_notification">اطلاع</string>
+    <string name="reminder_unit_days">دن</string>
+    <string name="reminder_unit_hours">گھنٹے</string>
+    <string name="reminder_unit_minutes">منٹس</string>
+    <string name="reminder_unit_weeks">ہفتے</string>
+    <string name="reminders_label">یاد دہانی شامل کریں</string>
+    <string name="save_label">ہو گیا</string>
+    <string name="select_synced_calendars_button">مطابقت پذیری کے لیے کیلنڈرز</string>
+    <string name="seven_days">7 دن</string>
+    <string name="share_label">اشتراک کریں</string>
+    <string name="show_controls">کنٹرولز دکھائیں</string>
+    <string name="show_time_no">وقت نہ دکھائیں</string>
+    <string name="show_time_start">صرف وقت شروع کریں</string>
+    <string name="show_time_start_end">شروع اور اختتام کا وقت</string>
+    <string name="show_time_start_end_below">ایونٹ سے نیچے کا وقت شروع اور ختم کریں</string>
+    <string name="six_days">6 دن</string>
+    <string name="snooze_delay_dialog_title">اسنوز میں تاخیر سیٹ کریں</string>
+    <string name="snooze_label">اسنوز کریں</string>
+    <string name="source_code">ماخذ</string>
+    <string name="thirty_minutes">30 منٹ</string>
+    <string name="three_days">3 دن</string>
+    <string name="two_days">2 دن</string>
+    <string name="two_hours">2 گھنٹے</string>
+    <string name="user_rejected_calendar_write_permission">Etar کو مناسب طریقے سے کام کرنے کے لیے کیلنڈر پڑھنے اور لکھنے کی اجازت درکار ہے۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="user_rejected_calendar_write_permission_lineage">کیلنڈر کو صحیح طریقے سے کام کرنے کے لیے کیلنڈر کو پڑھنے اور لکھنے کی اجازت درکار ہے۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="view_event_response_label">شرکت ہو رہی ہے؟</string>
+    <string name="view_settings">ترتیبات دیکھیں</string>
+    <string name="visibility_confidential">پوشیدگی</string>
+    <string name="visibility_default">ڈیفالٹ</string>
+    <string name="visibility_private">پرائیویٹ</string>
+    <string name="visibility_public">عوامی</string>
+    <string name="week_start_locale_default">لوکل ڈیفالٹ</string>
+    <string name="week_widget_description">ایونٹ کے اوقات اور تفصیلات کے ساتھ موجودہ ہفتہ دکھاتا ہے</string>
+    <string name="week_widget_label">کیلنڈر ہفتہ کا منظر</string>
+    <string name="widget_configure_description">ان کیلنڈرز کو منتخب کریں جن کے ایونٹس کو اس ویجیٹ میں ڈسپلے کرنا چاہیے:</string>
+    <string name="widget_configure_title">ویجیٹ کیلنڈرز</string>
+    <string name="widget_event_overflow">‫%d+ مزید</string>
+    <string name="yearly_plain">سالانہ</string>
+    <string name="zero_minutes">0 منٹ</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 واقعہ</item>
+        <item quantity="other">+%d ایونٹس</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">1 دن</item>
+        <item quantity="other">%d دن</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">1 واقعہ</item>
+        <item quantity="other">%d ایونٹس</item>
+    </plurals>
+    <plurals name="Nhours">
+        <item quantity="one">1 گھنٹہ</item>
+        <item quantity="other">%d گھنٹے</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="one">1 منٹ</item>
+        <item quantity="other">%d منٹ</item>
+    </plurals>
+    <plurals name="Nminutes">
+        <item quantity="one">1 منٹ</item>
+        <item quantity="other">%d منٹ</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">1 ہفتہ</item>
+        <item quantity="other">%d ہفتوں</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">ڈیلی</item>
+        <item quantity="other">ہر %d دن</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">ایک وقت کے لیے</item>
+        <item quantity="other">%d اوقات کے لیے</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">%d ایونٹ کے لیے</item>
+        <item quantity="other">%d ایونٹس کے لیے</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">ہر %d دن</item>
+        <item quantity="other">ہر %d دن</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">ہر ماہ %d</item>
+        <item quantity="other">ہر %d ماہ</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">ہر ہفتے %d</item>
+        <item quantity="other">ہر %d ہفتوں میں</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="one">ہر سال %d</item>
+        <item quantity="other">ہر %d سال</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">ہفتہ %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">ہفتہ وار %2$s</item>
+        <item quantity="other">%2$s پر ہر %1$d ہفتوں</item>
+    </plurals>
+    <string-array name="delete_repeating_labels">
+        <item>صرف یہ ایونٹ</item>
+        <item>یہ اور مستقبل کے واقعات</item>
+        <item>تمام ایونٹس</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>صرف اس صورت میں جب مسترد کر دیا گیا</item>
+        <item>اگر مسترد کر دیا گیا یا جواب نہیں دیا گیا</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>روزانہ دہرائیں</item>
+        <item>ہفتہ وار دہرائیں</item>
+        <item>ماہانہ دہرائیں</item>
+        <item>سالانہ دہرائیں</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>اطلاع</item>
+        <item>ای میل</item>
+        <item>الارم</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>کوئی جواب نہیں ہے</item>
+        <item>ہاں</item>
+        <item>شاید</item>
+        <item>نہیں</item>
+    </string-array>
+</resources>

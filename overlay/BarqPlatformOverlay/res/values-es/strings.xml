@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyhandler_name_apps">Aplicaciones</string>
+    <string name="keyhandler_name_input">Entrada</string>
+    <string name="keyhandler_name_settings">Ajustes</string>
+</resources>

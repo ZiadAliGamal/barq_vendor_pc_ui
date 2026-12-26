@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Katta raqamlar bilan analog dialog</string>
+    <string name="clock_bignum_name">Katta raqamlar</string>
+    <string name="clock_calligraphy_description">Italiya raqamlari</string>
+    <string name="clock_calligraphy_name">Calliografiya</string>
+    <string name="clock_growth_description">Stendli kesmalar bilan baland raqamlar</string>
+    <string name="clock_growth_name">Stencil uslubi</string>
+    <string name="clock_inflate_description">Qatorlarni aylantirish</string>
+    <string name="clock_inflate_name">Balloon uslubi</string>
+    <string name="clock_metro_description">Tranzit liniyalari sifatida chizilgan raqamlar</string>
+    <string name="clock_metro_name">Jamoat transporti</string>
+    <string name="clock_numoverlap_description">Ikkita rangda katta cho‘zilgan raqamlar</string>
+    <string name="clock_numoverlap_name">Almashtirish</string>
+    <string name="clock_weather_description">Sana va ob-havo</string>
+    <string name="clock_weather_name">Ob-havo</string>
+</resources>

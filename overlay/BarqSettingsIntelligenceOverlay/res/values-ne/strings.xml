@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">कोल्याप्स गरिएको छ</string>
+    <string name="mtrl_button_expanded_content_description">एक्स्पान्ड गरिएको छ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ओभरफ्लो मेनु</string>
+    <string name="nav_rail_collapsed_a11y_label">कोल्याप्स गरिएको छ</string>
+    <string name="nav_rail_expanded_a11y_label">एक्स्पान्ड गरिएको छ</string>
+</resources>

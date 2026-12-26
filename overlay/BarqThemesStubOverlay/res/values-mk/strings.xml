@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Лаванда</string>
+    <string name="bundle1_color_name">Јаглерод</string>
+    <string name="bundle2_color_name">Хартија</string>
+    <string name="bundle3_color_name">Сонцето</string>
+    <string name="default_color_name">Класична</string>
+    <string name="fruit1_color_name">Жолта и црвена палета со две бои</string>
+    <string name="fruit2_color_name">Зелена и портокалова палета со две бои</string>
+    <string name="fruit3_color_name">Сина и зелена палета со две бои</string>
+    <string name="fruit4_color_name">Светло виолетова и сина палета со две бои</string>
+    <string name="fruit5_color_name">Розово и индиго со две бои</string>
+    <string name="indigo_color_name">Индиго</string>
+    <string name="iris_color_name">Ирис</string>
+    <string name="jade_color_name">Жад</string>
+    <string name="lemongrass_color_name">лимонска трева</string>
+    <string name="moonstone_color_name">Мунстоун</string>
+    <string name="obsidian_color_name">Обсидијан</string>
+    <string name="peony_color_name">Пјон</string>
+    <string name="porcelain_color_name">Порцеланот</string>
+    <string name="red_color_name">Бери црвено</string>
+    <string name="wht_color_name">Магла</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Sťahuje sa…</string>
+    <string name="file_operation_rejected_m3">Akcia nie je podporovaná</string>
+    <string name="menu_add_shortcut">Pridať skratku spúšťača</string>
+    <string name="no_results_m3">Žiadne zodpovedajúce výsledky</string>
+    <string name="sync_error_description_m3">Nepodarilo sa synchronizovať</string>
+    <string name="synced_description_m3">Synchronizované</string>
+    <string name="upload_description_m3">K dispozícii na synchronizáciu</string>
+    <string name="uploading_description_m3">Nahráva sa...</string>
+</resources>

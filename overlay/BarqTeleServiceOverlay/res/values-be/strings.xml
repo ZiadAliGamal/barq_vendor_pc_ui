@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_dialog_exit_ecm">{count, plural, =1 {Тэлефон будзе знаходзіцца ў рэжыме экстранага выкліку на працягу хвіліны. У той час як у гэтым рэжыме не могуць выкарыстоўвацца праграмы, якія выкарыстоўваюць злучэнне з дадзенымі. Вы хочаце выйсці зараз?} other {Тэлефон будзе знаходзіцца ў рэжыме экстранага выкліку на працягу %s хвілін. У той час як у гэтым рэжыме ніякія праграмы, якія выкарыстоўваюць падключэнне да дадзеных, не могуць быць выкарыстаны. Вы хочаце выйсці зараз?}}</string>
+    <string name="alert_dialog_exit_ecm_without_data_restriction_hint">{count, plural, =1 {Тэлефон будзе знаходзіцца ў рэжыме экстраннага выкліку на працягу адной хвіліны. Хочаце выйсці зараз?} other {Тэлефон будзе знаходзіцца ў рэжыме экстраннага выкліку на працягу %s хвілін. Вы хочаце выйсці зараз?}}</string>
+    <string name="alert_dialog_not_avaialble_in_ecm">{count, plural, =1 {Абраныя дзеянні недаступныя падчас рэжыму экстранага выкліку. Тэлефон будзе знаходзіцца ў такім рэжыме на працягу хвіліны. Вы хочаце выйсці зараз?} other {Абраныя дзеянні недаступныя падчас рэжыму экстранага выкліку. Тэлефон будзе знаходзіцца ў гэтым рэжыме на працягу %s хвілін. Вы хочаце выйсці зараз?}}</string>
+    <string name="any_boolean_type_description">Фундаментальная каштоўнасць.</string>
+    <string name="any_int_type_description">Цэлае значэнне.</string>
+    <string name="any_string_type_description">Радок значэння.</string>
+    <string name="display_id_type_description">Дысплей сістэмнага дысплея (можа быць унутраным або знешнім на аснове канфігурацыі).</string>
+    <string name="installed_package_name_type_description">Любы пакет усталяваны на прыладзе.</string>
+    <string name="int_in_range_type_description_between">Цэласна ў зададзеным дыяпазоне %1$d, %2$d, з крокам %3$d.</string>
+    <string name="int_in_range_type_description_from">Цэлы лік больш або роўна %1$d, з крокам %2$d.</string>
+    <string name="int_in_range_type_description_to">Цэласна менш ці роўна %1$d, з крокам %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Згорнута</string>
+    <string name="mtrl_button_expanded_content_description">Разгорнута</string>
+    <string name="mtrl_button_overflow_icon_content_description">Меню з пашырэннем</string>
+    <string name="nav_rail_collapsed_a11y_label">Згорнута</string>
+    <string name="nav_rail_expanded_a11y_label">Разгорнута</string>
+    <string name="radio_info_carrier_id_label">ID перавозчыка:</string>
+    <string name="settingslib_action_label_pause">прыпыніць</string>
+    <string name="settingslib_action_label_resume">узнавіць</string>
+    <string name="settingslib_illustration_content_description">Анімацыя</string>
+    <string name="sim_slot_id_type_description">Сапраўдны SIM-слот.</string>
+    <string name="subscription_id_type_description">Сапраўдны ідэнтыфікатар падпіскі.</string>
+    <string name="telephony_attribution_tag">Тэлефон</string>
+    <string name="time_duration_type_description">Працягласць часу прадстаўлена ў цэласным выглядзе з дакладнасцю секунд.</string>
+    <string name="time_of_day_type_description">Час сутак вызначаецца 24-гадзінным фарматам HH: мм.</string>
+    <string name="wifi_ssid_type_description">SSID сеткі Wi-Fi.</string>
+</resources>

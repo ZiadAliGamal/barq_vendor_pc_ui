@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Payagan ang \" microG Companion \" na mag-install ng mga app na na-download mula sa \" %1$s \"</string>
+    <string name="app_install_needs_permissions_title">Mag-install ng app</string>
+    <string name="app_install_not_remind_again">Ituloy ang pagpiling ito at huwag nang magtanong ulit</string>
+    <string name="app_install_permission_allowed">Payagan</string>
+    <string name="app_install_refuse_permission_remind">Kung bababa ka, mabibigo ang pag-install ng application.</string>
+    <string name="app_install_refuse_permission_remind_sub">Puwede mong baguhin ang pahintulot sa mga pahintulot ng status sa anumang oras sa mga Setting ng microG Service.</string>
+</resources>

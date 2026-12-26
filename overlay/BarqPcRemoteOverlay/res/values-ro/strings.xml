@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Drepturi de acces</string>
+    <string name="action_back">Înapoi</string>
+    <string name="action_cancel">Anulează</string>
+    <string name="action_copy">Copiază</string>
+    <string name="action_disconnect">Deconectează-te</string>
+    <string name="action_save">Salvați</string>
+    <string name="app_name">Desktop la distanță</string>
+    <string name="channel_connected">Conexiuni desktop la distanță</string>
+    <string name="channel_listening">Desktopul de la distanță este activat</string>
+    <string name="client_unknown">Adresă necunoscută</string>
+    <string name="client_user">Ca %1$s</string>
+    <string name="clients_none">Nimeni nu este conectat.</string>
+    <string name="clients_title">Conectat acum</string>
+    <string name="connect_no_network">Acest computer nu este conectat la o rețea.</string>
+    <string name="connect_text">Într-o aplicație desktop de la distanță de pe celălalt computer, introduce una dintre aceste adrese, apoi utilizatorul și parola de mai jos.</string>
+    <string name="connect_title">Cum te conectezi</string>
+    <string name="label_address">Adresă</string>
+    <string name="label_password">Parolă</string>
+    <string name="label_password_again">Parola din nou</string>
+    <string name="label_user">Utilizator</string>
+    <string name="notification_connected">Cineva folosește acest computer de la distanță</string>
+    <string name="notification_no_network">Se așteaptă o rețea</string>
+    <string name="notification_on">Desktopul de la distanță este activat</string>
+    <string name="notification_on_text">Conectează-te la %1$s</string>
+    <string name="password_not_set">Nu este setat. Setează unul pentru a activa desktopul de la distanță.</string>
+    <string name="password_set">Setează</string>
+    <string name="password_text">Folosește cel puțin %1$d de caractere. Oricine are această parolă și adresa poate folosi acest computer.</string>
+    <string name="password_title">Parola pentru acces la distanță</string>
+    <string name="password_yours">Cel pe care l-ai setat pentru acces la distanță</string>
+    <string name="status_connected">Cineva este conectat acum.</string>
+    <string name="status_failed">Nu s-a putut activa. Încearcă alt port.</string>
+    <string name="status_listening">Se așteaptă o conexiune.</string>
+    <string name="status_off">Off. Alte calculatoare nu se pot conecta.</string>
+    <string name="status_starting">Se activează…</string>
+    <string name="switch_title">Desktop la distanță</string>
+</resources>

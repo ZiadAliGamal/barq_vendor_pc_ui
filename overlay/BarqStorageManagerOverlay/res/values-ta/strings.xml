@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">பூலியன் மதிப்பு.</string>
+    <string name="any_int_type_description">மதிப்புக் குறைவு.</string>
+    <string name="any_string_type_description">சரம் மதிப்பு.</string>
+    <string name="display_id_type_description">ஒரு கணினி காட்சி அடையாளம் (கட்டமைப்பின் அடிப்படையில் உள் அல்லது வெளிப்புறமாக இருக்கலாம்).</string>
+    <string name="installed_package_name_type_description">சாதனத்தில் நிறுவப்பட்ட எந்தவொரு தொகுப்பும்.</string>
+    <string name="int_in_range_type_description_between">%1$d, %2$d, படி %3$d உடன் கொடுக்கப்பட்ட வரம்பில் உள்ள ஒரு பகுதி.</string>
+    <string name="int_in_range_type_description_from">படி %2$d உடன் %1$d ஐ விட அதிகமாகவோ அல்லது சமமாகவோ அளவிடுதல்.</string>
+    <string name="int_in_range_type_description_to">%2$d உடன் %1$dக்கு குறைவாகவோ அல்லது சமமாகவோ இருக்கும்.</string>
+    <string name="mtrl_button_collapsed_content_description">சுருக்கப்பட்டது</string>
+    <string name="mtrl_button_expanded_content_description">விரிவாக்கப்பட்டது</string>
+    <string name="mtrl_button_overflow_icon_content_description">கூடுதல் விருப்பங்கள்</string>
+    <string name="nav_rail_collapsed_a11y_label">சுருக்கப்பட்டது</string>
+    <string name="nav_rail_expanded_a11y_label">விரிவாக்கப்பட்டது</string>
+    <string name="settingslib_action_label_pause">இடைநிறுத்தும்</string>
+    <string name="settingslib_action_label_resume">மீண்டும் தொடங்கும்</string>
+    <string name="settingslib_illustration_content_description">அனிமேஷன்</string>
+    <string name="sim_slot_id_type_description">செல்லுபடியாகும் சிம் ஸ்லாட் ஐடி.</string>
+    <string name="subscription_id_type_description">செல்லுபடியாகும் சந்தா ஐடி.</string>
+    <string name="time_duration_type_description">வினாடிகளின் துல்லியத்துடன் குறிக்கப்படும் நேரம்.</string>
+    <string name="time_of_day_type_description">24 மணிநேர வடிவமைப்பால் வரையறுக்கப்பட்ட நாள் நேரம்: மிமீ.</string>
+    <string name="wifi_ssid_type_description">வைஃபை நெட்வொர்க்கின் SSD.</string>
+</resources>

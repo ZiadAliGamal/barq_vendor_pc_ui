@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analógach le àireamhan mòra</string>
+    <string name="clock_bignum_name">Àireamhan mòra</string>
+    <string name="clock_calligraphy_description">Iodachan-serif</string>
+    <string name="clock_calligraphy_name">Gailìsis</string>
+    <string name="clock_growth_description">Tall dhigit le cleòn stionsal</string>
+    <string name="clock_growth_name">Stíl Stencils</string>
+    <string name="clock_inflate_description">Tar-chruinneas na h-digits</string>
+    <string name="clock_inflate_name">Stíl Balúin</string>
+    <string name="clock_metro_description">Tarraingte mar lines idirthurais</string>
+    <string name="clock_metro_name">Iompar poiblí</string>
+    <string name="clock_numoverlap_description">Na h-digits mòra ann an dà dhath</string>
+    <string name="clock_numoverlap_name">Tar-chrosgadh</string>
+    <string name="clock_weather_description">An t-àm leis an ceann-là is an t-am</string>
+    <string name="clock_weather_name">An t-slighe</string>
+</resources>

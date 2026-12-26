@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Haki za ufikiaji</string>
+    <string name="action_back">Nyuma</string>
+    <string name="action_cancel">Ghairi</string>
+    <string name="action_copy">Nakili</string>
+    <string name="action_disconnect">Tenganisha</string>
+    <string name="action_save">Hifadhi</string>
+    <string name="app_name">Kompyuta ya mbali</string>
+    <string name="channel_connected">Viunganishi vya mbali vya desktop</string>
+    <string name="channel_listening">desktop ya mbali imewashwa</string>
+    <string name="client_unknown">Anwani isiyojulikana</string>
+    <string name="client_user">Kama %1$s</string>
+    <string name="clients_none">Hakuna mtu aliyeunganishwa.</string>
+    <string name="clients_title">Imeunganishwa sasa</string>
+    <string name="connect_no_network">Kompyuta hii haijaunganishwa na mtandao.</string>
+    <string name="connect_text">Katika programu ya desktop ya mbali kwenye kompyuta nyingine, chagua mojawapo ya anwani hizi, kisha mtumiaji na nenosiri lililo hapa chini.</string>
+    <string name="connect_title">Jinsi ya kuunganisha</string>
+    <string name="label_address">Anwani</string>
+    <string name="label_password">Nenosiri</string>
+    <string name="label_password_again">Nenosiri tena</string>
+    <string name="label_port">Mlango</string>
+    <string name="label_user">Mtumiaji</string>
+    <string name="notification_connected">Mtu anatumia kompyuta hii kwa mbali</string>
+    <string name="notification_no_network">Kusubiri kwa mtandao</string>
+    <string name="notification_on">desktop ya mbali imewashwa</string>
+    <string name="notification_on_text">Unganisha kwa %1$s</string>
+    <string name="password_not_set">Haijawekwa. Weka moja ili ubadilishe desktop ya mbali.</string>
+    <string name="password_set">Weka</string>
+    <string name="password_text">Tumia angalau herufi %1$d. Mtu yeyote aliye na nenosiri hili na anwani anaweza kutumia kompyuta hii.</string>
+    <string name="password_title">Nenosiri kwa ajili ya kufikia mbali</string>
+    <string name="password_yours">Ile uliyoweka ili ufikiwe mbali</string>
+    <string name="status_connected">Kuna mtu ameunganishwa sasa.</string>
+    <string name="status_failed">Imeshindwa kugeuka. Jaribu bandari nyingine.</string>
+    <string name="status_listening">Kusubiri kwa ajili ya uhusiano.</string>
+    <string name="status_off">Mbali. Kompyuta nyingine haziwezi kuunganisha.</string>
+    <string name="status_starting">Inawasha</string>
+    <string name="switch_title">Kompyuta ya mbali</string>
+</resources>

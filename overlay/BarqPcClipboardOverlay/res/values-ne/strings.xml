@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">क्लिपबोर्ड</string>
+    <string name="back">पछाडि</string>
+    <string name="clear_all">सबै हटाउनुहोस्</string>
+    <string name="copied">प्रतिलिपि गरिएको छ। Ctrl+V सँग टाँस्नुहोस्।</string>
+    <string name="empty_hint">एउटा पाठ वा चित्र प्रतिलिपि गर्नुहोस् र यो यहाँ देखिन्छ।</string>
+    <string name="empty_title">अहिलेसम्म प्रतिलिपि गरिएको केही पनि छैन</string>
+    <string name="history_size">क्लिपबोर्डको इतिहास</string>
+    <string name="history_size_hint">पुराना कुराहरू मेटिन्छन् जब इतिहास पूरा हुन्छ।</string>
+    <string name="history_size_items">%1$d वस्तुहरू</string>
+    <string name="image">फोटो</string>
+    <string name="panel_title">क्लिपबोर्ड</string>
+    <string name="remove">हटाउनुहोस्</string>
+    <string name="settings">सेटिङहरू</string>
+</resources>

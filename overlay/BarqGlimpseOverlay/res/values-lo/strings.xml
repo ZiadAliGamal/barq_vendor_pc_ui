@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">ລາຍການທີ່ມັກ</string>
+    <string name="album_photos">ຮູບພາບ</string>
+    <string name="album_reels">ເຄື່ອງຫມາຍ</string>
+    <string name="album_trash">ຖັງຂີ້ເຫຍື້ອ</string>
+    <string name="album_videos">ວິດີໂອ</string>
+    <string name="albums_title">ອັກສອນແລ້ວ</string>
+    <string name="app_name">ຮູບແບບທາງ</string>
+    <string name="app_permissions_toast">ບໍ່ໄດ້ຮັບການອະນຸຍາດໂດຍຜູ້ໃຊ້.</string>
+    <string name="categories_title">ໝວດໝູ່</string>
+    <string name="double_tap_to_seek_enabled_description">ເປີດຂ້າງຊ້າຍ ຫຼື ຂວາຂອງວິດີໂອເພື່ອຍ້າຍໄປຫາຫນ້າ ຫຼື ໄປຫນ້າ</string>
+    <string name="double_tap_to_seek_enabled_title">ເປີດການຊອກຫາແຕະສອງເທື່ອຊອກຫາ</string>
+    <string name="double_tap_to_seek_seconds_description">ໂມງ ຊົ່ວຄາວເພື່ອຍົກເລີກເມື່ອຕົວເຄື່ອງຫມົດວິດີໂອ</string>
+    <string name="double_tap_to_seek_seconds_title">ແຕະສອງສອງເພື່ອຊອກຫາເວລາເວລາຍາ</string>
+    <string name="edge_tap_navigation_enable_title">ການນໍາທາງການນໍາທາງທາງພື້ນຫຼັງ</string>
+    <string name="edge_tap_navigation_enabled_description">ແຕະຂ້າງຂ້າງຊ້າຍ ຫຼື ຂວາຂອງຫນ້າຈໍເພື່ອນໍາທາງລະຫວ່າງ media</string>
+    <string name="file_action_add_to_favorites">ເພີ່ມໃສ່ການຕ້ອງການ</string>
+    <string name="file_action_delete_forever">ລຶບຖາວອນ</string>
+    <string name="file_action_edit">ແກ້ໄຂ</string>
+    <string name="file_action_empty_trash">ລຶບທຸກຢ່າງໃນຖັງຂີ້ເຫຍື້ອ</string>
+    <string name="file_action_information">ຂໍ້ມູນ</string>
+    <string name="file_action_move_to_trash">ຍ້າຍໄປຖັງຂີ້ເຫຍື້ອ</string>
+    <string name="file_action_remove_from_favorites">ລຶບຈາກການຕ້ອງການ</string>
+    <string name="file_action_restore_from_trash">ກູ້ຄືນຈາກຖັງຂີ້ເຫຍື້ອ</string>
+    <string name="file_action_share">ແບ່ງປັນ</string>
+    <string name="file_action_undo_action">ບໍ່​ເຮັດ</string>
+    <string name="file_action_use_as">ໃຊ້ເປັນ</string>
+    <string name="general_header">ທົ່ວໄປ</string>
+    <string name="hide_native_seek_buttons_description">ເຊື່ອງປຸ່ມຄວບຄຸມການຄວບຄຸມການຈັດການວິດີໂອ ແລະ ປຸ່ມກ່ອນໄວ້ໄດ້</string>
+    <string name="hide_native_seek_buttons_title">ເຊື່ອງປຸ່ມຊອກຫາໂດຍ</string>
+    <string name="intent_action_not_supported">ບໍ່ຮອງຮັບຄຳສັ່ງ</string>
+    <string name="intent_media_not_found">ບໍ່ພົບຂໍ້ມູນໄດ້</string>
+    <string name="intent_no_system_wallpaper_cropper_available">ບໍ່ສາມາດໃຊ້ເຄື່ອງປະຕິບັດຂອງລະບົບໄດ້</string>
+    <string name="intent_wallpaper_cannot_be_changed">ບໍ່ສາມາດປ່ຽນຮູບພື້ນຫຼັງໄດ້</string>
+    <string name="library_title">ຫ້ອງສະໝຸດ</string>
+    <string name="manage_media_permission_message">ເພື່ອຈັດການຮູບ ແລະ ວິດີໂອຂອງທ່ານໄດ້ເພື່ອອະນຸຍາດໃຫ້ແອັບຈັດການໄຟລ໌ເດຍຂອງທ່ານ</string>
+    <string name="manage_media_permission_title">ຈັດການການອະນຸຍາດການອະນຸຍາດເດຍ</string>
+    <string name="media_info_add_description_hint">ເພີ່ມຄໍາອະທິບາຍ</string>
+    <string name="media_info_location_loading_placeholder">ກຳລັງໂຫລດ...</string>
+    <string name="media_info_location_open_with">ເບິ່ງສະຖານທີ່ກັບດ້ວຍ</string>
+    <string name="media_info_unknown">​ບໍ່​ຮູ້​ຈັກ</string>
+    <string name="media_info_write_description_failed">ປ່ຽນຄໍາອະທິບາຍເດຍບໍ່ສໍາເລັດ</string>
+    <string name="motion_photo_show_photo">ສະແດງຮູບພາບ</string>
+    <string name="motion_photo_show_video">ສະແດງວິດີໂອ</string>
+    <string name="no_media">ບໍ່ມີຂໍ້ມູນ</string>
+    <string name="pick_a_media">ເລືອກຂໍ້ມູນ</string>
+    <string name="pick_a_photo">ເລືອກຮູບພາບ</string>
+    <string name="pick_a_video">ເລືອກວິດີໂອ</string>
+    <string name="picker_done">ແລ້ວໆ</string>
+    <string name="reels_title">ເຄື່ອງຫມາຍ</string>
+    <string name="remember_video_playback_position_enabled_description">ສືບຕໍ່ວິດີໂອຈາກຕໍາແຫນ່ງທີ່ຢຸດຫຼ້າສຸດ</string>
+    <string name="remember_video_playback_position_enabled_title">ຈື່ສະຖານທີ່ຕໍາແຫນ່ງການຫຼິ້ນ</string>
+    <string name="set_wallpaper">ຕັ້ງພາບພື້ນຫຼັງ</string>
+    <string name="set_wallpaper_both">ຫນ້າຈໍເຮັດວຽກ ແລະ ລັອກຫນ້າຈໍ</string>
+    <string name="set_wallpaper_dialog_title">ຕັ້ງຮູບພື້ນຫຼັງ</string>
+    <string name="set_wallpaper_home_screen">ໂຮມສະກຣີນ</string>
+    <string name="set_wallpaper_label">ພາບພື້ນຫຼັງ</string>
+    <string name="set_wallpaper_lock_screen">ໜ້າຈໍລັອກ</string>
+    <string name="title_activity_settings">​ການ​ຕັ້ງ​ຄ່າ</string>
+    <string name="video_header">ວິດີໂອ</string>
+    <string name="warning_bin_time_period">ໄຟລ໌ຈະຖືກລຶບຂໍ້ມູນຫຼັງຈາກ 30 ມື້.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ລາຍການ</item>
+        <item quantity="other">%d ລາຍການ</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ທ່ານຢືນຢ່າງຈະລຶບໄຟລ໌ນີ້ຕະຫຼອດບໍ?</item>
+        <item quantity="other">ທ່ານຢືນຢ່າງຈະລຶບໄຟລ໌ %d ຕະຫຼອດບໍ?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ລຶບໄຟລ໌ລຶບຕະຫຼອດ</item>
+        <item quantity="other">ລຶບໄຟລ໌ %d ໄດ້ລຶບຕະຫຼອດໄວ້</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ບໍ່ສາມາດລຶບໄຟລ໌ໄດ້ຖືກລຶບຕະຫຼອດໄດ້</item>
+        <item quantity="other">ບໍ່ສາມາດລຶບໄຟລ໌ %d ໄດ້ຕະຫຼອດໄດ້</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">ທ່ານຕ້ອງການຍ້າຍໄຟລ໌ເທິງໄຟລ໌ໄດ້ໄປຫາລົງບໍ?</item>
+        <item quantity="other">ທ່ານຕ້ອງການຍ້າຍ %d ໄຟລ໌ໄປຫາລົງບໍ?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ຍ້າຍໄຟລ໌ໄປຫາຖ່າຍຖັງ</item>
+        <item quantity="other">ຍ້າຍໄຟລ໌ %d ແລ້ວໄຟລ໌ໄຟລ໌ແລ້ວ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">ທ່ານຢືນຕ້ອງການກູ້ຄືນໄຟລ໌ອອກຈາກຖ່າຍຂໍ້ມູນບໍ?</item>
+        <item quantity="other">ທ່ານຢືນຢ່າງຕ້ອງການກູ້ຄືນ %d ໄຟລ໌ຈາກຖ່າຍຂໍ້ມູນບໍ?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ໄຟລ໌ກູ້ຄືນຈາກຖ່າຍຂໍ້ມູນແລ້ວ</item>
+        <item quantity="other">%d ໄຟລ໌ກູ້ຄືນຈາກຖ່າຍຂີ້ເຫຍື້ອ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ໄຟລ໌ບໍ່ສາມາດກູ້ຄືນຈາກຖ່າຍຖັງໄດ້</item>
+        <item quantity="other">ບໍ່ສາມາດກູ້ຄືນໄຟລ໌ %d ອອກຈາກຖ່າຍຮູບແບບແບບໄດ້</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">ເລືອກ %d ແລ້ວ</item>
+        <item quantity="other">ເລືອກ %d ແລ້ວ</item>
+    </plurals>
+</resources>

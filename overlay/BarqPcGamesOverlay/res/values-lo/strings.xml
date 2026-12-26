@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">ຂໍ້ມູນແອັບ</string>
+    <string name="action_key_mapper">ລາຍການແປ້ນພິມສໍາລັບเกມ</string>
+    <string name="action_play">ຫຼິ້ນ</string>
+    <string name="action_uninstall">ຖອນການຕິດຕັ້ງ</string>
+    <string name="app_name">ເກມ</string>
+    <string name="cannot_open">ບໍ່ສາມາດເປີດ %1$s ໄດ້.</string>
+    <string name="channel_notices">ການບັນທຶກທີ່ບັນທຶກໄວ້ແລ້ວ</string>
+    <string name="channel_recording">ການບັນທຶກຊົ່ວເທື່ອຫຼ້າສຸດແລ້ວ</string>
+    <string name="empty_library">ບໍ່ມີเกມໄດ້. ເກມທີ່ທ່ານຕິດຕັ້ງຈາກ Play Store ຫຼື ໃນຕົວບັນທຶກ Linux ກໍາລັງສະແດງບ່ອນນີ້.</string>
+    <string name="empty_search">ບໍ່ມີเกມທີ່ກົງກັນ \"%1$s\".</string>
+    <string name="hint_options">ຕົວເລືອກ</string>
+    <string name="hint_search">ຊອກຫາ</string>
+    <string name="length_minutes">%1$d ນ​ທ</string>
+    <string name="length_seconds">%1$d ວິ​ນາ​ທີ</string>
+    <string name="replay_chip_off">ການບັນທຶກຊົ່ວເທື່ອຫຼ້າສຸດປິດ</string>
+    <string name="replay_chip_on">ບັນທຶກການບັນທຶກໃຊ້ເວລາຊ້າສຸດຫຼ້າສຸດ</string>
+    <string name="replay_failed">ຢຸດການຫຼິ້ນໃຫມ່. ເປີດໃຫມ່ເພື່ອບັນທຶກຕໍ່.</string>
+    <string name="replay_length">ໄລຍະເວລາ</string>
+    <string name="replay_length_capped">ຄວາມຈໍາກັດທີ່ບໍ່ເຮັດວຽກຢູ່ລະບົບນີ້ອະນຸຍາດໃຫ້ເພີ່ມເຕີມ %1$s, ດັ່ງ ນັ້ນການສະແດງຄືນກໍານົດ %1$s.</string>
+    <string name="replay_length_custom">ຄວາມຍາວອື່ນ (1:30 ຫຼື 1,5)</string>
+    <string name="replay_length_min">ການກັບຄືນຄືນສັ້ນສຸດແມ່ນ %1$d ວັນທີ.</string>
+    <string name="replay_length_wrong">ພິມນາທີ ແລະ ຊົ່ວໂມງ, ເຊັ່ນ: 1:30 ຫຼື ນາທີ, ເຊັ່ນ: 1,5.</string>
+    <string name="replay_max_length">ໃນການ resolutionນີ້, ການຫຼິ້ນໃຫມ່ສາມາດເຂົ້າເຖິງ %1$s ໄດ້.</string>
+    <string name="replay_no_encoder">ຈໍາເປັນລະຫັດອັກສອນວິດີໂອ ບັດ ກຣາฟິກ, ທີ່ PC ນີ້ບໍ່ມີ ຫຼື ປິດແລ້ວ.</string>
+    <string name="replay_recording_text">ກໍາລັງຈັດ %1$s ຫຼ້າສຸດ.</string>
+    <string name="replay_recording_title">ກໍາລັງເປີດການບັນທຶກໃນເວລານີ້</string>
+    <string name="replay_resolution">ຄວາມລະອຽດ</string>
+    <string name="replay_restarted">ການຫຼິ້ນຄືນເລີ່ມຕົ້ນດ້ວຍການຕັ້ງຄ່າໃຫມ່.</string>
+    <string name="replay_save">ບັນທຶກການບັນທຶກການບັນທຶກ</string>
+    <string name="replay_save_failed">ບໍ່ສາມາດບັນທຶກການສະຫຼັບໃຫມ່ໄດ້. ກະລຸນາລອງໃຫມ່.</string>
+    <string name="replay_saved">ຫຼິ້ນທີ່ບັນທຶກໃຫມ່ໃນວິມ/ຫຼິ້ນໃຫມ່.</string>
+    <string name="replay_status_off">ການບັນທຶກເວລາຊ້າສຸດປິດແລ້ວ.</string>
+    <string name="replay_status_recording">ເປີດການສະແດງໃຫມ່. ບັນທຶກມັນຈາກນີ້ ຫຼື ຈາກການແຈ້ງເຕືອນ.</string>
+    <string name="replay_summary">ຮັກສາເວລາທີສຸດสุดท้ายຂອງຫນ້າຈໍ ແລະ ສຽງ, ພ້ອມເພື່ອບັນທຶກໃນຫນ້າຈໍ/ລອງ.</string>
+    <string name="replay_title">ການບັນທຶກໃນนาทีຫຼ້າສຸດ</string>
+    <string name="replay_turn_off">ປິດ</string>
+    <string name="replay_turn_on">ເປີດໃຊ້</string>
+    <string name="resolution_screen">ໜ້າຈໍ</string>
+    <string name="search_hint">ຊື່ຊື່เกມ</string>
+    <string name="shelf_android">เกມ Android</string>
+    <string name="shelf_linux">ເກມ Linux</string>
+</resources>

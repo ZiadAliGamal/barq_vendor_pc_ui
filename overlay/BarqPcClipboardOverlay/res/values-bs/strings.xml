@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Međumemorija</string>
+    <string name="back">Nazad</string>
+    <string name="clear_all">Obriši sve</string>
+    <string name="copied">Kopirano. Zalepi ga pomoću Ctrl+V.</string>
+    <string name="empty_hint">Kopiraj tekst ili sliku i pojavi se ovdje.</string>
+    <string name="empty_title">Ništa se još nije kopiralo</string>
+    <string name="history_size">Veličina istorije table</string>
+    <string name="history_size_hint">Stariji predmeti se uklanjaju kada je historija puna.</string>
+    <string name="history_size_items">%1$d stavki</string>
+    <string name="image">Slika</string>
+    <string name="panel_title">Međumemorija</string>
+    <string name="remove">Ukloni</string>
+    <string name="settings">Postavke</string>
+</resources>

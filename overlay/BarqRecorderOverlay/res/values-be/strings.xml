@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Запісчык</string>
+    <string name="confirm">Пацвердзіць</string>
+    <string name="confirm_result_title">Выкарыстоўваць запіс?</string>
+    <string name="delete_all_message">Вы ўпэўненыя, што хочаце выдаліць усе запісы? Гэта не можа быць выдалена</string>
+    <string name="delete_recording_message">Вы ўпэўненыя, што жадаеце выдаліць гэты запіс? Гэта не можа быць выдалена</string>
+    <string name="delete_selected">Выдаліць вылучаны</string>
+    <string name="delete_selected_message">Вы ўпэўненыя, што жадаеце выдаліць выбраныя запісы? Гэта не можа быць выдалена</string>
+    <string name="delete_selected_title">Выдаліць вылучаны</string>
+    <string name="dialog_permissions_location">Запісчык патрабуе дазволу на месцазнаходжанне, каб аўтаматычна пазначаць свае запісы, каб дапамагчы вам арганізаваць іх</string>
+    <string name="dialog_permissions_mic">Для запісу гуку патрэбен дазвол мікрафона</string>
+    <string name="dialog_permissions_mic_notifications">Для запісу аўдыё і апавяшчэнняў рэгістратару патрабуецца дазвол мікрафона</string>
+    <string name="dialog_permissions_mic_phone">Запісчык патрабуе дазволу мікрафона для запісу аўдыё і доступу да статусу тэлефона, каб прадухіліць запіс гэтай праграмы</string>
+    <string name="dialog_permissions_mic_phone_notifications">Запісчык патрабуе дазволу мікрафона для запісу гуку, доступу да статусу тэлефона, каб прадухіліць запіс гэтай праграмы, пакуль вы тэлефануеце, і апавяшчэнняў дазволу, каб паказаць кіраванне запісамі</string>
+    <string name="dialog_permissions_notifications">Рэгістратар патрабуе дазволу апавяшчэнняў, каб паказаць кіраванне запісамі</string>
+    <string name="dialog_permissions_phone">Рэгістратар мае патрэбу ў доступе да статусу тэлефона, каб прадухіліць запіс гэтай праграмы</string>
+    <string name="dialog_permissions_phone_notifications">Рэгістратар мае патрэбу ў доступе да статусу тэлефона, каб прадухіліць запіс гэтай праграмы падчас званка і апавяшчэнняў пра дазвол на запіс</string>
+    <string name="discard">Адхіліць</string>
+    <string name="list_edit_title">Змяніць назву запісу</string>
+    <string name="list_error_empty">Усе вашы запісы будуць паказаны тут</string>
+    <string name="list_item_menu">Іншыя дзеянні</string>
+    <string name="pause">Прыпыніць</string>
+    <string name="record_again">Запісаць яшчэ раз</string>
+    <string name="rename">Перайменаваць</string>
+    <string name="resume">Узнавіць</string>
+    <string name="settings_location_message">Перамясціць запісы з бягучай пазіцыяй</string>
+    <string name="settings_quality_high">Запіс у высокай якасці</string>
+    <string name="snack_permissions_no_permission">Неабходныя дазволы былі адхіленыя, дазволілі ім з праграмы \"Настройкі\" пачаць запіс</string>
+    <string name="snack_permissions_no_permission_location">Дазвол на месцазнаходжанне быў адхілены, дазволіўшы яго з праграмы \"Настройкі\" для пазнакі запісаў</string>
+    <string name="sound_notification_message">Даўжыня гуку: %1$s</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">Выбрана: %d</item>
+        <item quantity="other">Выбрана: %d</item>
+    </plurals>
+</resources>

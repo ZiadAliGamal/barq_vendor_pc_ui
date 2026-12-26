@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF қараучу</string>
+    <string name="download">Жүктөп алуу</string>
+    <string name="download_error">Файл жүктөлүп алынганда ката кетти</string>
+    <string name="download_successful">Жүктөп алуу ийгиликтүү</string>
+    <string name="find_in_page">Барактан издөө</string>
+    <string name="open_with">Бул менен ачуу…</string>
+    <string name="pdf_document">PDF документи</string>
+    <string name="print">Басып чыгаруу</string>
+    <string name="share">Бөлүшүү</string>
+</resources>

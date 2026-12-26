@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Diagrama analògic amb nombres grans</string>
+    <string name="clock_bignum_name">Números grans</string>
+    <string name="clock_calligraphy_description">Dígits serif italians</string>
+    <string name="clock_calligraphy_name">Cal·ligrafia</string>
+    <string name="clock_growth_description">Dígits alts amb talls de stencil</string>
+    <string name="clock_growth_name">Estil de plantilla</string>
+    <string name="clock_inflate_description">Dígits de caducitat rodons</string>
+    <string name="clock_inflate_name">Estil de bloqueig</string>
+    <string name="clock_metro_description">Dígits dibuixats com a línies de trànsit</string>
+    <string name="clock_metro_name">Transport públic</string>
+    <string name="clock_numoverlap_description">Grans dígits en dos colors</string>
+    <string name="clock_numoverlap_name">S\'ha superposat</string>
+    <string name="clock_weather_description">Hora amb la data i el temps</string>
+    <string name="clock_weather_name">Temps</string>
+</resources>

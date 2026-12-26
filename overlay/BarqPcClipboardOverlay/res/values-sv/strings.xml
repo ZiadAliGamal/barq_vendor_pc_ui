@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Urklipp</string>
+    <string name="back">Tillbaka</string>
+    <string name="clear_all">Rensa alla</string>
+    <string name="copied">Klistra in den med Ctrl + V.</string>
+    <string name="empty_hint">Kopiera en text eller en bild och den visas här.</string>
+    <string name="empty_title">Inget har kopierats ännu</string>
+    <string name="history_size">Storlek på urklippshistoriken</string>
+    <string name="history_size_hint">Äldre objekt tas bort när historien är full.</string>
+    <string name="history_size_items">%1$d objekt</string>
+    <string name="image">Bild</string>
+    <string name="panel_title">Urklipp</string>
+    <string name="remove">Ta bort</string>
+    <string name="settings">Inställningar</string>
+</resources>

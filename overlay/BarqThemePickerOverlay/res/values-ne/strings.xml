@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">पछाडि जानुहोस्</string>
+    <string name="accessibility_close_overlay_box_description">पछाडि</string>
+    <string name="clock_default_name">डिफल्ट</string>
+    <string name="dest_title">गन्तव्य शीर्षक</string>
+    <string name="manage_windows_icon_text">विन्डो %1$d खोल्नुहोस्</string>
+    <string name="mtrl_button_collapsed_content_description">कोल्याप्स गरिएको छ</string>
+    <string name="mtrl_button_expanded_content_description">एक्स्पान्ड गरिएको छ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ओभरफ्लो मेनु</string>
+    <string name="nav_rail_collapsed_a11y_label">कोल्याप्स गरिएको छ</string>
+    <string name="nav_rail_expanded_a11y_label">एक्स्पान्ड गरिएको छ</string>
+</resources>

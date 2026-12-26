@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Колдонмо тууралуу</string>
+    <string name="action_key_mapper">Оюндар үчүн баскычтоп</string>
+    <string name="action_play">Ойнотуу</string>
+    <string name="action_uninstall">Чыгарып салуу</string>
+    <string name="app_name">Оюндар</string>
+    <string name="cannot_open">%1$s ачылбай калды.</string>
+    <string name="channel_notices">Сакталган жазмалар</string>
+    <string name="channel_recording">Акыркы мүнөттөрдү жаздырып жатат</string>
+    <string name="empty_library">Оюндар али жок. Сиз Play Store же Linux контейнеринен көрүнөт.</string>
+    <string name="empty_search">Оюн жок \"%1$s\".</string>
+    <string name="hint_options">Параметрлер</string>
+    <string name="hint_search">Издөө</string>
+    <string name="length_minutes">%1$d мүн.</string>
+    <string name="length_seconds">%1$d секунд</string>
+    <string name="replay_chip_off">Акыркы мүнөттөрдү жаздыруу</string>
+    <string name="replay_chip_on">Акыркы мүнөттөрдү жаздыруу</string>
+    <string name="replay_failed">Ойнотуу токтотулду. Жаздыруу үчүн кайра күйгүзүңүз.</string>
+    <string name="replay_length">Узундугу</string>
+    <string name="replay_length_capped">Эстутумдун бул %1$s түзмөгүнө уруксаты бар болгондуктан, %1$s аккаунту улантылат.</string>
+    <string name="replay_length_custom">Башка узактык (1: 30 же 1,5)</string>
+    <string name="replay_length_min">Эң кыскасы %1$d секунд.</string>
+    <string name="replay_length_wrong">1,5 сыяктуу мүнөттөрдү териңиз.</string>
+    <string name="replay_max_length">Бул аккаунтта %1$s аккаунтуңузга чейин уланта алат.</string>
+    <string name="replay_no_encoder">Графикалык картанын коду керек, анткени бул PC жок же өчүрүлгөн.</string>
+    <string name="replay_recording_text">Акыркы %1$s сакталууда.</string>
+    <string name="replay_recording_title">Акыркы мүнөттөрдү жазуу күйүк</string>
+    <string name="replay_resolution">Дааналык</string>
+    <string name="replay_restarted">Ойноткуч жаңы параметрлер менен башталды.</string>
+    <string name="replay_save">Жаздырууну сактоо</string>
+    <string name="replay_save_failed">Калыбына келтирилген жок. Кайталап көрүңүз.</string>
+    <string name="replay_saved">Фильмдер/Replays\'та сакталды.</string>
+    <string name="replay_status_off">Акыркы мүнөттөрдү жаздыруу өчүк.</string>
+    <string name="replay_status_recording">Ойнотуу күйүк. Бул жерден же анын билдирмесинен сактаңыз.</string>
+    <string name="replay_summary">Экрандын жана үндүн акыркы мүнөттөрү, фильмдер/Replays\'та сактоого даяр.</string>
+    <string name="replay_title">Акыркы мүнөттөрдү жаздыруу</string>
+    <string name="replay_turn_off">Өчүрүү</string>
+    <string name="replay_turn_on">Ооба</string>
+    <string name="resolution_screen">Экран</string>
+    <string name="search_hint">Оюндун аталышы</string>
+    <string name="shelf_android">Android оюндары</string>
+    <string name="shelf_linux">Linux оюндары</string>
+</resources>

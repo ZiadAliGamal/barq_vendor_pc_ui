@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notis</string>
+    <string name="back">Indaûr</string>
+    <string name="clear_all">Nete dut</string>
+    <string name="copied">Copied. Incollatelo con Ctrl+V.</string>
+    <string name="empty_hint">Copia un testo o un\'immagine e si presenta qui.</string>
+    <string name="empty_title">Nissun copiade ancora</string>
+    <string name="history_size">Dimensione della cronologia degli appunti</string>
+    <string name="history_size_hint">Gli oggetti più vecchi vengono rimossi quando la storia è piena.</string>
+    <string name="history_size_items">%1$d elements</string>
+    <string name="image">Imagjin</string>
+    <string name="in_progress">In cors</string>
+    <string name="indeterminate">Parzialmente controllato</string>
+    <string name="not_selected">No selezionât</string>
+    <string name="panel_title">Notis</string>
+    <string name="remove">Gjave</string>
+    <string name="selected">Selezionât</string>
+    <string name="settings">Impostazions</string>
+    <string name="state_empty">Vueit</string>
+    <string name="switch_role">Passe a</string>
+</resources>

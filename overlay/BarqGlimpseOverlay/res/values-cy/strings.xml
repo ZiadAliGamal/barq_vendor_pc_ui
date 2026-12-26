@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="copy">Copïo</string>
+    <string name="double_tap_to_seek_enabled_description">Tap dwbl ochr chwith neu dde\'r fideo i hepgor yn ôl neu ymlaen</string>
+    <string name="double_tap_to_seek_enabled_title">Galluogi tab dwbl i\'w geisio</string>
+    <string name="double_tap_to_seek_seconds_description">Eiliadau i sgipio wrth dapio\'r fideo</string>
+    <string name="double_tap_to_seek_seconds_title">Tap dwbl i geisio hyd y sgip</string>
+    <string name="edge_tap_navigation_enable_title">Bylchu tâp ymyl</string>
+    <string name="edge_tap_navigation_enabled_description">Tapiwch ymyl chwith neu dde\'r sgrin i lywio rhwng y cyfryngau</string>
+    <string name="exo_controls_next_description">Nesaf</string>
+    <string name="exo_controls_pause_description">Saib</string>
+    <string name="exo_controls_play_description">Chwarae</string>
+    <string name="exo_controls_playback_speed">Cyflymder</string>
+    <string name="exo_controls_previous_description">Blaenorol</string>
+    <string name="exo_controls_settings_description">Gosodiadau</string>
+    <string name="exo_track_selection_none">Dim</string>
+    <string name="exo_track_selection_title_audio">Sain</string>
+    <string name="exo_track_unknown">Anhysbys</string>
+    <string name="file_action_edit">Golygu</string>
+    <string name="file_action_empty_trash">Gwagu’r sbwriel</string>
+    <string name="file_action_move_to_trash">Symud i\'r bin sbwriel</string>
+    <string name="file_action_share">Rhannu</string>
+    <string name="file_action_undo_action">Dad-wneud</string>
+    <string name="general_header">Cyffredinol</string>
+    <string name="hide_native_seek_buttons_description">Cuddio ailddirwyn a botymau cyflym ymlaen o reolaethau\'r chwaraewr fideo</string>
+    <string name="hide_native_seek_buttons_title">Cuddio botymau chwilio brodorol</string>
+    <string name="intent_action_not_supported">Ni chynhelir y weithred</string>
+    <string name="m3_loading_indicator_content_description">Yn llwytho</string>
+    <string name="media_info_location_loading_placeholder">Yn llwytho…</string>
+    <string name="media_info_unknown">Anhysbys</string>
+    <string name="mtrl_button_snackbar_close_content_description">Cau</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="no_media">Dim cyfryngau</string>
+    <string name="not_set">Heb ei osod</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="remember_video_playback_position_enabled_description">Ail-ddechrau fideos o\'r safle olaf a stopiwyd</string>
+    <string name="remember_video_playback_position_enabled_title">Cofio sefyllfa\'r llanw</string>
+    <string name="title_activity_settings">Gosodiadau</string>
+    <string name="video_header">Fideo</string>
+</resources>

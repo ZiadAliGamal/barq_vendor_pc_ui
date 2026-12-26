@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Προσβασιμότητα</string>
+    <string name="all_apps_library_accessibility_short">Προσβασιμότητα</string>
+    <string name="all_apps_library_audio">Μουσική και ήχος</string>
+    <string name="all_apps_library_audio_short">Μουσική</string>
+    <string name="all_apps_library_edit">Επεξεργασία</string>
+    <string name="all_apps_library_edit_done">Τέλος</string>
+    <string name="all_apps_library_edit_hint">Κρατήστε μια εφαρμογή και αφήστε την σε μια άλλη για να δημιουργήσετε ένα φάκελο</string>
+    <string name="all_apps_library_folder_hint">Σύρετε μια εφαρμογή για να την βγάλετε από τον φάκελο</string>
+    <string name="all_apps_library_games">Παιχνίδια</string>
+    <string name="all_apps_library_games_short">Παιχνίδια</string>
+    <string name="all_apps_library_images">Φωτογραφίες και εικόνες</string>
+    <string name="all_apps_library_images_short">Φωτογραφίες</string>
+    <string name="all_apps_library_internet">Διαδίκτυο</string>
+    <string name="all_apps_library_internet_short">Διαδίκτυο</string>
+    <string name="all_apps_library_linux">Εφαρμογές Linux</string>
+    <string name="all_apps_library_maps">Χάρτες και πλοήγηση</string>
+    <string name="all_apps_library_maps_short">Χάρτες</string>
+    <string name="all_apps_library_mode_categories">Κατηγορίες</string>
+    <string name="all_apps_library_mode_tiles">Γρήγορες ρυθμίσεις</string>
+    <string name="all_apps_library_news">Ειδήσεις και ανάγνωση</string>
+    <string name="all_apps_library_news_short">Ειδήσεις</string>
+    <string name="all_apps_library_other">Άλλο</string>
+    <string name="all_apps_library_other_short">Άλλο</string>
+    <string name="all_apps_library_productivity">Παραγωγικότητα και χρηματοδότηση</string>
+    <string name="all_apps_library_productivity_short">Παραγωγικότητα</string>
+    <string name="all_apps_library_recent">Πρόσφατα προστέθηκε</string>
+    <string name="all_apps_library_recent_short">Πρόσφατα</string>
+    <string name="all_apps_library_social">Κοινωνικά και επικοινωνία</string>
+    <string name="all_apps_library_social_short">Κοινωνικά δίκτυα</string>
+    <string name="all_apps_library_stores">Καταστήματα εφαρμογών</string>
+    <string name="all_apps_library_stores_short">Καταστήματα εφαρμογών</string>
+    <string name="all_apps_library_system">Σύστημα</string>
+    <string name="all_apps_library_system_short">Σύστημα</string>
+    <string name="all_apps_library_utilities">Βοηθητικά προγράμματα</string>
+    <string name="all_apps_library_utilities_short">Βοηθητικά προγράμματα</string>
+    <string name="all_apps_library_video">Ταινίες και βίντεο</string>
+    <string name="all_apps_library_video_short">Βίντεο</string>
+    <string name="all_apps_search_files">Αρχεία</string>
+    <string name="all_apps_search_settings">Ρυθμίσεις</string>
+    <string name="desktop_arrange_label">Τακτοποίηση με το όνομα</string>
+    <string name="desktop_change_wallpaper_label">Αλλαγή ταπετσαρίας</string>
+    <string name="desktop_empty_trash_label">Άδειασμα κάδου</string>
+    <string name="desktop_files_cut_label">Αποκοπή</string>
+    <string name="desktop_files_no_app">Καμία εφαρμογή δεν ανοίγει αυτό το αρχείο.</string>
+    <string name="desktop_files_open_with_label">Άνοιγμα με</string>
+    <string name="desktop_files_show_in_files_label">Εμφάνιση στα αρχεία</string>
+    <string name="desktop_grid_automatic">Αυτόματο</string>
+    <string name="desktop_grid_columns_title">Στήλες εικονιδίων στην επιφάνεια εργασίας</string>
+    <string name="desktop_grid_rows_title">Σειρά εικονιδίων στην επιφάνεια εργασίας</string>
+    <string name="desktop_icon_size_large">Μεγάλα</string>
+    <string name="desktop_icon_size_medium">Μέτρια</string>
+    <string name="desktop_icon_size_small">Μικρά</string>
+    <string name="desktop_icon_size_title">Μέγεθος εικονιδίου επιφάνειας εργασίας</string>
+    <string name="desktop_paste_failed">Δεν ήταν δυνατή η επικόλληση ορισμένων στοιχείων. Δοκιμάστε ξανά.</string>
+    <string name="desktop_paste_label">Επικόλληση</string>
+    <string name="drawer_default_view_title">Άνοιγμα του συρταριού εφαρμογών</string>
+    <string name="handoff_suggestion_label">%1$s στο %2$s</string>
+    <string name="icon_edit_change_icon">Αλλαγή εικονιδίου</string>
+    <string name="icon_edit_image_failed">Δεν ήταν δυνατή η χρήση αυτής της εικόνας.</string>
+    <string name="icon_edit_label">Επεξεργασία</string>
+    <string name="icon_edit_name_hint">Όνομα</string>
+    <string name="icon_edit_pack_empty">Δεν βρέθηκαν εικονίδια.</string>
+    <string name="icon_edit_pack_search">Αναζήτηση εικονιδίων</string>
+    <string name="icon_edit_pick_title">Επιλογή εικονιδίου</string>
+    <string name="icon_edit_reset">Επαναφορά</string>
+    <string name="icon_edit_save">Αποθήκευση</string>
+    <string name="icon_edit_source_app">Εικονίδιο εφαρμογής</string>
+    <string name="icon_edit_source_gallery">Γκαλερί ή αρχεία</string>
+    <string name="icon_edit_title">Επεξεργασία εφαρμογής</string>
+    <string name="icon_pack_system_default">Προεπιλογή συστήματος</string>
+    <string name="icon_pack_title">Εικονίδιο</string>
+    <string name="manage_windows_icon_text">Άνοιγμα παραθύρου %1$d</string>
+    <string name="minimize_app_taskbar">Ελαχιστοποίηση</string>
+    <string name="move_to_new_desk_taskbar">Μετακίνηση σε νέο γραφείο</string>
+    <string name="mtrl_button_overflow_icon_content_description">Μενού υπερχείλισης</string>
+    <string name="open_in_new_desk_taskbar">Άνοιγμα σε νέο γραφείο</string>
+    <string name="overview_desk_drop_label">Εικονική επιφάνεια εργασίας %1$d</string>
+    <string name="pc_bar_menu_settings">Ρυθμίσεις γραμμής εργασίας</string>
+    <string name="pc_bar_menu_task_manager">Διαχείριση εργασιών</string>
+    <string name="pc_hide_bar">Απόκρυψη γραμμής εργασιών</string>
+    <string name="pc_phone_hub_away">Barq Connect: το τηλέφωνο δεν είναι συνδεδεμένο</string>
+    <string name="pc_phone_hub_battery">Barq Connect: τηλέφωνο στο %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: σύνδεση τηλεφώνου</string>
+    <string name="pc_show_bar">Προβολή γραμμής εργασιών</string>
+    <string name="remove_from_desktop_label">Κατάργηση από την επιφάνεια εργασίας</string>
+    <string name="send_to_desktop_label">Αποστολή στην επιφάνεια εργασίας</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Το τελευταίο που χρησιμοποιήθηκε</item>
+        <item>Κατηγορίες</item>
+        <item>Γρήγορες ρυθμίσεις</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

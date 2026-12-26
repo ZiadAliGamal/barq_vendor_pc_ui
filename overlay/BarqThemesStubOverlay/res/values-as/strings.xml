@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">লেভেণ্ডৰ</string>
+    <string name="bundle1_color_name">কার্বন</string>
+    <string name="bundle2_color_name">কাগজ</string>
+    <string name="bundle3_color_name">সূৰ্য</string>
+    <string name="default_color_name">ধ্ৰূপদী</string>
+    <string name="fruit1_color_name">হলুদ আৰু ৰঙা দুইটা ৰংৰ পেলেট</string>
+    <string name="fruit2_color_name">সবুজ আৰু কমলা দুই ৰংৰ প্যালেট</string>
+    <string name="fruit3_color_name">নীলা আৰু সেউজীয়া দুই ৰংৰ প্যালেট</string>
+    <string name="fruit4_color_name">পাতল জামুকলীয়া আৰু নীলা দুই ৰংৰ প্যালেট</string>
+    <string name="fruit5_color_name">গোলাপি আৰু ইনডিগো দুইটা ৰংৰ পেলেট</string>
+    <string name="indigo_color_name">ইণ্ডিগ’</string>
+    <string name="iris_color_name">আইৰিছ</string>
+    <string name="jade_color_name">জেড</string>
+    <string name="lemongrass_color_name">লেমনগ্ৰাছ</string>
+    <string name="moonstone_color_name">চাঁদস্তোন</string>
+    <string name="obsidian_color_name">কাষ্টমিয়ান</string>
+    <string name="peony_color_name">পেয়নি</string>
+    <string name="porcelain_color_name">পোৰ্ছেলেইন</string>
+    <string name="red_color_name">বেৰি ৰঙা</string>
+    <string name="wht_color_name">কুঁৱলী</string>
+</resources>

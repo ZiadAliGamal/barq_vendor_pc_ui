@@ -44,6 +44,13 @@ if [ "$(cat /opt/darling/.barq)" != "$BUILD" ]; then
     rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 fi
 
+# Parts of macOS that the layer lacks, and that programs made with Qt need among others (mended/mac/README.md).
+step mac_parts
+if [ -e "$TOOLS/mac-parts.tar.xz" ]; then
+    install -d /opt/darling/libexec/darling/usr/lib/barq && tar -C /opt/darling/libexec/darling/usr/lib/barq -xJf "$TOOLS/mac-parts.tar.xz" &&
+        python3 "$TOOLS/mend.py" /opt/darling/libexec/darling
+fi
+
 step mac_folder
 share folder
 as_person barq-mac prepare && as_person barq-mac menu || fail mac

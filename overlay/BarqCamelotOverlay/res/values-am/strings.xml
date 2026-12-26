@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">የPDF ተመልካች</string>
+    <string name="download">አውርድ</string>
+    <string name="download_error">ፋይሉን በማውረድ ላይ ሳለ ስህተት</string>
+    <string name="download_successful">ማውረድ ስኬታማ ሆነ</string>
+    <string name="find_in_page">በገፅ ውስጥ ይፈልጉ</string>
+    <string name="open_with">በ…</string>
+    <string name="pdf_document">የፒ ዲ ኤፍ ሰነድ</string>
+    <string name="print">አትም</string>
+    <string name="share">አጋራ</string>
+</resources>

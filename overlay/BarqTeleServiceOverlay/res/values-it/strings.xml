@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Un valore booleano.</string>
+    <string name="any_int_type_description">Un valore intero.</string>
+    <string name="any_string_type_description">Un valore di stringa.</string>
+    <string name="display_id_type_description">Un identificativo del display di sistema (può essere interno o esterno in base alla configurazione).</string>
+    <string name="installed_package_name_type_description">Qualsiasi pacchetto installato sul dispositivo.</string>
+    <string name="int_in_range_type_description_between">Un intero in un determinato intervallo [%1$d, %2$d], con passo %3$d.</string>
+    <string name="int_in_range_type_description_from">Un intero maggiore o uguale a %1$d, con passo %2$d.</string>
+    <string name="int_in_range_type_description_to">Un intero inferiore o uguale a %1$d, con passo %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Compresso</string>
+    <string name="mtrl_button_expanded_content_description">Espanso</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu extra</string>
+    <string name="nav_rail_collapsed_a11y_label">Compresso</string>
+    <string name="nav_rail_expanded_a11y_label">Espanso</string>
+    <string name="radio_info_carrier_id_label">ID operatore:</string>
+    <string name="settingslib_action_label_pause">metti in pausa</string>
+    <string name="settingslib_action_label_resume">riprendi</string>
+    <string name="settingslib_illustration_content_description">Animazione</string>
+    <string name="sim_slot_id_type_description">ID slot SIM valido.</string>
+    <string name="subscription_id_type_description">Un ID di abbonamento valido.</string>
+    <string name="telephony_attribution_tag">Telefonia</string>
+    <string name="time_duration_type_description">Durata del tempo rappresentata in intero con la precisione di secondi.</string>
+    <string name="time_of_day_type_description">Ora del giorno definita dal formato 24 ore HH:mm.</string>
+    <string name="wifi_ssid_type_description">SSID di una rete Wi-Fi.</string>
+</resources>

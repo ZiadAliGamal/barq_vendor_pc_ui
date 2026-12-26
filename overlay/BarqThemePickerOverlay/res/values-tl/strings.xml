@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">bumalik</string>
+    <string name="accessibility_close_overlay_box_description">bumalik</string>
+    <string name="dest_title">pamagat ng patutunguhan</string>
+    <string name="manage_windows_icon_text">Buksan ang Window %1$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Na-collapse</string>
+    <string name="mtrl_button_expanded_content_description">Na-expand</string>
+    <string name="nav_rail_collapsed_a11y_label">Na-collapse</string>
+    <string name="nav_rail_expanded_a11y_label">Na-expand</string>
+</resources>

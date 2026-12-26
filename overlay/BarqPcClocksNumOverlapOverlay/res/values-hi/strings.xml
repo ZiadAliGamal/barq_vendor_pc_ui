@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">बड़ी संख्या में एनालॉग डायल करें</string>
+    <string name="clock_bignum_name">बड़ी संख्या</string>
+    <string name="clock_calligraphy_description">इटैलिक सेरिफ़ अंक</string>
+    <string name="clock_calligraphy_name">कैलिग्राफी</string>
+    <string name="clock_growth_description">स्टेंसिल कटौती के साथ लंबा अंक</string>
+    <string name="clock_growth_name">स्टेंसिल स्टाइल</string>
+    <string name="clock_inflate_description">गोल ओवरलैपिंग अंक</string>
+    <string name="clock_inflate_name">गुब्बारे की शैली</string>
+    <string name="clock_metro_description">डिजिट को ट्रांजिट लाइन के तौर पर तैयार किया गया</string>
+    <string name="clock_metro_name">सार्वजनिक परिवहन</string>
+    <string name="clock_numoverlap_description">दो रंगों में बड़े ओवरलैपिंग अंक</string>
+    <string name="clock_numoverlap_name">ओवरलैपिंग</string>
+    <string name="clock_weather_description">तारीख और मौसम के साथ समय</string>
+    <string name="clock_weather_name">मौसम</string>
+</resources>

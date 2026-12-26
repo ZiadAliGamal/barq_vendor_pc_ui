@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Appoplysninger</string>
+    <string name="action_key_mapper">Kortlægning af tastaturer til spil</string>
+    <string name="action_play">Afspil</string>
+    <string name="action_uninstall">Afinstaller</string>
+    <string name="app_name">Spil</string>
+    <string name="cannot_open">%1$s kunne ikke åbnes.</string>
+    <string name="channel_notices">Gemte optagelser</string>
+    <string name="channel_recording">Optagelse af de sidste øjeblikke kører</string>
+    <string name="empty_library">Ingen spil endnu. Spil, du installerer i Play Store eller i en Linux-container, vises her.</string>
+    <string name="empty_search">Intet spil matcher \"%1$s.\"</string>
+    <string name="hint_options">Valgmuligheder</string>
+    <string name="hint_search">Søg</string>
+    <string name="length_minutes">%1$d minutter</string>
+    <string name="length_seconds">%1$d sekunder</string>
+    <string name="replay_chip_off">Registrering af de sidste øjeblikke</string>
+    <string name="replay_chip_on">Registrering af de sidste øjeblikke</string>
+    <string name="replay_failed">Afspil igen. Aktivér den igen for at blive ved med at optage.</string>
+    <string name="replay_length">Varighed</string>
+    <string name="replay_length_capped">Hukommelsesfri ved denne opløsning giver mulighed for op til %1$s, så genindspilningen holder %1$s.</string>
+    <string name="replay_length_custom">Andre længder (1:30 eller 1.5)</string>
+    <string name="replay_length_min">Det korteste spil er %1$d sekunder.</string>
+    <string name="replay_length_wrong">Skriv minutter og sekunder, som 1:30, eller minutter, svarende til 1,5.</string>
+    <string name="replay_max_length">I denne opløsning kan genspillet holde sig op til %1$s.</string>
+    <string name="replay_no_encoder">Afspilning har brug for grafikkortets video-koder, som denne pc ikke har eller har deaktiveret.</string>
+    <string name="replay_recording_text">Holder den sidste %1$s.</string>
+    <string name="replay_recording_title">Optagelse af de sidste øjeblikke er aktiveret</string>
+    <string name="replay_resolution">Opløsning</string>
+    <string name="replay_restarted">Genspillet begyndte forfra med de nye indstillinger.</string>
+    <string name="replay_save">Gem optagelsen</string>
+    <string name="replay_save_failed">Genspillet kunne ikke gemmes. Prøv igen.</string>
+    <string name="replay_saved">Afspil gemt i Film/Replays.</string>
+    <string name="replay_status_off">Optagelsen af de sidste øjeblikke er aflyst.</string>
+    <string name="replay_status_recording">Genspillet er aktiveret. Gem det herfra eller fra dets notifikation.</string>
+    <string name="replay_summary">Holder de sidste øjeblikke på skærmen og lyden klar til at gemme i film/genspil.</string>
+    <string name="replay_title">Registrering af de sidste øjeblikke</string>
+    <string name="replay_turn_off">Deaktiver</string>
+    <string name="replay_turn_on">Aktivér</string>
+    <string name="resolution_screen">Skærm</string>
+    <string name="search_hint">Spilnavn</string>
+    <string name="shelf_android">Android-spil</string>
+    <string name="shelf_linux">Linux-spil</string>
+</resources>

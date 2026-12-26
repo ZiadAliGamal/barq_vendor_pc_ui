@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Привремена меморија</string>
+    <string name="back">Назад</string>
+    <string name="clear_all">Обриши све</string>
+    <string name="copied">Копирај. Залепите га помоћу Ctrl+V.</string>
+    <string name="empty_hint">Копирајте текст или слику и она се појављује овде.</string>
+    <string name="empty_title">Још ништа није копирано</string>
+    <string name="history_size">Величина историје клипа</string>
+    <string name="history_size_hint">Старији предмети се уклањају када је историја пуна.</string>
+    <string name="history_size_items">%1$d ставки</string>
+    <string name="image">Слика</string>
+    <string name="panel_title">Привремена меморија</string>
+    <string name="remove">Уклони</string>
+    <string name="settings">Подешавања</string>
+</resources>

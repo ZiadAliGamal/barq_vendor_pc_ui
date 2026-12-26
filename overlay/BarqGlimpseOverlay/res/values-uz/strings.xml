@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Sevimlilar</string>
+    <string name="album_photos">Rasmlar</string>
+    <string name="album_reels">G‘altaklar</string>
+    <string name="album_trash">Chiqitdon</string>
+    <string name="album_videos">Videolar</string>
+    <string name="albums_title">Albomlar</string>
+    <string name="app_name">Galereya</string>
+    <string name="app_permissions_toast">Foydalanuvchi tomonidan taqdim etilmagan bildirishnomalar.</string>
+    <string name="categories_title">Turkumlar</string>
+    <string name="double_tap_to_seek_enabled_description">Orqaga yoki oldinga o‘tish uchun videoning chap yoki o‘ng tomonini ikki marta bosing</string>
+    <string name="double_tap_to_seek_enabled_title">Qidirish uchun ikki marta teging</string>
+    <string name="double_tap_to_seek_seconds_description">Videoni ikki marta bosish orqali o‘tish</string>
+    <string name="double_tap_to_seek_seconds_title">O‘tish vaqtini qidirish uchun ikki marta bosing</string>
+    <string name="edge_tap_navigation_enable_title">Edge lentasi navigatsiyasi</string>
+    <string name="edge_tap_navigation_enabled_description">Ommaviy axborot vositalari o‘rtasida harakatlanish uchun ekranning chap yoki o‘ng chetini bosing</string>
+    <string name="file_action_add_to_favorites">Sevimlilarga qoʻshish</string>
+    <string name="file_action_delete_forever">Butunlay oʻchirish</string>
+    <string name="file_action_edit">Tahrirlash</string>
+    <string name="file_action_empty_trash">Chiqitdonni tozalash</string>
+    <string name="file_action_information">Ma’lumot</string>
+    <string name="file_action_move_to_trash">Chiqitdonga tashlash</string>
+    <string name="file_action_remove_from_favorites">Sevimlilardan olib tashlash</string>
+    <string name="file_action_restore_from_trash">Chiqitdondan tiklash</string>
+    <string name="file_action_share">Yuborish</string>
+    <string name="file_action_undo_action">Bekor qilish</string>
+    <string name="file_action_use_as">Foydalanish</string>
+    <string name="general_header">Umumiy</string>
+    <string name="hide_native_seek_buttons_description">Video pleer boshqaruvidan orqaga qaytish va tezkor oldinga surish tugmalarini yashirish</string>
+    <string name="hide_native_seek_buttons_title">Mahalliy qidirish tugmalarini yashirish</string>
+    <string name="intent_action_not_supported">Amal qoʻllab-quvvatlanmaydi</string>
+    <string name="intent_media_not_found">Ommaviy axborot vositalari topilmadi</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Tizim hosili mavjud emas</string>
+    <string name="intent_wallpaper_cannot_be_changed">Fon rasmi oʻzgartirilmadi</string>
+    <string name="library_title">Kutubxona</string>
+    <string name="manage_media_permission_message">Rasmlar va videolarni yaxshiroq boshqarish uchun ilovaga media fayllaringizni boshqarishga ruxsat bering</string>
+    <string name="manage_media_permission_title">Media ruxsatini boshqarish</string>
+    <string name="media_info_add_description_hint">Taʼrifni kiritish</string>
+    <string name="media_info_location_loading_placeholder">Yuklanmoqda…</string>
+    <string name="media_info_location_open_with">Joylashuvni koʻrish</string>
+    <string name="media_info_unknown">Noma’lum</string>
+    <string name="media_info_write_description_failed">Ommaviy axborot vositalari taʼrifini oʻzgartirmadi</string>
+    <string name="motion_photo_show_photo">Fotosuratni ko‘rsatish</string>
+    <string name="motion_photo_show_video">Video ko‘rsatish</string>
+    <string name="no_media">Ommaviy axborot vositalari yo‘q</string>
+    <string name="pick_a_media">Ommaviy axborot vositalarini tanlash</string>
+    <string name="pick_a_photo">Rasm tanlash</string>
+    <string name="pick_a_video">Video tanlang</string>
+    <string name="picker_done">OK</string>
+    <string name="reels_title">G‘altaklar</string>
+    <string name="remember_video_playback_position_enabled_description">So‘nggi to‘xtatilgan pozitsiyadan videolarni qayta tiklash</string>
+    <string name="remember_video_playback_position_enabled_title">O‘yin joyini eslab qolish</string>
+    <string name="set_wallpaper">Fonga rasm tanlash</string>
+    <string name="set_wallpaper_both">Uy va qulf ekrani</string>
+    <string name="set_wallpaper_dialog_title">Fon rasmi oʻrnatiladigan joyni tanlang</string>
+    <string name="set_wallpaper_home_screen">Bosh ekran</string>
+    <string name="set_wallpaper_label">Fon rasmi</string>
+    <string name="set_wallpaper_lock_screen">Ekran qulfi</string>
+    <string name="title_activity_settings">Sozlamalar</string>
+    <string name="warning_bin_time_period">Fayllar 30 kundan keyin doimiy ravishda oʻchirib tashlanadi.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d elementi</item>
+        <item quantity="other">%d ta element</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Bu faylni doimiy ravishda oʻchirib tashlamoqchimisiz?</item>
+        <item quantity="other">%d fayllarini doimiy ravishda oʻchirib tashlamoqchimisiz?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Fayl doimiy oʻchirib qoʻyildi</item>
+        <item quantity="other">%d fayllari doimiy oʻchirib qoʻyildi</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Faylni doimiy oʻchirib boʻlmadi</item>
+        <item quantity="other">%d fayllarini doimiy oʻchirib boʻlmadi</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Bitta faylni oʻchirib tashlamoqchimisiz?</item>
+        <item quantity="other">%d fayllarini oʻchirib tashlamoqchimisiz?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Fayl chiqindilarga koʻchirildi</item>
+        <item quantity="other">%d fayllari axlatga o‘tdi</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Faylni chiqindilarga oʻtkazish mumkin emas</item>
+        <item quantity="other">%d fayllari chiqindilarga oʻtkazilmadi</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Bitta faylni chiqindilardan tiklashni xohlaysizmi?</item>
+        <item quantity="other">%d fayllarini chiqindilardan tiklashni xohlaysizmi?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Fayl axlatdan tiklanmoqda</item>
+        <item quantity="other">%d fayllari axlatdan tiklandi</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Fayl chiqindilardan tiklanmadi</item>
+        <item quantity="other">%d fayllari chiqindilardan tiklanmadi</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d tanlandi</item>
+        <item quantity="other">%d tanlandi</item>
+    </plurals>
+</resources>

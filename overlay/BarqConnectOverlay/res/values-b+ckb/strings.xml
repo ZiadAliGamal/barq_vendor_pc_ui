@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_accept">پەسەندکردن</string>
+    <string name="action_add">زیادکردن</string>
+    <string name="action_cancel">پاشگەزبوونەوە</string>
+    <string name="action_decline">ڕەتکردنەوە</string>
+    <string name="action_pair">جووتکردن</string>
+    <string name="action_reply">وەڵامدانەوە</string>
+    <string name="call_answer">وەڵامدانەوە</string>
+    <string name="call_hang_up">داخستنی پەیوەندی</string>
+    <string name="call_mute">بێدەنگی</string>
+    <string name="call_reject">ڕەتکردنەوە</string>
+    <string name="channel_calls">پەیوەندییەکان</string>
+    <string name="channel_pairing">هاوبەشکردن</string>
+    <string name="find_stop">ڕاگرتن</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="media_next">دواتر</string>
+    <string name="media_previous">پێشتر</string>
+    <string name="messages_new">نوێ</string>
+    <string name="messages_send">ناردن</string>
+    <string name="messages_title">پەیامەکان</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="settings_open_messages">کردنەوەی نامەکان</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="status_connected">پەیوەستە</string>
+    <string name="status_out_of_reach">پەیوەست نییە</string>
+    <string name="switch_role">گۆڕین</string>
+</resources>

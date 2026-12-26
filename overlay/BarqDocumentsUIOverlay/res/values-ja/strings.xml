@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ダウンロードしています...</string>
+    <string name="file_operation_rejected_m3">対応していないアクションです</string>
+    <string name="no_results_m3">一致する結果がありません</string>
+    <string name="sync_error_description_m3">同期できませんでした</string>
+    <string name="synced_description_m3">同期中</string>
+    <string name="upload_description_m3">同期可能</string>
+    <string name="uploading_description_m3">アップロードしています...</string>
+</resources>

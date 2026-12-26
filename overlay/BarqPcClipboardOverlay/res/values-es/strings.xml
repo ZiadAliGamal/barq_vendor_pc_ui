@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Portapapeles</string>
+    <string name="back">Atrás</string>
+    <string name="clear_all">Borrar todo</string>
+    <string name="copied">Copiado. Pega con Ctrl+V.</string>
+    <string name="empty_hint">Copia un texto o una imagen y se muestra aquí.</string>
+    <string name="empty_title">Aún no se ha copiado</string>
+    <string name="history_size">Tamaño del historial del portapapeles</string>
+    <string name="history_size_hint">Los elementos antiguos se eliminan cuando el historial está lleno.</string>
+    <string name="history_size_items">%1$d elementos</string>
+    <string name="image">Imagen</string>
+    <string name="panel_title">Portapapeles</string>
+    <string name="remove">Quitar</string>
+    <string name="settings">Ajustes</string>
+</resources>

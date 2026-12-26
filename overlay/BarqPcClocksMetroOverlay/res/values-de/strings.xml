@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analoges Zifferblatt mit großen Ziffern</string>
+    <string name="clock_bignum_name">Große Zahlen</string>
+    <string name="clock_calligraphy_description">Kursive Serifen</string>
+    <string name="clock_calligraphy_name">Kalligraphie</string>
+    <string name="clock_growth_description">Große Ziffern mit Schablone</string>
+    <string name="clock_growth_name">Stil</string>
+    <string name="clock_inflate_description">Runde Ziffern</string>
+    <string name="clock_inflate_name">Ballon-Stil</string>
+    <string name="clock_metro_description">Ziffern als Transitlinien gezeichnet</string>
+    <string name="clock_metro_name">Öffentliche Verkehrsmittel</string>
+    <string name="clock_numoverlap_description">Große überlappende Ziffern in zwei Farben</string>
+    <string name="clock_numoverlap_name">Überlappen</string>
+    <string name="clock_weather_description">Uhrzeit mit Datum und Wetter</string>
+    <string name="clock_weather_name">Wetter</string>
+</resources>

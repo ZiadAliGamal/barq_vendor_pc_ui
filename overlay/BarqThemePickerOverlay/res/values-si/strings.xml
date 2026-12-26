@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">ආපසු යන්න</string>
+    <string name="accessibility_close_overlay_box_description">ආපසු</string>
+    <string name="clock_default_name">පෙරනිමි</string>
+    <string name="dest_title">ගමනාන්තය මාතෘකාව</string>
+    <string name="manage_windows_icon_text">කවුළු %1$d විවෘත කරන්න</string>
+    <string name="mtrl_button_collapsed_content_description">හකුළන ලදි</string>
+    <string name="mtrl_button_expanded_content_description">දිග හරින ලදි</string>
+    <string name="mtrl_button_overflow_icon_content_description">පිටාර මෙනුව</string>
+    <string name="nav_rail_collapsed_a11y_label">හකුළන ලදි</string>
+    <string name="nav_rail_expanded_a11y_label">දිග හරින ලදි</string>
+</resources>

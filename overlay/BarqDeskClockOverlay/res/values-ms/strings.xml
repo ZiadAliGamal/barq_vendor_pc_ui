@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_label">Tambah label</string>
+    <string name="alarm_missed_channel">Alarm yang terlewatkan</string>
+    <string name="alarm_snooze_channel">Alarm snoozed</string>
+    <string name="alarm_upcoming_channel">Alarm yang akan datang</string>
+    <string name="bold_text_title">Teks jam berani</string>
+    <string name="clock_color_title">Warna</string>
+    <string name="dialog_permissions_ask">Tanya lagi</string>
+    <string name="dialog_permissions_dismiss">Ketepikan</string>
+    <string name="dialog_permissions_no_permission">Kebenaran yang diperlukan telah dinafikan, membolehkan mereka daripada apl Tetapan</string>
+    <string name="dialog_permissions_post_notifications">Apl ini bergantung kepada pemberitahuan. Tanpanya ia tidak dapat dijalankan!</string>
+    <string name="dialog_permissions_power_off_alarm">Tanpa kebenaran ini, peranti anda tidak akan dapat memberi kuasa kepada dirinya sendiri untuk melepaskan penggera</string>
+    <string name="dialog_permissions_settings">Tetapan</string>
+    <string name="dialog_permissions_title">Kebenaran</string>
+    <string name="firing_alarms_timers_channel">Menembak penggera &amp; pemasa</string>
+    <string name="flip_action_title">Tindakan flip peranti</string>
+    <string name="more_options">Lagi pilihan</string>
+    <string name="night_mode_brightness_text_title">Kecerahan</string>
+    <string name="night_mode_dnd_summary">Mod malam berikut Jangan mengganggu keadaan</string>
+    <string name="night_mode_dnd_title">Ikut keadaan DND</string>
+    <string name="night_mode_enabled_title">Didayakan</string>
+    <string name="screensaver_change_settings">Tetapan</string>
+    <string name="screensaver_change_settings_summary">Buka tetapan penyelamat skrin Jam</string>
+    <string name="screensaver_daydream_settings">Pilih/aktifkan penjimat skrin</string>
+    <string name="screensaver_daydream_settings_summary">Buka tetapan penjimat skrin utama</string>
+    <string name="screensaver_preview">Pratonton</string>
+    <string name="screensaver_preview_summary">Mulakan penjimat skrin dengan segera</string>
+    <string name="screensaver_settings_title">Pylmt skrn</string>
+    <string name="selected">Dipilih</string>
+    <string name="shake_action_title">Tindakan shake peranti</string>
+    <string name="show_ampm_title">Tunjukkan penunjuk AM/PM</string>
+    <string name="stopwatch_channel">Jam randik</string>
+    <string name="timer_channel">Pemasa</string>
+    <string name="widget_choice_title">Pilih gaya anda</string>
+    <string name="widget_name_solid">Disokong</string>
+    <string name="widget_name_transparent">Tidak disokong</string>
+    <string-array name="action_setting_entries">
+        <item>Tunda</item>
+        <item>Ketepikan</item>
+        <item>Tiada apa-apa</item>
+    </string-array>
+    <string-array name="clock_color_entries">
+        <item>Putih</item>
+        <item>Merah</item>
+        <item>Hijau</item>
+        <item>Biru</item>
+    </string-array>
+</resources>

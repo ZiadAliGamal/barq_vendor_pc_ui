@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Mazungumzo ya Analog na idadi kubwa</string>
+    <string name="clock_bignum_name">Idadi kubwa</string>
+    <string name="clock_calligraphy_description">Maneno ya siri ya Italia</string>
+    <string name="clock_calligraphy_name">Simu ya mkononi</string>
+    <string name="clock_growth_description">Maneno ya mkia mrefu na kupunguzwa kwa sentimita</string>
+    <string name="clock_growth_name">Stencil style</string>
+    <string name="clock_inflate_description">Pande zote juu ya tarakimu zinazoeleweka</string>
+    <string name="clock_inflate_name">Mtindo wa Balloon</string>
+    <string name="clock_metro_description">Digitali zimechorwa kama mistari ya mpito</string>
+    <string name="clock_metro_name">Usafiri wa umma</string>
+    <string name="clock_numoverlap_description">Kubwa zaidi ya alama zilizoangaziwa katika rangi mbili</string>
+    <string name="clock_numoverlap_name">Zaidi ya Kusisimua</string>
+    <string name="clock_weather_description">Wakati na tarehe na hali ya hewa</string>
+    <string name="clock_weather_name">Hali ya Hewa</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">အက်ပ်အချက်အလက်</string>
+    <string name="action_key_mapper">ဂိမ်းများအတွက် ကီးဘုတ်ပုံ</string>
+    <string name="action_play">ဖွင့်ရန်</string>
+    <string name="action_uninstall">ဖြုတ်ရန်</string>
+    <string name="app_name">ဂိမ်းများ</string>
+    <string name="cannot_open">%1$s ကို ဖွင့်၍မရပါ။</string>
+    <string name="channel_notices">သိမ်းထားသော အသံထွက်များ</string>
+    <string name="channel_recording">နောက်ဆုံးအချိန်ကို မှတ်တမ်းတင်နေသည်</string>
+    <string name="empty_library">ဂိမ်း မရှိပါ။ ဤနေရာတွင် Play Store မှ သင် ထည့်သွင်းသည့် ဂိမ်းများ (သို့) Linux Container တွင် ပြထားသည်။</string>
+    <string name="empty_search">ဂိမ်းကို \"%1$s\" နှင့် ကိုက်ညီခြင်း မရှိပါ။</string>
+    <string name="hint_options">ရွေးစရာများ</string>
+    <string name="hint_search">ရှာရန်</string>
+    <string name="length_minutes">%1$d မိနစ်</string>
+    <string name="length_seconds">%1$d စက္ကန့်</string>
+    <string name="replay_chip_off">နောက်ဆုံးမိနစ်များကို မှတ်တမ်းပြုနေသည်</string>
+    <string name="replay_chip_on">နောက်ဆုံးအချိန်ကို မှတ်တမ်းတင်ခြင်း</string>
+    <string name="replay_failed">ပြန်ဖွင့်ခြင်းကို ရပ်လိုက်သည်။ ရိုက်ကူးရန် နောက်တစ်ကြိမ် ဖွင့်ပါ။</string>
+    <string name="replay_length">ကြာချိန်</string>
+    <string name="replay_length_capped">ဤ解析မှုတွင် အလွတ်ထားသည် %1$s ကို ခွင့်ပြုလိုက်သည်။ နောက်တစ်ခေါက်က %1$s။</string>
+    <string name="replay_length_custom">အခြားအရှည် (၁: ၃၀ (သို့) ၁,၅</string>
+    <string name="replay_length_min">အ တိုဆုံး ပြန်ဖွင့်ခြင်းက %1$d စက္ကန့်။</string>
+    <string name="replay_length_wrong">၁: ၃၀ (သို့) မိနစ် ၁,၅ကဲ့သို့။</string>
+    <string name="replay_max_length">ဤအဖွဲ့အစည်းတွင် ပြန်ဖွင့်ခြင်းသည် %1$s ကို ဆက်လုပ်နိုင်သည်</string>
+    <string name="replay_no_encoder">ဓာတ်ပုံကတ်၏ ဗီဒီယိုကိရိယာကို ပြန်ဖွင့်ရန် လိုအပ်သည်၊ ဤ PC မရှိ၊ ပိတ်ထားသည်။</string>
+    <string name="replay_recording_text">နောက်ဆုံး %1$s ကို သိမ်းနေသည်</string>
+    <string name="replay_recording_title">နောက်ဆုံးအချိန်ကို မှတ်တမ်းတင်ခြင်း ဖွင့်ထားသည်</string>
+    <string name="replay_resolution">ပုံရိပ်ပြတ်သားကိန်း</string>
+    <string name="replay_restarted">ဆက်တင်အသစ်ဖြင့် ပြန်ဖွင့်ခြင်း စတင်သည်။</string>
+    <string name="replay_save">မှတ်တမ်းကို သိမ်းရန်</string>
+    <string name="replay_save_failed">ထပ်လုပ်၍မရပါ။ ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="replay_saved">ရုပ်ရှင်များ/ ပြန်ဖွင့်မှုများတွင် သိမ်းထားသည်။</string>
+    <string name="replay_status_off">နောက်ဆုံးအချိန်ကို မှတ်တမ်းတင်ခြင်း ပိတ်ထားသည်။</string>
+    <string name="replay_status_recording">ပြန်ဖွင့်ခြင်းကို ဖွင့်ထားသည်။ ဤနေရာ (သို့) ၄င်း၏ အကြောင်းကြားချက်မှ သိမ်းပါ။</string>
+    <string name="replay_summary">ဖန်သားပြင်၏ နောက်ဆုံးအချိန်နှင့် အသံကို သိုလှောင်ထားသည်။ ရုပ်ရှင်/ ဖန်သားပြင်များတွင် သိမ်းနိုင်သည်။</string>
+    <string name="replay_title">နောက်ဆုံးအချိန်ကို မှတ်တမ်းသွင်းနေသည်</string>
+    <string name="replay_turn_off">ပိတ်ရန်</string>
+    <string name="replay_turn_on">ဖွင့်ရန်</string>
+    <string name="resolution_screen">ဖန်သားပြင်</string>
+    <string name="search_hint">ဂိမ်းအမည်</string>
+    <string name="shelf_android">Android ဂိမ်း</string>
+    <string name="shelf_linux">Linux ဂိမ်း</string>
+    <string name="source_linux">Linux၊ %1$s</string>
+</resources>

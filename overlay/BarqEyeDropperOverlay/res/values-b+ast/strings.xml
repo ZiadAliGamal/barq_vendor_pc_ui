@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_cancel_button_text">Encaboxar</string>
+    <string name="in_progress">En cursu</string>
+    <string name="indeterminate">Comprobación parcial</string>
+    <string name="not_selected">nun se seleicionó</string>
+    <string name="selected">Na seleición</string>
+    <string name="state_empty">Balero</string>
+    <string name="state_off">Desactivaes</string>
+    <string name="state_on">Sí</string>
+    <string name="switch_role">Cambiar</string>
+    <string name="tab">Tabulador</string>
+</resources>

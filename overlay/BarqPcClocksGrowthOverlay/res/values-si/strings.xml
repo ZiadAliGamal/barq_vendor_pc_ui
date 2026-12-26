@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">විශාල සංඛ් යාවක් සහිත ඇනලොග් ඩයල්</string>
+    <string name="clock_bignum_name">විශාල සංඛ් යා</string>
+    <string name="clock_calligraphy_description">ඉතාලි සර්ෆින්</string>
+    <string name="clock_calligraphy_name">අක්ෂර වින් යාසය</string>
+    <string name="clock_growth_description">Stencil Cuts සමඟ උස පටිති</string>
+    <string name="clock_growth_name">ස්ටෙන්සිල් ස්ටයිල්</string>
+    <string name="clock_inflate_description">රවුම් විස්තාරණ දාර</string>
+    <string name="clock_inflate_name">බැලූන විලාසය</string>
+    <string name="clock_metro_description">ප් රවාහ රේඛා ලෙස අඳිති</string>
+    <string name="clock_metro_name">පොදු ප් රවාහනය</string>
+    <string name="clock_numoverlap_description">වර්ණ දෙකකින් විශාල පිටාර ගැලීම්</string>
+    <string name="clock_numoverlap_name">අධික ලෙස දැමීම</string>
+    <string name="clock_weather_description">දිනය සහ කාලගුණය සමග කාලය</string>
+    <string name="clock_weather_name">කාලගුණය</string>
+</resources>

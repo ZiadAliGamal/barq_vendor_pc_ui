@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sfondi Barq</string>
+    <string name="aurora_ice">Luci settentrionali, ghiaccio</string>
+    <string name="aurora_night">Luminosità notturna</string>
+    <string name="aurora_sea">Luci settentrionali, mare</string>
+    <string name="bolt_day">Fulmine, giorno</string>
+    <string name="bolt_night">Fulmine notturno</string>
+    <string name="bolt_sky">Fulmine, cielo</string>
+    <string name="calm_day">Calma, giorno</string>
+    <string name="calm_night">Calma, notte</string>
+    <string name="calm_sky">Calma, cielo</string>
+    <string name="folds_day">Giorno</string>
+    <string name="folds_night">Notte</string>
+    <string name="folds_sea">Mare</string>
+    <string name="folds_sunrise">Alba</string>
+    <string name="glass_day">Vetro, giorno</string>
+    <string name="glass_night">Vetro, notte</string>
+    <string name="glass_sky">Vetro</string>
+    <string name="lines_day">Contour, giorno</string>
+    <string name="lines_night">Contour, notte</string>
+    <string name="lines_sky">Contour righe, cielo</string>
+    <string name="logo_day">Logo, giorno</string>
+    <string name="logo_night">Logo, notte</string>
+    <string name="set_1">Fulmine</string>
+    <string name="set_2">Luci settentrionali</string>
+    <string name="set_3">Righe contorno</string>
+    <string name="set_4">Materiale vetro</string>
+    <string name="set_5">Cristallo</string>
+    <string name="set_6">Calma</string>
+    <string name="stone_day">Cristallo, giorno</string>
+    <string name="stone_night">Cristallo, notte</string>
+    <string name="stone_sky">Cristallo, cielo</string>
+</resources>

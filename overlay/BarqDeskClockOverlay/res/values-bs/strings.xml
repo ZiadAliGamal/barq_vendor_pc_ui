@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_label">Dodaj oznaku</string>
+    <string name="alarm_missed_channel">Propušteni alarmi</string>
+    <string name="alarm_snooze_channel">Oprezni alarmi</string>
+    <string name="alarm_upcoming_channel">Predstojeći alarmi</string>
+    <string name="bold_text_title">Hrabri tekst sata</string>
+    <string name="clock_color_title">U boji</string>
+    <string name="dialog_permissions_ask">Pitajte ponovo</string>
+    <string name="dialog_permissions_dismiss">Odbaci</string>
+    <string name="dialog_permissions_no_permission">Odbijene su potrebne dozvole, omogućite im iz aplikacije za postavke</string>
+    <string name="dialog_permissions_post_notifications">Ova aplikacija se oslanja na obavještenja. Bez njih se ne može pokrenuti!</string>
+    <string name="dialog_permissions_power_off_alarm">Bez ove dozvole vaš uređaj neće moći sami da otpusti alarm</string>
+    <string name="dialog_permissions_settings">Postavke</string>
+    <string name="dialog_permissions_title">Odobrenja</string>
+    <string name="firing_alarms_timers_channel">Ispaljivanje alarma i tajmera</string>
+    <string name="flip_action_title">Akcija okretanja uređaja</string>
+    <string name="more_options">Više opcija</string>
+    <string name="night_mode_brightness_text_title">Osvijetljenost</string>
+    <string name="night_mode_dnd_summary">Noćni režim slijedi Ne uznemiravajte stanje</string>
+    <string name="night_mode_dnd_title">Pratite DND stanje</string>
+    <string name="night_mode_enabled_title">Omogućeno</string>
+    <string name="screensaver_change_settings">Postavke</string>
+    <string name="screensaver_change_settings_summary">Otvara postavke za uštedu ekrana</string>
+    <string name="screensaver_daydream_settings">Odaberite/omogući uštedu ekrana</string>
+    <string name="screensaver_daydream_settings_summary">Otvara glavnu postavku za uštedu ekrana</string>
+    <string name="screensaver_preview">Pregled</string>
+    <string name="screensaver_preview_summary">Započni štednju ekrana odmah</string>
+    <string name="screensaver_settings_title">Čuvar ekrana</string>
+    <string name="selected">Odabrano</string>
+    <string name="shake_action_title">Akcija rukovanja uređajem</string>
+    <string name="show_ampm_title">Prikaži AM/PM indikator</string>
+    <string name="stopwatch_channel">Štoperica</string>
+    <string name="timer_channel">Tajmer</string>
+    <string name="widget_choice_title">Odaberite svoj stil</string>
+    <string name="widget_name_solid">Podržano</string>
+    <string name="widget_name_transparent">Bez podrške</string>
+    <string-array name="action_setting_entries">
+        <item>Odloži</item>
+        <item>Odbaci</item>
+        <item>Ništa</item>
+    </string-array>
+    <string-array name="clock_color_entries">
+        <item>Bijela</item>
+        <item>Crvena</item>
+        <item>Zelena</item>
+        <item>Plava</item>
+    </string-array>
+</resources>

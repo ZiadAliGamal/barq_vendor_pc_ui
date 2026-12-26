@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Түр санах ой</string>
+    <string name="back">Буцах</string>
+    <string name="clear_all">Бүгдийг арилгах</string>
+    <string name="copied">Нууцласан. Үүнийг Ctrl+V-ээр зурна уу.</string>
+    <string name="empty_hint">Текст эсвэл зураг хуулах бөгөөд энд харагдаж байна.</string>
+    <string name="empty_title">Одоо ч холбогдсонгүй</string>
+    <string name="history_size">Тохиргооны түүхийн хэмжээ</string>
+    <string name="history_size_hint">Түүх дүүрсэн үед хуучин зүйлийг устгаж байна.</string>
+    <string name="history_size_items">%1$d зүйл</string>
+    <string name="image">Зураг</string>
+    <string name="panel_title">Түр санах ой</string>
+    <string name="remove">Устгах</string>
+    <string name="settings">Тохиргоо</string>
+</resources>

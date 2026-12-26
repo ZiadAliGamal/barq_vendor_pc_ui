@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classical">Kichupo</string>
+    <string name="custom">Maalum</string>
+    <string name="custom_n">%1$d Maalum</string>
+    <string name="dance">Dansi</string>
+    <string name="device_headset">Vifaa vya sauti</string>
+    <string name="device_line_out">Weka kando</string>
+    <string name="device_speaker">Spika</string>
+    <string name="devices">Vifaa</string>
+    <string name="effect_unavalable_for_speaker">Athari haipatikani kwa hali ya msemaji.</string>
+    <string name="electronic">Elektroniki</string>
+    <string name="flat">Fleti</string>
+    <string name="folk">Watu</string>
+    <string name="heavy_metal">Metali nzito</string>
+    <string name="multimedia">Media-anuai</string>
+    <string name="normal">Kawaida</string>
+    <string name="remove_custom_preset_warning_message">Una uhakika unataka kuondoa %1$s?</string>
+    <string name="rename">Badilisha jina</string>
+    <string name="rock">Mwamba</string>
+    <string name="small_speakers">Wasemaji wadogo</string>
+    <string name="snack_bar_not_default">AudioFX sio jopo lako la kudhibiti madhara.</string>
+    <string name="snack_bar_not_default_not_now">Si sasa</string>
+    <string name="snack_bar_not_default_set">Weka chaguomsingi</string>
+</resources>

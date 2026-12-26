@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">កម្មវិធី មើល HTML</string>
+    <string name="cannot_open_link">គ្មានកម្មវិធី អាច បើក តំណ នេះ បាន ទេ។</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fido_ble_connecting">Ansluter till enheten …</string>
+    <string name="fido_ble_generating">Väntar på anslutning…</string>
+    <string name="fido_qr_code_body">Använd telefonen eller surfplattan för att skanna den här QR-koden och slutföra inloggningen</string>
+    <string name="fido_transport_selection_hybrid">Använd en annan enhet</string>
+    <string name="pref_auth_allow_find_devices_summary">När den är aktiverad kan enheten svara på aviseringar från Google för att hitta min enhet (Cloud Messaging krävs).</string>
+    <string name="pref_auth_allow_find_devices_title">Tillåt att du svarar på Google Device Finder</string>
+    <string name="pref_location_timeline_summary">Spela in din platsinformation regelbundet och gör den tillgänglig för Google Maps Timeline.</string>
+    <string name="pref_location_timeline_title">Aktivera platshistorik</string>
+    <string name="pref_location_timeline_upload_summary">Synkronisera platshistoriken till Google-servrar så att den kan visas på andra enheter.</string>
+    <string name="pref_location_timeline_upload_title">Synkronisera till Google-kontot</string>
+    <string name="prefcat_location_timeline_title">Tidslinje för Google Maps</string>
+</resources>

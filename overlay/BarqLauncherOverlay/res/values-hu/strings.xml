@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Kisegítő lehetőségek</string>
+    <string name="all_apps_library_accessibility_short">Kisegítő lehetőségek</string>
+    <string name="all_apps_library_audio">Zene és hang</string>
+    <string name="all_apps_library_audio_short">Zene</string>
+    <string name="all_apps_library_edit">Szerkesztés</string>
+    <string name="all_apps_library_edit_done">Kész</string>
+    <string name="all_apps_library_edit_hint">Tartsa az alkalmazást, és dobja a másikra a mappához</string>
+    <string name="all_apps_library_folder_hint">Húzzon ki egy alkalmazást, hogy kivegye a mappából</string>
+    <string name="all_apps_library_games">Játékok</string>
+    <string name="all_apps_library_games_short">Játékok</string>
+    <string name="all_apps_library_images">Fotók és képek</string>
+    <string name="all_apps_library_images_short">Fotók</string>
+    <string name="all_apps_library_linux">Linux-alkalmazások</string>
+    <string name="all_apps_library_maps">Térképek és navigáció</string>
+    <string name="all_apps_library_maps_short">Térkép</string>
+    <string name="all_apps_library_mode_categories">Kategóriák</string>
+    <string name="all_apps_library_mode_tiles">Gyorsbeállítások</string>
+    <string name="all_apps_library_news">Hírek és olvasás</string>
+    <string name="all_apps_library_news_short">Hírek</string>
+    <string name="all_apps_library_other">Egyéb</string>
+    <string name="all_apps_library_other_short">Egyéb</string>
+    <string name="all_apps_library_productivity">Termelékenység és finanszírozás</string>
+    <string name="all_apps_library_productivity_short">Irodai alkalmazások</string>
+    <string name="all_apps_library_recent">Frissen hozzáadva</string>
+    <string name="all_apps_library_recent_short">Legutóbbiak</string>
+    <string name="all_apps_library_social">Közösségi és kommunikációs</string>
+    <string name="all_apps_library_social_short">Közösségi</string>
+    <string name="all_apps_library_stores">Alkalmazástárolók</string>
+    <string name="all_apps_library_stores_short">Alkalmazástárolók</string>
+    <string name="all_apps_library_system">Rendszer</string>
+    <string name="all_apps_library_system_short">Rendszer</string>
+    <string name="all_apps_library_utilities">Segédprogramok</string>
+    <string name="all_apps_library_utilities_short">Segédprogramok</string>
+    <string name="all_apps_library_video">Filmek és videó</string>
+    <string name="all_apps_library_video_short">Videó</string>
+    <string name="all_apps_search_files">Fájlok</string>
+    <string name="all_apps_search_settings">Beállítások</string>
+    <string name="desktop_arrange_label">Név szerint csoportosítva</string>
+    <string name="desktop_change_wallpaper_label">Háttérkép megváltoztatása</string>
+    <string name="desktop_empty_trash_label">Kuka kiürítése</string>
+    <string name="desktop_files_cut_label">Kivágás</string>
+    <string name="desktop_files_no_app">Egyetlen alkalmazás sem nyitja meg ezt a fájlt.</string>
+    <string name="desktop_files_open_with_label">Megnyitás a következővel:</string>
+    <string name="desktop_files_show_in_files_label">Megjelenítés a fájlokban</string>
+    <string name="desktop_grid_automatic">Automatikus</string>
+    <string name="desktop_grid_columns_title">Az ikonok oszlopai az asztalon</string>
+    <string name="desktop_grid_rows_title">Ikonsorok az asztalon</string>
+    <string name="desktop_icon_size_large">Nagy</string>
+    <string name="desktop_icon_size_medium">Közepes</string>
+    <string name="desktop_icon_size_small">Kicsi</string>
+    <string name="desktop_icon_size_title">Asztali ikonméret</string>
+    <string name="desktop_paste_failed">Egyes elemeket nem lehetett ragasztani. Próbálkozzon újra.</string>
+    <string name="desktop_paste_label">Beillesztés</string>
+    <string name="drawer_default_view_title">Az alkalmazás fiókjának megnyitása</string>
+    <string name="handoff_suggestion_label">%1$s, %2$s</string>
+    <string name="icon_edit_change_icon">ikon módosítása</string>
+    <string name="icon_edit_image_failed">Nem sikerült használni ezt a képet.</string>
+    <string name="icon_edit_label">Szerkesztés</string>
+    <string name="icon_edit_name_hint">Név</string>
+    <string name="icon_edit_pack_empty">Nincsenek ikonok.</string>
+    <string name="icon_edit_pack_search">Ikonok keresése</string>
+    <string name="icon_edit_pick_title">Ikon kiválasztása</string>
+    <string name="icon_edit_reset">Alaphelyzet</string>
+    <string name="icon_edit_save">Mentés</string>
+    <string name="icon_edit_source_app">Alkalmazásikon</string>
+    <string name="icon_edit_source_gallery">Képtár vagy fájlok</string>
+    <string name="icon_edit_title">Az alkalmazás szerkesztése</string>
+    <string name="icon_pack_system_default">Rendszerbeállítás</string>
+    <string name="icon_pack_title">Ikoncsomag</string>
+    <string name="manage_windows_icon_text">Ablak megnyitása %1$d</string>
+    <string name="minimize_app_taskbar">Kis méret</string>
+    <string name="move_to_new_desk_taskbar">Áthelyezés új asztalra</string>
+    <string name="mtrl_button_overflow_icon_content_description">További elemeket tartalmazó menü</string>
+    <string name="open_in_new_desk_taskbar">Megnyitás új asztalon</string>
+    <string name="overview_desk_drop_label">Virtuális asztal: %1$d</string>
+    <string name="pc_bar_menu_settings">Feladatsáv beállításai</string>
+    <string name="pc_bar_menu_task_manager">Feladatkezelő</string>
+    <string name="pc_hide_bar">Feladatsáv elrejtése</string>
+    <string name="pc_phone_hub_away">Barq Connect: a telefon nincs csatlakoztatva</string>
+    <string name="pc_phone_hub_battery">Barq Connect: telefon: %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: telefon csatlakoztatva</string>
+    <string name="pc_show_bar">Feladatsáv megjelenítése</string>
+    <string name="remove_from_desktop_label">Eltávolítás az asztalról</string>
+    <string name="send_to_desktop_label">Küldés az asztalra</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Az utolsó használt</item>
+        <item>Kategóriák</item>
+        <item>Gyorsbeállítások</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

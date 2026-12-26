@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="confirm_result_message">Vill du använda den senaste inspelningen?</string>
+    <string name="confirm_result_title">Vill du använda inspelningen?</string>
+    <string name="discard">Ignorera</string>
+    <string name="settings_location_message">Etikettera dina inspelningar med din nuvarande position</string>
+    <string name="settings_quality_high">Spela in i hög kvalitet</string>
+    <string name="snack_permissions_no_permission_location">Platsbehörighet nekades, aktivera den från appen Inställningar för att märka dina inspelningar</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_quick_settings_live_display_auto">LiveDisplay: аўтаматычны рэжым.</string>
+    <string name="accessibility_quick_settings_live_display_changed_day">LiveDisplay зменены ў рэжым дня.</string>
+    <string name="accessibility_quick_settings_live_display_changed_night">LiveDisplay зменена на начны рэжым.</string>
+    <string name="accessibility_quick_settings_live_display_changed_outdoor">LiveDisplay зменены на знешні рэжым.</string>
+    <string name="accessibility_quick_settings_live_display_day">LiveDisplay: рэжым дня.</string>
+    <string name="accessibility_quick_settings_live_display_night">LiveDisplay: начны рэжым.</string>
+    <string name="accessibility_quick_settings_live_display_outdoor">LiveDisplay: знешні рэжым.</string>
+    <string name="charging_control_notification_cancel_once">Скасаваць</string>
+    <string name="charging_control_notification_channel">Кантроль за загрузкай</string>
+    <string name="charging_control_notification_content_limit">Акумулятар зараджаецца на %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">Акумулятар зараджаецца на %1$d%%</string>
+    <string name="charging_control_notification_content_target">Акумулятар цалкам зараджаецца ў %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Зараджаецца батарэя</string>
+    <string name="charging_control_notification_title">Кантроль за загрузкай</string>
+    <string name="charging_speed">Хуткасць загрузкі</string>
+    <string name="charging_speed_fast">Хуткая</string>
+    <string name="charging_speed_slow">Павольная</string>
+    <string name="charging_speed_super_fast">Супер хуткі</string>
+    <string name="keyhandler_name_apps">Праграмы</string>
+    <string name="keyhandler_name_input">Увод</string>
+    <string name="keyhandler_name_settings">Налады</string>
+    <string name="lineage_api_level">Узровень API Barq OS</string>
+    <string name="lineage_vendor_security_patch">Узровень патча бяспекі пастаўшчыка</string>
+    <string name="live_display_day_summary">Выкарыстоўваць толькі дні</string>
+    <string name="live_display_hint">LiveDisplay можа дапамагчы паменшыць напружанне вачэй і дапамагчы вам спаць ноччу. Націсніце тут, каб паспрабаваць яго!</string>
+    <string name="live_display_night_summary">Выкарыстоўваць толькі начныя налады</string>
+    <string name="live_display_outdoor">Адкрыты (светлае сонца)</string>
+    <string name="live_display_outdoor_summary">Выкарыстоўваць толькі адкрытыя налады</string>
+    <string name="permdesc_manageLiveDisplay">Дазваляе праграме наладжваць пашыраныя налады дысплея.</string>
+    <string name="permdesc_trustInterface">Дазваляе праграме для адлюстравання папярэджанняў і прапаноў Trust</string>
+    <string name="permdesc_useHardwareFramework">Дазваляе доступ да апаратнай базы Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Дазваляе праграме змяняць налады сістэмы \"Barq OS\". Не для выкарыстання звычайнымі праграмамі.</string>
+    <string name="permdesc_writeSettings">Дазваляе праграме змяняць налады сістэмы Barq OS.</string>
+    <string name="permlab_useHardwareFramework">выкарыстоўваць апаратныя рамкі</string>
+    <string name="permlab_writeSecureSettings">Змяніць налады сістэмы \"Barq OS\"</string>
+    <string name="profileGroupEmail">Электронная пошта</string>
+    <string name="trust_notification_action_manage">Кіраваць апавяшчэннямі</string>
+    <string name="trust_notification_channel">Апавяшчэнні пра давер</string>
+    <string name="trust_notification_content_keys">Гэты будынак быў падпісаны дзяржаўнымі ключамі</string>
+    <string name="trust_notification_content_selinux">SELinux не працуе, ваша бяспека парушана</string>
+    <string name="wildcardProfile">Іншая</string>
+</resources>

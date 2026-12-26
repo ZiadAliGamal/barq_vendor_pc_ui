@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">बूलियन वैल्यू.</string>
+    <string name="any_int_type_description">पूर्णांक मान.</string>
+    <string name="any_string_type_description">स्ट्रिंग मान.</string>
+    <string name="display_id_type_description">सिस्टम डिस्प्ले पहचानकर्ता (कॉन्फिगरेशन के आधार पर आंतरिक या बाहरी हो सकता है)</string>
+    <string name="installed_package_name_type_description">डिवाइस पर इंस्टॉल किया गया कोई भी पैकेज.</string>
+    <string name="int_in_range_type_description_between">किसी दिए गए रेंज में पूर्णांक [%1$d, %2$d, स्टेप %3$d के साथ.</string>
+    <string name="int_in_range_type_description_from">%1$d की तुलना में बड़ा पूर्णांक, %2$d के साथ.</string>
+    <string name="int_in_range_type_description_to">%1$d से कम या बराबर पूर्णांक, %2$d के साथ.</string>
+    <string name="mtrl_button_collapsed_content_description">छोटा किया गया</string>
+    <string name="mtrl_button_expanded_content_description">बड़ा किया गया</string>
+    <string name="mtrl_button_overflow_icon_content_description">ओवरफ़्लो मेन्यू</string>
+    <string name="nav_rail_collapsed_a11y_label">छोटा किया गया</string>
+    <string name="nav_rail_expanded_a11y_label">बड़ा किया गया</string>
+    <string name="settingslib_action_label_pause">रोकें</string>
+    <string name="settingslib_action_label_resume">फिर से शुरू करें</string>
+    <string name="settingslib_illustration_content_description">ऐनिमेशन</string>
+    <string name="sim_slot_id_type_description">एक वैध सिम स्लॉट आईडी.</string>
+    <string name="subscription_id_type_description">वैध सदस्यता आईडी.</string>
+    <string name="time_duration_type_description">सेकंड की सटीकता के साथ पूर्णांक में समय अवधि का प्रतिनिधित्व किया गया.</string>
+    <string name="time_of_day_type_description">24 घंटे के फ़ॉर्मैट HH:mm द्वारा दिन का समय परिभाषित किया गया है.</string>
+    <string name="wifi_ssid_type_description">वाई-फ़ाई नेटवर्क का एसएसआई.</string>
+</resources>

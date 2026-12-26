@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Αναλογική επιλογή με μεγάλους αριθμούς</string>
+    <string name="clock_bignum_name">Μεγάλοι αριθμοί</string>
+    <string name="clock_calligraphy_description">πλάγια ψηφία σερίφη</string>
+    <string name="clock_calligraphy_name">Καλλιγραφία</string>
+    <string name="clock_growth_description">Ψηλά ψηφία με περικοπές στένσιλ</string>
+    <string name="clock_growth_name">Στένσιλ</string>
+    <string name="clock_inflate_description">Στρογγυλά επικαλυπτόμενα ψηφία</string>
+    <string name="clock_inflate_name">Μπαλόνι στυλ</string>
+    <string name="clock_metro_description">Συλλαμβάνονται ως γραμμές διαμετακόμισης</string>
+    <string name="clock_metro_name">Δημόσιες μεταφορές</string>
+    <string name="clock_numoverlap_description">Μεγάλα αλληλοεπικαλυπτόμενα ψηφία σε δύο χρώματα</string>
+    <string name="clock_numoverlap_name">Υπέρβαση</string>
+    <string name="clock_weather_description">Ώρα με την ημερομηνία και τον καιρό</string>
+    <string name="clock_weather_name">Καιρός</string>
+</resources>

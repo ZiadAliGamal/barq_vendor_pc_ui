@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">កំពុងទាញ​យក...</string>
+    <string name="file_operation_rejected_m3">មិនស្គាល់​សកម្មភាពនេះទេ។</string>
+    <string name="menu_add_shortcut">បញ្ចូល ផ្លូវកាត់ របស់ កម្មវិធី ចាប់ផ្ដើម</string>
+    <string name="no_results_m3">គ្មានលទ្ធផល​ត្រូវគ្នាទេ</string>
+    <string name="sync_error_description_m3">មិនអាច ធ្វើ សមកាលកម្មបានទេ</string>
+    <string name="synced_description_m3">បាន ធ្វើ សមកាលកម្ម</string>
+    <string name="upload_description_m3">អាចប្រើបាន ដើម្បី ធ្វើ សមកាលកម្ម</string>
+    <string name="uploading_description_m3">កំពុង​បង្ហោះ...</string>
+</resources>

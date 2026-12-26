@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Səslər quraşdırılmışdır</string>
+    <string name="current_tts_locale">Defolt səs</string>
+    <string name="engine_settings">eSpeak TTS ayarları</string>
+    <string name="error_message">Üzr istəyirik, eSpeak başlamadı.</string>
+    <string name="installing_voice_data">Səs datasının quraşdırılması…</string>
+    <string name="loading">Yüklənmə, xahiş edirəm gözləyin…</string>
+    <string name="sample_text">%s dilində yazılmış mətn nümunəsi</string>
+    <string name="set_default_message">eSpeak default mətndən nitq mühərriki kimi təyin edilmir.</string>
+    <string name="setting_default_pitch">Ton</string>
+    <string name="setting_default_rate">Nitq diapazonu</string>
+    <string name="tts_settings">Ümumi TTS parametrləri</string>
+    <string name="tts_settings_label">eSpeak TTS ayarları</string>
+    <string name="voice_data_failed_message">eSpeak səs məlumatlarını quraşdıra bilmədi. SD kartınızı yoxlayın.</string>
+</resources>

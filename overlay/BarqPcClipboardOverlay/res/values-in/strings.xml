@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Papan klip</string>
+    <string name="back">Kembali</string>
+    <string name="clear_all">Hapus semua</string>
+    <string name="copied">Disalin. Tempelkan dengan Ctrl+V.</string>
+    <string name="empty_hint">Salin teks atau gambar dan muncul di sini.</string>
+    <string name="empty_title">Belum ada yang disalin</string>
+    <string name="history_size">Ukuran histori papan klip</string>
+    <string name="history_size_hint">Item lama dihapus saat histori penuh.</string>
+    <string name="history_size_items">%1$d item</string>
+    <string name="image">Gambar</string>
+    <string name="panel_title">Papan klip</string>
+    <string name="remove">Hapus</string>
+    <string name="settings">Setelan</string>
+</resources>

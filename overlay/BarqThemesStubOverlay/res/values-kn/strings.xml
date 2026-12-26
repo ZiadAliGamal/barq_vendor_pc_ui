@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ಲ್ಯಾವೆಂಡರ್</string>
+    <string name="bundle1_color_name">ಕಾರ್ಬನ್</string>
+    <string name="bundle2_color_name">ಪೇಪರ್</string>
+    <string name="bundle3_color_name">ಸೂರ್ಯ</string>
+    <string name="default_color_name">ಕ್ಲಾಸಿಕ್</string>
+    <string name="fruit1_color_name">ಹಳದಿ ಮತ್ತು ಕೆಂಪು ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್</string>
+    <string name="fruit2_color_name">ಹಸಿರು ಮತ್ತು ಕಿತ್ತಳೆ ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್</string>
+    <string name="fruit3_color_name">ನೀಲಿ ಮತ್ತು ಹಸಿರು ಎರಡು ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್</string>
+    <string name="fruit4_color_name">ತಿಳಿ ನೇರಳೆ ಮತ್ತು ನೀಲಿ ಎರಡು ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್</string>
+    <string name="fruit5_color_name">ಪಿಂಕ್ ಮತ್ತು ಇಂಡಿಗೊ ಎರಡು ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್</string>
+    <string name="indigo_color_name">ಇಂಡಿಗೊ</string>
+    <string name="iris_color_name">ಐರಿಸ್</string>
+    <string name="jade_color_name">ಜೇಡ್</string>
+    <string name="lemongrass_color_name">ನಿಂಬೆಹಣ್ಣು</string>
+    <string name="moonstone_color_name">ಮೂನ್ ಸ್ಟೋನ್</string>
+    <string name="obsidian_color_name">ಅಬ್ಸಿಡಿಯನ್</string>
+    <string name="peony_color_name">ಪೆನಿ</string>
+    <string name="porcelain_color_name">ಪಿಂಗಾಣಿ</string>
+    <string name="red_color_name">ಬೆರ್ರಿ ಕೆಂಪು</string>
+    <string name="wht_color_name">ಮಂಜು</string>
+</resources>

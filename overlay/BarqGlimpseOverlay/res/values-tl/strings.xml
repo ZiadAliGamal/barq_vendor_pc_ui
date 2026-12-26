@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Mga Paborito</string>
+    <string name="album_photos">Mga larawan</string>
+    <string name="album_reels">Mga reel</string>
+    <string name="album_videos">Mga Video</string>
+    <string name="albums_title">Mga Album</string>
+    <string name="app_permissions_toast">Hindi ipinagkaloob ng user ang mga pahintulot.</string>
+    <string name="categories_title">Kategorya</string>
+    <string name="double_tap_to_seek_enabled_description">Mag-double-tap sa kaliwa o kanang bahagi ng video para mag-back o forward</string>
+    <string name="double_tap_to_seek_enabled_title">I-enable ang double-tap para maghanap</string>
+    <string name="double_tap_to_seek_seconds_description">Mag-scrop kapag nag-double-tapping ang video</string>
+    <string name="double_tap_to_seek_seconds_title">Mag-double-tap para hanapin ang tagal ng pag-browse</string>
+    <string name="edge_tap_navigation_enable_title">I-edge ang nabigasyon sa tap</string>
+    <string name="edge_tap_navigation_enabled_description">I-tap ang kaliwa o kanang gilid ng screen para maglayag sa pagitan ng media</string>
+    <string name="file_action_add_to_favorites">Magdagdag sa mga paborito</string>
+    <string name="file_action_delete_forever">I-delete nang tuluyan</string>
+    <string name="file_action_edit">I-edit</string>
+    <string name="file_action_empty_trash">Alisin ang laman ng trash</string>
+    <string name="file_action_information">Impormasyon</string>
+    <string name="file_action_move_to_trash">Ilipat sa trash</string>
+    <string name="file_action_remove_from_favorites">Alisin sa mga paborito</string>
+    <string name="file_action_restore_from_trash">I-restore mula sa trash</string>
+    <string name="file_action_share">Ibahagi</string>
+    <string name="file_action_undo_action">I-undo</string>
+    <string name="file_action_use_as">Gamitin bilang</string>
+    <string name="general_header">Pangkalahatan</string>
+    <string name="hide_native_seek_buttons_description">Itago ang mga rewind at fast-forward na button mula sa mga kontrol ng video player</string>
+    <string name="hide_native_seek_buttons_title">Itago ang mga katutubong button</string>
+    <string name="intent_action_not_supported">Hindi sinusuportahan ang pagkilos</string>
+    <string name="intent_media_not_found">Hindi nahanap ang media</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Walang magagamit na system cropper</string>
+    <string name="intent_wallpaper_cannot_be_changed">Hindi mababago ang wallpaper</string>
+    <string name="manage_media_permission_message">Para mas mapamahalaan ang iyong mga larawan at video, payagan ang app na pangasiwaan ang iyong mga file ng media</string>
+    <string name="manage_media_permission_title">Pamahalaan ang pahintulot ng media</string>
+    <string name="media_info_add_description_hint">Magdagdag ng paglalarawan</string>
+    <string name="media_info_location_loading_placeholder">Naglo-load…</string>
+    <string name="media_info_location_open_with">Tingnan ang lokasyon gamit ang</string>
+    <string name="media_info_unknown">Hindi alam</string>
+    <string name="media_info_write_description_failed">Bigong baguhin ang paglalarawan ng media</string>
+    <string name="motion_photo_show_photo">Ipakita ang larawan</string>
+    <string name="motion_photo_show_video">Ipakita ang video</string>
+    <string name="no_media">Walang media</string>
+    <string name="pick_a_media">Pumili ng media</string>
+    <string name="pick_a_photo">Pumili ng larawan</string>
+    <string name="pick_a_video">Pumili ng video</string>
+    <string name="picker_done">Tapos na</string>
+    <string name="reels_title">Mga reel</string>
+    <string name="remember_video_playback_position_enabled_description">I-resume ang mga video mula sa huling nahintong posisyon</string>
+    <string name="remember_video_playback_position_enabled_title">Tandaan ang posisyon ng playback</string>
+    <string name="set_wallpaper">Itakda ang wallpaper</string>
+    <string name="set_wallpaper_both">Bahay at lock screen</string>
+    <string name="set_wallpaper_dialog_title">Itakda ang wallpaper</string>
+    <string name="title_activity_settings">Mga Setting</string>
+    <string name="warning_bin_time_period">Ide-delete ang mga file pagkalipas ng 30 araw.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d na item</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Sigurado ka bang gusto mong permanenteng i-delete ang file na ito?</item>
+        <item quantity="other">Sigurado ka bang gusto mong permanenteng i-delete ang mga %d.</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Sigurado ka bang gusto mong ilipat ang isang file sa basurahan?</item>
+        <item quantity="other">Sigurado ka bang gusto mong ilipat ang mga talaksan ng %d.</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Inilipat ang talaksan sa basura</item>
+        <item quantity="other">Inilipat sa basura ang mga file ng %d</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Hindi mailipat ang talaksan sa basura</item>
+        <item quantity="other">Hindi mailipat sa basura ang mga file ng %d</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Sigurado ka bang gusto mong maibalik ang isang file mula sa basura?</item>
+        <item quantity="other">Sigurado ka bang gusto mong i-restore ang mga %d na file mula sa basura?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Hindi maibalik ang talaksan mula sa basura</item>
+        <item quantity="other">Hindi ma-restore ang mga file ng %d mula sa basura</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d ang napili</item>
+        <item quantity="other">%d ang napili</item>
+    </plurals>
+</resources>

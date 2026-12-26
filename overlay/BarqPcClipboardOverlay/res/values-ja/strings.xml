@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">クリップボード</string>
+    <string name="back">戻る</string>
+    <string name="clear_all">すべてクリア</string>
+    <string name="copied">コピーしました。Ctrl+V で貼り付けてください。</string>
+    <string name="empty_hint">テキストまたは画像をコピーし、ここに表示されます。</string>
+    <string name="empty_title">まだコピーされていません</string>
+    <string name="history_size">クリップボードの履歴のサイズ</string>
+    <string name="history_size_hint">履歴がいっぱいになったときに古いアイテムが削除されます。</string>
+    <string name="history_size_items">%1$d 個の項目</string>
+    <string name="image">画像</string>
+    <string name="panel_title">クリップボード</string>
+    <string name="remove">削除</string>
+    <string name="settings">設定</string>
+</resources>

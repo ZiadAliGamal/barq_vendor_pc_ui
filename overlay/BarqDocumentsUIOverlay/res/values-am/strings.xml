@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">በማውረድ ላይ...</string>
+    <string name="file_operation_rejected_m3">እርምጃ አይደገፍም።</string>
+    <string name="menu_add_shortcut">መነሻ አቋራጭ ያክሉ</string>
+    <string name="no_results_m3">ምንም የሚመሳሰሉ ውጤቶች የሉም</string>
+    <string name="sync_error_description_m3">ማቀናበር አልተቻለም</string>
+    <string name="synced_description_m3">ተሰናክሏል</string>
+    <string name="upload_description_m3">ለማቀናበር ተገኝቷል</string>
+    <string name="uploading_description_m3">በመስቀል ላይ…</string>
+</resources>

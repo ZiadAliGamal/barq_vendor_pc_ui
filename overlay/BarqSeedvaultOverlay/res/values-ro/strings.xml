@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Restrânsă</string>
+    <string name="mtrl_button_expanded_content_description">Extinsă</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meniu suplimentar</string>
+    <string name="nav_rail_collapsed_a11y_label">Restrânsă</string>
+    <string name="nav_rail_expanded_a11y_label">Extinsă</string>
+    <string name="settings_backup_nothing_selected_text">Nu ai selectat nimic pentru a face copii de rezervă. Activează mai întâi \"Backup my apps\" sau \"Backup my files.\"</string>
+    <string name="settings_backup_nothing_selected_title">Nimic de rezervă</string>
+</resources>

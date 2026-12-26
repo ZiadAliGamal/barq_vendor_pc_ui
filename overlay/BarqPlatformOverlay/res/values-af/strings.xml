@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_killed_message">Aansoek is doodgemaak</string>
+    <string name="build_date">Bou datum</string>
+    <string name="charging_control_notification_cancel_once">Kanselleer</string>
+    <string name="charging_control_notification_channel">Akkreditasiebeheer</string>
+    <string name="charging_control_notification_content_limit">Battery sal gehef word aan %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">Battery word aan %1$d%% gehef</string>
+    <string name="charging_control_notification_content_target">Battery sal ten volle gelaai word by %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Battery is gelaai</string>
+    <string name="charging_control_notification_title">Akkreditasiebeheer</string>
+    <string name="charging_speed">Versteksnelheid</string>
+    <string name="charging_speed_fast">Vinnig</string>
+    <string name="charging_speed_slow">Stadig</string>
+    <string name="charging_speed_super_fast">Super vinnig</string>
+    <string name="keyhandler_name_input">Invoer</string>
+    <string name="keyhandler_name_settings">Instellings</string>
+    <string name="lineage_api_level">Barq OS API-vlak</string>
+    <string name="lineage_vendor_security_patch">Aktiveer sekuriteit pleistervlak</string>
+    <string name="lineage_version">Barq OS-weergawe</string>
+    <string name="lineageos_system_label">Barq OS Stelsel</string>
+    <string name="permdesc_trustInterface">Laat \'n app toe om Trustwaarskuwings en -voorstelle te vertoon</string>
+    <string name="permdesc_useHardwareFramework">Laat \'n app toegang tot die Barq OS hardewareraamwerk toe.</string>
+    <string name="permdesc_writeSecureSettings">Laat \'n app toe om Barq OS veilige stelselinstellings te verander. Nie vir gebruik deur normale apps nie.</string>
+    <string name="permdesc_writeSettings">Laat \'n app toe om Barq OS-stelselinstellings te verander.</string>
+    <string name="permlab_trustInterface">toegang Trustkoppelvlak</string>
+    <string name="permlab_writeSecureSettings">verander Barq OS veilige stelselinstellings</string>
+    <string name="permlab_writeSettings">verander Barq OS stelselinstellings</string>
+    <string name="trust_feature_name">Vertrou</string>
+    <string name="trust_notification_action_manage">Bestuur waarskuwings</string>
+    <string name="trust_notification_channel">Vertrou waarskuwings</string>
+    <string name="trust_notification_content_keys">Hierdie gebou is met publieke sleutels onderteken</string>
+    <string name="trust_notification_content_selinux">SELinux is nie afdwingbaar nie, jou sekuriteit is gebrekkig</string>
+    <string name="trust_notification_title_security">Trust • Stelselsekuriteit</string>
+    <string name="unknown">Onbekend</string>
+</resources>

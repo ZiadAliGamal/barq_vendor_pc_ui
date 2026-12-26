@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">หน้าปัดแบบอะนาล็อกที่มีตัวเลขเยอะ</string>
+    <string name="clock_bignum_name">ตัวเลขขนาดใหญ่</string>
+    <string name="clock_calligraphy_description">ตัวเลข serif ตัวเอียง</string>
+    <string name="clock_calligraphy_name">การประดิษฐ์ตัวอักษร</string>
+    <string name="clock_growth_description">ตัวเลขสูงพร้อมการตัดลายฉลุ</string>
+    <string name="clock_growth_name">สไตล์ลายฉลุ</string>
+    <string name="clock_inflate_description">รอบตัวเลขทับซ้อนกัน</string>
+    <string name="clock_inflate_name">รูปแบบบอลลูน</string>
+    <string name="clock_metro_description">ตัวเลขถูกวาดเป็นเส้นกํากับ</string>
+    <string name="clock_metro_name">การขนส่งสาธารณะ</string>
+    <string name="clock_numoverlap_description">ตัวเลขทับซ้อนกันขนาดใหญ่ในสองสี</string>
+    <string name="clock_numoverlap_name">ทับซ้อนกัน</string>
+    <string name="clock_weather_description">เวลากับวันที่และสภาพอากาศ</string>
+    <string name="clock_weather_name">สภาพอากาศ</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ਕਲਿੱਪਬੋਰਡ</string>
+    <string name="back">ਪਿੱਛੇ</string>
+    <string name="clear_all">ਸਭ ਕਲੀਅਰ ਕਰੋ</string>
+    <string name="copied">ਕਾਪੀ ਕੀਤਾ ਗਿਆ। ਇਸਨੂੰ Ctrl+V ਨਾਲ ਪੇਸਟ ਕਰੋ।</string>
+    <string name="empty_hint">ਕੋਈ ਲਿਖਤ ਜਾਂ ਚਿੱਤਰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਇਹ ਇੱਥੇ ਦਿਖਾਵੇਗੀ।</string>
+    <string name="empty_title">ਕੁਝ ਵੀ ਹਾਲੇ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਗਿਆ</string>
+    <string name="history_size">ਕਲਿੱਪਬੋਰਡ ਅਤੀਤ ਦਾ ਆਕਾਰ</string>
+    <string name="history_size_hint">ਇਤਿਹਾਸ ਪੂਰਾ ਹੋਣ \'ਤੇ ਪੁਰਾਣੀਆਂ ਆਈਟਮਾਂ ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="history_size_items">%1$d ਆਈਟਮਾਂ</string>
+    <string name="image">ਚਿੱਤਰ</string>
+    <string name="panel_title">ਕਲਿੱਪਬੋਰਡ</string>
+    <string name="remove">ਹਟਾਓ</string>
+    <string name="settings">ਸੈਟਿੰਗਾਂ</string>
+</resources>

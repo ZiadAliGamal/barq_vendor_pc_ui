@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pàipearan-balla Barq</string>
+    <string name="aurora_ice">Soillse a Tuath, oighear</string>
+    <string name="aurora_night">Soillse a Tuath, oíche</string>
+    <string name="aurora_sea">Soillse a Tuath, na mara</string>
+    <string name="bolt_day">Flash an t-sneachd, an latha</string>
+    <string name="bolt_night">Solas an t-oíche:</string>
+    <string name="bolt_sky">Solas na lightning, an speur</string>
+    <string name="calm_day">LSkat, lá</string>
+    <string name="calm_night">Lingus, oíche</string>
+    <string name="calm_sky">LSkat, neamh</string>
+    <string name="folds_day">Latha</string>
+    <string name="folds_night">Oidhche</string>
+    <string name="folds_sea">A’ mhuir</string>
+    <string name="folds_sunrise">Èirigh na grèine</string>
+    <string name="glass_day">Glainne, an latha</string>
+    <string name="glass_night">Glainne, oíche</string>
+    <string name="glass_sky">Gloine, neamh</string>
+    <string name="lines_day">Lùghdaich loidhne, an lá</string>
+    <string name="lines_night">Lùghdaich loidhne, oíche</string>
+    <string name="lines_sky">An t-sàirseach, neamh</string>
+    <string name="logo_day">Logo, lá</string>
+    <string name="logo_night">Logo, oíche</string>
+    <string name="set_1">Flash an t-aininne</string>
+    <string name="set_2">Soillse a Tuath</string>
+    <string name="set_3">loidhne Contour</string>
+    <string name="set_4">t-ábhar gloine</string>
+    <string name="set_6">Lingus</string>
+    <string name="stone_day">Crystal, lá</string>
+    <string name="stone_night">Crystal, oíche</string>
+    <string name="stone_sky">Crystal, neamh</string>
+</resources>

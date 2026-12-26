@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Mengakses hak</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_copy">Salin</string>
+    <string name="action_disconnect">Berhenti hubungkan</string>
+    <string name="action_save">Simpan</string>
+    <string name="app_name">Desktop jarak jauh</string>
+    <string name="channel_connected">Koneksi desktop jarak jauh</string>
+    <string name="channel_listening">Desktop jarak jauh aktif</string>
+    <string name="client_unknown">Alamat tidak dikenal</string>
+    <string name="client_user">Sebagai %1$s</string>
+    <string name="clients_none">Tidak ada yang terhubung.</string>
+    <string name="clients_title">Terhubung sekarang</string>
+    <string name="connect_no_network">Komputer ini tidak terhubung ke jaringan.</string>
+    <string name="connect_text">Dalam aplikasi desktop jarak jauh di komputer lain, ketik salah satu alamat ini, lalu pengguna dan sandi di bawah.</string>
+    <string name="connect_title">Cara terhubung</string>
+    <string name="label_address">Alamat</string>
+    <string name="label_password">Sandi</string>
+    <string name="label_password_again">Sandi lagi</string>
+    <string name="label_user">Pengguna</string>
+    <string name="notification_connected">Seseorang menggunakan komputer ini dari jarak jauh</string>
+    <string name="notification_no_network">Menunggu jaringan</string>
+    <string name="notification_on">Desktop jarak jauh aktif</string>
+    <string name="notification_on_text">Menghubungkan ke %1$s</string>
+    <string name="password_not_set">Tidak disetel. Setel satu untuk mengaktifkan desktop jarak jauh.</string>
+    <string name="password_set">Setel</string>
+    <string name="password_text">Gunakan minimal %1$d karakter. Siapa pun yang memiliki sandi ini dan alamatnya dapat menggunakan komputer ini.</string>
+    <string name="password_title">Sandi untuk akses jarak jauh</string>
+    <string name="password_yours">Yang Anda siapkan untuk akses jarak jauh</string>
+    <string name="status_connected">Seseorang terhubung sekarang.</string>
+    <string name="status_failed">Tidak dapat mengaktifkan. Coba port lain.</string>
+    <string name="status_listening">Aktif. Menunggu koneksi.</string>
+    <string name="status_off">Nonaktif. Komputer lain tidak dapat terhubung.</string>
+    <string name="status_starting">Mengaktifkan…</string>
+    <string name="switch_title">Desktop jarak jauh</string>
+</resources>

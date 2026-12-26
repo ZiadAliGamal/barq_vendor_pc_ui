@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">Қатысушыны қосу</string>
+    <string name="accessibility_add_reminder">Жадты қосу</string>
+    <string name="accessibility_all_day">Бүкіл күндік іс-шара</string>
+    <string name="accessibility_reminder_showmeas">Маған көрсетілсін</string>
+    <string name="accessibility_reminder_time">Есте сақтау уақыты</string>
+    <string name="accessibility_reminder_type">Жад түрі</string>
+    <string name="accessibility_remove_attendee">Қонақты өшіру</string>
+    <string name="accessibility_remove_reminder">Жадты өшіру</string>
+    <string name="cal_export_calendar_summary">Барлық оқиғаларды күнтізбеден .ics файлына экспорттау</string>
+    <string name="cal_export_calendar_title">Жеткізу кестесі</string>
+    <string name="cal_export_error">Оқиғаны экспорттау мүмкін болмады</string>
+    <string name="cal_export_event_title">Экспорттық оқиға</string>
+    <string name="cal_export_select_calendar_title">Экспорттау үшін күнтізбені таңдау</string>
+    <string name="cal_export_succ_msg">Іс-шара сәтті экспортталды</string>
+    <string name="cal_export_success">Іс-шара сәтті экспортталды</string>
+    <string name="cal_import_error_date_msg">Берілген күні түсініксіз: %s</string>
+    <string name="cal_import_error_msg">Күнтізбеге импорттау сәтсіз аяқталды</string>
+    <string name="cal_import_error_time_zone_msg">Белгілі бір уақыт аймағын түсіну мүмкін болмады: %s</string>
+    <string name="cal_nothing_to_import">Импортталатын ештеңе жоқ</string>
+    <string name="cal_share_intent_title">Оқиғаға жіберу:</string>
+    <string name="calendar_permission_not_granted">Қажетті рұқсаттар қабылданбады, оларды қолданбалардан оқиғаларды редакциялауға рұқсат беру</string>
+    <string name="calendar_square_color_picker_description">Түстер палитрасы</string>
+    <string name="calendars">Күнтізбелер</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="change_response_title">Жауабын өзгерту</string>
+    <string name="color_picker_default_title">Түсті таңдаңыз</string>
+    <string name="color_swatch_description">%1$d түсі</string>
+    <string name="color_swatch_description_selected">%1$d түсі таңдалды</string>
+    <string name="custom">Custom (телефонда реттеу мүмкін емес)</string>
+    <string name="custom_reminder_label">Теңшелетін…</string>
+    <string name="custom_reminder_title">Жад уақытын орнату</string>
+    <string name="day_view_new_event_hint">+Жаңа оқиға</string>
+    <string name="default_start_last">Бұрын қолданылған көрініс</string>
+    <string name="default_start_title">Әдепкі көрініс</string>
+    <string name="delete_recurring_event_title">%s өшірулі ме?</string>
+    <string name="delete_this_event_title">Оқиғаны өшіру керек пе?</string>
+    <string name="directory_searching_fmt">%s іздеу…</string>
+    <string name="discard">Жабу</string>
+    <string name="discard_event_changes">Өзгерістерді жойғыңыз келе ме?</string>
+    <string name="display_options">Дисплей опциялары</string>
+    <string name="email_guests_label">Электрондық пошта қонақтары</string>
+    <string name="email_organizer_label">Электрондық пошта ұйымдастырушысы</string>
+    <string name="email_picker_label">Электрондық пошта</string>
+    <string name="error_generating_ics">Оқиғаны бөлісу кезінде қиындықтар кездесті</string>
+    <string name="event_color_set_to_default">Күнтізбенің әдепкі түстеріне орнату</string>
+    <string name="event_info_reminders_label">Еске салғыштар</string>
+    <string name="event_info_title_invite">Жиналысты шақыру</string>
+    <string name="event_status_canceled">Тоқтатылды.</string>
+    <string name="event_status_confirmed">Расталды</string>
+    <string name="event_status_label">Күйі</string>
+    <string name="event_status_none">Күйі жоқ</string>
+    <string name="event_status_tentative">Тентенциалды</string>
+    <string name="every_weekday">Әр апта сайын (Мон-Фри)</string>
+    <string name="foreground_notification_channel_description">Ішкі синхрондау үшін қажетті хабарландырулар. Бұл арнаны қауіпсіз жасыра аласыз.</string>
+    <string name="foreground_notification_title">Жаңа естеліктерді жоспарлау…</string>
+    <string name="gadget_no_events">Алдағы күнтізбелік оқиғалар жоқ</string>
+    <string name="modify_all">Сериядағы барлық оқиғаларды өзгерту</string>
+    <string name="modify_all_following">Осы және барлық болашақ оқиғаларды өзгерту</string>
+    <string name="month_widget_description">Ағымдағы айды оқиға көрсеткіштерімен көрсету</string>
+    <string name="month_widget_label">Күнтізбелік айлық көрініс</string>
+    <string name="mtrl_button_collapsed_content_description">Жиылды</string>
+    <string name="mtrl_button_expanded_content_description">Жайылды</string>
+    <string name="mtrl_button_overflow_icon_content_description">Қосымша мәзір</string>
+    <string name="nav_rail_collapsed_a11y_label">Жиылды</string>
+    <string name="nav_rail_expanded_a11y_label">Жайылды</string>
+    <string name="no_calendars_found">Әрекетті қоспас бұрын, құрылғыға кем дегенде бір күнтізбе қосу керек</string>
+    <string name="no_map">Карталар қолданбасы орнатылмаған</string>
+    <string name="no_reminder_label">Жоқ</string>
+    <string name="no_snooze_label">Жоқ</string>
+    <string name="offline_account_name">желіден тыс күнтізбе</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">Әрқашан әдепкі сканерлеу кідірісін пайдалану</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">Сноубордтарды еске түсіру кезінде сноуборд кідірісін сұрау</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Синхрондауды кешіктіруді сұрау</string>
+    <string name="preferences_alerts_popup_title">Pop-up хабарламасы</string>
+    <string name="preferences_build_version">Нұсқаны құру</string>
+    <string name="preferences_calendar_account">%1$s тіркелгісі</string>
+    <string name="preferences_calendar_account_local">Сыртқы күнтізбе</string>
+    <string name="preferences_calendar_color_warning_button">Мен түсінемін</string>
+    <string name="preferences_calendar_color_warning_message">Түстерді өзгерту күнтізбе қайтадан синхрондалған кезде қайталануы мүмкін. \"Davx5\" күнтізбе түстерін басқару\" бөлімінде мұны болдырмау үшін өшірілген болуы мүмкін.</string>
+    <string name="preferences_calendar_color_warning_title">Ескерту</string>
+    <string name="preferences_calendar_configure_account">%1$s кестесінде күнтізбені баптау</string>
+    <string name="preferences_calendar_display_name">Атауын өзгерту</string>
+    <string name="preferences_calendar_info_category">Күнтізбелік ақпарат</string>
+    <string name="preferences_calendar_no_display_name">Аты жоқ күнтізбе</string>
+    <string name="preferences_calendar_number_of_events">%1$d оқиға</string>
+    <string name="preferences_calendar_synchronize">Бұл күнтізбені синхрондау</string>
+    <string name="preferences_calendar_visible">Оқиғаларды көрсету</string>
+    <string name="preferences_clear_search_history_summary">Орындалған барлық іздеулерді өшіру</string>
+    <string name="preferences_default_reminder_dialog">Әдепкі жад уақыты</string>
+    <string name="preferences_default_reminder_title">Әдепкі жад уақыты</string>
+    <string name="preferences_default_snooze_delay_dialog">Сноуборд кідірісі</string>
+    <string name="preferences_default_snooze_delay_title">Синхрондаудың кідірту уақыты</string>
+    <string name="preferences_do_not_check_battery_optimization">Батарея аккумуляторын тексеру мүмкін емес</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">Өз тәуекеліңізбен пайдаланыңыз! Хабарламалар бұдан былай жұмыс істемейді, қосқыш жаңартылмайды және фондық қызметтер жойылады. Бірақ сіз фондық қызметке рұқсат бергіңіз келсе, қайтадан сұралмайды.</string>
+    <string name="preferences_experimental_category">Эксперименттік</string>
+    <string name="preferences_hide_declined_title">Жойылған оқиғаларды жасыру</string>
+    <string name="preferences_list_add_offline">Сыртқы күнтізбені қосу</string>
+    <string name="preferences_list_add_offline_button">Күнтізбе қосу</string>
+    <string name="preferences_list_add_offline_error_empty">Күнтізбе атауын енгізіңіз!</string>
+    <string name="preferences_list_add_offline_message">Сыртқы күнтізбелер бұлтты қызметке синхрондалмайды және тек компьютерде қол жетімді.</string>
+    <string name="preferences_list_add_offline_name">Аты</string>
+    <string name="preferences_list_add_offline_title">Сыртқы күнтізбені қосу</string>
+    <string name="preferences_list_calendar_summary_invisible">Оқиғалар көрсетілмейді</string>
+    <string name="preferences_list_calendar_summary_sync_off">Синхрондалмаған</string>
+    <string name="preferences_list_general">Жалпы параметрлер</string>
+    <string name="preferences_manage_notifications">Хабарландыруларды басқару</string>
+    <string name="preferences_menu_about_lineage">Күнтізбе туралы</string>
+    <string name="preferences_month_view_landscape">Ай көру режимі ( Landscape)</string>
+    <string name="preferences_month_view_portrait">Ай көру режимі (портрет)</string>
+    <string name="preferences_pure_black_night_mode">Қара түн режимін тазалау</string>
+    <string name="preferences_real_event_colors">Нақты оқиға түстерін пайдалану</string>
+    <string name="preferences_reminder_title">Хабарландырулар мен ескертулер</string>
+    <string name="preferences_reminders_responded_dialog">Есте сақтау құрылғысы</string>
+    <string name="preferences_reminders_responded_label">Есте сақтау құрылғысы</string>
+    <string name="preferences_staggered_display_summary">Экстремалды параметрдегі оқиғаларды көрсету</string>
+    <string name="preferences_staggered_display_title">Стержантты дисплей</string>
+    <string name="preferences_use_home_tz_descrip">Саяхат кезінде күнтізбелер мен оқиғалар уақытын көрсету</string>
+    <string name="preferences_view_switch_buttons">Құралдар панеліндегі батырмаларды көру</string>
+    <string name="preferences_view_switch_buttons_summary">Күнді, аптаны және айды бір рет көру арасында ауысу (тақырыпта айлар қысқартылады)</string>
+    <string name="presence_label">Маған көрсетілсін</string>
+    <string name="quick_response_custom_msg">Өзіңіз жазыңыз…</string>
+    <string name="quick_response_email_failed">Эл. пошта бағдарламасы табылмады</string>
+    <string name="quick_response_settings_summary">Эл. поштаны жібергенде әдепкі жауаптарды өңдеу</string>
+    <string name="recurrence_end_count_label">Бірнеше оқиғалар үшін</string>
+    <string name="recurrence_month_pattern_by_day">Ай сайын сол күні</string>
+    <string name="reminder_after">%1$s кейін</string>
+    <string name="reminder_alarm">Дабыл</string>
+    <string name="reminder_before">%1$s бұрын</string>
+    <string name="reminder_email">Электрондық пошта</string>
+    <string name="reminder_email_suffix">Электрондық пошта ретінде</string>
+    <string name="reminder_notification">Хабарландыру</string>
+    <string name="reminder_unit_days">Күндер</string>
+    <string name="reminder_unit_hours">сағат</string>
+    <string name="reminder_unit_minutes">Минут</string>
+    <string name="reminder_unit_weeks">апталар</string>
+    <string name="reminders_label">Жадты қосу</string>
+    <string name="select_synced_calendars_button">Синхрондау кестелері</string>
+    <string name="show_newer_events">%1$s оқиғаларын көру үшін түртіңіз.</string>
+    <string name="show_older_events">%1$s алдындағы оқиғаларды көру үшін түртіңіз.</string>
+    <string name="show_time_start">Тек басталу уақыты</string>
+    <string name="show_time_start_end">Бастау және аяқталу уақыты</string>
+    <string name="show_time_start_end_below">Іс-шарадан кейінгі уақытты бастау және аяқтау</string>
+    <string name="snooze_delay_dialog_title">Сноуборд кідірісін орнату</string>
+    <string name="snooze_label">Кейінге қалдыру</string>
+    <string name="source_code">Дереккөз</string>
+    <string name="user_rejected_calendar_write_permission">Etar күнтізбені оқып, дұрыс жұмыс істеу үшін рұқсаттарды жазуды талап етеді. Қайталап көріңіз.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Күнтізбе күнтізбені оқу және дұрыс жұмыс істеу үшін рұқсаттарды жазу қажет. Қайталап көріңіз.</string>
+    <string name="visibility_confidential">Құпия</string>
+    <string name="visibility_default">Әдепкі</string>
+    <string name="visibility_private">Құпия</string>
+    <string name="visibility_public">Қоғамдық</string>
+    <string name="week_start_locale_default">Жергілікті әдепкі</string>
+    <string name="week_widget_description">Ағымдағы аптаны іс-шаралар уақыты мен мәліметтермен көрсету</string>
+    <string name="week_widget_label">Күнтізбелік апта көрінісі</string>
+    <string name="widget_configure_description">Іс-шаралар осы бағдарламада көрсетілуі керек күнтізбелерді таңдаңыз:</string>
+    <string name="widget_configure_save">Сақтау</string>
+    <string name="widget_configure_title">Күнтізбелерді өзгерту</string>
+    <string name="widget_event_overflow">Тағы %d</string>
+    <string name="widget_no_title">(Тақырыпсыз)</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 оқиға</item>
+        <item quantity="other">+%d оқиғалары</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">• Бір рет</item>
+        <item quantity="other">%d уақыты үшін</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">%d оқиғасы үшін</item>
+        <item quantity="other">%d оқиғалары үшін</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">%2$s аптадағы апта</item>
+        <item quantity="other">%1$d апта сайын %2$s</item>
+    </plurals>
+    <string-array name="availability">
+        <item>Жұмыс</item>
+        <item>Қол жетімді</item>
+        <item>Тентенциалды</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>Күн</item>
+        <item>Апта</item>
+        <item>Ай</item>
+        <item>Күн тәртібі</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Тек осы оқиға</item>
+        <item>Сериядағы барлық оқиғалар</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Тек осы оқиға</item>
+        <item>Осы және болашақ оқиғалар</item>
+        <item>Барлық оқиғалар</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>Тек төмендетілген жағдайда ғана</item>
+        <item>Жауап берілмеген немесе қабылданбаған жағдайда</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>Тек бірнеше минутқа кешіктіріңіз.</item>
+        <item>Мұнда шамамен 10 минут ішінде болыңыз.</item>
+        <item>Менсіз бастаңыз.</item>
+        <item>Кешіріңіз, мен оны жасай алмаймын. Біз қайталауымыз керек.</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>КҮНДЕЛІКТІ ҚАЙТАЛАУ</item>
+        <item>АПТА САЙЫН ҚАЙТАЛАҢЫЗ</item>
+        <item>АЙ САЙЫН ҚАЙТАЛАЙДЫ</item>
+        <item>ЖЫЛ САЙЫН ҚАЙТАЛАНУ</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>Хабарландыру</item>
+        <item>Электрондық пошта</item>
+        <item>Дабыл</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Жауап жоқ</item>
+        <item>Иә</item>
+        <item>Мүмкін</item>
+        <item>Жоқ</item>
+    </string-array>
+</resources>

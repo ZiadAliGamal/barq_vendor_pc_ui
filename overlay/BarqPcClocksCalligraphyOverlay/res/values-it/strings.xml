@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Chiave analogica con numeri grandi</string>
+    <string name="clock_bignum_name">Grandi numeri</string>
+    <string name="clock_calligraphy_description">Serif corsivo</string>
+    <string name="clock_calligraphy_name">Calligrafia</string>
+    <string name="clock_growth_description">Numeri alti con tagli di stencil</string>
+    <string name="clock_inflate_description">Cifre arrotondate</string>
+    <string name="clock_inflate_name">Stile pallone</string>
+    <string name="clock_metro_description">Pietre disegnate come righe di transito</string>
+    <string name="clock_metro_name">Trasporti pubblici</string>
+    <string name="clock_numoverlap_description">Grandi cifre sovrapposte in due colori</string>
+    <string name="clock_numoverlap_name">Sovrascrittura</string>
+    <string name="clock_weather_description">Ora con la data e il meteo</string>
+    <string name="clock_weather_name">Meteo</string>
+</resources>

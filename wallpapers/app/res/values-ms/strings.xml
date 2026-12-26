@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kertas dinding Barq</string>
+    <string name="aurora_ice">Lampu utara, ais</string>
+    <string name="aurora_night">Lampu utara, malam</string>
+    <string name="aurora_sea">Lampu utara, laut</string>
+    <string name="bolt_day">Nyalakan kilat, hari</string>
+    <string name="bolt_night">Nyalakan kilat, malam</string>
+    <string name="bolt_sky">Nyalakan kilat, langit</string>
+    <string name="calm_day">Tenang, hari</string>
+    <string name="calm_night">Tenang, malam</string>
+    <string name="calm_sky">Tenang, langit</string>
+    <string name="folds_day">Hari</string>
+    <string name="folds_night">Malam</string>
+    <string name="folds_sea">Laut</string>
+    <string name="glass_day">Kaca, hari</string>
+    <string name="glass_night">Kaca, malam</string>
+    <string name="glass_sky">Kaca, langit</string>
+    <string name="lines_day">Baris kontur, hari</string>
+    <string name="lines_night">Garis kontur, malam</string>
+    <string name="lines_sky">Garis kontur, langit</string>
+    <string name="logo_day">Logo, hari</string>
+    <string name="logo_night">Logo, malam</string>
+    <string name="set_1">Kilat</string>
+    <string name="set_2">Lampu utara</string>
+    <string name="set_3">Baris kontur</string>
+    <string name="set_4">Bahan kaca</string>
+    <string name="set_5">Batu kristal</string>
+    <string name="set_6">Ketenangan</string>
+    <string name="stone_day">Kristal, hari</string>
+    <string name="stone_night">Kristal, malam</string>
+    <string name="stone_sky">Kristal, langit</string>
+</resources>

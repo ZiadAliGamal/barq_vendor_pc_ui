@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Without this Android tells the App center nothing until somebody opens it: not that the computer started (startup apps, and which
+     app opens installers), and not that the language changed (the shape of numbers). -->
+<config>
+    <initial-package-state package="org.barqos.apps" stopped="false" />
+</config>

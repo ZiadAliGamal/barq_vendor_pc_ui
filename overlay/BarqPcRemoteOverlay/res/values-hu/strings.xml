@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Hozzáférési jogok</string>
+    <string name="action_back">Vissza</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_copy">Másolás</string>
+    <string name="action_disconnect">Leválasztás</string>
+    <string name="action_save">Mentés</string>
+    <string name="app_name">Távoli asztal</string>
+    <string name="channel_connected">Távoli asztali csatlakozások</string>
+    <string name="channel_listening">A távoli asztal be van kapcsolva</string>
+    <string name="client_unknown">Ismeretlen cím</string>
+    <string name="client_user">Mint %1$s</string>
+    <string name="clients_none">Senkinek sincs kapcsolata.</string>
+    <string name="clients_title">Csatlakozva</string>
+    <string name="connect_no_network">Ez a számítógép nem csatlakozik a hálózathoz.</string>
+    <string name="connect_text">A másik számítógépen lévő távoli asztali alkalmazásban írja be az egyik ilyen címet, majd az alábbi felhasználót és jelszót.</string>
+    <string name="connect_title">Hogyan csatlakozzon</string>
+    <string name="label_address">Cím</string>
+    <string name="label_password">Jelszó</string>
+    <string name="label_password_again">Új jelszó</string>
+    <string name="label_user">Felhasználó</string>
+    <string name="notification_connected">Valaki távolról használja ezt a számítógépet</string>
+    <string name="notification_no_network">Hálózatra való várakozás</string>
+    <string name="notification_on">A távoli asztal be van kapcsolva</string>
+    <string name="notification_on_text">Csatlakozás a következőhöz: %1$s</string>
+    <string name="password_not_set">Nincs beállítva. A távoli asztal bekapcsolásához állítson be egyet.</string>
+    <string name="password_set">Beállítás</string>
+    <string name="password_text">Legalább %1$d karakter használata. Bárki használhatja ezt a jelszót és a címet.</string>
+    <string name="password_title">Jelszó a távoli hozzáféréshez</string>
+    <string name="password_yours">Amit a távoli hozzáféréshez állított be</string>
+    <string name="status_connected">Valaki kapcsolatban van.</string>
+    <string name="status_failed">Nem sikerült bekapcsolni. Próbáljon másik portot.</string>
+    <string name="status_listening">Bekapcsolva. Kapcsolatra várok.</string>
+    <string name="status_off">Kikapcsolva. Más számítógépek nem csatlakozhatnak.</string>
+    <string name="status_starting">Bekapcsolás…</string>
+    <string name="switch_title">Távoli asztal</string>
+</resources>

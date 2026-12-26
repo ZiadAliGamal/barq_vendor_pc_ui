@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Боливиялық құндылық.</string>
+    <string name="any_int_type_description">Синхронды құндылық.</string>
+    <string name="any_string_type_description">Тұрақты құндылық.</string>
+    <string name="display_id_type_description">Жүйенің дисплейі (ішкі немесе сыртқы конфигурация негізінде болуы мүмкін).</string>
+    <string name="installed_package_name_type_description">Құрылғыда орнатылған кез келген пакет.</string>
+    <string name="int_in_range_type_description_between">%1$d, %2$d, %3$d қадамдары бар.</string>
+    <string name="int_in_range_type_description_from">%1$d-ден үлкен немесе тең, қадам %2$d.</string>
+    <string name="int_in_range_type_description_to">%2$d қадамымен %1$d-ден аз немесе тең бүтін сан.</string>
+    <string name="mtrl_button_collapsed_content_description">Жиылды</string>
+    <string name="mtrl_button_expanded_content_description">Жайылды</string>
+    <string name="mtrl_button_overflow_icon_content_description">Қосымша мәзір</string>
+    <string name="nav_rail_collapsed_a11y_label">Жиылды</string>
+    <string name="nav_rail_expanded_a11y_label">Жайылды</string>
+    <string name="radio_info_carrier_id_label">Оператордың идентификаторы:</string>
+    <string name="settingslib_action_label_pause">кідірту</string>
+    <string name="settingslib_action_label_resume">жалғастыру</string>
+    <string name="settingslib_illustration_content_description">Анимация</string>
+    <string name="sim_slot_id_type_description">Жарамды SIM слот идентификаторы.</string>
+    <string name="subscription_id_type_description">Жарамды жазылым идентификаторы.</string>
+    <string name="telephony_attribution_tag">Телефония</string>
+    <string name="time_duration_type_description">Берілген уақыт аралығы секундтың дәлдігімен өлшенеді.</string>
+    <string name="time_of_day_type_description">24 сағаттық HH:MM форматындағы күн уақыты анықталды.</string>
+    <string name="wifi_ssid_type_description">Wi-Fi желісінің SSD құрылғысы.</string>
+</resources>

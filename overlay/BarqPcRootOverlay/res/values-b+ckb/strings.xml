@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بەڕێوەبەری ڕووت</string>
+    <string name="forget">دووبارە بپرسەرەوە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="outcome_allowed">ڕێگەپێدراوە</string>
+    <string name="password_cancel">پاشگەزبوونەوە</string>
+    <string name="password_change">گۆڕینی تێپەڕەوشە</string>
+    <string name="password_field">تێپەڕەوشە</string>
+    <string name="password_title_create">تێپەڕەوشەیەک دابنێ</string>
+    <string name="password_wrong">تێپەڕەوشەی هەڵە. دووبارە هەوڵ بدەوە.</string>
+    <string name="prompt_allow_always">هەمیشە ڕێگە بدە</string>
+    <string name="prompt_deny">ڕەتکردنەوە</string>
+    <string name="section_security">ئاسایش</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="shizuku_start_button">دەستپێکردن</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="status_allowed">ڕێگەپێدراوە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="tab_apps">بەرنامەکان</string>
+</resources>

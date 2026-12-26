@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Sarbide-eskubideak</string>
+    <string name="action_back">Atzera</string>
+    <string name="action_cancel">Utzi</string>
+    <string name="action_copy">Kopiatu</string>
+    <string name="action_disconnect">Deskonektatu</string>
+    <string name="action_save">Gorde</string>
+    <string name="app_name">Urruneko mahaigaina</string>
+    <string name="channel_connected">Urruneko mahaigainaren konexioak</string>
+    <string name="channel_listening">Urruneko mahaigaina aktibatuta dago</string>
+    <string name="client_unknown">Helbide ezezaguna</string>
+    <string name="client_user">%1$s gisa</string>
+    <string name="clients_none">Inor ez dago konektatuta.</string>
+    <string name="clients_title">Konektatuta</string>
+    <string name="connect_no_network">Ordenagailu hau ez dago sare batera konektatuta.</string>
+    <string name="connect_text">Beste ordenagailuan urruneko mahaigaineko aplikazio batean, idatzi helbide horietako bat, eta idatzi azpiko erabiltzailea eta pasahitza.</string>
+    <string name="connect_title">Nola konektatu</string>
+    <string name="label_address">Helbidea</string>
+    <string name="label_password">Pasahitza</string>
+    <string name="label_password_again">Pasahitza berriro</string>
+    <string name="label_port">Ataka</string>
+    <string name="label_user">Erabiltzailea</string>
+    <string name="notification_connected">Norbait ari da ordenagailua urrunetik erabiltzen</string>
+    <string name="notification_no_network">Sare baten zain</string>
+    <string name="notification_on">Urruneko mahaigaina aktibatuta dago</string>
+    <string name="notification_on_text">Konektatu %1$s profilera</string>
+    <string name="password_not_set">Ez dago ezarrita. Ezarri bat urruneko mahaigaina aktibatzeko.</string>
+    <string name="password_set">Ezarri</string>
+    <string name="password_text">Erabili %1$d karaktere gutxienez. Pasahitz hau duen edonork erabil dezake ordenagailu hau.</string>
+    <string name="password_title">Urruneko sarbidearen pasahitza</string>
+    <string name="password_yours">Urruneko sarbiderako ezarri duzuna</string>
+    <string name="status_connected">Norbait dago konektatuta orain.</string>
+    <string name="status_failed">Ezin izan da aktibatu. Saiatu beste ataka batekin.</string>
+    <string name="status_listening">Aktibatuta. Konexio baten zain.</string>
+    <string name="status_off">Desaktibatu. Beste ordenagailu batzuek ezin dute konektatu.</string>
+    <string name="status_starting">Aktibatzen…</string>
+    <string name="switch_title">Urruneko mahaigaina</string>
+</resources>

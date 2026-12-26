@@ -65,17 +65,17 @@ object Setup {
     private val SPACE = mapOf(Part.GOOGLE to 1_000L, Part.UBUNTU to 2_000L, Part.WINDOWS to 5_000L, Part.MAC to 4_500L)
 
     /** Counts up when windows.sh or a file it uses changes, so that a set up one gets the new ones. */
-    private const val WINDOWS_VERSION = 2
+    private const val WINDOWS_VERSION = 3
 
     /** The same for mac.sh and barq-mac. */
-    private const val MAC_VERSION = 1
+    private const val MAC_VERSION = 2
 
     /** What a new container needs before the scripts: Ubuntu's image, and sound and graphics from the Terminal's service. */
     private val IMAGE = listOf(Share("image", 131, 0), Share("unpack", 0, 40))
     private val SOUND = listOf(Share("sound", 0, 225))
 
     /** What the scripts find in /usr/local/lib/barq: the name there, and the one in assets/. */
-    private val MAC_TOOLS = mapOf("barq-mac" to "barq-mac")
+    private val MAC_TOOLS = mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
     private val TOOLS = mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
         "names.py" to "barq-names.py", "mended.tar.xz" to "mended.tar.xz",
@@ -198,7 +198,7 @@ object Setup {
 
     private fun sendTools(context: Context, container: Container, tools: Map<String, String>) {
         Containers.run(container.name, listOf("mkdir", "-p", "/usr/local/lib/barq"), isRoot = true) {}
-        // mended.tar.xz is only there when mended/build.sh ran before the app was built.
+        // The two .tar.xz are only there when mended/build.sh and mended/mac/build.sh ran before the app was built.
         val there = context.assets.list("").orEmpty()
         for ((name, asset) in tools.filterValues { it in there }) {
             Containers.put(container.name, "/usr/local/lib/barq/$name", context.assets.open(asset).use { it.readBytes() })

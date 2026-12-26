@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classical">Okudala</string>
+    <string name="custom">Ngokwezifiso</string>
+    <string name="custom_n">Ngokwezifiso %1$d</string>
+    <string name="dance">I-Dance</string>
+    <string name="device_headset">Ama-earphone</string>
+    <string name="device_line_out">Ilayini</string>
+    <string name="device_speaker">Isipikha</string>
+    <string name="devices">Amadivayisi</string>
+    <string name="effect_unavalable_for_speaker">Imiphumela ayitholakali kumodi Yokukhuluma.</string>
+    <string name="electronic">I-electron</string>
+    <string name="flat">Thayipha</string>
+    <string name="folk">Isiko</string>
+    <string name="heavy_metal">I-Metal Enzima</string>
+    <string name="hip_hop">I-Hip Hop</string>
+    <string name="jazz">I-Jazz</string>
+    <string name="multimedia">Amadivayisi</string>
+    <string name="normal">Jwayelekile</string>
+    <string name="pop">I-Pop</string>
+    <string name="remove_custom_preset_warning_message">Uqinisekile ukuthi ufuna ukususa i-%1$s?</string>
+    <string name="rename">Qamba kabusha</string>
+    <string name="reverb">I-Verb</string>
+    <string name="rock">I-Rock</string>
+    <string name="small_speakers">Izikhulumi ezincane</string>
+    <string name="snack_bar_not_default">AudioFX akuyona indawo yakho yokulawula imiphumela ezenzakalelayo.</string>
+    <string name="snack_bar_not_default_not_now">Hhayi manje</string>
+    <string name="snack_bar_not_default_set">Hlela okuzenzakalelayo</string>
+    <string name="virtualizer">Okubonakalayo</string>
+</resources>

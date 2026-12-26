@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Maklumat apl</string>
+    <string name="action_key_mapper">Peta papan kekunci untuk permainan</string>
+    <string name="action_play">Main</string>
+    <string name="action_uninstall">Nyahpasang</string>
+    <string name="app_name">Permainan</string>
+    <string name="cannot_open">%1$s tidak dapat dibuka.</string>
+    <string name="channel_notices">Rekod yang disimpan</string>
+    <string name="channel_recording">Rakaman detik-detik terakhir sedang berjalan</string>
+    <string name="empty_library">Belum ada permainan. Permainan yang anda pasang dari Play Store atau dalam bekas Linux muncul di sini.</string>
+    <string name="empty_search">Tiada perlawanan permainan \"%1$s\".</string>
+    <string name="hint_options">Pilihan</string>
+    <string name="hint_search">Cari</string>
+    <string name="length_seconds">%1$d saat</string>
+    <string name="replay_chip_off">Rakaman saat-saat terakhir dimatikan</string>
+    <string name="replay_chip_on">Rakaman detik-detik terakhir pada</string>
+    <string name="replay_failed">Putar semula dihentikan. Hidupkan semula untuk terus merakam.</string>
+    <string name="replay_length">Login</string>
+    <string name="replay_length_capped">Memori percuma pada resolusi ini membolehkan sehingga %1$s, jadi bayaran balik menyimpan %1$s.</string>
+    <string name="replay_length_custom">Panjang lainnya (1:30 atau 1,5)</string>
+    <string name="replay_length_min">Reparasi terpendek adalah %1$d detik.</string>
+    <string name="replay_length_wrong">Taipkan minit dan saat, seperti 1:30, atau minit, seperti 1.5.</string>
+    <string name="replay_max_length">Pada resolusi ini, pengulangan boleh menyimpan sehingga %1$s.</string>
+    <string name="replay_no_encoder">Main semula memerlukan penyegerakan video kad grafik, yang PC ini tidak mempunyai atau telah dimatikan.</string>
+    <string name="replay_recording_text">Simpan %1$s terakhir.</string>
+    <string name="replay_recording_title">Rakaman saat-saat terakhir adalah pada</string>
+    <string name="replay_resolution">Peleraian</string>
+    <string name="replay_restarted">Permulaan semula dimulakan dengan tetapan baharu.</string>
+    <string name="replay_save">Simpan rakaman</string>
+    <string name="replay_save_failed">Bayaran balik tidak dapat disimpan. Cuba lagi.</string>
+    <string name="replay_saved">Main semula disimpan dalam Filem/Replays.</string>
+    <string name="replay_status_off">Rakaman detik-detik terakhir telah dimatikan.</string>
+    <string name="replay_status_recording">Main semula dihidupkan. Simpan dari sini atau dari pemberitahuannya.</string>
+    <string name="replay_summary">Menyimpan saat-saat terakhir skrin dan bunyi, bersedia untuk menyimpan dalam Filem/Replays.</string>
+    <string name="replay_title">Rakaman detik-detik terakhir</string>
+    <string name="replay_turn_off">Matikan</string>
+    <string name="replay_turn_on">Hidupkan</string>
+    <string name="resolution_screen">Skrin</string>
+    <string name="search_hint">Nama permainan</string>
+    <string name="shelf_android">Permainan Android</string>
+    <string name="shelf_linux">Permainan Linux</string>
+</resources>

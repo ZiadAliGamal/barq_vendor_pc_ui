@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">클립보드</string>
+    <string name="back">뒤로</string>
+    <string name="clear_all">모두 지우기</string>
+    <string name="copied">복사됨. Ctrl+V로 붙여넣기</string>
+    <string name="empty_hint">텍스트 또는 이미지를 복사하고 여기에 표시됩니다.</string>
+    <string name="empty_title">아직 복사되지 않음</string>
+    <string name="history_size">클립보드 기록 크기</string>
+    <string name="history_size_hint">역사가 가득 찼을 때 이전 항목이 삭제됩니다.</string>
+    <string name="history_size_items">항목 %1$d개</string>
+    <string name="image">이미지</string>
+    <string name="panel_title">클립보드</string>
+    <string name="remove">삭제</string>
+    <string name="settings">설정</string>
+</resources>

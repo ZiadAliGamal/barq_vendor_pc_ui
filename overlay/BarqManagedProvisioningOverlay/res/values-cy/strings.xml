@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="bottomsheet_state_collapsed">Lleihawyd</string>
+    <string name="bottomsheet_state_expanded">Ehangwyd</string>
+    <string name="m3_loading_indicator_content_description">Yn llwytho</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="sud_accessibility_button_label">Hygyrchedd</string>
+    <string name="sud_back_button_label">Nôl</string>
+    <string name="sud_lottie_animation_view_accessibility_action_pause">Saib</string>
+    <string name="sud_lottie_animation_view_accessibility_action_resume">Parhau</string>
+    <string name="sud_lottie_animation_view_accessibility_description">Animeiddiadau</string>
+</resources>

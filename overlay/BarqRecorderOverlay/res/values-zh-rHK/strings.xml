@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">錄音機</string>
+    <string name="dialog_permissions_notifications">錄音機需要通知權限才能顯示錄製控制按鈕</string>
+    <string name="dialog_permissions_phone">錄製器需要訪問手機狀態權限以便在您通話時停止錄音</string>
+    <string name="list_error_empty">你的所有錄音文件都會顯示在這裏</string>
+    <string name="list_item_menu">更多操作</string>
+    <string name="snack_permissions_no_permission">必要的權限被拒絕，在“設置”應用中啓用它們才能開始錄製</string>
+    <string name="snack_permissions_no_permission_location">位置權限被拒絕，請在“設置”應用中將其啓用以標記你的錄音</string>
+    <string name="sound_channel_desc">錄音至完成期間的持續通知</string>
+    <string name="sound_notification_message">音頻長度：%1$s</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">已選取「%d」</item>
+        <item quantity="other">已選中%d項</item>
+    </plurals>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тапети Barq</string>
+    <string name="aurora_ice">Северни светла, мраз</string>
+    <string name="aurora_night">Северни светла, ноќ</string>
+    <string name="aurora_sea">Северни светла, море</string>
+    <string name="bolt_day">Флеш на молња, ден</string>
+    <string name="bolt_night">Блесок на молња, ноќ</string>
+    <string name="bolt_sky">Блесок на молња, небо</string>
+    <string name="calm_day">Смирено, ден</string>
+    <string name="calm_night">Мирно, ноќ</string>
+    <string name="calm_sky">Смирено, небо</string>
+    <string name="folds_day">Ден</string>
+    <string name="folds_night">Ноќ</string>
+    <string name="folds_sea">Морето</string>
+    <string name="folds_sunrise">Изгрејсонце</string>
+    <string name="glass_day">Стакло, ден</string>
+    <string name="glass_night">Стакло, ноќ</string>
+    <string name="glass_sky">Стакло, небо</string>
+    <string name="lines_day">Контурни линии, ден</string>
+    <string name="lines_night">Контурни линии, ноќ</string>
+    <string name="lines_sky">Контурни линии, небо</string>
+    <string name="logo_day">Лого, ден</string>
+    <string name="logo_night">Лого, ноќ</string>
+    <string name="set_1">Секавица</string>
+    <string name="set_2">Северни светла</string>
+    <string name="set_3">Контурни линии</string>
+    <string name="set_4">Стаклен материјал</string>
+    <string name="set_5">Кристален камен</string>
+    <string name="set_6">Смиреност</string>
+    <string name="stone_day">Кристално, ден</string>
+    <string name="stone_night">Кристал, ноќ</string>
+    <string name="stone_sky">Кристално, небо</string>
+</resources>

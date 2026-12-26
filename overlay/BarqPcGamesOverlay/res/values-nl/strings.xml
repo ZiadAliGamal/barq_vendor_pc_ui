@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">App-info</string>
+    <string name="action_key_mapper">Toetsenbord mapping voor games</string>
+    <string name="action_play">Afspelen</string>
+    <string name="action_uninstall">Verwijderen</string>
+    <string name="cannot_open">%1$s kan niet worden geopend.</string>
+    <string name="channel_notices">Opgeslagen opnames</string>
+    <string name="channel_recording">Opname van de laatste momenten wordt uitgevoerd</string>
+    <string name="empty_library">Nog geen games. Games die je installeert in de Play Store of in een Linux-container, worden hier getoond.</string>
+    <string name="empty_search">Geen spel komt overeen met %1$s.</string>
+    <string name="hint_options">Opties</string>
+    <string name="hint_search">Zoeken</string>
+    <string name="length_minutes">%1$d min.</string>
+    <string name="length_seconds">%1$d seconden</string>
+    <string name="replay_chip_off">Opname van de laatste momenten uit</string>
+    <string name="replay_chip_on">Opname van de laatste momenten aan</string>
+    <string name="replay_failed">Opnieuw afspelen gestopt. Zet het opnieuw aan om de opname bij te houden.</string>
+    <string name="replay_length">Duur</string>
+    <string name="replay_length_capped">Het geheugenvrij bij deze resolutie staat toe tot %1$s, zodat de herhaling %1$s behoudt.</string>
+    <string name="replay_length_custom">Andere lengte (1:30 of 1,5)</string>
+    <string name="replay_length_min">De kortste herhaling is %1$d seconden.</string>
+    <string name="replay_length_wrong">Typ minuten en seconden, zoals 1:30, of minuten, zoals 1,5.</string>
+    <string name="replay_max_length">Bij deze resolutie kan het opnieuw afspelen oplopen tot %1$s.</string>
+    <string name="replay_no_encoder">Replay heeft de video-encoder van de grafische kaart nodig, die deze PC niet heeft of uitstaat.</string>
+    <string name="replay_recording_text">De laatste %1$s behouden.</string>
+    <string name="replay_recording_title">Opname van de laatste momenten staat aan</string>
+    <string name="replay_resolution">Resolutie</string>
+    <string name="replay_restarted">Het opnieuw afspelen begon met de nieuwe instellingen.</string>
+    <string name="replay_save">De opname opslaan</string>
+    <string name="replay_save_failed">De herhaling kan niet worden opgeslagen. Probeer het opnieuw.</string>
+    <string name="replay_saved">Opnieuw afspelen in Films/Replays.</string>
+    <string name="replay_status_off">Opname van de laatste momenten staat uit.</string>
+    <string name="replay_status_recording">Opnieuw afspelen staat aan. Sla het op vanaf hier of vanuit de melding.</string>
+    <string name="replay_summary">Houdt de laatste momenten van het scherm en het geluid, klaar om op te slaan in Films/Replays.</string>
+    <string name="replay_title">Opname van de laatste momenten</string>
+    <string name="replay_turn_off">Uitzetten</string>
+    <string name="replay_turn_on">Aanzetten</string>
+    <string name="resolution_screen">Scherm</string>
+    <string name="search_hint">Gamenaam</string>
+    <string name="shelf_android">Android-games</string>
+    <string name="shelf_linux">Linux-games</string>
+</resources>

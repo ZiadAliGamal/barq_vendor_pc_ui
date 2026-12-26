@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">voltar</string>
+    <string name="accessibility_close_overlay_box_description">voltar</string>
+    <string name="clock_default_name">Padrão</string>
+    <string name="dest_title">título do destino</string>
+    <string name="manage_windows_icon_text">Abrir janela %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Fechada</string>
+    <string name="mtrl_button_expanded_content_description">Aberta</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu flutuante</string>
+    <string name="nav_rail_collapsed_a11y_label">Fechada</string>
+    <string name="nav_rail_expanded_a11y_label">Aberta</string>
+</resources>

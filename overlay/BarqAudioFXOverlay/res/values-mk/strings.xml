@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Бас</string>
+    <string name="classical">Класични</string>
+    <string name="custom">Приспособени</string>
+    <string name="custom_n">Приспособен %1$d</string>
+    <string name="dance">Танцувај</string>
+    <string name="device_headset">Слушалки</string>
+    <string name="device_line_out">Наредете се</string>
+    <string name="device_speaker">Звучник</string>
+    <string name="devices">Уреди</string>
+    <string name="effect_unavalable_for_speaker">Ефектот не е достапен за режимот на звучници.</string>
+    <string name="electronic">Електронска</string>
+    <string name="flat">Стан</string>
+    <string name="folk">Народно</string>
+    <string name="heavy_metal">Тешки метали</string>
+    <string name="hip_hop">Хип-хоп</string>
+    <string name="jazz">Џез</string>
+    <string name="multimedia">Мултимедија</string>
+    <string name="normal">Нормални</string>
+    <string name="picker_title">Контролен панел за музички ефекти</string>
+    <string name="pop">Поп</string>
+    <string name="remove_custom_preset_warning_message">Дали сте сигурни дека сакате да го отстраните %1$s?</string>
+    <string name="rename">Преименувај</string>
+    <string name="reverb">Реверт</string>
+    <string name="rock">Рок</string>
+    <string name="small_speakers">Мали звучници</string>
+    <string name="snack_bar_not_default">AudioFX не е вашиот стандарден контролен панел за ефекти.</string>
+    <string name="snack_bar_not_default_not_now">Не сега</string>
+    <string name="snack_bar_not_default_set">Постави стандарден метод</string>
+    <string name="virtualizer">Виртуелизација</string>
+</resources>

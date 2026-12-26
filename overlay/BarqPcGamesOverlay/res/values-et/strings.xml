@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Rakenduse teave</string>
+    <string name="action_key_mapper">Klaviatuuri kaardistamine mängudele</string>
+    <string name="action_play">Esita</string>
+    <string name="action_uninstall">Desinstalli</string>
+    <string name="app_name">Mängud</string>
+    <string name="cannot_open">%1$s ei saanud avada.</string>
+    <string name="channel_notices">Salvestatud salvestised</string>
+    <string name="channel_recording">Viimase hetke salvestamine töötab</string>
+    <string name="empty_library">Mänge pole veel. Siin kuvatakse mängud, mille installite Play Store\'ist või Linuxi konteinerist.</string>
+    <string name="empty_search">Ükski mäng ei vasta \"%1$s\".</string>
+    <string name="hint_options">Valikud</string>
+    <string name="hint_search">Otsing</string>
+    <string name="length_seconds">%1$d sekundit</string>
+    <string name="replay_chip_off">Viimase hetke salvestamine on välja lülitatud</string>
+    <string name="replay_chip_on">Viimaste hetkede salvestamine</string>
+    <string name="replay_failed">Taasesitus on peatatud. Salvestamise jätkamiseks lülitage see uuesti sisse.</string>
+    <string name="replay_length">Kestus</string>
+    <string name="replay_length_capped">Selles resolutsioonis tasuta mälu võimaldab kuni %1$s, nii et taasesitus hoiab %1$s.</string>
+    <string name="replay_length_custom">Muu pikkus (1:30 või 1,5)</string>
+    <string name="replay_length_min">Lihtsaim kordus on %1$d sekundit.</string>
+    <string name="replay_length_wrong">Tippige minutid ja sekundid, näiteks 1:30 või minutid, nagu 1,5.</string>
+    <string name="replay_max_length">Selles resolutsioonis saab taasesitus hoida kuni %1$s.</string>
+    <string name="replay_no_encoder">Replay vajab graafikakaardi videokodeerijat, mida sellel arvutil pole või on välja lülitatud.</string>
+    <string name="replay_recording_text">Säilitage viimane %1$s.</string>
+    <string name="replay_recording_title">Viimaste hetkede salvestamine on sisse lülitatud</string>
+    <string name="replay_resolution">Eraldusvõime</string>
+    <string name="replay_restarted">Taasesitus algas uute seadetega.</string>
+    <string name="replay_save">Salvesta salvestus</string>
+    <string name="replay_save_failed">Taasesitust ei õnnestunud salvestada. Proovige uuesti.</string>
+    <string name="replay_saved">Replay salvestatud Filmid/Replays.</string>
+    <string name="replay_status_off">Viimaste hetkede salvestamine on välja lülitatud.</string>
+    <string name="replay_status_recording">Taasesitus on sisse lülitatud. Salvesta see siit või selle teatisest.</string>
+    <string name="replay_summary">Hoiab ekraani ja heli viimased hetked, filmides/replays salvestamiseks valmis.</string>
+    <string name="replay_title">Viimase hetke salvestamine</string>
+    <string name="replay_turn_off">Lülita välja</string>
+    <string name="replay_turn_on">Lülita sisse</string>
+    <string name="resolution_screen">Ekraan</string>
+    <string name="search_hint">Mängu nimi</string>
+    <string name="shelf_android">Androidi mängud</string>
+    <string name="shelf_linux">Linuxi mängud</string>
+</resources>

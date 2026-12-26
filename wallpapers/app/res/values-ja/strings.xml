@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq の壁紙</string>
+    <string name="aurora_ice">オーロラ、氷</string>
+    <string name="aurora_night">オーロラ、夜</string>
+    <string name="aurora_sea">北の光、海</string>
+    <string name="bolt_day">雷の点滅、日</string>
+    <string name="bolt_night">雷の点滅、夜</string>
+    <string name="bolt_sky">雷の点滅、空</string>
+    <string name="calm_day">落ち着いた日</string>
+    <string name="calm_night">穏やか、夜</string>
+    <string name="calm_sky">落ち着いて、空</string>
+    <string name="folds_day">昼</string>
+    <string name="folds_night">夜</string>
+    <string name="folds_sea">海</string>
+    <string name="folds_sunrise">日の出</string>
+    <string name="glass_day">ガラス、日</string>
+    <string name="glass_night">ガラス、夜</string>
+    <string name="glass_sky">ガラス、空</string>
+    <string name="lines_day">輪郭線、日</string>
+    <string name="lines_night">輪郭線、夜間</string>
+    <string name="lines_sky">輪郭線、空</string>
+    <string name="logo_day">ロゴ、日</string>
+    <string name="logo_night">ロゴ、夜</string>
+    <string name="set_1">稲妻</string>
+    <string name="set_2">ノーザンライト</string>
+    <string name="set_3">輪郭線</string>
+    <string name="set_4">ガラス材料</string>
+    <string name="set_5">クリスタルストーン</string>
+    <string name="set_6">落ち着き</string>
+    <string name="stone_day">クリスタル、日</string>
+    <string name="stone_night">クリスタル、夜</string>
+    <string name="stone_sky">クリスタル、空</string>
+</resources>

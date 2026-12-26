@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF դիտակերպ</string>
+    <string name="download">Ներբեռնել</string>
+    <string name="download_error">Ֆայլը ներբեռնելիս սխալ առաջացավ</string>
+    <string name="download_successful">Ներբեռնումը հաջողվեց</string>
+    <string name="find_in_page">Գտնել էջում</string>
+    <string name="open_with">Բացել…</string>
+    <string name="pdf_document">PDF փաստաթուղթ</string>
+    <string name="print">Տպել</string>
+    <string name="share">Կիսվել</string>
+</resources>

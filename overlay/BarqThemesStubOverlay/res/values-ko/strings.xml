@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">라벤더</string>
+    <string name="fruit1_color_name">노란색 및 빨간색 두 색 팔레트</string>
+    <string name="fruit2_color_name">녹색 및 주황색 두 색 팔레트</string>
+    <string name="fruit3_color_name">파란색 및 초록색 두 색 팔레트</string>
+    <string name="fruit4_color_name">보라색과 파란색 두 색 팔레트</string>
+    <string name="fruit5_color_name">핑크와 인디고 두 색 팔레트</string>
+    <string name="indigo_color_name">인디고</string>
+    <string name="iris_color_name">아이리스</string>
+    <string name="jade_color_name">옥</string>
+    <string name="lemongrass_color_name">레몬그라스</string>
+    <string name="moonstone_color_name">문스톤</string>
+    <string name="peony_color_name">포니</string>
+    <string name="porcelain_color_name">도자기</string>
+    <string name="red_color_name">베리 레드</string>
+    <string name="wht_color_name">안개</string>
+</resources>

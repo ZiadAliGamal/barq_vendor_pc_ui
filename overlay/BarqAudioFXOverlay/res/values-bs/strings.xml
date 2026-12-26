@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">Bas</string>
+    <string name="device_line_out">Postrojite</string>
+    <string name="effect_unavalable_for_speaker">Efekat nije dostupan za režim zvučnika.</string>
+    <string name="flat">Stan</string>
+    <string name="heavy_metal">Teški metal</string>
+    <string name="reverb">Obriši</string>
+    <string name="snack_bar_not_default">AudioFX nije panel kontrole podrazumevanih efekata.</string>
+    <string name="snack_bar_not_default_set">Postavi zadano</string>
+    <string name="virtualizer">Virtualizator</string>
+</resources>

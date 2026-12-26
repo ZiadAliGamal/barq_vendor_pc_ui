@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download">I-download</string>
+    <string name="download_error">Error habang na-download ang file</string>
+    <string name="download_successful">Matagumpay ang pag-download</string>
+    <string name="find_in_page">Maghanap sa pahina</string>
+    <string name="open_with">Buksan gamit ang…</string>
+    <string name="pdf_document">PDF na dokumento</string>
+    <string name="print">I-print</string>
+    <string name="share">Ibahagi</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Diritti di accesso</string>
+    <string name="action_back">Indietro</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_copy">Copia</string>
+    <string name="action_disconnect">Disconnetti</string>
+    <string name="action_save">Salva</string>
+    <string name="app_name">Desktop remoto</string>
+    <string name="channel_connected">Connessioni desktop remoto</string>
+    <string name="channel_listening">Il desktop remoto è attivo</string>
+    <string name="client_unknown">Indirizzo sconosciuto</string>
+    <string name="client_user">Come %1$s</string>
+    <string name="clients_none">Nessuno è connesso.</string>
+    <string name="clients_title">Connesso ora</string>
+    <string name="connect_no_network">Questo computer non è connesso a una rete.</string>
+    <string name="connect_text">In un\'app desktop remota sull\'altro computer, digita uno di questi indirizzi, poi l\'utente e la password di seguito.</string>
+    <string name="connect_title">Come connettersi</string>
+    <string name="label_address">Indirizzo</string>
+    <string name="label_password_again">Password di nuovo</string>
+    <string name="label_port">Porta</string>
+    <string name="label_user">Utente</string>
+    <string name="notification_connected">Qualcuno sta usando questo computer da remoto</string>
+    <string name="notification_no_network">In attesa di una rete</string>
+    <string name="notification_on">Il desktop remoto è attivo</string>
+    <string name="notification_on_text">Connessione a %1$s</string>
+    <string name="password_not_set">Non impostato. Imposta uno per attivare il desktop remoto.</string>
+    <string name="password_set">Imposta</string>
+    <string name="password_text">Usa almeno %1$d caratteri. Chiunque abbia questa password e l\'indirizzo può usare questo computer.</string>
+    <string name="password_title">Password per accesso remoto</string>
+    <string name="password_yours">Quello che hai impostato per l\'accesso remoto</string>
+    <string name="status_connected">Ora qualcuno è connesso.</string>
+    <string name="status_failed">Impossibile attivare. Prova con un\'altra porta.</string>
+    <string name="status_listening">Attiva. In attesa di connessione.</string>
+    <string name="status_off">Disattiva. Altri computer non possono connettersi.</string>
+    <string name="status_starting">Attivazione in corso…</string>
+    <string name="switch_title">Desktop remoto</string>
+</resources>

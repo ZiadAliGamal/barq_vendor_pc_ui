@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Juurdepääsuõigused</string>
+    <string name="action_back">Tagasi</string>
+    <string name="action_cancel">Tühista</string>
+    <string name="action_copy">Kopeeri</string>
+    <string name="action_disconnect">Katkesta ühendus</string>
+    <string name="action_save">Salvesta</string>
+    <string name="app_name">Kaugtöölaud</string>
+    <string name="channel_connected">Kaugtöölaua ühendused</string>
+    <string name="channel_listening">Kaugtöölaud on sisse lülitatud</string>
+    <string name="client_unknown">Tundmatu aadress</string>
+    <string name="client_user">Nagu %1$s</string>
+    <string name="clients_none">Keegi ei ole ühendatud.</string>
+    <string name="clients_title">Ühendatud nüüd</string>
+    <string name="connect_no_network">See arvuti ei ole võrguga ühendatud.</string>
+    <string name="connect_text">Teises arvutis asuvas kaugtöölauarakenduses tippige üks neist aadressidest, seejärel kasutaja ja parool allpool.</string>
+    <string name="connect_title">Kuidas ühendada</string>
+    <string name="label_address">Aadress</string>
+    <string name="label_password">Parool</string>
+    <string name="label_password_again">Parooli uuesti</string>
+    <string name="label_user">Kasutaja</string>
+    <string name="notification_connected">Keegi kasutab seda arvutit eemalt</string>
+    <string name="notification_no_network">Võrgu ootamine</string>
+    <string name="notification_on">Kaugtöölaud on sisse lülitatud</string>
+    <string name="notification_on_text">Profiiliga %1$s ühendamine</string>
+    <string name="password_not_set">Seadet pole määratud. Kaugtöölaua sisselülitamiseks määrake üks.</string>
+    <string name="password_set">Määra</string>
+    <string name="password_text">Kasutage vähemalt %1$d tähemärki. Igaüks, kellel on see parool ja aadress, saab seda arvutit kasutada.</string>
+    <string name="password_title">Parool kaugjuurdepääsuks</string>
+    <string name="password_yours">See, mille olete kaugjuurdepääsuks määranud</string>
+    <string name="status_connected">Keegi on nüüd ühendatud.</string>
+    <string name="status_failed">Ei saanud sisse lülitada. Proovige mõnda teist porti.</string>
+    <string name="status_listening">Ootab ühendust.</string>
+    <string name="status_off">Väljas. Teised arvutid ei saa ühendust võtta.</string>
+    <string name="status_starting">Sisselülitamine …</string>
+    <string name="switch_title">Kaugtöölaud</string>
+</resources>

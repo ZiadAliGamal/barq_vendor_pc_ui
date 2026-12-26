@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Esfera analógica con números grandes</string>
+    <string name="clock_bignum_name">Grandes números</string>
+    <string name="clock_calligraphy_description">Digitos serif en cursiva</string>
+    <string name="clock_calligraphy_name">Caligrafía</string>
+    <string name="clock_growth_description">Digitos altos con cortes de plantilla</string>
+    <string name="clock_growth_name">Estilo Stencil</string>
+    <string name="clock_inflate_description">Redondear dígitos</string>
+    <string name="clock_inflate_name">Estilo globo</string>
+    <string name="clock_metro_description">Dígitos trazados como líneas de tránsito</string>
+    <string name="clock_metro_name">Transporte público</string>
+    <string name="clock_numoverlap_description">Grandes dígitos superpuestos en dos colores</string>
+    <string name="clock_numoverlap_name">Superposición</string>
+    <string name="clock_weather_description">Hora con la fecha y el tiempo</string>
+    <string name="clock_weather_name">Información meteorológica</string>
+</resources>

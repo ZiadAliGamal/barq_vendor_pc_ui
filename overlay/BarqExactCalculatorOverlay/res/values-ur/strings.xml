@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">پدرانہ</string>
+    <string name="mtrl_button_collapsed_content_description">سکیڑی گئی</string>
+    <string name="mtrl_button_expanded_content_description">پھیلائی گئی</string>
+    <string name="mtrl_button_overflow_icon_content_description">اوورفلو مینیو</string>
+    <string name="nav_rail_collapsed_a11y_label">سکیڑی گئی</string>
+    <string name="nav_rail_expanded_a11y_label">پھیلائی گئی</string>
+</resources>

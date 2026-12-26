@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyhandler_name_apps">ஆப்ஸ்</string>
+    <string name="keyhandler_name_input">உள்ளீடு</string>
+    <string name="keyhandler_name_settings">அமைப்பு</string>
+</resources>

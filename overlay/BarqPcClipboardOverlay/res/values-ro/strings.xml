@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Înapoi</string>
+    <string name="clear_all">Șterge tot</string>
+    <string name="copied">Copiat. Lipește-l cu Ctrl+V.</string>
+    <string name="empty_hint">Copiază un text sau o imagine și apare aici.</string>
+    <string name="empty_title">Nimic copiat încă</string>
+    <string name="history_size">Dimensiunea istoricului clipboardului</string>
+    <string name="history_size_hint">Elementele mai vechi sunt eliminate când istoria este completă.</string>
+    <string name="history_size_items">%1$d de elemente</string>
+    <string name="image">Imagine</string>
+    <string name="remove">Elimină</string>
+    <string name="settings">Setări</string>
+</resources>

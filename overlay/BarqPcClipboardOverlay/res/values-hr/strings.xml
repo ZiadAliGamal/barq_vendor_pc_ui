@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Međuspremnik</string>
+    <string name="back">Natrag</string>
+    <string name="clear_all">Izbriši sve</string>
+    <string name="copied">Kopirano. Zalijepite ga pomoću Ctrl + V.</string>
+    <string name="empty_hint">Kopirajte tekst ili sliku i prikazuje se ovdje.</string>
+    <string name="empty_title">Još ništa kopirano</string>
+    <string name="history_size">Veličina povijesti međuspremnika</string>
+    <string name="history_size_hint">Starije stavke uklanjaju se kada je povijest puna.</string>
+    <string name="history_size_items">%1$d stavki</string>
+    <string name="image">Slika</string>
+    <string name="panel_title">Međuspremnik</string>
+    <string name="remove">Ukloni</string>
+    <string name="settings">Postavke</string>
+</resources>

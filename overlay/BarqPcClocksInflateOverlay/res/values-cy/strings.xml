@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">deialu analog gyda niferoedd mawr</string>
+    <string name="clock_bignum_name">Rhifau mawr</string>
+    <string name="clock_calligraphy_description">digidau serif italig</string>
+    <string name="clock_calligraphy_name">Galigraffeg</string>
+    <string name="clock_growth_description">digidau tal gyda thoriadau stensil</string>
+    <string name="clock_growth_name">Arddull stensil</string>
+    <string name="clock_inflate_description">digidau gorgyffwrdd crwn</string>
+    <string name="clock_inflate_name">Arddull faleisus</string>
+    <string name="clock_metro_description">Digidau wedi\'u tynnu fel llinellau tramwy</string>
+    <string name="clock_metro_name">Cludiant cyhoeddus</string>
+    <string name="clock_numoverlap_description">digidau gorgyffwrdd mawr mewn dau liw</string>
+    <string name="clock_numoverlap_name">Gorgyffwrdd</string>
+    <string name="clock_weather_description">Amser gyda\'r dyddiad a\'r tywydd</string>
+    <string name="clock_weather_name">Tywydd</string>
+</resources>

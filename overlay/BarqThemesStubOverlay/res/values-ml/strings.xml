@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ലാവെൻഡർ</string>
+    <string name="bundle1_color_name">കാർബൺ</string>
+    <string name="bundle2_color_name">പേപ്പർ</string>
+    <string name="bundle3_color_name">സൂര്യൻ</string>
+    <string name="default_color_name">ക്ലാസിക്</string>
+    <string name="fruit1_color_name">മഞ്ഞയും ചുവപ്പും നിറമുള്ള പാലറ്റ്</string>
+    <string name="fruit2_color_name">പച്ച, ഓറഞ്ച് രണ്ട് നിറമുള്ള പാലറ്റ്</string>
+    <string name="fruit3_color_name">നീലയും പച്ചയും ദ്വിവർണ്ണ പാലറ്റ്</string>
+    <string name="fruit4_color_name">ഇളം പർപ്പിൾ, നീല ദ്വിവർണ്ണ പാലറ്റ്</string>
+    <string name="fruit5_color_name">പിങ്ക്, ഇൻഡിഗോ ദ്വിവർണ്ണ പാലറ്റ്</string>
+    <string name="indigo_color_name">ഇൻഡിഗോ</string>
+    <string name="iris_color_name">ഐറിസ്</string>
+    <string name="jade_color_name">ജാഡ്</string>
+    <string name="lemongrass_color_name">കണ് ഫ്യൂഷൻ</string>
+    <string name="moonstone_color_name">മൂൺസ്റ്റോൺ</string>
+    <string name="obsidian_color_name">ഒബിഡിയൻ</string>
+    <string name="peony_color_name">പെനി</string>
+    <string name="porcelain_color_name">പോർഷെലൈൻ</string>
+    <string name="red_color_name">ബെറി റെഡ്</string>
+    <string name="wht_color_name">ഫോഗ്</string>
+</resources>

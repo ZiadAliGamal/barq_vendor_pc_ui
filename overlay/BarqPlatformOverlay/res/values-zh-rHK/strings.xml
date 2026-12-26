@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyhandler_name_apps">應用</string>
+    <string name="keyhandler_name_input">輸入</string>
+    <string name="keyhandler_name_settings">設置</string>
+    <string name="keyhandler_name_tv">電視</string>
+    <string name="lineage_vendor_security_patch">供應商安全補丁程序級別</string>
+    <string name="live_display_auto_summary">在日出和日落後自動調節屏幕色温</string>
+    <string name="live_display_day_summary">僅使用白天設置</string>
+    <string name="live_display_hint">LiveDisplay 可以幫助減輕眼疲勞，並有助於您的夜間睡眠。點擊此處嘗試它！</string>
+    <string name="live_display_night_summary">僅使用夜晚設置</string>
+    <string name="live_display_off_summary">禁用所有調整</string>
+    <string name="live_display_outdoor_summary">僅使用户外設置</string>
+    <string name="permdesc_manageLiveDisplay">允許應用配置高級顯示設置。</string>
+    <string name="permdesc_modifyProfiles">允許應用修改系統配置文件。</string>
+    <string name="permdesc_trustInterface">允許應用顯示安全中心警告和建議</string>
+    <string name="permdesc_useHardwareFramework">允許應用訪問 Barq OS 硬件框架。</string>
+    <string name="permdesc_writeSecureSettings">允許應用修改 Barq OS 系統安全設置。不適用於一般的應用程序。</string>
+    <string name="permlab_trustInterface">訪問安全中心接口</string>
+    <string name="trust_notification_action_manage">管理警報</string>
+    <string name="trust_notification_channel">安全中心警報</string>
+    <string name="trust_notification_content_keys">此版本已使用公鑰簽名</string>
+    <string name="trust_notification_content_selinux">SELinux 未工作在強制模式，您的安全性被削弱了</string>
+    <string name="trust_notification_title_security">安全中心 • 系統安全性</string>
+</resources>

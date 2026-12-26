@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Izlase</string>
+    <string name="album_photos">Fotoattēli</string>
+    <string name="album_reels">Spoles</string>
+    <string name="album_trash">Atkritne</string>
+    <string name="album_videos">Videoklipi</string>
+    <string name="albums_title">Albumi</string>
+    <string name="app_name">Galerija</string>
+    <string name="app_permissions_toast">Lietotāja nepiešķirtie paziņojumi.</string>
+    <string name="categories_title">Kategorijas</string>
+    <string name="double_tap_to_seek_enabled_description">Veiciet dubultskārienu video kreisajā vai labajā pusē, lai izlaistu vai pārsūtītu</string>
+    <string name="double_tap_to_seek_enabled_title">Iespējot meklēšanu ar dubultskārienu</string>
+    <string name="double_tap_to_seek_seconds_description">Sekundes, lai izlaistu, veicot dubultskārienu videoklipā</string>
+    <string name="double_tap_to_seek_seconds_title">Veiciet dubultskārienu, lai meklētu izlaišanas ilgumu</string>
+    <string name="edge_tap_navigation_enable_title">Malas krāna navigācija</string>
+    <string name="edge_tap_navigation_enabled_description">Pieskarieties ekrāna kreisajā vai labajā stūrī, lai pārvietotos starp medijiem</string>
+    <string name="file_action_add_to_favorites">Pievienot favorītiem</string>
+    <string name="file_action_delete_forever">Neatgriezeniski dzēst</string>
+    <string name="file_action_edit">Rediģēt</string>
+    <string name="file_action_empty_trash">Iztukšot atkritni</string>
+    <string name="file_action_information">Informācija</string>
+    <string name="file_action_move_to_trash">Pārvietot uz atkritni</string>
+    <string name="file_action_remove_from_favorites">Noņemt no favorītiem</string>
+    <string name="file_action_restore_from_trash">Atjaunot no atkritnes</string>
+    <string name="file_action_share">Kopīgot</string>
+    <string name="file_action_undo_action">Atsaukt</string>
+    <string name="file_action_use_as">Izmantot kā</string>
+    <string name="general_header">Vispārīgi</string>
+    <string name="hide_native_seek_buttons_description">Video atskaņotāja vadīklās paslēpt atkārtotas un ātras pogas</string>
+    <string name="hide_native_seek_buttons_title">Slēpt vietējās meklēšanas pogas</string>
+    <string name="intent_action_not_supported">Darbība netiek atbalstīta</string>
+    <string name="intent_media_not_found">Media nav atrasts</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Nav pieejams sistēmas kultivators</string>
+    <string name="intent_wallpaper_cannot_be_changed">Tapetes nevar mainīt</string>
+    <string name="library_title">Bibliotēka</string>
+    <string name="manage_media_permission_message">Lai labāk pārvaldītu attēlus un videoklipus, atļaujiet lietotnei pārvaldīt multivides failus</string>
+    <string name="manage_media_permission_title">Pārvaldīt mediju atļauju</string>
+    <string name="media_info_add_description_hint">Pievienot aprakstu</string>
+    <string name="media_info_location_loading_placeholder">Notiek ielāde...</string>
+    <string name="media_info_location_open_with">Atrašanās vietas skatīšana</string>
+    <string name="media_info_unknown">Nezināms</string>
+    <string name="media_info_write_description_failed">Neizdevās mainīt multivides aprakstu</string>
+    <string name="motion_photo_show_photo">Rādīt fotoattēlu</string>
+    <string name="motion_photo_show_video">Rādīt videoklipu</string>
+    <string name="no_media">Nav plašsaziņas līdzekļu</string>
+    <string name="pick_a_media">Multivides izvēle</string>
+    <string name="pick_a_photo">Izvēlieties fotoattēlu</string>
+    <string name="pick_a_video">Izvēlieties videoklipu</string>
+    <string name="picker_done">Gatavs</string>
+    <string name="reels_title">Spoles</string>
+    <string name="remember_video_playback_position_enabled_description">Atsākt videoklipus no pēdējās pārtrauktās pozīcijas</string>
+    <string name="remember_video_playback_position_enabled_title">Atcerieties atminēšanas pozīciju</string>
+    <string name="set_wallpaper">Iestatīt tapeti</string>
+    <string name="set_wallpaper_both">Sākuma un bloķēšanas ekrāns</string>
+    <string name="set_wallpaper_dialog_title">Fona tapetes iestatīšana:</string>
+    <string name="set_wallpaper_home_screen">Sākuma ekrāns</string>
+    <string name="set_wallpaper_label">Fona tapete</string>
+    <string name="set_wallpaper_lock_screen">Bloķēšanas ekrāns</string>
+    <string name="title_activity_settings">Iestatījumi</string>
+    <string name="warning_bin_time_period">Pēc 30 dienām faili tiks neatgriezeniski dzēsti.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d vienums</item>
+        <item quantity="other">%d vienumi</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Vai tiešām vēlaties neatgriezeniski dzēst šo failu?</item>
+        <item quantity="other">Vai tiešām vēlaties neatgriezeniski dzēst %d failus?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Fails ir neatgriezeniski dzēsts</item>
+        <item quantity="other">%d faili ir neatgriezeniski dzēsti</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Fails nevarēja tikt neatgriezeniski izdzēsts</item>
+        <item quantity="other">%d failus nevarēja neatgriezeniski dzēst</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Vai tiešām vēlaties pārvietot vienu failu uz failu?</item>
+        <item quantity="other">Vai tiešām vēlaties pārvietot failus %d?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Fails tika pārvietots uz atkritni</item>
+        <item quantity="other">%d faili tika pārvietoti, lai iznīcinātu</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Fails nevarēja tikt pārvietots uz dzēšanu</item>
+        <item quantity="other">%d failus nevarēja pārvietot uz atkritni</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Vai tiešām vēlaties atjaunot vienu failu no atkritnes?</item>
+        <item quantity="other">Vai tiešām vēlaties atjaunot failu %d?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Fails atjaunots no atkritnes</item>
+        <item quantity="other">%d faili atjaunoti no atkritnes</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Fails nevarēja tikt atjaunots</item>
+        <item quantity="other">%d failus nevarēja atjaunot</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Atlasīts: %d</item>
+        <item quantity="other">Atlasīts: %d</item>
+    </plurals>
+</resources>

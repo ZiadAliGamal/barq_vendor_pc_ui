@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ຜູ້ເບິ່ງ PDF</string>
+    <string name="download">ດາວໂຫຼດ</string>
+    <string name="download_error">ເກີດຂໍ້ຜິດພາດໃນການດາວໂຫຼດໄຟລ໌</string>
+    <string name="download_successful">ດາວໂຫຼດສໍາເລັດແລ້ວ</string>
+    <string name="find_in_page">ຊອກຫາໃນຫນ້າ</string>
+    <string name="open_with">ເປີດດ້ວຍ…</string>
+    <string name="pdf_document">ເອ​ກະ​ສານ PDF</string>
+    <string name="print">ພິມ</string>
+    <string name="share">ແບ່ງປັນ</string>
+</resources>

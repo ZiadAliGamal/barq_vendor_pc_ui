@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">لیوینڈر</string>
+    <string name="bundle1_color_name">کاربن</string>
+    <string name="bundle2_color_name">کاغذ</string>
+    <string name="bundle3_color_name">سورج</string>
+    <string name="default_color_name">کلاسک</string>
+    <string name="fruit1_color_name">پیلا اور سرخ دو رنگ کا جوڑا</string>
+    <string name="fruit2_color_name">سبز اور نارنجی دو رنگوں کا مرکب</string>
+    <string name="fruit3_color_name">نیلا اور سبز دو رنگ کا جوڑا</string>
+    <string name="fruit4_color_name">ہلکا جامنی اور نیلا دو رنگوں کا جوڑا</string>
+    <string name="fruit5_color_name">گلابی اور انڈیگو دو رنگوں کا مرکب</string>
+    <string name="indigo_color_name">گہرا نیلا</string>
+    <string name="iris_color_name">ایرس</string>
+    <string name="jade_color_name">جیڈ</string>
+    <string name="lemongrass_color_name">برہما</string>
+    <string name="moonstone_color_name">مون اسٹون</string>
+    <string name="obsidian_color_name">عبیدین</string>
+    <string name="peony_color_name">پینی</string>
+    <string name="porcelain_color_name">پورسلین</string>
+    <string name="red_color_name">بیری سرخ</string>
+    <string name="wht_color_name">فُل</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vágólap</string>
+    <string name="back">Vissza</string>
+    <string name="clear_all">Az összes törlése</string>
+    <string name="copied">Másolva. Beillesztés a Ctrl+V-vel.</string>
+    <string name="empty_hint">Másolja le a szöveget vagy a képet, és megjelenik itt.</string>
+    <string name="empty_title">Még semmi másolás</string>
+    <string name="history_size">A vágólap előzményeinek mérete</string>
+    <string name="history_size_hint">Az idősebb elemeket eltávolítják, ha a történelem megtelt.</string>
+    <string name="history_size_items">%1$d elem</string>
+    <string name="image">Kép</string>
+    <string name="panel_title">Vágólap</string>
+    <string name="remove">Eltávolítás</string>
+    <string name="settings">Beállítások</string>
+</resources>

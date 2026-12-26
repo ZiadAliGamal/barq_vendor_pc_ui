@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_speed">Shpejtësia e karikimit</string>
+    <string name="keyhandler_name_apps">Aplikacionet</string>
+    <string name="keyhandler_name_input">Hyrja</string>
+    <string name="keyhandler_name_settings">Cilësimet</string>
+</resources>

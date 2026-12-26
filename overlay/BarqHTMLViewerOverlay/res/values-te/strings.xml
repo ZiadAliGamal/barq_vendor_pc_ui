@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">HTML వ్యూయర్</string>
+    <string name="cannot_open_link">ఈ లింక్ ను ఏ యాప్ కూడా తెరవదు.</string>
+</resources>

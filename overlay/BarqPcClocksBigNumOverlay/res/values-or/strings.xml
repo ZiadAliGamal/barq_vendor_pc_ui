@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">ବହୁତ ନମ୍ବର ଡାଏଲ୍</string>
+    <string name="clock_bignum_name">ଅଧିକ ନମ୍ବର</string>
+    <string name="clock_calligraphy_description">ଇଟାଲିକ୍ ସିରିफ ଗଣନ ସଂଖ୍ୟାଗୁଡ଼ିକ</string>
+    <string name="clock_calligraphy_name">କଲିଗ୍ରାଫି</string>
+    <string name="clock_growth_description">Stencil କଟଗୁଡ଼ିକ ସହ ଟାଲ ସଂଖ୍ୟାଗୁଡ଼ିକ</string>
+    <string name="clock_growth_name">ସୁନିଶ୍ଚିତ ଷ୍ଟାଇଲ</string>
+    <string name="clock_inflate_description">ଅନ୍ଲିପିଂ ଡିଜିଟାଲଗୁଡ଼ିକକୁ ୱାଲର କରନ୍ତୁ</string>
+    <string name="clock_inflate_name">ବୋଲ ଷ୍ଟାଇଲ</string>
+    <string name="clock_metro_description">transfer ଲାଇଡରେ ଥିବା ଆଇଟମଗୁଡ଼ିକ ଭାବରେ ଥିବା ଡିକ୍ଟ କରନ୍ତୁ</string>
+    <string name="clock_metro_name">ସାର୍ଟିଫିକେସନ ପରିବହନ</string>
+    <string name="clock_numoverlap_description">ଦୁଇଟି ରଙ୍ଗରେ ଥିବା ଡିଜିଟାଲଗୁଡ଼ିକୁ ବଢ଼ାଯାଉଛି</string>
+    <string name="clock_numoverlap_name">ଓଭାଇପେପ କରିବା</string>
+    <string name="clock_weather_description">ତାରିଖ ଏବଂ ପାଣିପାଗ ସହ ସମୟ</string>
+    <string name="clock_weather_name">ପାଣିପାଗ</string>
+</resources>

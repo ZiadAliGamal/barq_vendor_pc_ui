@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mübadilə buferi</string>
+    <string name="back">Geriyə</string>
+    <string name="clear_all">Hamısını silin</string>
+    <string name="copied">Kopyalayın. Ctrl+V ilə yapışdırın.</string>
+    <string name="empty_hint">Mətn və ya şəkil kopyalayın və burada göstərilir.</string>
+    <string name="empty_title">Hələ heç nə kopyalanmayıb</string>
+    <string name="history_size">clipboard tarixinin ölçüsü</string>
+    <string name="history_size_hint">Tarix dolduqca köhnə əşyalar silinir.</string>
+    <string name="history_size_items">%1$d element</string>
+    <string name="image">Şəkil</string>
+    <string name="panel_title">Mübadilə buferi</string>
+    <string name="remove">Yığışdır</string>
+    <string name="settings">Ayarlar</string>
+</resources>

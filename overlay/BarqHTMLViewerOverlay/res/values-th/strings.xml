@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cannot_open_link">ไม่มีแอปพลิเคชันใดที่สามารถเปิดลิงก์นี้ได้</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Mengunduh...</string>
+    <string name="file_operation_rejected_m3">Tindakan tidak didukung</string>
+    <string name="no_results_m3">Tidak ada hasil yang cocok</string>
+    <string name="sync_error_description_m3">Tidak dapat menyinkronkan</string>
+    <string name="synced_description_m3">Disinkronkan</string>
+    <string name="upload_description_m3">Tersedia untuk menyinkronkan</string>
+    <string name="uploading_description_m3">Mengupload...</string>
+</resources>

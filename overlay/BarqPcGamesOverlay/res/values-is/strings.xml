@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Forritsupplýsingar</string>
+    <string name="action_key_mapper">Lyklaborðskort fyrir leiki</string>
+    <string name="action_play">Spila</string>
+    <string name="action_uninstall">Fjarlægja</string>
+    <string name="app_name">Leikir</string>
+    <string name="cannot_open">%1$s var ekki hægt að opna.</string>
+    <string name="channel_notices">Vistaðar möppur</string>
+    <string name="channel_recording">Skráning á síðustu stundu er í gangi</string>
+    <string name="empty_library">Engir leikir enn. Leikir sem þú setur upp úr Play Store eða í Linux-íláti birtast hér.</string>
+    <string name="empty_search">Enginn leikur „%1$s“.</string>
+    <string name="hint_options">Valkostir</string>
+    <string name="hint_search">Leit</string>
+    <string name="length_minutes">%1$d mín.</string>
+    <string name="length_seconds">%1$d sekúndur</string>
+    <string name="replay_chip_off">Skráning á síðustu stundu</string>
+    <string name="replay_chip_on">Skráning á síðustu stundu</string>
+    <string name="replay_failed">Endurspilun hætt. Kveiktu á henni aftur til að halda upptöku.</string>
+    <string name="replay_length">Lengd</string>
+    <string name="replay_length_capped">Minnisfrjálst í þessari upplausn leyfir allt að %1$s, þannig að endurspilunin heldur %1$s.</string>
+    <string name="replay_length_custom">Önnur lengd (1:30 eða 1,5)</string>
+    <string name="replay_length_min">Mesta endurspilunin er %1$d sekúndur.</string>
+    <string name="replay_length_wrong">Sláðu inn mínútur og sekúndur, eins og 1:30 eða mínútur, eins og 1,5.</string>
+    <string name="replay_max_length">Í þessari upplausn getur spilunin haldið allt að %1$s.</string>
+    <string name="replay_no_encoder">Endurspilun þarf vídeókóða skjákortsins, sem þessi tölva hefur ekki eða hefur slökkt á.</string>
+    <string name="replay_recording_text">Halda síðasta %1$s.</string>
+    <string name="replay_recording_title">Skráning á síðustu stundu er á</string>
+    <string name="replay_resolution">Upplausn</string>
+    <string name="replay_restarted">Endurspilunin byrjaði með nýju stillingunum.</string>
+    <string name="replay_save">Vista upptökuna</string>
+    <string name="replay_save_failed">Ekki tókst að vista endurspilunina. Reyndu aftur.</string>
+    <string name="replay_saved">Endurspilun vistuð í kvikmyndum/endurspilunum.</string>
+    <string name="replay_status_off">Skráning á síðustu stundu er slökkt.</string>
+    <string name="replay_status_recording">Endurspilun er í gangi. Vistaðu hana héðan eða frá tilkynningu hennar.</string>
+    <string name="replay_summary">Heldur síðustu augnablikum skjásins og hljóðinu, tilbúið til að vista í kvikmyndum/endurspilunum.</string>
+    <string name="replay_title">Skráning á síðustu stundu</string>
+    <string name="replay_turn_off">Slökkva</string>
+    <string name="replay_turn_on">Kveikja</string>
+    <string name="resolution_screen">Skjár</string>
+    <string name="search_hint">Heiti leiks</string>
+    <string name="shelf_android">Android-leikir</string>
+    <string name="shelf_linux">Linux-leikir</string>
+</resources>

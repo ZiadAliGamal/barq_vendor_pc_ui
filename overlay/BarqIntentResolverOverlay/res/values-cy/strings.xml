@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exit_button_label">Diystyru</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="screenshot_edit">Golygu</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="state_empty">Gwag</string>
+    <string name="state_off">I ffwrdd</string>
+    <string name="state_on">Ymlaen</string>
+    <string name="switch_role">Newid</string>
+    <string name="whichEditApplicationLabel">Golygu</string>
+    <string name="whichSendApplication">Rhannu</string>
+    <string name="whichSendApplicationLabel">Rhannu</string>
+    <string name="whichSendApplicationNamed">Rhannu trwy %1$s</string>
+    <string name="whichSendToApplicationLabel">Anfon</string>
+    <string name="whichViewApplication">Agor gyda</string>
+    <string name="whichViewApplicationLabel">Agor</string>
+    <string name="whichViewApplicationNamed">Agor gyda %1$s</string>
+</resources>

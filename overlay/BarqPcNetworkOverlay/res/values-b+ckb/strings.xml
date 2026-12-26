@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_history">مێژوو</string>
+    <string name="activity_now">ئێستا</string>
+    <string name="app_name">بەڕێوەبەری تۆڕ</string>
+    <string name="back">گەڕانەوە</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="column_destination">شوێنی مەبەست</string>
+    <string name="column_received">وەرگیراو:</string>
+    <string name="column_sent">نێردراو:</string>
+    <string name="domain_remove">لابردنی بلۆک</string>
+    <string name="group_contacts">بیرگەی ناوەکان</string>
+    <string name="group_phone">ڕاژەکانی تەلەفۆن</string>
+    <string name="group_shell">شێڵ (Shell)</string>
+    <string name="group_system">سیستمی ئەندرۆید</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="search_apps">گەڕان لە بەرنامەکان</string>
+    <string name="section_all_apps">هەموو بەرنامەکان</string>
+    <string name="section_restrictions">سنووردارکارییەکان</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="short_background">پشتەوە</string>
+    <string name="short_mobile">داتای مۆبایل</string>
+    <string name="stat_download">داگرتن</string>
+    <string name="stat_restricted">سنووردارکراو</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="summary_limited">دیاریکراو</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="tab_activity">چالاکی</string>
+    <string name="tab_apps">بەرنامەکان</string>
+</resources>

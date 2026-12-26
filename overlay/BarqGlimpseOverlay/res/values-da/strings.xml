@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Favoritter</string>
+    <string name="album_photos">Fotos</string>
+    <string name="album_reels">Hjul</string>
+    <string name="album_trash">Papirkurv</string>
+    <string name="album_videos">Videoer</string>
+    <string name="albums_title">Album</string>
+    <string name="app_name">Galleri</string>
+    <string name="app_permissions_toast">Tilladelser ikke tillads af brugeren.</string>
+    <string name="categories_title">Kategorier</string>
+    <string name="double_tap_to_seek_enabled_description">Dobbelttryk på videoens venstre eller højre side for at springe frem eller tilbage</string>
+    <string name="double_tap_to_seek_enabled_title">Aktivér dobbelttryk for at søge</string>
+    <string name="double_tap_to_seek_seconds_description">Sekunder, der springer over, når videoen fordobles</string>
+    <string name="double_tap_to_seek_seconds_title">Dobbelttryk for at søge springe varighed</string>
+    <string name="edge_tap_navigation_enable_title">Tryk på kanten</string>
+    <string name="edge_tap_navigation_enabled_description">Tryk på skærmens venstre eller højre kant for at navigere mellem medier</string>
+    <string name="file_action_add_to_favorites">Tilføj til favoritter</string>
+    <string name="file_action_delete_forever">Slet for evigt</string>
+    <string name="file_action_edit">Rediger</string>
+    <string name="file_action_empty_trash">Tøm papirkurv</string>
+    <string name="file_action_information">Oplysninger</string>
+    <string name="file_action_move_to_trash">Flyt til papirkurv</string>
+    <string name="file_action_remove_from_favorites">Fjern fra favoritter</string>
+    <string name="file_action_restore_from_trash">Gendan fra papirkurven</string>
+    <string name="file_action_share">Del</string>
+    <string name="file_action_undo_action">Fortryd</string>
+    <string name="file_action_use_as">Brug som</string>
+    <string name="general_header">Generelt</string>
+    <string name="hide_native_seek_buttons_description">Skjul spole- og spoleknapper fra videoafspillerens kontroller</string>
+    <string name="hide_native_seek_buttons_title">Skjul indfødte søgeknapper</string>
+    <string name="intent_action_not_supported">Denne handling understøttes ikke</string>
+    <string name="intent_media_not_found">Medierne er ikke fundet</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Ingen systemsplinter er tilgængelig</string>
+    <string name="intent_wallpaper_cannot_be_changed">Baggrunden kan ikke ændres</string>
+    <string name="library_title">Samling</string>
+    <string name="manage_media_permission_message">Giv appen mulighed for at administrere dine mediefiler for bedre at administrere dine billeder og videoer</string>
+    <string name="manage_media_permission_title">Administrer medietilladelse</string>
+    <string name="media_info_add_description_hint">Tilføj en beskrivelse</string>
+    <string name="media_info_location_loading_placeholder">Indlæser…</string>
+    <string name="media_info_location_open_with">Se placeringen med</string>
+    <string name="media_info_unknown">Ukendt</string>
+    <string name="media_info_write_description_failed">Det lykkedes ikke at ændre mediebeskrivelsen</string>
+    <string name="motion_photo_show_photo">Vis billede</string>
+    <string name="motion_photo_show_video">Vis video</string>
+    <string name="no_media">Ingen medier</string>
+    <string name="pick_a_media">Vælg et medie</string>
+    <string name="pick_a_photo">Vælg et billede</string>
+    <string name="pick_a_video">Vælg en video</string>
+    <string name="picker_done">Udfør</string>
+    <string name="reels_title">Hjul</string>
+    <string name="remember_video_playback_position_enabled_description">Genoptag videoer fra den sidst stoppede position</string>
+    <string name="remember_video_playback_position_enabled_title">Husk afspilningsposition</string>
+    <string name="set_wallpaper">Angiv baggrund</string>
+    <string name="set_wallpaper_both">Skærm til start og lås</string>
+    <string name="set_wallpaper_dialog_title">Angiv som baggrund på</string>
+    <string name="set_wallpaper_home_screen">Startskærm</string>
+    <string name="set_wallpaper_label">Baggrund</string>
+    <string name="set_wallpaper_lock_screen">Låseskærm</string>
+    <string name="title_activity_settings">Indstillinger</string>
+    <string name="warning_bin_time_period">Filerne slettes permanent efter 30 dage.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d element</item>
+        <item quantity="other">%d elementer</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Er du sikker på, at du vil slette denne fil permanent?</item>
+        <item quantity="other">Vil du virkelig slette %d filer permanent?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Filen er slettet permanent</item>
+        <item quantity="other">%d filer slettes permanent</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Filen kunne ikke slettes permanent</item>
+        <item quantity="other">%d-filer kunne ikke slettes permanent</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Vil du virkelig flytte en fil til papirkurven?</item>
+        <item quantity="other">Vil du virkelig flytte %d filer til papirkurven?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Filen er flyttet til papirkurven</item>
+        <item quantity="other">%d filer er flyttet til papirkurven</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Filen kunne ikke flyttes til affald</item>
+        <item quantity="other">%d-filer kunne ikke flyttes til papirkurven</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Vil du virkelig gendanne en fil fra papirkurven?</item>
+        <item quantity="other">Vil du virkelig gendanne %d filer fra papirkurven?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Filen er gendannet fra papirkurven</item>
+        <item quantity="other">%d filer gendannes fra papirkurven</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Filen kunne ikke gendannes fra papirkurven</item>
+        <item quantity="other">%d-filer kunne ikke gendannes fra papirkurven</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d er valgt</item>
+        <item quantity="other">%d er valgt</item>
+    </plurals>
+</resources>

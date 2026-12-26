@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Boolean-arvo.</string>
+    <string name="any_int_type_description">Yksilöllinen arvo.</string>
+    <string name="any_string_type_description">Merkkijonoarvo.</string>
+    <string name="display_id_type_description">Järjestelmän näyttötunniste (voi olla sisäinen tai ulkoinen kokoonpanon perusteella).</string>
+    <string name="installed_package_name_type_description">Mikä tahansa laitteeseen asennettu paketti.</string>
+    <string name="int_in_range_type_description_between">Tietyllä alueella %1$d, %2$d, ja vaiheessa %3$d.</string>
+    <string name="int_in_range_type_description_from">Korkeus on suurempi tai yhtä suuri kuin %1$d ja askel %2$d.</string>
+    <string name="int_in_range_type_description_to">Enintään %1$d, askel %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Tiivistetty</string>
+    <string name="mtrl_button_expanded_content_description">Laajennettu</string>
+    <string name="mtrl_button_overflow_icon_content_description">Ylivuotovalikko</string>
+    <string name="nav_rail_collapsed_a11y_label">Tiivistetty</string>
+    <string name="nav_rail_expanded_a11y_label">Laajennettu</string>
+    <string name="radio_info_carrier_id_label">Lentoyhtiön tunnus:</string>
+    <string name="settingslib_action_label_pause">keskeytä</string>
+    <string name="settingslib_action_label_resume">jatka</string>
+    <string name="settingslib_illustration_content_description">Animaatio</string>
+    <string name="sim_slot_id_type_description">Voimassa oleva SIM-korttipaikkatunnus.</string>
+    <string name="subscription_id_type_description">Voimassa oleva tilaustunnus.</string>
+    <string name="telephony_attribution_tag">Puhelin</string>
+    <string name="time_duration_type_description">Aikajakso, joka vastaa sekunnin tarkkuutta.</string>
+    <string name="time_of_day_type_description">Vuorokausi määritellään HH:mm:n mukaisessa muodossa.</string>
+    <string name="wifi_ssid_type_description">Wi-Fi-verkon SSID.</string>
+</resources>

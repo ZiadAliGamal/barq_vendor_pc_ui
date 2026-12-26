@@ -1,6 +1,14 @@
 --- a/dlls/comctl32/listview.c
 +++ b/dlls/comctl32/listview.c
-@@ -5223,6 +5223,8 @@
+@@ -293,6 +293,7 @@
+   /* colors */
+   HBRUSH hBkBrush;
+   COLORREF clrBk;
++  BOOL bWindowBk;		/* the background has the color of windows, and changes with it */
+   COLORREF clrText;
+   COLORREF clrTextBk;
+   HBITMAP hBkBitmap;
+@@ -5223,6 +5224,8 @@
              ERR("Failed to create DC for backbuffer\n");
              return;
          }
@@ -9,6 +17,26 @@
          hbmp = CreateCompatibleBitmap(hdcOrig, infoPtr->rcList.right,
                                        infoPtr->rcList.bottom);
          if (!hbmp) {
+@@ -8081,6 +8084,7 @@
+ {
+     TRACE("color %lx\n", color);
+ 
++    infoPtr->bWindowBk = color == comctl32_color.clrWindow;
+     if(infoPtr->clrBk != color) {
+ 	if (infoPtr->clrBk != CLR_NONE) DeleteObject(infoPtr->hBkBrush);
+ 	infoPtr->clrBk = color;
+@@ -11916,6 +11920,11 @@
+ 
+   case WM_SYSCOLORCHANGE:
+     COMCTL32_RefreshSysColors();
++    if (infoPtr->bWindowBk)
++    {
++        LISTVIEW_SetBkColor(infoPtr, comctl32_color.clrWindow);
++        InvalidateRect(infoPtr->hwndSelf, NULL, TRUE);
++    }
+     return 0;
+ 
+ /*	case WM_TIMER: */
 --- a/dlls/comctl32/tab.c
 +++ b/dlls/comctl32/tab.c
 @@ -1698,6 +1698,8 @@
@@ -100,6 +128,22 @@
  @ stdcall CreateDCA(str str str ptr)
  @ stdcall CreateDCW(wstr wstr wstr ptr)
  @ stdcall CreateDIBPatternBrush(long long)
+@@ -121,6 +121,7 @@
+ @ stdcall D3DKMTEnumAdapters(ptr) win32u.NtGdiDdDDIEnumAdapters
+ @ stdcall D3DKMTEnumAdapters2(ptr) win32u.NtGdiDdDDIEnumAdapters2
+ @ stdcall D3DKMTEscape(ptr) win32u.NtGdiDdDDIEscape
++@ stdcall D3DKMTGetProcessSchedulingPriorityClass(long ptr)
+ @ stdcall D3DKMTOpenAdapterFromDeviceName(ptr) win32u.NtGdiDdDDIOpenAdapterFromDeviceName
+ @ stdcall D3DKMTOpenAdapterFromGdiDisplayName(ptr)
+ @ stdcall D3DKMTOpenAdapterFromHdc(ptr) win32u.NtGdiDdDDIOpenAdapterFromHdc
+@@ -143,6 +144,7 @@
+ @ stdcall D3DKMTQueryVideoMemoryInfo(ptr) win32u.NtGdiDdDDIQueryVideoMemoryInfo
+ @ stdcall D3DKMTReleaseKeyedMutex(ptr) win32u.NtGdiDdDDIReleaseKeyedMutex
+ @ stdcall D3DKMTReleaseKeyedMutex2(ptr) win32u.NtGdiDdDDIReleaseKeyedMutex2
++@ stdcall D3DKMTSetProcessSchedulingPriorityClass(long long)
+ @ stdcall D3DKMTSetQueuedLimit(ptr) win32u.NtGdiDdDDISetQueuedLimit
+ @ stdcall D3DKMTSetVidPnSourceOwner(ptr) win32u.NtGdiDdDDISetVidPnSourceOwner
+ @ stdcall D3DKMTShareObjects(long ptr ptr long ptr) win32u.NtGdiDdDDIShareObjects
 --- a/dlls/gdi32/objects.c
 +++ b/dlls/gdi32/objects.c
 @@ -348,6 +348,12 @@
@@ -115,6 +159,36 @@
          break;
      case NTGDI_OBJ_REGION:
          ret = ULongToHandle(SelectClipRgn( hdc, obj ));
+@@ -898,6 +904,29 @@
+ }
+ 
+ /***********************************************************************
++ *           D3DKMTSetProcessSchedulingPriorityClass    (GDI32.@)
++ *
++ * How urgent the graphics card takes a program: the card's own driver decides that here. Programs
++ * such as OBS Studio ended because this was missing.
++ */
++NTSTATUS WINAPI D3DKMTSetProcessSchedulingPriorityClass( HANDLE process, UINT priority )
++{
++    TRACE("(%p %u)\n", process, priority);
++    return STATUS_SUCCESS;
++}
++
++/***********************************************************************
++ *           D3DKMTGetProcessSchedulingPriorityClass    (GDI32.@)
++ */
++NTSTATUS WINAPI D3DKMTGetProcessSchedulingPriorityClass( HANDLE process, UINT *priority )
++{
++    TRACE("(%p %p)\n", process, priority);
++    if (!priority) return STATUS_INVALID_PARAMETER;
++    *priority = 2;  /* normal */
++    return STATUS_SUCCESS;
++}
++
++/***********************************************************************
+  *           SetObjectOwner    (GDI32.@)
+  */
+ void WINAPI SetObjectOwner( HGDIOBJ handle, HANDLE owner )
 --- a/dlls/gdi32/text.c
 +++ b/dlls/gdi32/text.c
 @@ -971,9 +971,12 @@
@@ -174,6 +248,100 @@
  
      switch (format)
      {
+--- a/dlls/uxtheme/system.c
++++ b/dlls/uxtheme/system.c
+@@ -130,6 +130,17 @@
+   return dwRet;
+ }
+ 
++/* Tells when the settings of the theme in the registry change. */
++static HANDLE theme_changed;
++static HKEY theme_manager;
++
++static void UXTHEME_WatchTheme(void)
++{
++    if (!theme_changed && !(theme_changed = CreateEventW(NULL, FALSE, FALSE, NULL))) return;
++    if (!theme_manager && RegOpenKeyExW(HKEY_CURRENT_USER, szThemeManager, 0, KEY_NOTIFY, &theme_manager)) return;
++    RegNotifyChangeKeyValue(theme_manager, FALSE, REG_NOTIFY_CHANGE_LAST_SET, theme_changed, TRUE);
++}
++
+ /***********************************************************************
+  *      UXTHEME_LoadTheme
+  *
+@@ -510,6 +521,7 @@
+     atSubIdList          = GlobalAddAtomW(L"ux_subidlst");
+     atDialogThemeEnabled = GlobalAddAtomW(L"ux_dialogtheme");
+ 
++    UXTHEME_WatchTheme();
+     UXTHEME_LoadTheme();
+     ThemeHooksInstall();
+ }
+@@ -518,6 +530,8 @@
+ {
+     ThemeHooksRemove();
+     MSSTYLES_SetActiveTheme(NULL, FALSE);
++    if (theme_manager) RegCloseKey(theme_manager);
++    if (theme_changed) CloseHandle(theme_changed);
+ 
+     GlobalDeleteAtom(atWindowTheme);
+     GlobalDeleteAtom(atSubAppName);
+@@ -631,6 +645,13 @@
+     if(flags)
+         FIXME("unhandled flags: %lx\n", flags);
+ 
++    /* Another process chose a theme: this one draws with it as well. */
++    if (theme_changed && !WaitForSingleObject(theme_changed, 0))
++    {
++        UXTHEME_WatchTheme();
++        UXTHEME_LoadTheme();
++    }
++
+     if(bThemeActive)
+     {
+         pszAppName = UXTHEME_GetWindowProperty(hwnd, atSubAppName, szAppBuff, ARRAY_SIZE(szAppBuff));
+--- a/dlls/win32u/message.c
++++ b/dlls/win32u/message.c
+@@ -3040,6 +3040,7 @@
+             continue;
+         case MSG_OTHER_PROCESS:
+             info.flags = ISMEX_SEND;
++            if (info.msg.message == WM_SYSCOLORCHANGE) reload_sys_colors();
+             /* unpack_message may have to reallocate */
+             if (buffer == buffer_init)
+             {
+--- a/dlls/win32u/sysparams.c
++++ b/dlls/win32u/sysparams.c
+@@ -7300,6 +7300,20 @@
+     return time;
+ }
+ 
++/* Another process changed the colors. A program may have kept a brush or pen from before, so they
++ * stay valid; the next one that asks gets a new one. */
++void reload_sys_colors(void)
++{
++    UINT i;
++
++    for (i = 0; i < ARRAY_SIZE( system_colors ); i++)
++    {
++        system_colors[i].hdr.loaded = FALSE;
++        InterlockedExchangePointer( (void **)&system_colors[i].brush, 0 );
++        InterlockedExchangePointer( (void **)&system_colors[i].pen, 0 );
++    }
++}
++
+ /*************************************************************************
+  *	     NtUserSetSysColors    (win32u.@)
+  */
+--- a/dlls/win32u/win32u_private.h
++++ b/dlls/win32u/win32u_private.h
+@@ -160,6 +160,7 @@
+ extern RECT get_primary_monitor_rect( UINT dpi );
+ extern DWORD get_process_layout(void);
+ extern COLORREF get_sys_color( int index );
++extern void reload_sys_colors(void);
+ extern HBRUSH get_sys_color_brush( unsigned int index );
+ extern HPEN get_sys_color_pen( unsigned int index );
+ extern UINT get_system_dpi(void);
 --- a/dlls/win32u/window.c
 +++ b/dlls/win32u/window.c
 @@ -3636,6 +3636,8 @@

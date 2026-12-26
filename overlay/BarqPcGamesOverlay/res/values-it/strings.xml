@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Informazioni app</string>
+    <string name="action_key_mapper">Mappatura tastiera per i giochi</string>
+    <string name="action_play">Riproduci</string>
+    <string name="action_uninstall">Disinstalla</string>
+    <string name="app_name">Giochi</string>
+    <string name="cannot_open">Impossibile aprire %1$s.</string>
+    <string name="channel_notices">Registrazione salvata</string>
+    <string name="channel_recording">Registrazione degli ultimi momenti in esecuzione</string>
+    <string name="empty_library">Ancora nessun gioco. I giochi che installi dal Play Store o in un contenitore Linux vengono visualizzati qui.</string>
+    <string name="empty_search">Nessun gioco corrisponde a \"%1$s\".</string>
+    <string name="hint_options">Opzioni</string>
+    <string name="hint_search">Cerca</string>
+    <string name="length_seconds">%1$d secondi</string>
+    <string name="replay_chip_off">Registrazione degli ultimi momenti disattivati</string>
+    <string name="replay_chip_on">Registrazione degli ultimi momenti attiva</string>
+    <string name="replay_failed">Replay interrotto. Attivalo di nuovo per continuare a registrare.</string>
+    <string name="replay_length">Durata</string>
+    <string name="replay_length_capped">La memoria libera a questa risoluzione consente fino a %1$s, quindi il replay mantiene %1$s.</string>
+    <string name="replay_length_custom">Altre lunghezze (1:30 o 1,5)</string>
+    <string name="replay_length_min">Il replay più corto è di %1$d secondi.</string>
+    <string name="replay_length_wrong">Digita minuti e secondi, come 1:30 o minuti, come 1,5.</string>
+    <string name="replay_max_length">A questa risoluzione, il replay può contenere fino a %1$s.</string>
+    <string name="replay_no_encoder">Il replay richiede il codificatore video della scheda grafica, che questo PC non ha o ha disattivato.</string>
+    <string name="replay_recording_text">Mantieni l\'ultimo %1$s.</string>
+    <string name="replay_recording_title">Registrazione degli ultimi istanti attiva</string>
+    <string name="replay_resolution">Risoluzione</string>
+    <string name="replay_restarted">Il replay è iniziato con le nuove impostazioni.</string>
+    <string name="replay_save">Salva la registrazione</string>
+    <string name="replay_save_failed">Impossibile salvare il replay. Riprova.</string>
+    <string name="replay_saved">Riproduci salvati in Film/Riproduzioni.</string>
+    <string name="replay_status_off">La registrazione degli ultimi momenti è disattivata.</string>
+    <string name="replay_status_recording">Replay attivo. Salvalo da qui o dalla relativa notifica.</string>
+    <string name="replay_summary">Mantieni gli ultimi istanti dello schermo e del suono, pronti per essere salvati in Film/Riproduzioni.</string>
+    <string name="replay_title">Registrazione degli ultimi momenti</string>
+    <string name="replay_turn_off">Disattiva</string>
+    <string name="replay_turn_on">Attiva</string>
+    <string name="resolution_screen">Schermo</string>
+    <string name="search_hint">Nome del gioco</string>
+    <string name="shelf_android">Giochi Android</string>
+    <string name="shelf_linux">Giochi Linux</string>
+</resources>

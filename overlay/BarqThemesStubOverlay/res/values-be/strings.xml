@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Лаванда</string>
+    <string name="bundle1_color_name">Вугляводы</string>
+    <string name="bundle2_color_name">Папера</string>
+    <string name="bundle3_color_name">Сонца</string>
+    <string name="default_color_name">Класічная</string>
+    <string name="fruit1_color_name">Жоўты і чырвоны двухколерныя палітры</string>
+    <string name="fruit2_color_name">Зялёна-аранжавая двухколерная палітра</string>
+    <string name="fruit3_color_name">Сіні і зялёны двухколерныя палітры</string>
+    <string name="fruit4_color_name">Светла-фіялетавы і сіні двухколерны палітры</string>
+    <string name="fruit5_color_name">Ружовы і індыга двухколернай палітры</string>
+    <string name="indigo_color_name">Індыга</string>
+    <string name="iris_color_name">Ірыс</string>
+    <string name="jade_color_name">Джэйд</string>
+    <string name="lemongrass_color_name">ліманад</string>
+    <string name="moonstone_color_name">Месяцовы камень</string>
+    <string name="obsidian_color_name">Абсідыян</string>
+    <string name="peony_color_name">Пені</string>
+    <string name="porcelain_color_name">фарфор</string>
+    <string name="red_color_name">Чырвонаармейская</string>
+    <string name="wht_color_name">Фог</string>
+</resources>

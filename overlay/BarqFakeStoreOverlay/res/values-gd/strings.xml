@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Barrachd roghainnean</string>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="app_install_permission_allowed">Ceadaich</string>
+    <string name="app_install_refuse_permission_remind_sub">’S urrainn dhut ceadan staid an údaráis atharrachadh aig aon àm ann na roghainnean microG Service.</string>
+    <string name="call_notification_answer_action">Freagairt</string>
+    <string name="call_notification_decline_action">Diùlt</string>
+    <string name="default_error_message">Ion-chur mì-dhligheach</string>
+    <string name="default_popup_window_title">Uinneag Pop- suas</string>
+    <string name="download_notification_tips">’Ga luchdadh a-nuas…</string>
+    <string name="in_progress">’Ga luchdadh a-nuas</string>
+    <string name="indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="list_item_see_all">Seall na h-uile</string>
+    <string name="list_no_item_none">Chan eil gin</string>
+    <string name="mtrl_picker_cancel">Sguir dheth</string>
+    <string name="mtrl_picker_save">Sàbhail</string>
+    <string name="not_selected">Cha deach gin a thaghadh</string>
+    <string name="not_set">Cha deach a shuidheachadh</string>
+    <string name="off">Dheth</string>
+    <string name="on">Air</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="search_menu_title">Lorg</string>
+    <string name="selected">_Tagh</string>
+    <string name="switch_role">Gearr leum</string>
+    <string name="template_percent">%1$d faoin gcéad.</string>
+    <string name="vending_overview_row_action_install">Stàlaich</string>
+    <string name="vending_overview_row_action_uninstall">Christchurch</string>
+    <string name="vending_overview_row_action_update">Ùraich</string>
+</resources>

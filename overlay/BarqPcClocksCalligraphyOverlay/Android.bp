@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcClocksCalligraphyOverlay",
+    product_specific: true,
+}

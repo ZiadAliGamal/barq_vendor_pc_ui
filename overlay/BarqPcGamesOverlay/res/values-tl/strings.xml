@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Impormasyon ng app</string>
+    <string name="action_key_mapper">Keyboard na paggawa ng mapa para sa mga laro</string>
+    <string name="action_play">I-play</string>
+    <string name="action_uninstall">I-uninstall</string>
+    <string name="app_name">Mga Laro</string>
+    <string name="cannot_open">Hindi mabuksan ang %1$s.</string>
+    <string name="channel_notices">Na-save na mga recording</string>
+    <string name="channel_recording">Tumatakbo ang pag-record ng mga huling sandali</string>
+    <string name="empty_library">Wala pang mga laro. Palarong naka-install ka mula sa Play Store o sa isang Linux container na makikita dito.</string>
+    <string name="empty_search">Walang tugma sa laro \" %1$s \".</string>
+    <string name="hint_options">Mga Opsyon</string>
+    <string name="hint_search">Maghanap</string>
+    <string name="length_minutes">%1$d na min</string>
+    <string name="length_seconds">%1$d na segundo</string>
+    <string name="replay_chip_off">Nagre-record ng mga huling sandali ng pag-off</string>
+    <string name="replay_chip_on">Nagre-record ng mga huling sandali</string>
+    <string name="replay_failed">Ihinto ang pag-replay. I-on ulit para panatilihin ang pagrerekord.</string>
+    <string name="replay_length">Gaano Katagal</string>
+    <string name="replay_length_capped">Nagbibigay-daan sa %1$s ang memoryang malaya sa resolusyong ito, kaya napananatili ng replay ang %1$s .</string>
+    <string name="replay_length_custom">Iba pang haba (1:30 o 1,5)</string>
+    <string name="replay_length_min">Ang pinakamaikling replay ay %1$d.</string>
+    <string name="replay_length_wrong">I-type ang mga minuto at segundo, tulad ng 1:30, o minuto, tulad ng 1,5.</string>
+    <string name="replay_max_length">Sa resolusyong ito, ang pag-replay ay maaaring tumagal hanggang %1$s.</string>
+    <string name="replay_no_encoder">Kailangan ng pag-replay ng graphics card, na hindi taglay o na-off ng PC na ito.</string>
+    <string name="replay_recording_text">Pinananatili ang huling %1$s.</string>
+    <string name="replay_recording_title">Naka-on ang pag-record ng mga huling sandali</string>
+    <string name="replay_restarted">Nagsimula ang pag-replay sa mga bagong setting.</string>
+    <string name="replay_save">I-save ang recording</string>
+    <string name="replay_save_failed">Hindi ma-save ang replay. Subukan ulit.</string>
+    <string name="replay_saved">Nag-replay ng naka-save sa Mga Pelikula/Replay.</string>
+    <string name="replay_status_off">Naka-off ang pag-record ng mga huling sandali.</string>
+    <string name="replay_status_recording">Naka-on ang pag-replay. I-save ito mula rito o mula sa notification nito.</string>
+    <string name="replay_summary">Pinananatili ang mga huling sandali ng screen at tunog, handang mag-save sa mga Pelikula/Replay.</string>
+    <string name="replay_title">Pag-record ng mga huling sandali</string>
+    <string name="replay_turn_off">I-off</string>
+    <string name="replay_turn_on">I-on</string>
+    <string name="search_hint">Pangalan ng Game</string>
+    <string name="shelf_android">Mga Android game</string>
+    <string name="shelf_linux">Mga laro ng Linux</string>
+    <string name="source_linux">Linux, %1$s.</string>
+</resources>

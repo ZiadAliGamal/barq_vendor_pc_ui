@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">অ্যাক্সেস অধিকার</string>
+    <string name="action_back">ফিরুন</string>
+    <string name="action_cancel">বাতিল করুন</string>
+    <string name="action_copy">কপি করুন</string>
+    <string name="action_disconnect">ডিসকানেক্ট করুন</string>
+    <string name="action_save">সেভ করুন</string>
+    <string name="app_name">রিমোট ডেস্কটপ</string>
+    <string name="channel_connected">দূরবর্তী ডেস্কটপ সংযোগ</string>
+    <string name="channel_listening">দূরবর্তী ডেস্কটপ চালু আছে</string>
+    <string name="client_unknown">অজানা ঠিকানা</string>
+    <string name="client_user">%1$s হিসাবে</string>
+    <string name="clients_none">কেউ জড়িত নেই।</string>
+    <string name="clients_title">এখন কানেক্ট করা হয়েছে</string>
+    <string name="connect_no_network">এই কম্পিউটারটি কোনও নেটওয়ার্কের সাথে সংযুক্ত নেই।</string>
+    <string name="connect_text">অন্য কম্পিউটারে রিমোট ডেস্কটপ অ্যাপে, এই ঠিকানাগুলির মধ্যে একটি, তারপরে ব্যবহারকারী এবং পাসওয়ার্ড নীচে টাইপ করুন।</string>
+    <string name="connect_title">কিভাবে কানেক্ট করবেন</string>
+    <string name="label_address">ঠিকানা</string>
+    <string name="label_password">পাসওয়ার্ড</string>
+    <string name="label_password_again">আবার পাসওয়ার্ড</string>
+    <string name="label_port">পোর্ট</string>
+    <string name="label_user">ব্যবহারকারী</string>
+    <string name="notification_connected">দূর থেকে কেউ এই কম্পিউটার ব্যবহার করছে</string>
+    <string name="notification_no_network">একটি নেটওয়ার্কের জন্য অপেক্ষা করুন</string>
+    <string name="notification_on">দূরবর্তী ডেস্কটপ চালু আছে</string>
+    <string name="notification_on_text">%1$s এতে কানেক্ট করুন</string>
+    <string name="password_not_set">সেট করা নেই। রিমোট ডেস্কটপ চালু করতে একটি সেট করুন।</string>
+    <string name="password_set">সেট করুন</string>
+    <string name="password_text">কমপক্ষে %1$d অক্ষর ব্যবহার করুন। এই পাসওয়ার্ড ও ঠিকানাযুক্ত যে কেউ এই কম্পিউটার ব্যবহার করতে পারবেন।</string>
+    <string name="password_title">দূরবর্তী অ্যাক্সেসের জন্য পাসওয়ার্ড</string>
+    <string name="password_yours">দূরবর্তী অ্যাক্সেসের জন্য আপনি যে সেট করেছেন</string>
+    <string name="status_connected">এখন কারো সাথে কানেক্ট করা আছে।</string>
+    <string name="status_failed">চালু করা যায়নি। অন্য পোর্ট চেষ্টা করুন।</string>
+    <string name="status_listening">অন। একটি সংযোগের জন্য অপেক্ষা করুন।</string>
+    <string name="status_off">অন্যান্য কম্পিউটার কানেক্ট করতে পারবে না।</string>
+    <string name="status_starting">চালু করা হচ্ছে…</string>
+    <string name="switch_title">রিমোট ডেস্কটপ</string>
+</resources>

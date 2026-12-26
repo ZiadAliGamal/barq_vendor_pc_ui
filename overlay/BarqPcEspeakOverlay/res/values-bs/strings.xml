@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Ugrađeni glasovi</string>
+    <string name="current_tts_locale">Zadani glas</string>
+    <string name="engine_settings">eSpeak TTS postavke</string>
+    <string name="error_message">Žao nam je, eSpeak nije počelo.</string>
+    <string name="installing_voice_data">Instaliranje podataka glasa…</string>
+    <string name="loading">Učitavanje, sačekaj…</string>
+    <string name="sample_text">Ovo je uzorak teksta koji se govori u %s</string>
+    <string name="set_default_message">eSpeak nije postavljeno kao podrazumevani uređaj za govor.</string>
+    <string name="setting_default_pitch">Visina glasa</string>
+    <string name="setting_default_rate">Brzina govora</string>
+    <string name="tts_settings">Opšte postavke TTS-a</string>
+    <string name="tts_settings_label">eSpeak TTS postavke</string>
+    <string name="voice_data_failed_message">eSpeak nije uspio instalirati glasovne podatke. Molimo provjerite svoju SD karticu.</string>
+</resources>

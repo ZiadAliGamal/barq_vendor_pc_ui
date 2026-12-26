@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Ovozlar oʻrnatildi</string>
+    <string name="current_tts_locale">Ovoz balandligi</string>
+    <string name="engine_settings">eSpeak TTS sozlamalari</string>
+    <string name="error_message">Kechirasiz, eSpeak boshlanmadi.</string>
+    <string name="installing_voice_data">Ovozli maʼlumotlarni oʻrnatish…</string>
+    <string name="loading">Yuk tashish, iltimos, kuting</string>
+    <string name="sample_text">%s tilida soʻzlashuvchi matn namunasi</string>
+    <string name="set_default_message">eSpeak standart matnli nutq mexanizmi sifatida oʻrnatilmagan.</string>
+    <string name="setting_default_pitch">Ohang</string>
+    <string name="setting_default_rate">Nutq tezligi</string>
+    <string name="tts_settings">Umumiy TTS sozlamalari</string>
+    <string name="tts_settings_label">eSpeak TTS sozlamalari</string>
+    <string name="voice_data_failed_message">eSpeak ovozli maʼlumotlarni oʻrnatmadi. Iltimos, SD-kartangizni tekshiring.</string>
+</resources>

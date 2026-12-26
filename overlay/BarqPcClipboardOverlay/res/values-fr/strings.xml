@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Presse-papiers</string>
+    <string name="back">Retour</string>
+    <string name="clear_all">Tout effacer</string>
+    <string name="copied">Copié. Collez-le avec Ctrl+V.</string>
+    <string name="empty_hint">Copier un texte ou une image et l\'afficher ici.</string>
+    <string name="empty_title">Aucune copie pour le moment</string>
+    <string name="history_size">Taille de l\'historique du presse-papiers</string>
+    <string name="history_size_hint">Les anciens éléments sont supprimés lorsque l\'historique est rempli.</string>
+    <string name="history_size_items">%1$d éléments</string>
+    <string name="panel_title">Presse-papiers</string>
+    <string name="remove">Supprimer</string>
+    <string name="settings">Paramètres</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Привремена меморија</string>
+    <string name="back">Назад</string>
+    <string name="clear_all">Избриши ги сите</string>
+    <string name="copied">Копирано. Залепете го со Ctrl+V.</string>
+    <string name="empty_hint">Копирајте текст или слика и се појавува тука.</string>
+    <string name="empty_title">Сеуште ништо не е копирано</string>
+    <string name="history_size">Големина на историјата на таблата</string>
+    <string name="history_size_hint">Постарите предмети се отстрануваат кога историјата е полна.</string>
+    <string name="history_size_items">%1$d ставки</string>
+    <string name="image">Слика</string>
+    <string name="panel_title">Привремена меморија</string>
+    <string name="remove">Отстрани</string>
+    <string name="settings">Поставки</string>
+</resources>

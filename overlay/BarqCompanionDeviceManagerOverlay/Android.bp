@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqCompanionDeviceManagerOverlay",
+    product_specific: true,
+}

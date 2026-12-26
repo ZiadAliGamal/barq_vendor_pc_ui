@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">剪貼簿</string>
+    <string name="back">返回</string>
+    <string name="clear_all">全部清空</string>
+    <string name="copied">已複製，按 Ctrl+V 貼上。</string>
+    <string name="empty_hint">複製文字或圖片後，內容會顯示在這裡。</string>
+    <string name="empty_title">尚未複製任何內容</string>
+    <string name="history_size">歷史記錄上限</string>
+    <string name="history_size_hint">歷史記錄已滿時，會自動移除最早的專案。</string>
+    <string name="history_size_items">%1$d 項</string>
+    <string name="image">圖片</string>
+    <string name="panel_title">剪貼簿</string>
+    <string name="remove">移除</string>
+    <string name="settings">設定</string>
+</resources>

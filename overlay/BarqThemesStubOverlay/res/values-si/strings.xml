@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ලැවෙන්ඩර්</string>
+    <string name="bundle1_color_name">කාබන්</string>
+    <string name="bundle2_color_name">කඩදාසි</string>
+    <string name="bundle3_color_name">හිරු</string>
+    <string name="default_color_name">පැරණි</string>
+    <string name="fruit1_color_name">කහ සහ රතු ද්වි-වර්ණ ආලේපනය</string>
+    <string name="fruit2_color_name">කොළ සහ තැඹිලි ද්වි-වර්ණ ආලේපනය</string>
+    <string name="fruit3_color_name">නිල් සහ කොළ ද්වි-වර්ණ ආලේපනය</string>
+    <string name="fruit4_color_name">සැහැල්ලු දම් සහ නිල් ද්වි-වර්ණ ඉසිනය</string>
+    <string name="fruit5_color_name">රෝස සහ ඉන්ඩිගෝ ද්වි-වර්ණ ආලේපනය</string>
+    <string name="indigo_color_name">ඉන්ඩිගෝ</string>
+    <string name="iris_color_name">අයිරිස්</string>
+    <string name="jade_color_name">ජෙයඩ්</string>
+    <string name="lemongrass_color_name">ලෙමන් ග් රාස්</string>
+    <string name="moonstone_color_name">මූන්ස්ටෝන්</string>
+    <string name="obsidian_color_name">ඔසිඩියන්Name</string>
+    <string name="peony_color_name">පොන්ති</string>
+    <string name="porcelain_color_name">පෝසිලේන්</string>
+    <string name="red_color_name">බෙරි රතු</string>
+    <string name="wht_color_name">ෆොග්</string>
+</resources>

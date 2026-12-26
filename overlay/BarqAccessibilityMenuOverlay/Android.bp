@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqAccessibilityMenuOverlay",
+    product_specific: true,
+}

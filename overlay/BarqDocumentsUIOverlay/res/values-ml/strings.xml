@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ഡൗൺലോഡുചെയ്യുന്നു...</string>
+    <string name="file_operation_rejected_m3">പ്രവർത്തനം പിന്തുണയ്‌ക്കുന്നില്ല</string>
+    <string name="menu_add_shortcut">ലോഞ്ചർ കുറുക്കുവഴി ചേർക്കുക</string>
+    <string name="no_results_m3">പൊരുത്തപ്പെടുന്ന ഫലങ്ങളൊന്നുമില്ല</string>
+    <string name="sync_error_description_m3">സമന്വയിപ്പിക്കാനായില്ല</string>
+    <string name="synced_description_m3">സമന്വയിപ്പിച്ചു</string>
+    <string name="upload_description_m3">സമന്വയിപ്പിക്കാൻ ലഭ്യമാണ്</string>
+    <string name="uploading_description_m3">അപ്‌ലോഡ് ചെയ്യുന്നു...</string>
+</resources>

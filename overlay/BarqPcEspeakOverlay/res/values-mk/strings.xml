@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Поставени се гласови</string>
+    <string name="current_tts_locale">Стандарден глас</string>
+    <string name="engine_settings">Поставувања за eSpeak TTS</string>
+    <string name="error_message">Извинете, eSpeak не успеа да започне.</string>
+    <string name="installing_voice_data">Инсталирање на гласовни податоци…</string>
+    <string name="loading">Вчитување, ве молам почекајте…</string>
+    <string name="sample_text">Ова е примерок од текстот што се зборува во %s</string>
+    <string name="set_default_message">eSpeak не е поставен како стандарден мотор од текст во говор.</string>
+    <string name="setting_default_pitch">Висина на тонот</string>
+    <string name="setting_default_rate">Брзина на говорот</string>
+    <string name="tts_settings">Општи поставки за TTS</string>
+    <string name="tts_settings_label">eSpeak Поставки за TTS</string>
+    <string name="voice_data_failed_message">eSpeak не успеа да инсталира гласовни податоци. Проверете ја вашата SD-картичка.</string>
+</resources>

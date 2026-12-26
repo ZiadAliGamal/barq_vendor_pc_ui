@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">ค่าบูลีน</string>
+    <string name="any_int_type_description">ค่าจํานวนเต็ม</string>
+    <string name="any_string_type_description">ค่าสตริง</string>
+    <string name="display_id_type_description">การแสดงผลของระบบ (สามารถเลือกได้ทั้งภายในและภายนอกตามการกําหนดค่า)</string>
+    <string name="installed_package_name_type_description">แพคเกจใด ๆ ที่ติดตั้งในอุปกรณ์</string>
+    <string name="int_in_range_type_description_between">จํานวนเต็มในช่วงที่กําหนด [%1$d, %2$d, ด้วยขั้นตอนที่ %3$d</string>
+    <string name="int_in_range_type_description_from">จํานวนเต็มมากกว่าหรือเท่ากับ %1$d โดยมีขั้นตอนที่ %2$d</string>
+    <string name="int_in_range_type_description_to">จํานวนเต็มน้อยกว่าหรือเท่ากับ %1$d โดยมีขั้นตอนที่ %2$d</string>
+    <string name="mtrl_button_collapsed_content_description">ยุบแล้ว</string>
+    <string name="mtrl_button_expanded_content_description">ขยายแล้ว</string>
+    <string name="mtrl_button_overflow_icon_content_description">เมนูรายการเพิ่มเติม</string>
+    <string name="nav_rail_collapsed_a11y_label">ยุบแล้ว</string>
+    <string name="nav_rail_expanded_a11y_label">ขยายแล้ว</string>
+    <string name="radio_info_carrier_id_label">ID ผู้ให้บริการ:</string>
+    <string name="settingslib_action_label_pause">หยุดชั่วคราว</string>
+    <string name="settingslib_action_label_resume">เล่นต่อ</string>
+    <string name="settingslib_illustration_content_description">ภาพเคลื่อนไหว</string>
+    <string name="sim_slot_id_type_description">รหัสช่องซิมที่ถูกต้อง</string>
+    <string name="subscription_id_type_description">รหัสสมาชิกที่ถูกต้อง</string>
+    <string name="telephony_attribution_tag">ระบบโทรศัพท์</string>
+    <string name="time_duration_type_description">ระยะเวลาแสดงเป็นจํานวนเต็มด้วยความแม่นยําของวินาที</string>
+    <string name="time_of_day_type_description">เวลาของวันที่กําหนดโดยรูปแบบ 24 ชั่วโมง HH:mm</string>
+    <string name="wifi_ssid_type_description">SSID ของเครือข่าย Wi-Fi</string>
+</resources>

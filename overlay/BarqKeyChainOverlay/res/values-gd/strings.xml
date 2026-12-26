@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Barrachd roghainnean</string>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_activity_chooser_view_see_all">Seall na h-uile</string>
+    <string name="abc_activitychooserview_choose_application">Tagh aplacaid</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="bottomsheet_state_collapsed">Lùghdaichte</string>
+    <string name="bottomsheet_state_expanded">Fàgadh</string>
+    <string name="call_notification_answer_action">Freagairt</string>
+    <string name="call_notification_decline_action">Diùlt</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Clàr-taice tharflow</string>
+    <string name="material_slider_value">Luach</string>
+    <string name="mtrl_button_collapsed_content_description">Lùghdaichte</string>
+    <string name="mtrl_button_expanded_content_description">Fàgadh</string>
+    <string name="mtrl_button_overflow_icon_content_description">Clàr-taice tharflow</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="mtrl_picker_cancel">Sguir dheth</string>
+    <string name="mtrl_picker_save">Sàbhail</string>
+    <string name="mtrl_picker_text_input_date_hint">Ceann-là</string>
+    <string name="mtrl_timepicker_cancel">Sguir dheth</string>
+    <string name="nav_rail_collapsed_a11y_label">Lùghdaichte</string>
+    <string name="nav_rail_expanded_a11y_label">Fàgadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="search_menu_title">Lorg</string>
+    <string name="searchview_navigation_content_description">Air ais</string>
+</resources>

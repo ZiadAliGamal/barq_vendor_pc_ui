@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_find">دۆزینەوە</string>
+    <string name="action_more">هەڵبژاردنی زیاتر</string>
+    <string name="action_replace">گۆڕین</string>
+    <string name="action_save">پاشەکەوتکردن</string>
+    <string name="action_save_as">پاشەکەوتکردن وەک…</string>
+    <string name="action_settings">ڕێکخستنەکان</string>
+    <string name="app_name">دەق</string>
+    <string name="appearance_section">ڕوکار</string>
+    <string name="cancel">پاشگەزبوونەوە</string>
+    <string name="close_tab">داخستنی %1$s</string>
+    <string name="done">تەواو</string>
+    <string name="find_hint">دۆزینەوە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="open_anyway">کردنەوە بە هەر شێوەیەک بێت</string>
+    <string name="recent_files">پەڕگە نوێیەکان</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="settings_title">ڕێکخستنەکان</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="theme_label">ڕوکار</string>
+    <string name="theme_light">ڕووناک</string>
+    <string name="theme_system">سیستم</string>
+</resources>

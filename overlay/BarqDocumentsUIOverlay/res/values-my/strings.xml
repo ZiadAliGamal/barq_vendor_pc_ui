@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ဒေါင်းလုဒ်လုပ်နေသည်…</string>
+    <string name="file_operation_rejected_m3">လုပ်ဆောင်ချက် ပံ့ပိုးမထားပါ။</string>
+    <string name="menu_add_shortcut">စခရင် ဖြတ်လမ်းလင့်ခ် ထည့်ရန်</string>
+    <string name="no_results_m3">ကိုက်ညီသောရလဒ် မရှိပါ</string>
+    <string name="sync_error_description_m3">同步၍မရပါ</string>
+    <string name="synced_description_m3">同步ထားသည်</string>
+    <string name="upload_description_m3">ဆော့ဖ်ဝဲသုံးရန်</string>
+    <string name="uploading_description_m3">အပ်လုဒ်လုပ်နေသည်...</string>
+</resources>

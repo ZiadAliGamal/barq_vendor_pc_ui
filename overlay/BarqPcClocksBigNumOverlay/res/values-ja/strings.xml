@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">アナログ ダイヤル(大)</string>
+    <string name="clock_bignum_name">大きい数字</string>
+    <string name="clock_calligraphy_description">イタリア語セリフの数字</string>
+    <string name="clock_calligraphy_name">書道</string>
+    <string name="clock_growth_description">ステンシルカット付き背の高い数字</string>
+    <string name="clock_growth_name">ステンシルのスタイル</string>
+    <string name="clock_inflate_description">丸めた桁</string>
+    <string name="clock_inflate_name">気球のスタイル</string>
+    <string name="clock_metro_description">通過線として描画される桁</string>
+    <string name="clock_metro_name">公共交通機関</string>
+    <string name="clock_numoverlap_description">2色で大きく重なり合う数字</string>
+    <string name="clock_numoverlap_name">重なり合う</string>
+    <string name="clock_weather_name">天気</string>
+</resources>

@@ -9,7 +9,7 @@ import org.barqos.apps.R
 private val STEPS = mapOf(
     "prepare" to R.string.step_prepare, "download" to R.string.step_download, "unpack" to R.string.step_unpack, "sound" to R.string.step_sound,
     "packages" to R.string.step_packages, "fonts" to R.string.step_fonts, "dotnet" to R.string.step_dotnet, "windows_folder" to R.string.step_windows_folder,
-    "mac_layer" to R.string.step_mac_layer, "mac_folder" to R.string.step_mac_folder, "libraries" to R.string.step_libraries, "graphics" to R.string.step_graphics, "google_download" to R.string.step_google_download,
+    "mac_layer" to R.string.step_mac_layer, "mac_parts" to R.string.step_mac_parts, "mac_folder" to R.string.step_mac_folder, "libraries" to R.string.step_libraries, "graphics" to R.string.step_graphics, "google_download" to R.string.step_google_download,
     "google_make" to R.string.step_google_make, "google_add" to R.string.step_google_add,
 )
 

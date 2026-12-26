@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="settingslib_action_label_resume">ಪುನರಾರಂಭಿಸಿ</string>
+    <string name="settingslib_illustration_content_description">ಆ್ಯನಿಮೇಶನ್</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">İndiriliyor...</string>
+    <string name="file_operation_rejected_m3">Eylem desteklenmiyor</string>
+    <string name="no_results_m3">Eşleşen sonuç yok</string>
+    <string name="sync_error_description_m3">Senkronize edilemedi</string>
+    <string name="synced_description_m3">Senkronizasyon</string>
+    <string name="upload_description_m3">Senkronizasyon için kullanılabilir</string>
+    <string name="uploading_description_m3">Yükleniyor...</string>
+</resources>

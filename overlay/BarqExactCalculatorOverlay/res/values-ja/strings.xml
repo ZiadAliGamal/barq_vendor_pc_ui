@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">閉じた状態です</string>
+    <string name="mtrl_button_expanded_content_description">開いた状態です</string>
+    <string name="mtrl_button_overflow_icon_content_description">オーバーフロー メニュー</string>
+    <string name="nav_rail_collapsed_a11y_label">閉じた状態です</string>
+    <string name="nav_rail_expanded_a11y_label">開いた状態です</string>
+</resources>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Дуртай</string>
+    <string name="album_photos">Зураг</string>
+    <string name="album_reels">Давхар</string>
+    <string name="album_trash">Хогийн сав</string>
+    <string name="album_videos">Видео</string>
+    <string name="albums_title">Альбом</string>
+    <string name="app_name">Галерей</string>
+    <string name="app_permissions_toast">Хэрэглэгчийн зөвшөөрлийг зөвшөөрөөгүй.</string>
+    <string name="categories_title">Ангилал</string>
+    <string name="double_tap_to_seek_enabled_description">Видеоны зүүн эсвэл баруун талын баруун талын зүүн талын талын дараа, өмнө очихын тулд хоёр товшино уу</string>
+    <string name="double_tap_to_seek_enabled_title">Хайхын тулд давхар цэгийг идэвхжүүлэх</string>
+    <string name="double_tap_to_seek_seconds_description">Видеог давхар цэнэглэх үед буцах секунд</string>
+    <string name="double_tap_to_seek_seconds_title">Өөрчлөх цагийн хугацаа хайхын тулд хоёр товшино уу</string>
+    <string name="edge_tap_navigation_enable_title">Цонхны товчлолын навигац</string>
+    <string name="edge_tap_navigation_enabled_description">Медиа хооронд нэвтрэхийн тулд дэлгэцийн зүүн эсвэл баруун тийш товшино уу</string>
+    <string name="file_action_add_to_favorites">Дэлгэрэнгүй хүсэлтүүдэд нэмэх</string>
+    <string name="file_action_delete_forever">Үүрд устгах</string>
+    <string name="file_action_edit">Засах</string>
+    <string name="file_action_empty_trash">Хогийн савыг хоослох</string>
+    <string name="file_action_information">Мэдээлэл</string>
+    <string name="file_action_move_to_trash">Хогийн сав руу зөөх</string>
+    <string name="file_action_remove_from_favorites">Таалагдсан хүсэлтээс хасах</string>
+    <string name="file_action_restore_from_trash">Хогийн савнаас сэргээх</string>
+    <string name="file_action_share">Хуваалцах</string>
+    <string name="file_action_undo_action">Буцаах</string>
+    <string name="file_action_use_as">Хэрэглэгчээр ашиглах</string>
+    <string name="general_header">Ерөнхий</string>
+    <string name="hide_native_seek_buttons_description">Видео Player-н хяналтын хяналтас буцах болон хурдан үргэлжлүүлсэн товчуудыг нуух</string>
+    <string name="hide_native_seek_buttons_title">Үндсэн хайлтын товчнуудыг нуух</string>
+    <string name="intent_action_not_supported">Үйлдлийг дэмждэггүй</string>
+    <string name="intent_media_not_found">Медиа олдсонгүй</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Системийн түлхүүр боломжгүй байна</string>
+    <string name="intent_wallpaper_cannot_be_changed">Дэлгэцийн зураг өөрчлөх боломжгүй</string>
+    <string name="library_title">Сан</string>
+    <string name="manage_media_permission_message">Зургуудыг болон видеонуудыг сайжруулахын тулд аппыг медиа файлуудыг удирдахыг зөвшөөрөх</string>
+    <string name="manage_media_permission_title">Медиа зөвшөөрөлийг удирдах</string>
+    <string name="media_info_add_description_hint">Тайлбар нэмэх</string>
+    <string name="media_info_location_loading_placeholder">Ачаалж байна...</string>
+    <string name="media_info_location_open_with">Байршилыг дээр харах</string>
+    <string name="media_info_unknown">Тодорхойгүй</string>
+    <string name="media_info_write_description_failed">Медиа тайлбарыг өөрчлөх боломжгүй</string>
+    <string name="motion_photo_show_photo">Зургийн зургийг харуулах</string>
+    <string name="motion_photo_show_video">Видеог харуулах</string>
+    <string name="no_media">Медиа байхгүй</string>
+    <string name="pick_a_media">Медиа сонгох</string>
+    <string name="pick_a_photo">Зураг сонгох</string>
+    <string name="pick_a_video">Видео сонгох</string>
+    <string name="picker_done">Болсон</string>
+    <string name="reels_title">Давхар</string>
+    <string name="remember_video_playback_position_enabled_description">Сүүлийн байршлыг зогсоосон видео үргэлжлүүлэх</string>
+    <string name="remember_video_playback_position_enabled_title">Тоглуулах байршлыг санах</string>
+    <string name="set_wallpaper">Дэлгэцийн зургийг тохируулах</string>
+    <string name="set_wallpaper_both">Үндсэн дэлгэц болон түгжээний дэлгэц</string>
+    <string name="set_wallpaper_dialog_title">Дараахад дэлгэцийн зураг тохируулах</string>
+    <string name="set_wallpaper_home_screen">Нүүр хуудас</string>
+    <string name="set_wallpaper_label">Дэлгэцийн зураг</string>
+    <string name="set_wallpaper_lock_screen">Түгжээтэй дэлгэц</string>
+    <string name="title_activity_settings">Тохиргоо</string>
+    <string name="video_header">Видео</string>
+    <string name="warning_bin_time_period">30 хоногийн дараа файлыг үргэлж устгана.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d зүйл</item>
+        <item quantity="other">%d зүйл</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Та энэ файлыг үргэлжлүүлэн устгахыг хүсэж байна уу?</item>
+        <item quantity="other">Та %d файлыг бүрмөсөн устгахыг хүсэж байна уу?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Файл үргэлж устгасан</item>
+        <item quantity="other">%d файлыг үргэлж устгасан</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Файлыг үргэлж устгаж чадсангүй</item>
+        <item quantity="other">%d файлыг үргэлж устгаж чадсангүй</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Та нэг файлыг хогийн сав руу зөөхийг итгэлтэй байна уу?</item>
+        <item quantity="other">Та %d файлыг хогийн сав руу зөөхийг хүсэж байна уу?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Файл хогийн сав руу зөөсөн</item>
+        <item quantity="other">%d файлуудыг хогийн сав руу зөөсөн</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Файлыг хогийн сав руу зөөж чадсангүй</item>
+        <item quantity="other">%d файлуудыг хогийн сав руу зөөж чадсангүй</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Та хогийн саваас нэг файлыг сэргээхийг хүсэж байна уу?</item>
+        <item quantity="other">Та %d файлыг хогийн саваас сэргээхийг хүсэж байна уу?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Файлыг хогийн саваас сэргээсэн</item>
+        <item quantity="other">Хогийн саваас %d файлуудыг сэргээсэн</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Файлыг хогийн саваас сэргээх боломжгүй</item>
+        <item quantity="other">%d файлуудыг хогийн саваас сэргээж чадсангүй</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d-г сонгосон</item>
+        <item quantity="other">%d-г сонгосон</item>
+    </plurals>
+</resources>

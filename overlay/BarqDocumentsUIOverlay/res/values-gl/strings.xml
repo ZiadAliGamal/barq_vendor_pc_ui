@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Descargando…</string>
+    <string name="file_operation_rejected_m3">Acción non compatible</string>
+    <string name="menu_add_shortcut">Engadir atallo ao lanzador</string>
+    <string name="no_results_m3">Non hai ningún resultado que coincida</string>
+    <string name="sync_error_description_m3">Non se puido sincronizar</string>
+    <string name="synced_description_m3">Sincronizado</string>
+    <string name="upload_description_m3">Dispoñible para sincronizar</string>
+    <string name="uploading_description_m3">Cargando…</string>
+</resources>

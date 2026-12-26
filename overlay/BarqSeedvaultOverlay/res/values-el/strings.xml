@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Συμπτύχθηκε</string>
+    <string name="mtrl_button_expanded_content_description">Αναπτύχθηκε</string>
+    <string name="mtrl_button_overflow_icon_content_description">Μενού υπερχείλισης</string>
+    <string name="nav_back">Μετάβαση πίσω</string>
+    <string name="nav_rail_collapsed_a11y_label">Συμπτύχθηκε</string>
+    <string name="nav_rail_expanded_a11y_label">Αναπτύχθηκε</string>
+    <string name="settings_backup_nothing_selected_text">Δεν έχετε επιλέξει τίποτα για να δημιουργήσετε αντίγραφα ασφαλείας. Ενεργοποιήστε το \"Backup my applications\" ή το \"Backup my files\" πρώτα.</string>
+    <string name="settings_backup_nothing_selected_title">Δεν υπάρχει τίποτα για αντίγραφα ασφαλείας</string>
+</resources>

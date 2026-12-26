@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Accesibilitate</string>
+    <string name="all_apps_library_accessibility_short">Accesibilitate</string>
+    <string name="all_apps_library_audio">Muzică și audio</string>
+    <string name="all_apps_library_audio_short">Muzică</string>
+    <string name="all_apps_library_edit">Editează</string>
+    <string name="all_apps_library_edit_done">Gata</string>
+    <string name="all_apps_library_edit_hint">Țineți o aplicație și fixați-o pe alta pentru a face un dosar</string>
+    <string name="all_apps_library_folder_hint">Trage o aplicație pentru a o scoate din dosar</string>
+    <string name="all_apps_library_games">Jocuri</string>
+    <string name="all_apps_library_games_short">Jocuri</string>
+    <string name="all_apps_library_images">Fotografii și imagini</string>
+    <string name="all_apps_library_images_short">Fotografii</string>
+    <string name="all_apps_library_linux">Aplicații Linux</string>
+    <string name="all_apps_library_maps">Hărți și navigare</string>
+    <string name="all_apps_library_mode_categories">Categorii</string>
+    <string name="all_apps_library_mode_tiles">Setări rapide</string>
+    <string name="all_apps_library_news">Știri și lecturi</string>
+    <string name="all_apps_library_news_short">Știri</string>
+    <string name="all_apps_library_other">Altele</string>
+    <string name="all_apps_library_other_short">Altele</string>
+    <string name="all_apps_library_productivity">Productivitate și finanțare</string>
+    <string name="all_apps_library_productivity_short">Productivitate</string>
+    <string name="all_apps_library_recent">Adăugată recent</string>
+    <string name="all_apps_library_recent_short">Recente</string>
+    <string name="all_apps_library_social">Rețele sociale și comunicare</string>
+    <string name="all_apps_library_social_short">Rețele sociale</string>
+    <string name="all_apps_library_stores">Magazine de aplicații</string>
+    <string name="all_apps_library_stores_short">Magazine de aplicații</string>
+    <string name="all_apps_library_system">Sistem</string>
+    <string name="all_apps_library_system_short">Sistem</string>
+    <string name="all_apps_library_utilities">Utilitare</string>
+    <string name="all_apps_library_utilities_short">Utilitare</string>
+    <string name="all_apps_library_video">Filme și videoclipuri</string>
+    <string name="all_apps_search_files">Fișiere</string>
+    <string name="all_apps_search_settings">Setări</string>
+    <string name="desktop_arrange_label">Aranjează după nume</string>
+    <string name="desktop_change_wallpaper_label">Schimbă imaginea de fundal</string>
+    <string name="desktop_empty_trash_label">Golește coșul de gunoi</string>
+    <string name="desktop_files_cut_label">Decupează</string>
+    <string name="desktop_files_no_app">Nicio aplicație nu deschide acest fișier.</string>
+    <string name="desktop_files_open_with_label">Deschide cu</string>
+    <string name="desktop_files_show_in_files_label">Afișează în fișiere</string>
+    <string name="desktop_grid_automatic">Automat</string>
+    <string name="desktop_grid_columns_title">Coloane de pictograme pe desktop</string>
+    <string name="desktop_grid_rows_title">Rânduri de pictograme pe desktop</string>
+    <string name="desktop_icon_size_large">Mare</string>
+    <string name="desktop_icon_size_medium">Mediu</string>
+    <string name="desktop_icon_size_small">Mică</string>
+    <string name="desktop_icon_size_title">Dimensiunea pictogramei desktop</string>
+    <string name="desktop_paste_failed">Unele elemente nu au putut fi lipite. Încearcă din nou.</string>
+    <string name="desktop_paste_label">Inserează</string>
+    <string name="drawer_default_view_title">Deschide sertarul aplicației în</string>
+    <string name="handoff_suggestion_label">%1$s pe %2$s</string>
+    <string name="icon_edit_change_icon">Schimbă pictograma</string>
+    <string name="icon_edit_image_failed">Nu s-a putut folosi această imagine.</string>
+    <string name="icon_edit_label">Editează</string>
+    <string name="icon_edit_name_hint">Nume</string>
+    <string name="icon_edit_pack_empty">Nu s-au găsit pictograme.</string>
+    <string name="icon_edit_pack_search">Caută pictograme</string>
+    <string name="icon_edit_pick_title">Alege pictograma</string>
+    <string name="icon_edit_reset">Resetează</string>
+    <string name="icon_edit_save">Salvați</string>
+    <string name="icon_edit_source_app">Pictograma aplicației</string>
+    <string name="icon_edit_source_gallery">Galerie sau fișiere</string>
+    <string name="icon_edit_title">Editează aplicația</string>
+    <string name="icon_pack_system_default">Prestabilită de sistem</string>
+    <string name="icon_pack_title">Pachet de pictograme</string>
+    <string name="manage_windows_icon_text">Deschide fereastra %1$d</string>
+    <string name="minimize_app_taskbar">Minimizează</string>
+    <string name="move_to_new_desk_taskbar">Mută la un birou nou</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meniu suplimentar</string>
+    <string name="open_in_new_desk_taskbar">Deschide într-un birou nou</string>
+    <string name="overview_desk_drop_label">Desktop virtual %1$d</string>
+    <string name="pc_bar_menu_settings">Setări pentru bara de activități</string>
+    <string name="pc_bar_menu_task_manager">Manager de activități</string>
+    <string name="pc_hide_bar">Ascunde bara de activități</string>
+    <string name="pc_phone_hub_away">Barq Connect: telefon neconectat</string>
+    <string name="pc_phone_hub_battery">Barq Connect: telefon la %1$d %%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: telefon conectat</string>
+    <string name="pc_show_bar">Menține bara de activități afișată</string>
+    <string name="remove_from_desktop_label">Elimină de pe desktop</string>
+    <string name="send_to_desktop_label">Trimite pe desktop</string>
+    <string-array name="drawer_default_view_entries">
+        <item>Ultima folosită</item>
+        <item>Categorii</item>
+        <item>Setări rapide</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

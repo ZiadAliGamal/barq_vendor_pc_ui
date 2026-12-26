@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_dialog_exit_ecm">{count, plural, =1 {આ ફોન એક મિનિટ માટે ઇમરજન્સી કૉલબૅક મોડમાં હશે. જ્યારે આ મોડમાં ડેટા કનેક્શનનો ઉપયોગ કરીને કોઈ ઍપનો ઉપયોગ કરી શકાતો નથી. શું તમે હવે બહાર નીકળવા માગો છો?} other {ફોન %s મિનિટ માટે ઇમરજન્સી કૉલબૅક મોડમાં હશે. જ્યારે આ મોડમાં ડેટા કનેક્શનનો ઉપયોગ કરીને કોઈ ઍપ્લિકેશનનો ઉપયોગ કરી શકાતો નથી. શું તમે હવે બહાર નીકળવા માગો છો?}}</string>
+    <string name="alert_dialog_exit_ecm_without_data_restriction_hint">{count, plural, =1 {ફોન એક મિનિટ માટે ઇમરજન્સી કૉલબૅક મોડમાં હશે. શું તમે હવે બહાર નીકળવા માંગો છો?} other {ફોન %s મિનિટ માટે ઇમરજન્સી કૉલબૅક મોડમાં હશે. શું તમે હવે બહાર નીકળવા માંગો છો?}}</string>
+    <string name="alert_dialog_not_avaialble_in_ecm">{count, plural, =1 {કટોકટી કૉલબૅક મોડમાં પસંદ કરેલી ક્રિયા ઉપલબ્ધ નથી. ફોન એક મિનિટ માટે આ મોડમાં રહેશે. શું તમે હવે બહાર નીકળવા માગો છો?} other {કટોકટી કૉલબૅક મોડમાં પસંદ કરેલી ક્રિયા ઉપલબ્ધ નથી. ફોન %s મિનિટ માટે આ મોડમાં હશે. શું તમે હવે બહાર નીકળવા માગો છો?}}</string>
+    <string name="any_boolean_type_description">બુલિયન મૂલ્ય.</string>
+    <string name="any_int_type_description">પૂર્ણાંક મૂલ્ય.</string>
+    <string name="any_string_type_description">શબ્દમાળા મૂલ્ય.</string>
+    <string name="display_id_type_description">સિસ્ટમ ડિસ્પ્લે ઓળખકર્તા (રૂપરેખાંકન પર આધારિત આંતરિક અથવા બાહ્ય હોઈ શકે છે).</string>
+    <string name="installed_package_name_type_description">ઉપકરણ પર કોઈપણ પેકેજ ઇન્સ્ટોલ કરેલું છે.</string>
+    <string name="int_in_range_type_description_between">આપેલ રેન્જમાં પૂર્ણાંક [%1$d, %2$d, પગલું %3$d સાથે.</string>
+    <string name="int_in_range_type_description_from">%1$d કરતા વધારે અથવા બરાબર પૂર્ણાંક, પગલું %2$d સાથે.</string>
+    <string name="int_in_range_type_description_to">%1$d કરતાં ઓછું અથવા બરાબર પૂર્ણાંક, પગલું %2$d સાથે.</string>
+    <string name="mtrl_button_collapsed_content_description">નાની કરી છે</string>
+    <string name="mtrl_button_expanded_content_description">મોટી કરી છે</string>
+    <string name="mtrl_button_overflow_icon_content_description">ઓવરફ્લો મેનૂ</string>
+    <string name="nav_rail_collapsed_a11y_label">નાની કરી છે</string>
+    <string name="nav_rail_expanded_a11y_label">મોટી કરી છે</string>
+    <string name="radio_info_carrier_id_label">હસ્તાક્ષર કરનાર ID:</string>
+    <string name="radio_info_gid1_label">જીઆઈડી:</string>
+    <string name="settingslib_action_label_pause">થોભાવો</string>
+    <string name="settingslib_action_label_resume">ફરી શરૂ કરો</string>
+    <string name="settingslib_illustration_content_description">ઍનિમેશન</string>
+    <string name="sim_slot_id_type_description">માન્ય સિમ સ્લોટ ID.</string>
+    <string name="subscription_id_type_description">માન્ય સબ્સ્ક્રિપ્શન ID.</string>
+    <string name="telephony_attribution_tag">ટેલિફોની</string>
+    <string name="time_duration_type_description">સેકન્ડની ચોકસાઇ સાથે પૂર્ણાંકનો સમયગાળો રજૂ કરે છે.</string>
+    <string name="time_of_day_type_description">દિવસના સમયને 24 કલાકના ફોર્મેટ એચએચઃ એમએમ દ્વારા વ્યાખ્યાયિત કરવામાં આવે છે.</string>
+    <string name="wifi_ssid_type_description">એક Wi-Fi નેટવર્કની SSID.</string>
+</resources>

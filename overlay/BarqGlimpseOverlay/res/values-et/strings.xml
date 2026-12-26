@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Lemmikud</string>
+    <string name="album_photos">Fotod</string>
+    <string name="album_reels">Rullid</string>
+    <string name="album_trash">Prügikast</string>
+    <string name="album_videos">Videod</string>
+    <string name="albums_title">Albumid</string>
+    <string name="app_name">Galerii</string>
+    <string name="app_permissions_toast">Kasutaja ei anna kinnitusi.</string>
+    <string name="categories_title">Kategooriad</string>
+    <string name="double_tap_to_seek_enabled_description">Topeltpuudutage video vasakut või paremat külge, et vahele jätta tagasi või edasi</string>
+    <string name="double_tap_to_seek_enabled_title">Topeltpuudutamise lubamine</string>
+    <string name="double_tap_to_seek_seconds_description">Sekundid video topeltpuudutamisel vahele jätta</string>
+    <string name="double_tap_to_seek_seconds_title">Topeltpuudutamine vahelejätmise kestuse otsimiseks</string>
+    <string name="edge_tap_navigation_enable_title">Servakraani navigeerimine</string>
+    <string name="edge_tap_navigation_enabled_description">Meedia navigeerimiseks puudutage vasakust või paremast servast</string>
+    <string name="file_action_add_to_favorites">Lisa lemmikutesse</string>
+    <string name="file_action_delete_forever">Kustuta lõplikult</string>
+    <string name="file_action_edit">Muuda</string>
+    <string name="file_action_empty_trash">Tühjenda prügikast</string>
+    <string name="file_action_information">Teave</string>
+    <string name="file_action_move_to_trash">Teisalda prügikasti</string>
+    <string name="file_action_remove_from_favorites">Eemalda lemmikutest</string>
+    <string name="file_action_restore_from_trash">Taasta prügikastist</string>
+    <string name="file_action_share">Jaga</string>
+    <string name="file_action_undo_action">Võta tagasi</string>
+    <string name="file_action_use_as">Kasuta</string>
+    <string name="general_header">Üldine</string>
+    <string name="hide_native_seek_buttons_description">Peida videopleieri juhtelementidelt tagasi- ja edasi-tagasi nupud</string>
+    <string name="hide_native_seek_buttons_title">Peida kohalikud otsingunupud</string>
+    <string name="intent_action_not_supported">Toimingut ei toetata</string>
+    <string name="intent_media_not_found">Meediat ei leitud</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Süsteemi pole saadaval</string>
+    <string name="intent_wallpaper_cannot_be_changed">Tapeeti ei saa muuta</string>
+    <string name="library_title">Kogu</string>
+    <string name="manage_media_permission_message">Piltide ja videote paremaks haldamiseks lubage rakendusel hallata oma meediafaile</string>
+    <string name="manage_media_permission_title">Meedialoa haldamine</string>
+    <string name="media_info_add_description_hint">Kirjelduse lisamine</string>
+    <string name="media_info_location_loading_placeholder">Laadimine ...</string>
+    <string name="media_info_location_open_with">Kuva asukoht koos</string>
+    <string name="media_info_unknown">Teadmata</string>
+    <string name="media_info_write_description_failed">Meediakirjelduse muutmine nurjus</string>
+    <string name="motion_photo_show_photo">Kuva foto</string>
+    <string name="motion_photo_show_video">Kuva video</string>
+    <string name="no_media">Meediat pole</string>
+    <string name="pick_a_media">Valige meedia</string>
+    <string name="pick_a_photo">Valige foto</string>
+    <string name="pick_a_video">Valige video</string>
+    <string name="picker_done">Valmis</string>
+    <string name="reels_title">Rullid</string>
+    <string name="remember_video_playback_position_enabled_description">Jätka videosid viimasest peatusest</string>
+    <string name="remember_video_playback_position_enabled_title">Pidage meeles</string>
+    <string name="set_wallpaper">Määra taustapilt</string>
+    <string name="set_wallpaper_both">Kodu- ja lukustusekraan</string>
+    <string name="set_wallpaper_dialog_title">Määra taustapildiks:</string>
+    <string name="set_wallpaper_home_screen">Avakuva</string>
+    <string name="set_wallpaper_label">Taustapilt</string>
+    <string name="set_wallpaper_lock_screen">Lukustuskuva</string>
+    <string name="title_activity_settings">Seaded</string>
+    <string name="warning_bin_time_period">Failid kustutatakse jäädavalt 30 päeva pärast.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d üksus</item>
+        <item quantity="other">%d üksust</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Kas olete kindel, et soovite selle faili jäädavalt kustutada?</item>
+        <item quantity="other">Kas olete kindel, et soovite %d faile jäädavalt kustutada?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Fail kustutatakse jäädavalt</item>
+        <item quantity="other">%d failid kustutatakse jäädavalt</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Faili ei õnnestunud jäädavalt kustutada</item>
+        <item quantity="other">%d faile ei õnnestunud jäädavalt kustutada</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Kas olete kindel, et soovite teisaldada ühe faili prügikasti?</item>
+        <item quantity="other">Kas olete kindel, et soovite teisaldada %d failid prügikasti?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Fail teisaldati prügikasti</item>
+        <item quantity="other">%d failid teisaldati prügikasti</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Faili ei saanud prügikasti teisaldada</item>
+        <item quantity="other">%d faile ei saanud prügikasti teisaldada</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Kas olete kindel, et soovite prügikastist ühe faili taastada?</item>
+        <item quantity="other">Kas olete kindel, et soovite prügikastist %d faile taastada?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Prügist taastatud fail</item>
+        <item quantity="other">%d prügikastist taastatud failid</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Faili ei saa prügikastist taastada</item>
+        <item quantity="other">%d faile ei saanud prügikastist taastada</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Valitud on %d.</item>
+        <item quantity="other">Valitud on %d.</item>
+    </plurals>
+</resources>

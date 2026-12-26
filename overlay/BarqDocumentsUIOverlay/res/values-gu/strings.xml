@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ડાઉનલોડ કરી રહ્યું છે...</string>
+    <string name="file_operation_rejected_m3">ક્રિયાને સપોર્ટ આપવામાં આવતો નથી</string>
+    <string name="menu_add_shortcut">લોન્ચર શૉર્ટકટ ઉમેરો</string>
+    <string name="no_results_m3">કોઈ મેળ ખાતું પરિણામ નથી</string>
+    <string name="sync_error_description_m3">સમન્વયન કરી શકાતું નથી</string>
+    <string name="synced_description_m3">સિંક કર્યું</string>
+    <string name="upload_description_m3">સિંક કરવા માટે ઉપલબ્ધ છે</string>
+    <string name="uploading_description_m3">અપલોડ કરી રહ્યાં છીએ...</string>
+</resources>

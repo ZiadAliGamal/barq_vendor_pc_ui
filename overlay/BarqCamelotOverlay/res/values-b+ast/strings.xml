@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_menu_space_shortcut_label">espaciu</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="action_edit">Editar el ficheru</string>
+    <string name="button_cancel">Encaboxar</string>
+    <string name="button_open">Abrir</string>
+    <string name="close_button_description">Zarrar</string>
+    <string name="desc_password_incorrect_message">La contraseña ye incorreuta. Volvi tentalo.</string>
+    <string name="label_password_first">Contraseña</string>
+    <string name="label_password_incorrect">La contraseña ye incorreuta. Volvi tentalo.</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
+    <string name="match_status_description">%1$d de %2$d</string>
+    <string name="message_no_match_status">Nun hai resultaos coincidentes</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Comprobación parcial</string>
+    <string name="next_button_description">Siguiente</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+    <string name="previous_button_description">Anterior</string>
+    <string name="share">Compartir</string>
+    <string name="title_dialog_password">Esti ficheru ta protexíu</string>
+</resources>

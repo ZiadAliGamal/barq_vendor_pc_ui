@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zxing_app_name">vöötkoodi skanner</string>
+    <string name="zxing_msg_camera_framework_bug">Vabandust, Android-kaamera tekkis probleem. Võimalik, et peate seadme taaskäivitama.</string>
+    <string name="zxing_msg_default_status">Selle skannimiseks asetage vaateotsija tööriistaribale vöötkood.</string>
+</resources>

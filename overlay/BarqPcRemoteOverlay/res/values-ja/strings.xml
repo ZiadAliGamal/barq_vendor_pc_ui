@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">アクセス権限</string>
+    <string name="action_back">戻る</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_copy">コピー</string>
+    <string name="action_disconnect">接続を解除</string>
+    <string name="action_save">保存</string>
+    <string name="app_name">リモート デスクトップ</string>
+    <string name="channel_connected">リモート デスクトップ接続</string>
+    <string name="channel_listening">リモート デスクトップはオンです</string>
+    <string name="client_unknown">不明な住所</string>
+    <string name="client_user">%1$s として</string>
+    <string name="clients_none">誰も接続されていません。</string>
+    <string name="clients_title">今すぐ接続</string>
+    <string name="connect_no_network">このパソコンはネットワークに接続されていません。</string>
+    <string name="connect_text">他のパソコンのリモート デスクトップ アプリで、次のいずれかのアドレスを入力してから、下のユーザーとパスワードを入力してください。</string>
+    <string name="connect_title">接続方法</string>
+    <string name="label_address">住所</string>
+    <string name="label_password">パスワード</string>
+    <string name="label_password_again">パスワードの再設定</string>
+    <string name="label_port">ポート</string>
+    <string name="label_user">ユーザー</string>
+    <string name="notification_connected">このパソコンをリモートで使用しています</string>
+    <string name="notification_no_network">ネットワーク待機中</string>
+    <string name="notification_on">リモート デスクトップはオンです</string>
+    <string name="notification_on_text">%1$sに接続</string>
+    <string name="password_not_set">設定されていません。リモート デスクトップを ON にするように設定してください。</string>
+    <string name="password_set">設定</string>
+    <string name="password_text">%1$d 文字以上を使用してください。このパスワードと住所を持つすべてのユーザーがこのコンピューターを使用できます。</string>
+    <string name="password_title">リモートアクセス用のパスワード</string>
+    <string name="password_yours">リモートアクセス用に設定したもの</string>
+    <string name="status_connected">現在、誰かが接続されています。</string>
+    <string name="status_failed">ON にできませんでした。別のポートをお試しください。</string>
+    <string name="status_listening">ON。接続を待ちます。</string>
+    <string name="status_off">OFF。他のパソコンは接続できません。</string>
+    <string name="status_starting">ON にしています…</string>
+    <string name="switch_title">リモート デスクトップ</string>
+</resources>

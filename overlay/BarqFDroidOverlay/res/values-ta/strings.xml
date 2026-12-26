@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="collapse">சுருக்கும்</string>
+    <string name="expand">விரிவாக்கும்</string>
+    <string name="export_log_error">புகுபதிகைச் சேமிப்பதில் பிழை</string>
+    <string name="export_log_success">லாக்கேட் வெற்றிகரமாக சேமிக்கப்பட்டது</string>
+    <string name="no_handler_app_generic">இதைக் கையாளக்கூடிய எந்தவொரு ஆப்ஸும் உங்களிடம் இல்லை.</string>
+    <string name="pref_export_log_summary">பிழைத்திருத்தத்திற்கு பயனுள்ள லாக்கேட் வெளியீட்டைக் கொண்ட கோப்பினை உருவாக்குகிறது. கவனமாக, அதில் முக்கியமான தகவல்கள் இருக்கலாம்!</string>
+    <string name="pref_export_log_title">புகுபதிகை</string>
+    <string name="repo_archive_check">காப்பகத்தை சரிபார்க்கவும்</string>
+    <string name="repo_archive_unknown">இந்த களஞ்சியத்தில் காப்பகம் இருப்பதாகத் தெரியவில்லை.</string>
+    <string name="repo_basic_auth_edit">திருத்து</string>
+    <string name="repo_basic_auth_password">கடவுச்சொல்:*</string>
+    <string name="repo_basic_auth_title">அடிப்படை ஆவணம்</string>
+    <string name="repo_basic_auth_username">பயனர்பெயர்: %s</string>
+    <string name="repo_confirm_delete_mirror_body">பிற கண்ணாடிகளைப் பயன்படுத்தி இந்த கிடங்கிலிருந்து ஆப்ஸை நீங்கள் தொடர்ந்து நிறுவலாம்.</string>
+    <string name="repo_confirm_delete_mirror_title">கண்ணாடியை அகற்றவா?</string>
+    <string name="repo_details_info_text">பேஸ்புக் என்பது ஆப்ஸின் மூலமாகும். பல சேவையகங்களில் உள்ள ஆப்ஸைப் பதிவிறக்கும் சுமையைப் பகிர மிரர்கள் பயன்படுத்தப்படுகின்றன. உங்கள் அருகில் உள்ள கண்ணாடிகள் வேகமாக இருக்கலாம். உத்தியோகபூர்வ கண்ணாடிகள் வாடகை உரிமையாளரால் வரையறுக்கப்படுகின்றன. அவற்றை முடக்கவோ, முடக்கவோ முடியாது. நீங்கள் கூடுதல் தனிப்பயன் கண்ணாடிகளை ஒரு சாதாரண களஞ்சியத்தைப் போலச் சேர்ப்பதன் மூலம் வரையறுக்கலாம்.</string>
+    <string name="repo_last_update_check">ரெப்போ புதுப்பிப்பிற்கான கடைசி சோதனை: %s</string>
+    <string name="repo_last_update_index">கடைசியாகப் புதுப்பிக்கப்பட்டது: %s</string>
+    <string name="share_mirror">கண்ணாடியைப் பகிர்</string>
+    <string name="show_repository_qr">களஞ்சிய QR குறியீட்டைக் காட்டு</string>
+    <string name="zxing_app_name">பார்கோடு ஸ்கேனர்</string>
+    <string name="zxing_msg_camera_framework_bug">மன்னிக்கவும், Android கேமரா ஒரு சிக்கலை எதிர்கொண்டது. சாதனத்தை மறுதொடக்கம் செய்ய வேண்டியிருக்கலாம்.</string>
+    <string name="zxing_msg_default_status">அதை ஸ்கேன் செய்ய வியூஃபைண்டர் செவ்வகத்திற்குள் ஒரு பார்கோடு வைக்கவும்.</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 ஆப்ஸ்</item>
+        <item quantity="other">%d ஆப்ஸ்</item>
+    </plurals>
+</resources>

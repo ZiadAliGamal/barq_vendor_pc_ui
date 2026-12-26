@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_channel">Latausohjaus</string>
+    <string name="charging_control_notification_content_limit">Akku latautuu %1$d%% prosenttiin</string>
+    <string name="charging_control_notification_content_limit_reached">Akun lataus on %1$d %%</string>
+    <string name="charging_control_notification_content_target">Akku latautuu kokonaisuudessaan %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Akku on ladattu</string>
+    <string name="charging_control_notification_title">Latausohjaus</string>
+    <string name="charging_speed">Latausnopeus</string>
+    <string name="charging_speed_fast">Nopea</string>
+    <string name="charging_speed_slow">Hidas</string>
+    <string name="charging_speed_super_fast">Supernopea</string>
+    <string name="keyhandler_name_apps">Sovellukset</string>
+    <string name="keyhandler_name_input">Syöte</string>
+    <string name="keyhandler_name_settings">Asetukset</string>
+</resources>

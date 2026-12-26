@@ -7,10 +7,15 @@
 #   follow               does that whenever they change, until the last Windows program ends; open and run start it
 #   list                 the installed programs, a line each: ID<TAB>NAME
 #   remove ID            starts the program's own uninstaller
+#   starters             programs that asked Windows to start them with the computer, a line each: NAME<TAB>yes or no
+#   starter NAME yes|no  whether it may
+#   begin                starts those that may
 #   programs             what the start menu has, a line each: FILE.exe<TAB>NAME<TAB>WINDOWS VERSION
 #   tool NAME            a tool of Windows: registry tasks prompt controllers
 #   settings             every setting, a line each: KEY=VALUE
 #   set KEY VALUE        changes one; programs that run already may need a new start
+#   system KEY=VALUE...  what the system tells about its look (SystemLook of the App center); from the start menu a program brings
+#                        the same along in $BARQ_LOOK
 #   version EXE VALUE    the version of Windows that one program sees, or default
 #   drives               the drives, a line each: LETTER<TAB>FOLDER
 #   drive LETTER FOLDER  gives a folder a letter; without FOLDER the letter goes
@@ -19,6 +24,8 @@
 #   stop                 ends every Windows program at once
 #   erase                stops them and deletes the Windows folder with every program in it
 #   prepare              makes the Windows folder, and brings it up to date after an update of what runs it
+#   letters              takes over the fonts that were added for all programs, or were taken away
+#   speed WHAT           the test program: measure or works
 #   locale NAME          makes the system's part of a language, for example ar_EG
 #   slim                 takes out of that what only its developers need
 set -u
@@ -29,6 +36,7 @@ WINDOWS=$C/windows
 LOOKS=$WINDOWS/resources/themes/barq
 TOOLS=/usr/local/lib/barq
 KEPT=/var/lib/barq/windows.conf
+QUIETED=/var/lib/barq/windows.not-at-start
 LOADED=/var/cache/barq/windows
 APPLICATIONS=${XDG_DATA_HOME:-$HOME/.local/share}/applications
 
@@ -38,8 +46,8 @@ APPLICATIONS=${XDG_DATA_HOME:-$HOME/.local/share}/applications
 declare -A SETTINGS=(
     [version]=win10 [language]=auto [codepage]=auto [scale]=auto [smoothing]=rgb [desktop]=off [look]=auto
     [sound]=on [grab]=off [direct3d]=auto [fps]=off [limit]=0
-    # What the system tells: its scale in percent, and whether its look is dark.
-    [system-scale]=100 [system-dark]=0
+    # What the system tells: its scale in percent, whether its look is dark, its color, and its digits by their name in Unicode.
+    [system-scale]=100 [system-dark]=0 [system-accent]=2563eb [system-digits]=latn
 )
 
 load() {
@@ -68,7 +76,6 @@ environment() {
     export WINEDLLOVERRIDES=${WINEDLLOVERRIDES:-}
 }
 
-# In front of a program: the one window for all of them, when the person wants it so.
 # After a start of the computer the first program comes before the X server that it draws on.
 wait_for_screen() {
     local at=${DISPLAY:-}
@@ -77,6 +84,7 @@ wait_for_screen() {
     for _ in {1..240}; do [[ -e /tmp/.X11-unix/X${at%%.*} ]] && break; sleep 0.25; done
 }
 
+# In front of a program: the one window for all of them, when the person wants it so.
 start() {
     wait_for_screen
     if [[ ${SETTINGS[desktop]} == off ]]; then wine start "$@"
@@ -96,6 +104,13 @@ font() {
     printf 'hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,%s,00,00,00,00,00,01,00,00,00,00,%s' "$1" "$name"
     printf '00,%.0s' $(seq $((63 - ${#name} / 3)))
     printf '00'
+}
+
+# The ten digits of a language that has its own. NAME, as Unicode calls them
+digits() {
+    local -A zero=([arab]=660 [arabext]=6f0 [beng]=9e6 [deva]=966 [gujr]=ae6 [guru]=a66 [khmr]=17e0 [knda]=ce6 [laoo]=ed0 [mlym]=d66
+        [mymr]=1040 [orya]=b66 [tamldec]=be6 [telu]=c66 [thai]=e50 [tibt]=f20)
+    [[ -n ${zero[$1]:-} ]] && python3 -c 'import sys; print("".join(chr(int(sys.argv[1], 16) + i) for i in range(10)), end="")' "${zero[$1]}"
 }
 
 # Everything that lives in the registry, as a file for it.
@@ -130,9 +145,14 @@ registry() {
     printf '"ThemeActive"="1"\n"LoadedBefore"="1"\n"ColorName"="Blue"\n"SizeName"="NormalSize"\n"DllName"="C:\\\\windows\\\\resources\\\\themes\\\\barq\\\\%s.msstyles"\n' "$look"
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
     printf '"AppsUseLightTheme"=dword:%08x\n"SystemUsesLightTheme"=dword:%08x\n' "$light" "$light"
-    # The blue of Barq OS.
+    # The color that the person chose for the system.
+    name=${SETTINGS[system-accent]}
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\DWM'
-    printf '"AccentColor"=dword:ffeb6325\n"ColorizationColor"=dword:c42563eb\n'
+    printf '"AccentColor"=dword:ff%s\n"ColorizationColor"=dword:c4%s\n' "${name:4:2}${name:2:2}${name:0:2}" "$name"
+    # And the shape of numbers: 1 is 123, 2 what stands beside it.
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Control Panel\International'
+    if name=$(digits "${SETTINGS[system-digits]}"); then printf '"NumShape"="2"\n"sNativeDigits"=hex(1):%s\n' "$(words "$name")"
+    else echo '"NumShape"="1"'; fi
 }
 
 # Names of fonts that are not here lead to those that are (barq-fonts.py made Windows' most used ones), and letters that a font
@@ -162,6 +182,8 @@ Leelawadee;Cordia New;Angsana New;Browallia New=Noto Sans Thai
 Nirmala UI;Mangal;Kokila=Noto Sans Devanagari
 Ebrima;Gadugi;Myanmar Text;Javanese Text;Sylfaen=Noto Sans
 NAMES
+    printf '\n[%s]\n' 'HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\Fonts'
+    cat "$WINDOWS/Fonts/.names"
     printf '\n[%s]\n' 'HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink'
     others=$(words 'NotoSans-Regular.ttf,Noto Sans' 'NotoSansThai-Regular.ttf,Noto Sans Thai' 'NotoSansDevanagari-Regular.ttf,Noto Sans Devanagari' \
         'DroidSansFallbackFull.ttf,Droid Sans Fallback' 'NotoSansSymbols2-Regular.ttf,Noto Sans Symbols2' 'NotoSansSymbols-Regular.ttf,Noto Sans Symbols')
@@ -171,14 +193,39 @@ NAMES
     done
 }
 
+# The fonts that the person added for all programs (fonts.sh of the App center) come before those that were made here.
+letters() { PYTHONPATH=$TOOLS/fonttools.whl python3 "$TOOLS/fonts.py" "$WINDOWS/Fonts" added && apply fonts; }
+
 # Puts the settings into the registry.
 apply() {
-    local file=$WINDOWS/temp/barq.reg result
+    local file=$WINDOWS/temp/barq.reg look=barq result is_open=''
     mkdir -p "$WINDOWS/temp"
+    pgrep -xu "$UID" wineserver >/dev/null && is_open=1
     { registry; if [[ ${1:-} == fonts ]]; then fonts; fi; } >"$file" && quiet wine reg import 'C:\windows\temp\barq.reg' >/dev/null
     result=$?
     rm -f "$file"
+    # Those that are open change as well.
+    is_dark && look=barq-dark
+    [[ -z $is_open ]] || quiet wine "$TOOLS/speed/look.exe" "C:\\windows\\resources\\themes\\barq\\$look."{msstyles,colors} >/dev/null 2>&1
     return "$result"
+}
+
+# The shapes and colors, in the color of the system.
+looks() { python3 "$TOOLS/look.py" "$ROOT/lib/wine/x86_64-windows/light.msstyles" "$LOOKS" "${SETTINGS[system-accent]}"; }
+
+# KEY=VALUE...: what the system tells. All of it at once, and only what is new.
+system() {
+    local pair key value changed=''
+    for pair; do
+        key=${pair%%=*} value=${pair#*=}
+        [[ $key == system-* ]] && valid "$key" "$value" && [[ ${SETTINGS[$key]} != "$value" ]] || continue
+        SETTINGS[$key]=$value changed+=" $key"
+    done
+    [[ -n $changed ]] || return 0
+    keep || return 1
+    [[ -e $WINDOWS/system32/kernel32.dll ]] || return 0
+    [[ $changed != *system-accent* ]] || looks
+    apply
 }
 
 valid() { # KEY VALUE
@@ -195,6 +242,8 @@ valid() { # KEY VALUE
         limit) [[ $2 =~ ^[0-9]{1,3}$ ]] ;;
         sound | grab | fps) [[ $2 =~ ^(on|off)$ ]] ;;
         system-dark) [[ $2 =~ ^[01]$ ]] ;;
+        system-accent) [[ $2 =~ ^[0-9a-f]{6}$ ]] ;;
+        system-digits) [[ $2 =~ ^[a-z]{4,8}$ ]] ;;
         *) return 1 ;;
     esac
 }
@@ -288,15 +337,27 @@ prepare() {
     say share look
     link_copies
     link_folders
-    python3 "$TOOLS/look.py" "$ROOT/lib/wine/x86_64-windows/light.msstyles" "$LOOKS" || return 1
+    looks || return 1
     say share letters
-    if [[ ! -e $WINDOWS/Fonts/.barq ]]; then
+    if [[ ! -s $WINDOWS/Fonts/.barq ]]; then
         while read -r _; do say part $((++number)) $fonts; done < <(PYTHONPATH=$TOOLS/fonttools.whl python3 "$TOOLS/fonts.py" "$WINDOWS/Fonts")
-        [[ $number == "$fonts" ]] && touch "$WINDOWS/Fonts/.barq" || return 1
+        [[ $number == "$fonts" && -s $WINDOWS/Fonts/.barq ]] || return 1
     fi
     [[ -e $KEPT ]] || keep
     quiet winecfg -v "${SETTINGS[version]}"
-    apply fonts
+    letters
+}
+
+# The test program of "Speed of the systems" (speed/ of the App center): its lines, without what a terminal adds.
+speed() {
+    local at=$TOOLS/speed
+    wait_for_screen
+    if [[ $1 == works ]]; then
+        wine "$at/windows.exe" works "Z:${HOME//\//\\}"
+        wine "$at/windows32.exe"
+    else
+        wine "$at/windows.exe" measure 'C:\windows\temp'
+    fi 2>/dev/null | tr -d '\r'
 }
 
 # After an update of what runs them the first start would bring the folder up to date in a window of its own.
@@ -398,6 +459,55 @@ follow() {
 beside() { setsid -f "$0" "$@" </dev/null >/dev/null 2>&1; }
 
 list() { quiet wine uninstaller --list 2>&1 | tr -d '\r' | sed -nE '/\|\|\|(Wine |Microsoft Visual C\+\+ )/d; s/\|\|\|/\t/p'; }
+
+# Steam, Discord and others write a line for themselves into the registry, or put a shortcut into a folder, and Windows starts them when a
+# person signs in. Each as NAME<TAB>WHAT TO START; read from the files, which needs nobody to run for it.
+asked() {
+    python3 - "$WINEPREFIX" <<'PYTHON'
+import re, sys
+from pathlib import Path
+prefix = Path(sys.argv[1])
+value = re.compile(r'"((?:[^"\\]|\\.)*)"=(?:str\(2\):)?"((?:[^"\\]|\\.)*)"')
+key = re.compile(r'\[Software\\\\(Wow6432Node\\\\)?Microsoft\\\\Windows\\\\CurrentVersion\\\\Run\]')
+def plain(text):
+    return re.sub(r'\\(x[0-9a-f]{1,4}|.)', lambda m: chr(int(m[1][1:], 16)) if len(m[1]) > 1 else m[1], text)
+found = {}
+for file in ('user.reg', 'system.reg'):
+    inside = False
+    for text in (prefix / file).read_text('utf-8', 'replace').splitlines() if (prefix / file).exists() else ():
+        if text.startswith('['):
+            inside = bool(key.match(text))
+        elif inside and (match := value.fullmatch(text)) and match[1] and match[2]:
+            what = plain(match[2])
+            # C:\Program Files\Some program\some.exe /quiet
+            bare = re.fullmatch(r'([^"]*? [^"]*?\.exe)(\s.*)?', what, re.I)
+            found.setdefault(plain(match[1]), f'"{bare[1]}"{bare[2] or ""}' if bare else what)
+folders = [*prefix.glob('drive_c/users/*/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup'),
+           prefix / 'drive_c/ProgramData/Microsoft/Windows/Start Menu/Programs/Startup']
+for shortcut in sorted(file for folder in folders for file in folder.glob('*.lnk')):
+    found.setdefault(shortcut.stem, '"Z:' + str(shortcut).replace('/', '\\') + '"')
+for name, what in found.items():
+    if not re.search(r'[\t\n\r]', name + what):
+        print(name, what, sep='\t')
+PYTHON
+}
+may_start() { [[ ! -e $QUIETED ]] || ! grep -qxF -- "$1" "$QUIETED"; }
+starters() { asked | while IFS=$'\t' read -r name _; do printf '%s\t%s\n' "$name" "$(may_start "$name" && echo yes || echo no)"; done; }
+starter() {
+    { [[ -e $QUIETED ]] && grep -vxF -- "$1" "$QUIETED"; [[ $2 == no ]] && printf '%s\n' "$1"; } >"$QUIETED.new"
+    mv -f "$QUIETED.new" "$QUIETED"
+}
+begin() {
+    local name what file=$WINDOWS/temp/barq-start.cmd
+    asked | while IFS=$'\t' read -r name what; do may_start "$name" && printf 'start "" %s\r\n' "$what"; done >"$file.new"
+    [[ -s $file.new ]] || return 0
+    { printf '@echo off\r\nchcp 65001 >nul\r\n'; cat "$file.new"; } >"$file"
+    rm -f "$file.new"
+    refresh
+    wait_for_screen
+    beside follow
+    wine cmd /c 'C:\windows\temp\barq-start.cmd'
+}
 
 programs() {
     local entry class
@@ -543,16 +653,18 @@ vulkan() {
 [[ $# -gt 0 ]] || { sed -n '2,/^set /s/^# \{0,1\}//p' "$0"; exit 2; }
 command=$1; shift
 load
+# shellcheck disable=SC2086 # several words
+case $command in run | open | begin | tool) system ${BARQ_LOOK:-} ;; esac
 environment
 case $command in
-    open | list | menu | follow | programs | tool | drives | drive | parts | part | prepare | slim | message) "$command" "$@" ;;
+    open | list | menu | follow | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | slim | message | letters | speed | system) "$command" "$@" ;;
     run) refresh; beside follow; start /unix "$1" ;;
     remove) start /wait uninstaller --remove "$1"; until_quiet; menu ;;
     settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
     set) set_one "$1" "$2" ;;
     version) version_for "$1" "$2" ;;
     stop) wineserver -k; sleep 1 ;;
-    erase) wineserver -k; sleep 1; rm -rf "$WINEPREFIX" "$KEPT" "$APPLICATIONS"/windows-*.desktop "$APPLICATIONS/wine"; mkdir -p "$WINEPREFIX" ;;
+    erase) wineserver -k; sleep 1; rm -rf "$WINEPREFIX" "$KEPT" "$QUIETED" "$APPLICATIONS"/windows-*.desktop "$APPLICATIONS/wine"; mkdir -p "$WINEPREFIX" ;;
     locale) [[ $1 =~ ^[a-z]{2,3}(_[A-Z]{2})?$ ]] && { locale -a | grep -qix "$1.utf8" || localedef -i "$1" -f UTF-8 "$1.UTF-8"; } ;;
     *) echo "barq-windows: $command?" >&2; exit 2 ;;
 esac

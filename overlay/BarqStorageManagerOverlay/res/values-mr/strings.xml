@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">बुलियन मान।</string>
+    <string name="any_int_type_description">परावर्तन मूल्य।</string>
+    <string name="any_string_type_description">एक स्ट्रिंग मूल्य.</string>
+    <string name="display_id_type_description">एक सिस्टम डिस्प्ले ऑप्टिमायझेशन (स्ट्रक्चरवर आधारित अंतर्गत किंवा बाह्य असू शकते).</string>
+    <string name="installed_package_name_type_description">डिव्हाइसवर स्थापित केलेले कोणतेही पॅकेज.</string>
+    <string name="int_in_range_type_description_between">%1$d, %2$d, चरण %3$d सह दिलेल्या श्रेणीमध्ये एक विरामचिन्ह.</string>
+    <string name="int_in_range_type_description_from">%2$d पेक्षा जास्त किंवा %1$d च्या बरोबरीचा एक भाग.</string>
+    <string name="int_in_range_type_description_to">%2$d पेक्षा कमी किंवा %1$d च्या बरोबरीचा एक भाग.</string>
+    <string name="mtrl_button_collapsed_content_description">कोलॅप्स केली आहे</string>
+    <string name="mtrl_button_expanded_content_description">विस्तार केला आहे</string>
+    <string name="mtrl_button_overflow_icon_content_description">ओव्हरफ्लो मेनू</string>
+    <string name="nav_rail_collapsed_a11y_label">कोलॅप्स केली आहे</string>
+    <string name="nav_rail_expanded_a11y_label">विस्तार केला आहे</string>
+    <string name="settingslib_action_label_pause">थांबवा</string>
+    <string name="settingslib_action_label_resume">पुन्‍हा सुरू करा</string>
+    <string name="settingslib_illustration_content_description">अ‍ॅनिमेशन</string>
+    <string name="sim_slot_id_type_description">वैध सिम स्लॉट आयडी.</string>
+    <string name="subscription_id_type_description">वैध सदस्यता आयडी.</string>
+    <string name="time_duration_type_description">सेकंदाच्या अचूकतेनुसार एक कालावधी दर्शविला जातो.</string>
+    <string name="time_of_day_type_description">24 तास HH:mm या फॉरमॅटद्वारे परिभाषित केलेला दिवस.</string>
+    <string name="wifi_ssid_type_description">एक वाय-फाय नेटवर्कचा एसएसडी.</string>
+</resources>

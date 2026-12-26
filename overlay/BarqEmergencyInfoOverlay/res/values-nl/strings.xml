@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Een booleaanse waarde.</string>
+    <string name="any_int_type_description">Een gehele waarde.</string>
+    <string name="any_string_type_description">Een tekenreekswaarde.</string>
+    <string name="display_id_type_description">Een systeemleesregel (kan intern of extern zijn op basis van de configuratie).</string>
+    <string name="installed_package_name_type_description">Elk pakket is geïnstalleerd op het apparaat.</string>
+    <string name="int_in_range_type_description_between">Een geheel in een gegeven bereik [%1$d, %2$d], met stap %3$d.</string>
+    <string name="int_in_range_type_description_from">Een geheel groter dan of gelijk aan %1$d, met stap %2$d.</string>
+    <string name="int_in_range_type_description_to">Een geheel kleiner dan of gelijk aan %1$d, met stap %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Samengevouwen</string>
+    <string name="mtrl_button_expanded_content_description">Uitgevouwen</string>
+    <string name="mtrl_button_overflow_icon_content_description">Overloopmenu</string>
+    <string name="nav_rail_collapsed_a11y_label">Samengevouwen</string>
+    <string name="nav_rail_expanded_a11y_label">Uitgevouwen</string>
+    <string name="settingslib_action_label_pause">onderbreken</string>
+    <string name="settingslib_action_label_resume">hervatten</string>
+    <string name="settingslib_illustration_content_description">Animatie</string>
+    <string name="sim_slot_id_type_description">Een geldige slot-ID voor simkaart.</string>
+    <string name="subscription_id_type_description">Een geldig abonnementsnummer.</string>
+    <string name="time_duration_type_description">Een tijdsduur die in gehele getallen is weergegeven met de precisie van seconden.</string>
+    <string name="time_of_day_type_description">Een tijd van dag bepaald door het 24-uursformaat HH:mm.</string>
+    <string name="wifi_ssid_type_description">De SSID van een wifi-netwerk.</string>
+</resources>

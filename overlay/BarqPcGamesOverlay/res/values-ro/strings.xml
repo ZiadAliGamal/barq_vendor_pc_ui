@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Informații despre aplicație</string>
+    <string name="action_key_mapper">cartografiere tastatură pentru jocuri</string>
+    <string name="action_play">Redă</string>
+    <string name="action_uninstall">Dezinstalează</string>
+    <string name="app_name">Jocuri</string>
+    <string name="cannot_open">%1$s nu a putut fi deschis.</string>
+    <string name="channel_notices">Înregistrări salvate</string>
+    <string name="channel_recording">Înregistrarea ultimelor momente rulează</string>
+    <string name="empty_library">Nu există jocuri încă. Jocurile pe care le instalezi din Magazinul Play sau într-un container Linux apar aici.</string>
+    <string name="empty_search">Niciun joc nu se potriveşte cu %1$s.</string>
+    <string name="hint_options">Opțiuni</string>
+    <string name="hint_search">Caută</string>
+    <string name="length_minutes">%1$d de minute</string>
+    <string name="length_seconds">%1$d de secunde</string>
+    <string name="replay_chip_off">Se înregistrează ultimele momente dezactivate</string>
+    <string name="replay_chip_on">Înregistrarea ultimelor momente</string>
+    <string name="replay_failed">Redarea s-a oprit. Activează-l din nou pentru a continua înregistrarea.</string>
+    <string name="replay_length">Durată</string>
+    <string name="replay_length_capped">Memoria liberă la această rezoluție permite până la %1$s, astfel încât reluarea să rămână %1$s.</string>
+    <string name="replay_length_custom">Altă lungime (1:30 sau 1,5)</string>
+    <string name="replay_length_min">Cea mai scurtă reluare este de %1$d secunde.</string>
+    <string name="replay_length_wrong">Introdu minute și secunde, cum ar fi 1:30, sau minute, cum ar fi 1,5.</string>
+    <string name="replay_max_length">La această rezoluție, reluarea poate ține pasul cu %1$s.</string>
+    <string name="replay_no_encoder">Replay are nevoie de codorul video al cardului de grafică, pe care acest computer nu îl are sau l-a dezactivat.</string>
+    <string name="replay_recording_text">Se păstrează ultimul %1$s.</string>
+    <string name="replay_recording_title">Înregistrarea ultimelor momente este activată</string>
+    <string name="replay_resolution">Rezoluția</string>
+    <string name="replay_restarted">reluarea a început din nou cu noile setări.</string>
+    <string name="replay_save">Salvează înregistrarea</string>
+    <string name="replay_save_failed">Replay-ul nu a putut fi salvat. Încearcă din nou.</string>
+    <string name="replay_saved">Redă salvat în filme/reluări.</string>
+    <string name="replay_status_off">Înregistrarea ultimelor momente este dezactivată.</string>
+    <string name="replay_status_recording">Redarea este activată. Salvează-l de aici sau de la notificare.</string>
+    <string name="replay_summary">Păstrează ultimele momente ale ecranului și sunetul, gata să salveze în filme/reluări.</string>
+    <string name="replay_title">Se înregistrează ultimele momente</string>
+    <string name="replay_turn_off">Dezactivează</string>
+    <string name="replay_turn_on">Activează</string>
+    <string name="resolution_screen">Ecran</string>
+    <string name="search_hint">Numele jocului</string>
+    <string name="shelf_android">Jocuri Android</string>
+    <string name="shelf_linux">Jocuri Linux</string>
+</resources>

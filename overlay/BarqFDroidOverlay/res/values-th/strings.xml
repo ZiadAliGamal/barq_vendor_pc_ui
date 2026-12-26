@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antitetherednet">บริการเครือข่ายที่เชื่อมโยงกัน</string>
+    <string name="antitetherednetlist">แอปนี้ขึ้นอยู่กับบางกรณีของบริการเครือข่าย</string>
+    <string name="apk_permissions_mismatch">แอปมีสิทธิ์ที่ไม่คาดคิด: %s</string>
+    <string name="auto_update_time">อัปเดตถัดไปเร็วที่สุด: %s</string>
+    <string name="auto_update_time_past">อัปเดตถัดไปเมื่อเงื่อนไขเสร็จสิ้น</string>
+    <string name="collapse">ยุบ</string>
+    <string name="expand">ขยาย</string>
+    <string name="export_log_error">ข้อผิดพลาดในการบันทึก logcat</string>
+    <string name="export_log_success">บันทึก logcat แล้ว</string>
+    <string name="menu_share_apk">แชร์ไฟล์ APK</string>
+    <string name="no_handler_app_generic">คุณไม่มีแอปที่ใช้ได้ซึ่งสามารถจัดการกับสิ่งนี้ได้</string>
+    <string name="pref_export_log_summary">สร้างไฟล์ที่มีเอาต์พุต logcat มีประโยชน์สําหรับการแก้ไขข้อบกพร่อง โปรดระมัดระวังด้วยข้อมูลที่ละเอียดอ่อน!</string>
+    <string name="pref_export_log_title">บันทึกการแก้ไขข้อบกพร่อง</string>
+    <string name="preferForeign">ชอบกระจกต่างประเทศ</string>
+    <string name="preferForeignSummary">ลองใช้กระจกที่อยู่นอกประเทศก่อน เช่น หากการปกป้องจากต่างประเทศแข็งแกร่งขึ้น</string>
+    <string name="repo_add_repo_and_mirror">เพิ่มพื้นที่เก็บข้อมูลและกระจก</string>
+    <string name="repo_and_mirror_add_both_info">URL ที่คุณกําลังพยายามเพิ่ม (%s) เป็นกระจกของที่เก็บใหม่มีการเพิ่มทั้งพื้นที่เก็บข้อมูลเดิมและกระจก</string>
+    <string name="repo_archive_check">ตรวจสอบที่เก็บถาวร</string>
+    <string name="repo_archive_unknown">พื้นที่เก็บข้อมูลนี้ดูเหมือนจะไม่มีที่เก็บถาวร</string>
+    <string name="repo_basic_auth_edit">แก้ไข</string>
+    <string name="repo_basic_auth_password">รหัสผ่าน: ***</string>
+    <string name="repo_basic_auth_title">auth พื้นฐาน</string>
+    <string name="repo_basic_auth_username">ชื่อผู้ใช้: %s</string>
+    <string name="repo_confirm_delete_mirror_body">คุณติดตั้งแอปจากพื้นที่เก็บข้อมูลนี้ต่อไปโดยใช้กระจกอื่นๆ</string>
+    <string name="repo_confirm_delete_mirror_title">ลบกระจกไหม</string>
+    <string name="repo_details_info_text">พื้นที่เก็บข้อมูลเป็นแหล่งของแอปใช้กระจกเพื่อกระจายโหลดแอปในเซิร์ฟเวอร์หลายเครื่องกระจกใกล้ตัวคุณอาจเร็วขึ้นกระจกอย่างเป็นทางการถูกกําหนดโดยเจ้าของพื้นที่เก็บข้อมูลไม่สามารถลบได้ ปิดใช้งานเท่านั้นคุณกําหนดกระจกที่กําหนดเองเพิ่มเติมได้โดยการเพิ่มกระจกเหล่านี้เช่นเดียวกับที่เก็บแบบปกติ</string>
+    <string name="repo_last_update_check">ตรวจสอบการอัปเดต repo ครั้งล่าสุด: %s</string>
+    <string name="repo_last_update_index">อัปเดต repo ล่าสุด: %s</string>
+    <string name="repo_mirror_add_info">URL ที่คุณกําลังพยายามเพิ่ม (%s) เป็นกระจกของที่เก็บที่มีอยู่</string>
+    <string name="repo_mirror_exists">เพิ่มกระจกนี้แล้ว (%s)</string>
+    <string name="repo_preview_included_apps">รวมแอปแล้ว:</string>
+    <string name="repo_scan_qr_code">สแกนคิวอาร์โค้ด</string>
+    <string name="repo_view_repo">ดูที่เก็บ</string>
+    <string name="share_mirror">แชร์กระจก</string>
+    <string name="show_repository_qr">แสดงคิวอาร์โค้ดที่เก็บข้อมูล</string>
+    <string name="swap_bluetooth_permissions">โปรดให้สิทธิ์บลูทูธหรืออุปกรณ์ใกล้เคียง!</string>
+    <string name="warning_no_compat_versions">พื้นที่เก็บข้อมูลที่เลือกไม่มีเวอร์ชันแอปที่รองรับหากต้องการรับการอัปเดต ให้เลือกพื้นที่เก็บข้อมูลที่มีเวอร์ชันที่รองรับ</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 แอป</item>
+        <item quantity="other">แอป %d</item>
+    </plurals>
+</resources>

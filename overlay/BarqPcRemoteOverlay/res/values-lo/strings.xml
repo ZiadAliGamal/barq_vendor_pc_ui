@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ສິດສິດການເຂົ້າເຖິງ</string>
+    <string name="action_back">ກັບຄືນ</string>
+    <string name="action_cancel">ຍົກເລີກ</string>
+    <string name="action_copy">ສຳເນົາ</string>
+    <string name="action_disconnect">ຕັດການເຊື່ອມຕໍ່</string>
+    <string name="action_save">ບັນທຶກ</string>
+    <string name="app_name">ເດັສທັອບທາງໄກ</string>
+    <string name="channel_connected">ການເຊື່ອມຕໍ່ເຄື່ອງພື້ນຫຼັງ</string>
+    <string name="channel_listening">ເປີດແລ້ວເຄື່ອງພື້ນຫຼາຍແລ້ວ</string>
+    <string name="client_unknown">adresseທີ່ບໍ່ຮູ້ຈັກ</string>
+    <string name="client_user">ເປັນ %1$s</string>
+    <string name="clients_none">ບໍ່ມີຜົນເຊື່ອມຕໍ່.</string>
+    <string name="clients_title">ເຊື່ອມຕໍ່ຕອນນີ້</string>
+    <string name="connect_no_network">ຄອມພິວເຕີນີ້ບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍ.</string>
+    <string name="connect_text">ໃນແອັບເດີໂຕດ້ວຍຫນ້າຈໍໄດ້ຢູ່ຄອມພິວເຕີອື່ນ, ໃຫ້ພິມທີ່ຢູ່ນີ້ແລ້ວ, ຈາກນີ້ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານ.</string>
+    <string name="connect_title">ວິທີເຊື່ອມຕໍ່ການເຊື່ອມຕໍ່</string>
+    <string name="label_address">ທີ່ຢູ່</string>
+    <string name="label_password">ລະຫັດຜ່ານ</string>
+    <string name="label_password_again">ລະຫັດຜ່ານອີກໃຫມ່</string>
+    <string name="label_port">ພອດ</string>
+    <string name="label_user">ຜູ້ໃຊ້</string>
+    <string name="notification_connected">ບາງคนກໍາລັງໃຊ້ຄອມພິວເຕີນີ້ຢູ່ຫນ້າຈໍ</string>
+    <string name="notification_no_network">ກໍາລັງລໍ ຖ້າເຄືອຂ່າຍ</string>
+    <string name="notification_on">ເປີດແລ້ວເຄື່ອງພື້ນຫຼາຍແລ້ວ</string>
+    <string name="notification_on_text">ເຊື່ອມຕໍ່ຫາ %1$s</string>
+    <string name="password_not_set">ບໍ່ໄດ້ຕັ້ງຄ່າ. ຕັ້ງຄ່າແລ້ວເພື່ອເປີດເຄື່ອງເຄື່ອງສະແດງ.</string>
+    <string name="password_set">ຕັ້ງຄ່າ</string>
+    <string name="password_text">ໃຊ້ຕົວອັກສອນຫນ້ອຍ %1$d. ມີລະຫັດຜ່ານນີ້ ແລະ adresseສາມາດໃຊ້ຄອມພິວເຕີນີ້.</string>
+    <string name="password_title">ລະຫັດຜ່ານສໍາລັບການເຂົ້າເຖິງການເຂົ້າເຖິງຫນ້າຈໍ</string>
+    <string name="password_yours">ຜູ້ທີ່ທ່ານຕັ້ງຄ່າສໍາລັບການເຂົ້າເຖິງການເຂົ້າເຖິງລະຫວ່າງ</string>
+    <string name="status_connected">ຕອນນີ້ໃຫ້ບໍ່ມີຢ່າງເຊື່ອມຕໍ່.</string>
+    <string name="status_failed">ບໍ່ສາມາດເປີດໄດ້. ກະລຸນາລອງໃຫມ່.</string>
+    <string name="status_listening">ເປີດແລ້ວ. ລໍ ຖ້າການເຊື່ອມຕໍ່.</string>
+    <string name="status_off">ປິດ. ຄອມພິວເຕີອື່ນບໍ່ສາມາດເຊື່ອມຕໍ່ໄດ້.</string>
+    <string name="status_starting">ກຳລັງເປີດ</string>
+    <string name="switch_title">ເດັສທັອບທາງໄກ</string>
+</resources>

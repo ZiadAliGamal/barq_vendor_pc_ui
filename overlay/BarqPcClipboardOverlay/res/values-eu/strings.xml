@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arbela</string>
+    <string name="back">Atzera</string>
+    <string name="clear_all">Garbitu guztiak</string>
+    <string name="copied">Kopiatu da. Itsatsi Ktrl+V bidez.</string>
+    <string name="empty_hint">Kopiatu testu bat edo irudi bat eta hemen agertzen da.</string>
+    <string name="empty_title">Ez da ezer kopiatu oraindik</string>
+    <string name="history_size">Arbelaren historiaren tamaina</string>
+    <string name="history_size_hint">Elementu zaharrak ezabatzen dira historia beteta dagoenean.</string>
+    <string name="history_size_items">%1$d elementu</string>
+    <string name="image">Irudia</string>
+    <string name="panel_title">Arbela</string>
+    <string name="remove">Kendu</string>
+    <string name="settings">Ezarpenak</string>
+</resources>

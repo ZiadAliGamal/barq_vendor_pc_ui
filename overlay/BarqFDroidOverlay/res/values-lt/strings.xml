@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antinsfwlist">Šioje programoje yra turinio, kuris neturėtų būti skelbiamas ar matomas visur</string>
+    <string name="antitetherednet">Surišimo tinklo paslaugos</string>
+    <string name="antitetherednetlist">Ši programa priklauso tik nuo tam tikro tinklo paslaugos atvejo</string>
+    <string name="auto_update_time_past">Kitas atnaujinimas, kai tenkinamos sąlygos</string>
+    <string name="category_Nightly">Naktis</string>
+    <string name="collapse">Sutraukti</string>
+    <string name="expand">Išskleisti</string>
+    <string name="export_log_error">Klaida išsaugant logatą</string>
+    <string name="export_log_success">Logcat sėkmingai išsaugota</string>
+    <string name="force_old_installer_summary">Išjungti seanso diegimo priemonę, įskaitant automatinio fono atnaujinimų palaikymą.</string>
+    <string name="ipfsgw_explainer">Atsisiųsti programas iš IPFS žiniatinklio vertinamųjų baigčių. (Tik veikia F-Droid programoje su IPFS palaikymu.)</string>
+    <string name="ipfsgw_summary_disabled">Parsisiųsti programas naudojant IPFS žiniatinklio vertinamąsias dalis: išjungta</string>
+    <string name="no_handler_app_generic">Jūs neturite jokios prieinamos programos, kuri galėtų tai padaryti.</string>
+    <string name="pref_export_log_summary">Sukuria failą su logcat išvestimi, naudingu derinimui. Atsargiai, jame gali būti neskelbtinos informacijos!</string>
+    <string name="pref_export_log_title">Debug žurnalas</string>
+    <string name="preferForeign">Pageidauti užsienio veidrodžius</string>
+    <string name="preferForeignSummary">Pirmiausia išbandykite veidrodžius, esančius už jūsų šalies ribų, pvz., jei užsienio apsauga yra stipresnė.</string>
+    <string name="repo_archive_check">Patikrinkite, ar nėra archyvo</string>
+    <string name="repo_archive_failed">Archyvo atkūrimas šiuo metu nepasiekiamas</string>
+    <string name="repo_archive_toggle">Duomenų saugyklos archyvas</string>
+    <string name="repo_archive_toggle_description">Rodyti archyvuotas programas ir pasenusias programų versijas</string>
+    <string name="repo_archive_unknown">Atrodo, kad šis aplankas neturi archyvo.</string>
+    <string name="repo_basic_auth_edit">Redaguoti</string>
+    <string name="repo_basic_auth_password">Slaptažodis: ***</string>
+    <string name="repo_basic_auth_title">Pagrindinė autelė</string>
+    <string name="repo_basic_auth_username">Naudotojo vardas: %s</string>
+    <string name="repo_confirm_delete_mirror_body">Galite toliau diegti programas iš šios saugyklos naudodami kitus veidrodžius.</string>
+    <string name="repo_confirm_delete_mirror_title">Ištrinti veidrodį?</string>
+    <string name="repo_details_info_text">Laikiklis yra programų šaltinis. Veidrodžiai naudojami siekiant paskirstyti programų atsisiuntimo apkrovą keliuose serveriuose. Veidrodžiai arčiau jūsų gali būti greitesni. Oficialius veidrodžius apibrėžia siuntėjo savininkas. Jie negali būti ištrinti, tik išjungti. Galite apibrėžti papildomus pasirinktinius veidrodžius, pridėdami juos kaip įprastą sietuvą.</string>
+    <string name="repo_disable_warning">Išjungus šią talpyklą bus pašalintas jos „pageidaujamas“ statusas iš visų programų.</string>
+    <string name="repo_error_adding_archive">Archyvo archyvo negalima pridėti tiesiogiai. Palieskite sąrašo archyvą ir įgalinkite archyvą.</string>
+    <string name="repo_last_update_check">Paskutinis pakartotinis atnaujinimas: %s</string>
+    <string name="repo_last_update_index">Paskutinis pakartotinis atnaujinimas: %s</string>
+    <string name="repo_list_info_text">Laikiklis yra programų šaltinis. Šiame sąraše rodoma visa šiuo metu pridedama informacija. Nenaudojamas įkraunamas įtaisas. Jei programa yra daugiau nei vienoje talpykloje, sąraše esanti saugykla automatiškai teikiama pirmenybė. Galite pertvarkyti ilgai paspausdami ir vilkdami juos.</string>
+    <string name="share_mirror">Bendrinti veidrodį</string>
+    <string name="show_repository_qr">Rodyti saugyklos QR kodą</string>
+    <string name="swap_banner_message">Jei norite pakeisti programas, paleiskite „Wi-Fi“ ir prisijunkite prie to paties tinklo kaip ir draugas.</string>
+    <string name="swap_bluetooth_permissions">Suteikite „Bluetooth“ arba netoliese esančio įrenginio leidimą!</string>
+    <string name="swap_connection_indexv0_error">Bandote prisijungti prie kito, turinčio pasenusią „F-Droid“ versiją. Norėdami prisijungti, turite atnaujinti „F-Droid“ programą. Jie gali naudoti apsikeitimo funkciją, kad atnaujintų savo „F-Droid“ programą iš jūsų.</string>
+    <string name="targetsdk_or_later">tikslai %s</string>
+    <string name="turn_on_wifi">Įjungti „Wi-Fi“</string>
+    <string name="warning_no_compat_versions">Pasirinktame aplanke nėra suderinamų programų versijų. Jei norite gauti naujinius, pirmenybę teikia tinklaraštis su suderinamomis versijomis.</string>
+    <string name="zxing_app_name">Brūkšninis skaitytuvas</string>
+    <string name="zxing_msg_camera_framework_bug">Atsiprašome, „Android“ kamera susidūrė su problema. Gali tekti iš naujo paleisti įrenginį.</string>
+    <string name="zxing_msg_default_status">Įdėkite brūkšninį kodą vaizdo ieškiklio viduje, kad jį nuskaitytumėte.</string>
+    <plurals name="ipfsgw_summary">
+        <item quantity="other">Atsisiųsti programas naudojant IPFS žiniatinklio vertinamąsias dalis: %1$d įgalinta</item>
+    </plurals>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 programa</item>
+        <item quantity="other">„%d“ programos</item>
+    </plurals>
+</resources>

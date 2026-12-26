@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وێنەی پاشبنەمای Barq</string>
+    <string name="folds_day">ڕۆژ</string>
+    <string name="folds_night">شەو</string>
+    <string name="folds_sunrise">خۆرهەڵاتن</string>
+</resources>

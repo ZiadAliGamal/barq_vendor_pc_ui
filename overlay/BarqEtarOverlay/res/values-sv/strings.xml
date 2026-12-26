@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Exportera alla händelser från en kalender till en .ics-fil</string>
+    <string name="cal_export_calendar_title">Exportera kalender</string>
+    <string name="cal_export_error">Det gick inte att exportera händelsen</string>
+    <string name="cal_export_select_calendar_title">Välj kalender att exportera</string>
+    <string name="cal_export_success">Händelse har framgångsrikt exporterats: {1}</string>
+    <string name="color_picker_default_title">Välj en färg</string>
+    <string name="color_swatch_description">Färg %1$d</string>
+    <string name="color_swatch_description_selected">Färgen %1$d har valts</string>
+    <string name="custom_reminder_label">Anpassad…</string>
+    <string name="custom_reminder_title">Ställ in påminnelsetid</string>
+    <string name="event_status_canceled">Avbruten</string>
+    <string name="event_status_confirmed">Bekräftat</string>
+    <string name="event_status_none">Ingen status</string>
+    <string name="event_status_tentative">Preliminärt</string>
+    <string name="month_widget_description">Visar den aktuella månaden med händelseindikatorer</string>
+    <string name="month_widget_label">Kalendermånadsvy</string>
+    <string name="mtrl_button_collapsed_content_description">Komprimerat</string>
+    <string name="mtrl_button_expanded_content_description">Utökat</string>
+    <string name="mtrl_button_overflow_icon_content_description">Fler menyalternativ</string>
+    <string name="nav_rail_collapsed_a11y_label">Komprimerat</string>
+    <string name="nav_rail_expanded_a11y_label">Utökat</string>
+    <string name="preferences_staggered_display_summary">Visa överlappande händelser i en stapplande layout</string>
+    <string name="preferences_staggered_display_title">Förvrängd skärm</string>
+    <string name="preferences_view_switch_buttons">Visa knappar i verktygsfältet</string>
+    <string name="preferences_view_switch_buttons_summary">Byt mellan vyer för dag, vecka och månad i ett tryck (månader förkortas i titeln)</string>
+    <string name="reminder_after">%1$s efter</string>
+    <string name="reminder_before">%1$s före</string>
+    <string name="reminder_email">E-post</string>
+    <string name="reminder_email_suffix">som e-post</string>
+    <string name="reminder_notification">Meddelande</string>
+    <string name="reminder_unit_days">Dagar</string>
+    <string name="reminder_unit_hours">timmar</string>
+    <string name="reminder_unit_minutes">Minuter</string>
+    <string name="reminder_unit_weeks">veckor</string>
+    <string name="week_start_locale_default">Locale standard</string>
+    <string name="week_widget_description">Visar den aktuella veckan med händelsetider och detaljer</string>
+    <string name="week_widget_label">Kalendervecka vy</string>
+    <string name="widget_configure_description">Välj de kalendrar vars händelser ska visas i den här widgeten:</string>
+    <string name="widget_configure_title">Widgetkalendrar</string>
+    <string name="widget_event_overflow">+%d till</string>
+</resources>

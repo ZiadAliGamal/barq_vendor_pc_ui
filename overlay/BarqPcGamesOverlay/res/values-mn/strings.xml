@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Аппын мэдээлэл</string>
+    <string name="action_key_mapper">Тоглоомын гарын зураг</string>
+    <string name="action_play">Тоглуулах</string>
+    <string name="action_uninstall">Устгах</string>
+    <string name="app_name">Тоглоомууд</string>
+    <string name="cannot_open">%1$s-г нээх боломжгүй байна.</string>
+    <string name="channel_notices">Хадгалсан бичгүүд</string>
+    <string name="channel_recording">Сүүлийн цагийн бичлэг ажиллаж байна</string>
+    <string name="empty_library">Одоо ч тоглоом байхгүй. Таныг Play Store эсвэл Linux контейнерт суулгаж байна.</string>
+    <string name="empty_search">\"%1$s\"-тай тоглоом ямар ч байхгүй.</string>
+    <string name="hint_options">Сонголтууд</string>
+    <string name="hint_search">Хайх</string>
+    <string name="length_minutes">%1$d минут</string>
+    <string name="length_seconds">%1$d секунд</string>
+    <string name="replay_chip_off">Сүүлийн цагийг унтраалттай бичих</string>
+    <string name="replay_chip_on">Дараах сүүлийн цагийг бичих</string>
+    <string name="replay_failed">Тоглуулахыг дахин зогсоосон. Бичихийг үргэлжлүүлэхийн тулд дахин асаана уу.</string>
+    <string name="replay_length">Хугацаа</string>
+    <string name="replay_length_capped">Энэ төхөөрөмж дээр санах ойг %1$s хүртэл зөвшөөрнө үү. Тиймээс дахин тоглуулах %1$s-г хадгалах байна.</string>
+    <string name="replay_length_custom">Бусад урт (1:30 эсвэл 1,5)</string>
+    <string name="replay_length_min">Хамгийн бага тохиргоо нь %1$d секунд байна.</string>
+    <string name="replay_length_wrong">1,5 мэт минут болон секунд бичнэ үү.</string>
+    <string name="replay_max_length">Энэ төхөөрөмж дээр %1$s хүртэл дахин тоглуулах боломжтой.</string>
+    <string name="replay_no_encoder">Графикийн картын видео кодер шаардлагатай. Энэ ПК байхгүй эсвэл унтраалттай байна.</string>
+    <string name="replay_recording_text">Сүүлийн %1$s-г хадгалж байна.</string>
+    <string name="replay_recording_title">Сүүлийн цагийн бичлэг асаалттай байна</string>
+    <string name="replay_resolution">Нягтрал</string>
+    <string name="replay_restarted">Шинэ тохиргоонд дахин тоглуулсан.</string>
+    <string name="replay_save">Бичлэгийг хадгалах</string>
+    <string name="replay_save_failed">Тоглуулахыг дахин хадгалах боломжгүй. Дахин оролдоно уу.</string>
+    <string name="replay_saved">Дахин хадгалсан Films / Дахин тоглуулах.</string>
+    <string name="replay_status_off">Сүүлийн цагийн бичихийг унтраалттай байна.</string>
+    <string name="replay_status_recording">Дахин тоглуулж байна. Үүнийг эндээс эсвэл мэдэгдлээс хадгалах.</string>
+    <string name="replay_summary">Дэлгэцийн сүүлийн цаг болон дууг Films/Тоглуулахад бэлэн байна.</string>
+    <string name="replay_title">Сүүлийн цагийн бичих</string>
+    <string name="replay_turn_off">Унтраах</string>
+    <string name="replay_turn_on">Асаах</string>
+    <string name="resolution_screen">Дэлгэц</string>
+    <string name="search_hint">Тоглоомын нэр</string>
+    <string name="shelf_android">Android тоглоом</string>
+    <string name="shelf_linux">Linux тоглоом</string>
+</resources>

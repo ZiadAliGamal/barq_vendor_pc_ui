@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_most_played_artists">Nejhranější umělci</string>
+    <string name="activity_most_played_genres">Nejhranější žánry</string>
+    <string name="activity_most_played_songs">Nejhranější písně</string>
+    <string name="ampache_compatible">Kompatibilní</string>
+    <string name="fullscreen_mode">Režim celé obrazovky</string>
+    <string name="fullscreen_mode_summary">Povolit režim celé obrazovky. Tímto způsobem skryjete navigační lištu a stavovou lištu, ale zajistíte, aby se nepřekrýval žádný dotykový obsah s výstřihy obrazovky</string>
+    <string name="local_network_permissions_toast">Povolit přístup k serverům v místní síti.</string>
+    <string name="play_random_songs">Přehrát náhodné písně</string>
+</resources>

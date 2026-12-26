@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">প্ৰিয়</string>
+    <string name="album_photos">ফ’টো</string>
+    <string name="album_reels">ৰিয়েলসমূহ</string>
+    <string name="album_trash">ট্ৰেশ্ব</string>
+    <string name="album_videos">ভিডিঅ’</string>
+    <string name="albums_title">এলবাম</string>
+    <string name="app_name">গেলেৰী</string>
+    <string name="app_permissions_toast">ব্যৱহাৰকাৰীয়ে অনুমতি নিদিয়ে।</string>
+    <string name="categories_title">শ্ৰেণী</string>
+    <string name="double_tap_to_seek_enabled_description">উভতি যাবলৈ অথবা আগুৱাবলৈ ভিডিঅ’ৰ বাওঁফালৰ বা সোঁফালৰ কাষত দুবাৰ টিপক</string>
+    <string name="double_tap_to_seek_enabled_title">সন্ধান কৰিবলৈ দুবাৰ টিপক</string>
+    <string name="double_tap_to_seek_seconds_description">ভিডিঅ’টোৰ দুবাৰ টিপিলে এৰি যাবলৈ ছেকেণ্ড</string>
+    <string name="double_tap_to_seek_seconds_title">অৱধিটো বিচাৰিবলৈ দুবাৰ টিপক</string>
+    <string name="edge_tap_navigation_enable_title">প্ৰান্তিক টেপ নেভিগেশ্বন</string>
+    <string name="edge_tap_navigation_enabled_description">মিডিয়াৰ মাজত দিশনিৰ্ণয় কৰিবলৈ স্ক্ৰীনৰ বাওঁফালৰ বা সোঁফালৰ প্ৰান্তলৈ টিপক</string>
+    <string name="file_action_add_to_favorites">पसंदीदाলৈ যোগ দিয়ক</string>
+    <string name="file_action_delete_forever">চিৰদিনৰ বাবে মচক</string>
+    <string name="file_action_edit">সম্পাদনা কৰক</string>
+    <string name="file_action_empty_trash">ট্ৰেশ্ব খালী কৰক</string>
+    <string name="file_action_information">তথ্য</string>
+    <string name="file_action_move_to_trash">ট্ৰেশ্বলৈ স্থানান্তৰ কৰক</string>
+    <string name="file_action_remove_from_favorites">पसंदीदाৰ পৰা আতৰাওক</string>
+    <string name="file_action_restore_from_trash">ট্ৰেশ্বৰ পৰা পুনঃস্থাপন কৰক</string>
+    <string name="file_action_share">শ্বেয়াৰ কৰক</string>
+    <string name="file_action_undo_action">আনডু কৰক</string>
+    <string name="file_action_use_as">এই হিচাপে ব্যৱহাৰ কৰক</string>
+    <string name="general_header">সাধাৰণ</string>
+    <string name="hide_native_seek_buttons_description">ভিডিঅ’ প্লে’ৰ নিয়ন্ত্ৰণৰ পৰা পুনৰউণ্ট আৰু দ্ৰুত-প্ৰযোজিত বুটামসমূহ লুকুৱাওক</string>
+    <string name="hide_native_seek_buttons_title">নেটিভ seek বুটাম লুকুৱাওক</string>
+    <string name="intent_action_not_supported">কাৰ্যটো সমৰ্থিত নহয়।</string>
+    <string name="intent_media_not_found">মিডিয়া পোৱা নগ\'ল</string>
+    <string name="intent_no_system_wallpaper_cropper_available">কোনো ছিষ্টেম কাষ্টৰ উপলব্ধ নাই</string>
+    <string name="intent_wallpaper_cannot_be_changed">ৱালপেপাৰ সলনি কৰিব নোৱাৰি</string>
+    <string name="library_title">লাইব্ৰেৰী</string>
+    <string name="manage_media_permission_message">আপোনাৰ প্ৰতিচ্ছবি আৰু ভিডিঅ’ ব্যৱস্থাপনা কৰিবলৈ, এপ্‌টোক আপোনাৰ মাধ্যমৰ ফাইল পৰিচালনা কৰিবলৈ অনুমতি দিয়ক</string>
+    <string name="manage_media_permission_title">মিডিয়াৰ অনুমতি পৰিচালনা কৰক</string>
+    <string name="media_info_add_description_hint">এটা বিৱৰণ যোগ দিয়ক</string>
+    <string name="media_info_location_loading_placeholder">ল’ড হৈ আছে…</string>
+    <string name="media_info_location_open_with">ইয়াৰ জৰিয়তে অৱস্থান চাওক</string>
+    <string name="media_info_unknown">অজ্ঞাত</string>
+    <string name="media_info_write_description_failed">মিডিয়াৰ বিৱৰণ পৰিবৰ্তন কৰিবলৈ ব্যৰ্থ</string>
+    <string name="motion_photo_show_photo">ফট’ দেখুৱাওক</string>
+    <string name="motion_photo_show_video">ভিডিঅ’ দেখুৱাওক</string>
+    <string name="no_media">কোনো মাধ্যম নাই</string>
+    <string name="pick_a_media">এটা মাধ্যম বাছনি কৰক</string>
+    <string name="pick_a_photo">এটা ফট’ বাছনি কৰক</string>
+    <string name="pick_a_video">এটা ভিডিঅ’ বাছনি কৰক</string>
+    <string name="picker_done">সম্পন্ন হ’ল</string>
+    <string name="reels_title">ৰিয়েলসমূহ</string>
+    <string name="remember_video_playback_position_enabled_description">শেষবাৰ বন্ধ কৰা অৱস্থানৰ পৰা ভিডিঅ’ পুনৰাৰম্ভ কৰক</string>
+    <string name="remember_video_playback_position_enabled_title">প্লেবেকৰ অৱস্থান মনত ৰাখক</string>
+    <string name="set_wallpaper">ৱালপেপাৰ ছেট কৰক</string>
+    <string name="set_wallpaper_both">গৃহ আৰু স্ক্ৰীন লক কৰক</string>
+    <string name="set_wallpaper_dialog_title">ইয়াত ৱালপেপাৰ ছেট কৰক</string>
+    <string name="set_wallpaper_home_screen">গৃহ স্ক্ৰীন</string>
+    <string name="set_wallpaper_label">ৱালপেপাৰ</string>
+    <string name="set_wallpaper_lock_screen">লক স্ক্ৰীন</string>
+    <string name="title_activity_settings">ছেটিং</string>
+    <string name="video_header">ভিডিঅ’</string>
+    <string name="warning_bin_time_period">ফাইলসমূহ ৩০ দিনৰ পাছত স্থায়ীভাৱে মচি পেলোৱা হ\'ব।</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%dৰ বস্তু</item>
+        <item quantity="other">%dটা বস্তু</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">আপুনি এই ফাইলটো স্থায়ীভাৱে আঁতৰাবলৈ নিশ্চিতনে?</item>
+        <item quantity="other">আপুনি %d ফাইল স্থায়ীভাৱে আঁতৰাবলৈ নিশ্চিতনে?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ফাইলটো স্থায়ীভাৱে মচি পেলোৱা হৈছে</item>
+        <item quantity="other">%d টা ফাইল স্থায়ীভাৱে মচা হৈছে</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ফাইলটো স্থায়ীভাৱে মচিব পৰা নগ’ল</item>
+        <item quantity="other">%d ফাইল স্থায়ীভাৱে মচিব পৰা নগ’ল</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">আপুনি এটা ফাইলটো আবৰ্জনাৰ বাকচত স্থানান্তৰ কৰিবলৈ নিশ্চিতনে?</item>
+        <item quantity="other">আপুনি %d টা ফাইল আবৰ্জনাৰ বাকচত স্থানান্তৰ কৰিবলৈ নিশ্চিতনে?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ফাইলটো আবৰ্জনালৈ নিয়া হ’ল</item>
+        <item quantity="other">%d ফাইলসমূহ আবৰ্জনালৈ স্থানান্তৰ কৰা হ’ল</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ফাইলটো আবৰ্জনাত স্থানান্তৰ কৰিব পৰা নগ’ল</item>
+        <item quantity="other">%d ফাইলসমূহ আবৰ্জনাত স্থানান্তৰ কৰিব পৰা নগ’ল</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">আপুনি আবৰ্জনাৰ পৰা এটা ফাইল পুনঃস্থাপন কৰিবলৈ নিশ্চিতনে?</item>
+        <item quantity="other">আপুনি আবৰ্জনাৰ পৰা %d টা ফাইল পুনঃস্থাপন কৰিবলৈ নিশ্চিতনে?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">ট্ৰেশ্বৰ পৰা ফাইল পুনৰুদ্ধাৰ কৰা হ’ল</item>
+        <item quantity="other">ট্ৰেশ্বৰ পৰা %d ফাইল পুনঃস্থাপন কৰা হৈছে</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ফাইলটো আবৰ্জনাৰ পৰা উদ্ধাৰ কৰিব পৰা নগ’ল</item>
+        <item quantity="other">%d টা ফাইল আবৰ্জনাৰ পৰা উদ্ধাৰ কৰিব পৰা নগ’ল</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d বাছনি কৰা হ’ল</item>
+        <item quantity="other">%d বাছনি কৰা হ’ল</item>
+    </plurals>
+</resources>

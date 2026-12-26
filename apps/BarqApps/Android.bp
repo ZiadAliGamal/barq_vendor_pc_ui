@@ -8,7 +8,7 @@ license {
     license_kinds: ["SPDX-license-identifier-Apache-2.0"],
 }
 
-// The App center: adds Google Play, turns on Ubuntu and Windows programs, and opens .deb, .exe and .msi files.
+// The App center: adds Google Play, turns on Ubuntu, Windows and Mac programs, and opens their files.
 android_app {
     name: "BarqApps",
     srcs: ["src/**/*.kt"],
@@ -34,8 +34,35 @@ android_app {
         // Ubuntu comes as rootfs.tar.xz.
         "xz-java",
     ],
+    required: [
+        "barq-speed",
+        "initial-package-stopped-states-org.barqos.apps.xml",
+    ],
     optimize: {
         optimize: true,
         shrink_resources: true,
     },
+}
+
+// The test program of "Speed of the systems" for Android. speed/build.sh makes it for the other systems, and for ARM.
+cc_binary {
+    name: "barq-speed",
+    srcs: ["speed/speed.c"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    cflags: [
+        "-O2",
+        "-Wno-error",
+    ],
+    shared_libs: [
+        "libdl",
+        "libm",
+    ],
+}
+
+prebuilt_etc {
+    name: "initial-package-stopped-states-org.barqos.apps.xml",
+    src: "initial-package-stopped-states-org.barqos.apps.xml",
+    sub_dir: "sysconfig",
+    product_specific: true,
 }

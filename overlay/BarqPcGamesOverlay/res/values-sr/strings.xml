@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Информације о апликацији</string>
+    <string name="action_key_mapper">Тастатура за игре</string>
+    <string name="action_play">Пусти</string>
+    <string name="action_uninstall">Деинсталирај</string>
+    <string name="app_name">Игре</string>
+    <string name="cannot_open">%1$s није могло да се отвори.</string>
+    <string name="channel_notices">Сачувани снимци</string>
+    <string name="channel_recording">Снимак последњих тренутака је покренут</string>
+    <string name="empty_library">Још нема игара. Игре које инсталирате из Play продавнице или у Linux контејнеру се приказују овде.</string>
+    <string name="empty_search">Утакмица за утакмицу \"%1$s\".</string>
+    <string name="hint_options">Опције</string>
+    <string name="hint_search">Претражите</string>
+    <string name="length_minutes">%1$d мин</string>
+    <string name="length_seconds">%1$d секунди</string>
+    <string name="replay_chip_off">Снимање последњих тренутака</string>
+    <string name="replay_chip_on">Снимање последњих тренутака</string>
+    <string name="replay_failed">Реплаи је заустављен. Укључите га поново да бисте наставили да снимате.</string>
+    <string name="replay_length">Трајање</string>
+    <string name="replay_length_capped">Меморија слободна у овој резолуцији омогућава до %1$s, тако да реприза задржава %1$s.</string>
+    <string name="replay_length_custom">Друга дужина (1:30 или 1,5)</string>
+    <string name="replay_length_min">Најкраћа репродукција је %1$d секунди.</string>
+    <string name="replay_length_wrong">Откуцајте минуте и секунде, попут 1:30 или минута, као што је 1.5.</string>
+    <string name="replay_max_length">У овој резолуцији, репродукција може да задржи до %1$s.</string>
+    <string name="replay_no_encoder">Реплаи треба видео енкодер графичке картице, који овај рачунар нема или је искључен.</string>
+    <string name="replay_recording_text">Чување последњег %1$s.</string>
+    <string name="replay_recording_title">Снимање последњих тренутака је укључено</string>
+    <string name="replay_resolution">Резолуција</string>
+    <string name="replay_restarted">Репродукција је почела са новим подешавањима.</string>
+    <string name="replay_save">Сачувајте снимак</string>
+    <string name="replay_save_failed">Реплаи није могао да се сачува. Пробајте поново.</string>
+    <string name="replay_saved">Реплаи сачуван у филмовима / Реплаис.</string>
+    <string name="replay_status_off">Снимање последњих тренутака је искључено.</string>
+    <string name="replay_status_recording">Реплаи је укључен. Сачувајте га одавде или из његовог обавештења.</string>
+    <string name="replay_summary">Одржава последње тренутке екрана и звука, спреман за чување у филмовима/реприказима.</string>
+    <string name="replay_title">Снимање последњих тренутака</string>
+    <string name="replay_turn_off">Искључи</string>
+    <string name="replay_turn_on">Укључи</string>
+    <string name="resolution_screen">Екран</string>
+    <string name="search_hint">Име игре</string>
+    <string name="shelf_android">Андроид игре</string>
+    <string name="shelf_linux">Линукс игре</string>
+    <string name="source_linux">Линукс, %1$s</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">戻ります</string>
+    <string name="accessibility_close_overlay_box_description">戻る</string>
+    <string name="clock_default_name">デフォルト</string>
+    <string name="dest_title">宛先のタイトル</string>
+    <string name="manage_windows_icon_text">ウィンドウ %1$d を開く</string>
+    <string name="mtrl_button_collapsed_content_description">閉じた状態です</string>
+    <string name="mtrl_button_expanded_content_description">開いた状態です</string>
+    <string name="mtrl_button_overflow_icon_content_description">オーバーフロー メニュー</string>
+    <string name="nav_rail_collapsed_a11y_label">閉じた状態です</string>
+    <string name="nav_rail_expanded_a11y_label">開いた状態です</string>
+</resources>

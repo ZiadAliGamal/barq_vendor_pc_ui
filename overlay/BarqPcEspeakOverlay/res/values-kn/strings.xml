@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ಧ್ವನಿಗಳನ್ನು ಅಳವಡಿಸಲಾಗಿದೆ</string>
+    <string name="current_tts_locale">ಡೀಫಾಲ್ಟ್ ಧ್ವನಿ</string>
+    <string name="engine_settings">TTS ಸೆಟ್ಟಿಂಗ್ ಗಳನ್ನು eSpeak ಮಾಡಿ</string>
+    <string name="error_message">ಕ್ಷಮಿಸಿ, eSpeak ಪ್ರಾರಂಭಿಸಲು ವಿಫಲವಾಗಿದೆ.</string>
+    <string name="installing_voice_data">ಧ್ವನಿ ಡೇಟಾವನ್ನು ಅನುಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="loading">ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ…</string>
+    <string name="sample_text">ಇದು %s ನಲ್ಲಿ ಮಾತನಾಡುವ ಪಠ್ಯದ ಮಾದರಿಯಾಗಿದೆ</string>
+    <string name="set_default_message">eSpeak ಅನ್ನು ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಟೆಕ್ಸ್ಟ್-ಟು-ಸ್ಪೀಕ್ ಎಂಜಿನ್ ಆಗಿ ಹೊಂದಿಸಲಾಗಿಲ್ಲ.</string>
+    <string name="setting_default_pitch">ಪಿಚ್</string>
+    <string name="setting_default_rate">ಧ್ವನಿಯ ಪ್ರಮಾಣ</string>
+    <string name="tts_settings">ಸಾಮಾನ್ಯ TTS ಸೆಟ್ಟಿಂಗ್ ಗಳು</string>
+    <string name="tts_settings_label">TTS ಸೆಟ್ಟಿಂಗ್ ಗಳನ್ನು eSpeak ಮಾಡಿ</string>
+    <string name="voice_data_failed_message">ಧ್ವನಿ ಡೇಟಾವನ್ನು ಇನ್ಸ್ಟಾಲ್ ಮಾಡಲು eSpeak ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ SD ಕಾರ್ಡ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+</resources>

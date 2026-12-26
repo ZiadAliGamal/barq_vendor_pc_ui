@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_remote_input_hint">Os telefones pareados podem mover o ponteiro e digitar aqui, com suas permissões. Desligue quando você emprestar o celular.</string>
+    <string name="settings_remote_input_switch">Controlar este computador do telefone</string>
+</resources>

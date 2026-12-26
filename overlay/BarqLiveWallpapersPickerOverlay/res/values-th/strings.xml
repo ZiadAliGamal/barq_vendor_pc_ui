@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">ยุบแล้ว</string>
+    <string name="mtrl_button_expanded_content_description">ขยายแล้ว</string>
+    <string name="mtrl_button_overflow_icon_content_description">เมนูรายการเพิ่มเติม</string>
+    <string name="nav_rail_collapsed_a11y_label">ยุบแล้ว</string>
+    <string name="nav_rail_expanded_a11y_label">ขยายแล้ว</string>
+</resources>

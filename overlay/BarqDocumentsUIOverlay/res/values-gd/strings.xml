@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="copy_completed">Chaidh lethbhreac dheth</string>
+    <string name="downloading_description_m3">\'Ga luchdadh a-nuas...</string>
+    <string name="empty_trash_banner_button">An sgudal</string>
+    <string name="file_name_hint">Ainm faidhle</string>
+    <string name="file_open_in_trash_dialog_restore_action_button">Aisig</string>
+    <string name="file_operation_rejected_m3">Chan eil taic ri obrachadh</string>
+    <string name="get_info_unknown_file_type">Neo-aithnichte</string>
+    <string name="job_progress_item_byte_progress">%1$s de %2$s</string>
+    <string name="job_progress_item_canceled">Sguireadh dheth</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="menu_move_to_trash">Gluais dhan sgudal</string>
+    <string name="menu_refresh">Ath-nuadhaich</string>
+    <string name="menu_restore_from_trash">Aisig</string>
+    <string name="metadata_address">Ionad</string>
+    <string name="metadata_camera">Camara</string>
+    <string name="metadata_dimensions">Tha cusan aig</string>
+    <string name="metadata_duration">Faid</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="new_archive_file_name_2">Tasg-lann</string>
+    <string name="no_results_m3">Cha deach toradh sam bith a chur ann</string>
+    <string name="overwrite_file_confirmation_positive_button">Cuir ’na àite</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="peek_metadata_date_modified">An t-atharrachadh</string>
+    <string name="peek_metadata_header_title">Mion-fhiosrachadh</string>
+    <string name="root_trash">Cuir dhan sgudal</string>
+    <string name="sort_dimension_summary">Tuairisgeul</string>
+    <string name="summary_consent_ok_button">Cuir air</string>
+    <string name="summary_consent_remind_later_button">Chan ann an-dràsta</string>
+    <string name="sync_error_description_m3">Cha b\' urrainn dhuinn an sioncronachadh</string>
+    <string name="synced_description_m3">Chaidh</string>
+    <string name="upload_description_m3">Ri làimh gus an sioncronachadh</string>
+    <string name="uploading_description_m3">\'Ga luchdadh suas....</string>
+</resources>

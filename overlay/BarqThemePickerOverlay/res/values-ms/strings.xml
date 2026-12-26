@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">kembali</string>
+    <string name="accessibility_close_overlay_box_description">kembali</string>
+    <string name="clock_default_name">Lalai</string>
+    <string name="dest_title">tajuk destinasi</string>
+    <string name="manage_windows_icon_text">Buka Tetingkap %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Dikuncupkan</string>
+    <string name="mtrl_button_expanded_content_description">Dikembangkan</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu limpahan</string>
+    <string name="nav_rail_collapsed_a11y_label">Dikuncupkan</string>
+    <string name="nav_rail_expanded_a11y_label">Dikembangkan</string>
+</resources>

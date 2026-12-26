@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Vipendwa</string>
+    <string name="album_photos">Picha</string>
+    <string name="album_trash">Tupio</string>
+    <string name="album_videos">Video</string>
+    <string name="albums_title">Albamu</string>
+    <string name="app_name">Jumba la Ufalme</string>
+    <string name="app_permissions_toast">Kibali ambacho mtumiaji hajapewa.</string>
+    <string name="categories_title">Makundi</string>
+    <string name="double_tap_to_seek_enabled_description">Bofya mara mbili upande wa kushoto au wa kulia wa video ili kuruka nyuma au mbele</string>
+    <string name="double_tap_to_seek_enabled_title">Inaruhusu ufikivu mara mbili ili utafute</string>
+    <string name="double_tap_to_seek_seconds_description">Sekunde mbili kuruka wakati wa kurekodi video</string>
+    <string name="double_tap_to_seek_seconds_title">Teua mara mbili ili utafute muda wa kuruka</string>
+    <string name="edge_tap_navigation_enable_title">Upana wa kugusa makali</string>
+    <string name="edge_tap_navigation_enabled_description">Gonga upande wa kushoto au kulia wa skrini ili utembee kati ya vyombo vya habari</string>
+    <string name="file_action_add_to_favorites">Ongeza kwenye vipendwa</string>
+    <string name="file_action_delete_forever">Futa kabisa</string>
+    <string name="file_action_edit">Badilisha</string>
+    <string name="file_action_empty_trash">Safisha tupio</string>
+    <string name="file_action_information">Maelezo</string>
+    <string name="file_action_move_to_trash">Hamishia kwenye tupio</string>
+    <string name="file_action_remove_from_favorites">Ondoa kwenye vipendwa</string>
+    <string name="file_action_restore_from_trash">Rejesha kutoka kwenye tupio</string>
+    <string name="file_action_share">Shiriki</string>
+    <string name="file_action_undo_action">Tendua</string>
+    <string name="file_action_use_as">Tumia kama</string>
+    <string name="general_header">Kwa ujumla</string>
+    <string name="hide_native_seek_buttons_description">Ficha vifungo vya kurudi nyuma na vya mbele haraka kutoka kwenye vidhibiti vya mchezaji wa video</string>
+    <string name="hide_native_seek_buttons_title">Ficha vifungo vya utafutaji wa asili</string>
+    <string name="intent_action_not_supported">Kitendo hakitumiki</string>
+    <string name="intent_media_not_found">Vyombo vya habari havikupatikana</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Hakuna jenereta ya mfumo inayopatikana</string>
+    <string name="intent_wallpaper_cannot_be_changed">Ukuta hauwezi kubadilishwa</string>
+    <string name="library_title">Maktaba</string>
+    <string name="manage_media_permission_message">Ili uweze kudhibiti vizuri picha na video zako, ruhusu programu idhibiti faili zako za vyombo vya habari</string>
+    <string name="manage_media_permission_title">Dhibiti idhini ya vyombo vya habari</string>
+    <string name="media_info_add_description_hint">Ongeza maelezo</string>
+    <string name="media_info_location_loading_placeholder">Inapakia…</string>
+    <string name="media_info_location_open_with">Angalia eneo na</string>
+    <string name="media_info_unknown">Isiyojulikana</string>
+    <string name="media_info_write_description_failed">Imeshindwa kubadilisha maelezo ya vyombo vya habari</string>
+    <string name="motion_photo_show_photo">Onyesha picha</string>
+    <string name="motion_photo_show_video">Onyesha video</string>
+    <string name="no_media">Hakuna vyombo vya habari</string>
+    <string name="pick_a_media">Chagua vyombo vya habari</string>
+    <string name="pick_a_photo">Chagua picha</string>
+    <string name="pick_a_video">Chagua video</string>
+    <string name="picker_done">Nimemaliza</string>
+    <string name="remember_video_playback_position_enabled_description">Futa video kutoka kwenye nafasi ya mwisho iliyosimamishwa</string>
+    <string name="remember_video_playback_position_enabled_title">Kumbuka nafasi ya kucheza</string>
+    <string name="set_wallpaper">Weka mandhari</string>
+    <string name="set_wallpaper_both">Nyumbani na skrini ya kufunga</string>
+    <string name="set_wallpaper_dialog_title">Weka mandhari</string>
+    <string name="set_wallpaper_home_screen">Skrini ya kwanza</string>
+    <string name="set_wallpaper_label">Mandhari</string>
+    <string name="set_wallpaper_lock_screen">Skrini iliyofungwa</string>
+    <string name="title_activity_settings">Mipangilio</string>
+    <string name="warning_bin_time_period">Faili zitafutwa kabisa baada ya siku 30.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">kipengee cha %d</item>
+        <item quantity="other">Vipengee %d</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Una uhakika unataka kufuta faili hii milele?</item>
+        <item quantity="other">Una uhakika unataka kufuta faili za %d milele?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Faili imefutwa kabisa</item>
+        <item quantity="other">Faili %d zimefutwa kabisa</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Faili haikuweza kufutwa kabisa</item>
+        <item quantity="other">Faili za %d hazingeweza kufutwa kabisa</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Una uhakika unataka kuhamisha faili moja ili ufute?</item>
+        <item quantity="other">Una uhakika unataka kuhamisha faili za %d kwenye takataka?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Faili imehamia kwenye takataka</item>
+        <item quantity="other">%d files wakiongozwa na takataka</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Faili haikuweza kuhamishwa kwenye takataka</item>
+        <item quantity="other">Faili za %d haziwezi kuhamishwa kwenye takataka</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Una uhakika unataka kurejesha faili moja kutoka kwenye takataka?</item>
+        <item quantity="other">Una uhakika unataka kurejesha faili za %d kutoka kwenye takataka?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Faili imerejeshwa kutoka kwenye takataka</item>
+        <item quantity="other">Faili za %d zimerejeshwa kwenye takataka</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Faili haikuweza kurudishwa kutoka kwenye takataka</item>
+        <item quantity="other">Faili za %d haziwezi kurudishwa kutoka kwenye takataka</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">Umechagua %d</item>
+        <item quantity="other">Umechagua %d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="permission_app_streaming">Skjermskjerm- og stream-appar</string>
+    <string name="permission_bypass_dnd_summary">Send deg varsel sjølv når Ikkje uromodus er på</string>
+    <string name="permission_schedule_exact_alarm_summary">Send deg varsel</string>
+    <string name="permission_storage_summary">Del telefonane og media med andre einingar.</string>
+</resources>

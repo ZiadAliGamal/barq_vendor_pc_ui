@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_app_in_progress">Varmuus</string>
+    <string name="backup_app_stopped_button">Avaa sovellus</string>
+    <string name="backup_app_stopped_no_intent">Sovellusta ei voi käynnistää</string>
+    <string name="backup_app_success">Varmennettu</string>
+    <string name="backup_app_warning">Varmuuskopio</string>
+    <string name="mtrl_button_collapsed_content_description">Tiivistetty</string>
+    <string name="mtrl_button_expanded_content_description">Laajennettu</string>
+    <string name="mtrl_button_overflow_icon_content_description">Ylivuotovalikko</string>
+    <string name="nav_back">Siirry takaisin</string>
+    <string name="nav_rail_collapsed_a11y_label">Tiivistetty</string>
+    <string name="nav_rail_expanded_a11y_label">Laajennettu</string>
+    <string name="restore_recycle_backup_button_no">Luo uusi varmuuskopiointi</string>
+    <string name="restore_recycle_backup_button_yes">Käytä varmuuskopiointia uudelleen</string>
+    <string name="restore_recycle_backup_text">Voit käyttää varmuuskopiointia %s, jonka olet juuri palauttanut tällä laitteella. Tämä tekee uusista varmuuskopioista nopeampia ja käyttää vähemmän tietoja. Vanha laitteesi kuitenkin menettää pääsyn tähän varmuuskopioon. Jos haluat säilyttää vanhan laitteen käyttöoikeuden, voit luoda uuden varmuuskopion. Tämä käyttää enemmän dataa kuin nykyisen varmuuskopion uudelleenkäyttö.</string>
+    <string name="restore_recycle_backup_title">Käytätkö tätä varmuuskopiota uudelleen?</string>
+    <string name="restore_restore_set_apks">Sisältää %1$d sovellusta (%2$s)</string>
+    <string name="restore_restore_set_apks_no_size">Sisältää %1$d sovellusta</string>
+    <string name="restore_restore_set_apps">Sisältää käyttäjädataa %1$d sovelluksille (%2$s)</string>
+    <string name="restore_restore_set_apps_no_size">Sisältää käyttäjädataa %1$d sovelluksille</string>
+    <string name="restore_restore_set_can_not_get_restored">Varmuuskopiossa on jonkin verran virheitä. Saatat pystyä palauttamaan sen osittain.</string>
+    <string name="restore_select_packages">Valitse palautettavat sovellukset</string>
+    <string name="restore_select_packages_all">Kaikki seuraavat sovellukset</string>
+    <string name="restore_set_bad_decrypt">Varmuuskopioita ei voitu purkaa. Nykyinen palautuskoodi ei todennäköisesti ole se, jota käytettiin varmuuskopion tekemiseen.</string>
+    <string name="restore_set_button_try_again">Yritä uudelleen</string>
+    <string name="settings_backup_nothing_selected_text">Et ole valinnut mitään varmuuskopioitavaa. Laita ensin päälle \"Varmuuskopioi sovellukseni\" tai \"Varmuuskopioi tiedostot\".</string>
+    <string name="settings_backup_nothing_selected_title">Ei varmuuskopioita</string>
+</resources>

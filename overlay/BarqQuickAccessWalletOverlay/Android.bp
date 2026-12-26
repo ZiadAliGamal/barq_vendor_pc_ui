@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqQuickAccessWalletOverlay",
+    product_specific: true,
+}

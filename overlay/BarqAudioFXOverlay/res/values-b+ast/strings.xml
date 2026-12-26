@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+</resources>

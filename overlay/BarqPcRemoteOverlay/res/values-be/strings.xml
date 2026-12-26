@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Правы доступу</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Скасаваць</string>
+    <string name="action_copy">Капіраваць</string>
+    <string name="action_disconnect">Адключыць</string>
+    <string name="action_save">Захаваць</string>
+    <string name="app_name">Аддалены працоўны стол</string>
+    <string name="channel_connected">Аддалены працоўны стол</string>
+    <string name="channel_listening">Аддалены працоўны стол уключаны</string>
+    <string name="client_unknown">Невядомы адрас</string>
+    <string name="client_user">Як %1$s</string>
+    <string name="clients_none">Ніхто не звязаны.</string>
+    <string name="clients_title">Падключаны зараз</string>
+    <string name="connect_no_network">Гэты кампутар не падлучаны да сеткі.</string>
+    <string name="connect_text">У выдаленай праграме працоўнага стала на іншым кампутары ўвядзіце адзін з гэтых адрасоў, затым карыстальнік і пароль ніжэй.</string>
+    <string name="connect_title">Як падключыць</string>
+    <string name="label_address">Адрас</string>
+    <string name="label_password">Пароль</string>
+    <string name="label_password_again">Зноў пароль</string>
+    <string name="label_port">Порт</string>
+    <string name="label_user">Карыстальнік</string>
+    <string name="notification_connected">Хтосьці выкарыстоўвае гэты кампутар выдалена</string>
+    <string name="notification_no_network">Чаканне сеткі</string>
+    <string name="notification_on">Аддалены працоўны стол уключаны</string>
+    <string name="notification_on_text">Падключэнне да профiлю %1$s</string>
+    <string name="password_not_set">Не ўсталяваны. Усталяваць адзін, каб уключыць выдалены працоўны стол.</string>
+    <string name="password_set">Задаць</string>
+    <string name="password_text">Выкарыстоўваць мінімум сімвалаў %1$d. Любы чалавек з гэтым паролем і адрасам можа выкарыстоўваць гэты кампутар.</string>
+    <string name="password_title">Пароль для аддаленага доступу</string>
+    <string name="password_yours">Той, які вы ўсталявалі для аддаленага доступу</string>
+    <string name="status_connected">Хтосьці цяпер падключаны.</string>
+    <string name="status_failed">Не ўдалося ўключыцца. Паспрабуйце іншы порт.</string>
+    <string name="status_listening">На. Чакаць падключэння.</string>
+    <string name="status_off">Выключыць. Іншыя кампутары не могуць падключацца.</string>
+    <string name="status_starting">Уключаецца…</string>
+    <string name="switch_title">Аддалены працоўны стол</string>
+</resources>

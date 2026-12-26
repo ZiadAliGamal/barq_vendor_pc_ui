@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ลาเวนเดอร์</string>
+    <string name="bundle1_color_name">คาร์บอน</string>
+    <string name="bundle2_color_name">กระดาษ</string>
+    <string name="bundle3_color_name">ดวงอาทิตย์</string>
+    <string name="default_color_name">คลาสสิก</string>
+    <string name="fruit1_color_name">จานสีสองสีสีเหลืองและสีแดง</string>
+    <string name="fruit2_color_name">จานสีสองสีสีเขียวและสีส้ม</string>
+    <string name="fruit3_color_name">จานสีสองสีสีน้ําเงินและสีเขียว</string>
+    <string name="fruit4_color_name">จานสีสองสีสีม่วงอ่อน</string>
+    <string name="fruit5_color_name">จานสี 2 สีชมพูและสีคราม</string>
+    <string name="indigo_color_name">น้ำเงินอมม่วง</string>
+    <string name="iris_color_name">ไอริส</string>
+    <string name="jade_color_name">หยก</string>
+    <string name="lemongrass_color_name">ตะไคร้</string>
+    <string name="moonstone_color_name">มูนสโตน</string>
+    <string name="peony_color_name">ดอกโบตั๋น</string>
+    <string name="porcelain_color_name">พอร์ซเลน</string>
+    <string name="red_color_name">สีแดงเบอร์รี่</string>
+    <string name="wht_color_name">หมอก</string>
+</resources>

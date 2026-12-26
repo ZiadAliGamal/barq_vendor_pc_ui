@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">ডাউনল’ড হৈ আছে...</string>
+    <string name="file_operation_rejected_m3">কাৰ্যটো সমৰ্থিত নহয়।</string>
+    <string name="menu_add_shortcut">লঞ্চাৰৰ শ্বৰ্টকাট যোগ দিয়ক</string>
+    <string name="no_results_m3">কোনো মিল থকা ফলাফল নাই</string>
+    <string name="sync_error_description_m3">sync কৰিব পৰা নগ\'ল</string>
+    <string name="synced_description_m3">ছিংক কৰা হ’ল</string>
+    <string name="upload_description_m3">sync কৰিবলৈ উপলব্ধ</string>
+    <string name="uploading_description_m3">আপল’ড কৰি থকা হৈছে...</string>
+</resources>

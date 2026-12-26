@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Լապտեր</string>
+    <string name="bundle1_color_name">Քառակուսի</string>
+    <string name="bundle2_color_name">Պահուստավոր</string>
+    <string name="bundle3_color_name">Ամրացնել</string>
+    <string name="default_color_name">Դասական</string>
+    <string name="fruit1_color_name">Անջատել եւ վերանվանել երկու լիցքավորումը</string>
+    <string name="fruit2_color_name">Gemini-ը եւ նարնջագույնը</string>
+    <string name="fruit3_color_name">Blue եւ կանաչ ներդիր</string>
+    <string name="fruit4_color_name">Լույսի ծանուցում եւ կապույտ</string>
+    <string name="fruit5_color_name">Ամրացնել եւ ինկոգնիտո ռեժիմում</string>
+    <string name="indigo_color_name">Ինդիգո</string>
+    <string name="iris_color_name">Համաժամացում</string>
+    <string name="lemongrass_color_name">Լեյքեր</string>
+    <string name="moonstone_color_name">Լուսնի գոտի</string>
+    <string name="obsidian_color_name">Օբեդիա</string>
+    <string name="peony_color_name">Դյուրանցում</string>
+    <string name="porcelain_color_name">Դյուրանցում</string>
+    <string name="red_color_name">Կրկնակի</string>
+    <string name="wht_color_name">Մուգ</string>
+</resources>

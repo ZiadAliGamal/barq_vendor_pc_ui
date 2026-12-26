@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="clear_all">ಎಲ್ಲವನ್ನೂ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="copied">ನಕಲಿಸಿ. Ctrl+V ಯೊಂದಿಗೆ ಅಂಟಿಸಿ.</string>
+    <string name="empty_hint">ಪಠ್ಯ ಅಥವಾ ಚಿತ್ರವನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಅದು ಇಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="empty_title">ಯಾವುದನ್ನೂ ಇನ್ನೂ ಕಾಪಿ ಮಾಡಲಾಗಿಲ್ಲ</string>
+    <string name="history_size">ಕ್ಲಿಪ್ ನ ಇತಿಹಾಸದ ಗಾತ್ರ</string>
+    <string name="history_size_hint">ಇತಿಹಾಸ ಪೂರ್ಣಗೊಂಡಾಗ ಹಳೆಯ ವಸ್ತುಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.</string>
+    <string name="history_size_items">%1$d ಐಟಂಗಳು</string>
+    <string name="image">ಚಿತ್ರ</string>
+    <string name="panel_title">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್</string>
+    <string name="remove">ತೆಗೆದುಹಾಕು</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+</resources>

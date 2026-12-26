@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ဘက်ထရီ</string>
+    <string name="classical">လက်ဟန်</string>
+    <string name="custom">မိမိစိတ်ကြိုက်</string>
+    <string name="custom_n">စိတ်ကြိုက် %1$d</string>
+    <string name="dance">舞蹈ရန်</string>
+    <string name="device_headset">မိုက်ခွက်ပါနားကြပ်</string>
+    <string name="device_line_out">လိုင်း ထွက်ရန်</string>
+    <string name="device_speaker">စပီကာ</string>
+    <string name="devices">စက်များ</string>
+    <string name="effect_unavalable_for_speaker">စင့်ခ်မုဒ်အတွက် သက်ရောက်မှုကို မရနိုင်ပါ။</string>
+    <string name="electronic">အီလက်ထရွန်နစ်</string>
+    <string name="flat">အပြာရောင်</string>
+    <string name="folk">လူစု</string>
+    <string name="heavy_metal">အလွန်မြှင့်တင်ရန်</string>
+    <string name="jazz">ဂျက်ဇက်</string>
+    <string name="multimedia">ဒေါင်းလုဒ်</string>
+    <string name="normal">ပုံမှန်</string>
+    <string name="picker_title">Music effects ထိန်းချုပ်စက်</string>
+    <string name="pop">ပရင်တာ</string>
+    <string name="remove_custom_preset_warning_message">%1$s ကို ဖယ်ရှားလိုပါသလား။</string>
+    <string name="rename">အမည်ပြောင်းပါ</string>
+    <string name="reverb">ရေဒီယို</string>
+    <string name="rock">ကျောက်</string>
+    <string name="small_speakers">အသံသေး</string>
+    <string name="snack_bar_not_default">AudioFX သည် သင့် မူရင်း effects control panel မဟုတ်ပါ။</string>
+    <string name="snack_bar_not_default_not_now">ယခုမလုပ်ပါ</string>
+    <string name="snack_bar_not_default_set">မူရင်းအဖြစ် သတ်မှတ်ရန်</string>
+    <string name="virtualizer">ပြောင်းပြန်လုပ်ခြင်း</string>
+</resources>

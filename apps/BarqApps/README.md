@@ -4,14 +4,22 @@ Adds what a system of its own cannot carry, one press each:
 
 - **Google Play**: Google's services and the Play Store, laid over the system as an add-on that stays through updates.
 - **Ubuntu programs**: Ubuntu 26.04 LTS in a container of the system. Twelve popular programs with a button each, a search in the
-  other packages, and a double click on a `.deb` in Files.
+  other packages, and a double click on a `.deb` or an AppImage in Files. An AppImage becomes a package, so it is removed like one.
 - **Windows programs**: a double click on an `.exe` or `.msi` in Files opens it; what an installer puts into the start menu of Windows
-  appears in the start menu of Barq OS. They have the shapes and colors of Barq OS, light and dark with the system. Everything one can
+  appears in the start menu of Barq OS. They have the shapes and colors of Barq OS, light and dark with the system, also while they are open. Everything one can
   set for them is a page of Settings, *Windows programs*.
 
-- **Mac programs**, an experiment: `.dmg`, `.pkg` and `.zip` files. A limited number of them runs.
+- **Mac programs**, an experiment: `.dmg`, `.pkg` and `.zip` files. Many run, but not all.
 - **Startup apps**, a page of Settings: what opens when the person signs in, in a window or in the background, and which apps may start by
-  themselves.
+  themselves. Those of Windows are the ones in its registry (`Run`) and in its folder Startup; nothing else starts them here.
+- **Speed of the systems**, a page of Settings under System: `speed/` is one test program, made for Android (x86_64 and ARM), Ubuntu, Windows and
+  Mac. It does the same work in each and says what a program can do there. 100 % is Android; the result of all together is the geometric
+  mean of calculating, memory, video and 3D. Small files and starting programs are shown, but do not count for it.
+- **Fonts**: one folder for the programs of all three systems (`/usr/local/share/fonts/barq` in the container), with Microsoft's fonts for the
+  web, those of a Windows on this computer's disks, and the person's own. They come before the free ones that stand in for them.
+
+- **Number style**, a page of Settings under System, beside the languages, for languages with numerals of their own, and a question after such a language was
+  chosen. The choice is a part of the system's language (`ar-EG-u-nu-latn`); `../../digits` gives it to every text.
 
 Nothing of this is on the ISO. The computer downloads it when somebody turns it on, from its makers. One bar says how much of all that is
 done, in percent, counted from what has really come and what is really installed (`core/Shares.kt`).
@@ -49,16 +57,20 @@ containers of the user who is signed in.
 | `src/…/GoogleActivity.kt` | The same for the first setup's page about Google Play |
 | `src/…/Containers.kt` | The protocol of the service for containers |
 | `src/…/Windows.kt`, `WindowsActivity.kt`, `ui/WindowsPage.kt` | The page in Settings |
+| `src/…/Digits.kt`, `DigitsActivity.kt`, `ui/DigitsPage.kt` | The shape of numbers |
+| `SystemLook` in `src/…/Windows.kt` | What programs in the container get to know about the system: dark or light, its color, scale and numerals. The start menu hands them the same in `$BARQ_LOOK` |
 | `src/…/Startup.kt`, `StartupActivity.kt`, `ui/StartupPage.kt` | Startup apps |
 | `assets/mac.sh`, `assets/barq-mac` | Sets up what runs Mac programs, installs them, and keeps the start menu |
 | `src/…/OpenActivity.kt`, `Files.kt` | A file from Files or Downloads, opened or installed |
 | `assets/common.sh` | In front of every script: how they tell the app how far they are |
-| `assets/ubuntu.sh`, `windows.sh`, `deb.sh`, `packages.sh` | What runs as root in the container |
+| `assets/ubuntu.sh`, `windows.sh`, `deb.sh`, `appimage.sh`, `packages.sh`, `fonts.sh` | What runs as root in the container |
+| `src/…/Speed.kt`, `core/Speeds.kt`, `ui/SpeedPage.kt`, `speed/` | Speed of the systems |
+| `src/…/Fonts.kt`, `ui/FontsPage.kt` | Fonts |
 | `assets/barq-windows` | In the container: every setting, opens programs, brings their start menu entries over, starts their uninstallers |
 | `assets/barq-look.py` | The look of Barq OS as a visual style, made on the computer |
 | `assets/barq-fonts.py` | Free fonts under the names of Windows' own, with Arabic letters that join as they should |
 | `assets/barq-names.py` | Our name and icon in the system's own small windows; notices about copyright and license stay as they are |
-| `mended/` | Changes for programs from right to left ([README](mended/README.md)) |
+| `mended/` | Changes in what runs Windows programs ([README](mended/README.md)) and Mac programs ([README](mended/mac/README.md)) |
 
 What runs Windows programs, and everything else that is downloaded, is named with its source in
 [licenses and sources](https://github.com/ZiadAliGamal/barq-os/blob/main/docs/licenses.md). Microsoft's own libraries for programs made

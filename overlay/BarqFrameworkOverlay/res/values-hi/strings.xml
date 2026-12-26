@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_powerStatsThrottlePeriods">सीपीयू: 60000 *: 300000</string>
+    <string name="date_picker_day_of_week_typeface">सैन्स-सीरिफ़-मध्यम</string>
+    <string name="date_picker_day_typeface">सैन्स-सीरिफ़-मध्यम</string>
+    <string name="date_picker_month_typeface">सैन्स-सीरिफ़-मध्यम</string>
+    <string name="radial_numbers_typeface">सैनस-सीरिफ़</string>
+    <string name="sans_serif">सैनस-सीरिफ़</string>
+    <string-array name="theming_defaults">
+        <item>*|ViBRANT|#2E90F1</item>
+    </string-array>
+</resources>

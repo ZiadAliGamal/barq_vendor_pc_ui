@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تەختەی لەبەرگرتنەوە</string>
+    <string name="back">گەڕانەوە</string>
+    <string name="clear_all">سڕینەوەی هەمووی</string>
+    <string name="history_size_items">%1$d بڕگە</string>
+    <string name="image">وێنە</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="panel_title">تەختەی لەبەرگرتنەوە</string>
+    <string name="remove">سڕینەوە</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="settings">ڕێکخستنەکان</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="switch_role">گۆڕین</string>
+</resources>

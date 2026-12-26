@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">アプリ情報</string>
+    <string name="action_key_mapper">ゲーム用のキーボード マッピング</string>
+    <string name="action_play">再生</string>
+    <string name="action_uninstall">アンインストール</string>
+    <string name="app_name">ゲーム</string>
+    <string name="cannot_open">%1$s を開けませんでした。</string>
+    <string name="channel_notices">録画を保存しました</string>
+    <string name="channel_recording">最後の瞬間の録画が実行されています</string>
+    <string name="empty_library">まだゲームがありません。Play ストアまたは Linux コンテナーからインストールしたゲームは、ここに表示されます。</string>
+    <string name="empty_search">「%1$s」に一致するゲームはありません。</string>
+    <string name="hint_options">オプション</string>
+    <string name="hint_search">検索</string>
+    <string name="length_minutes">%1$d分</string>
+    <string name="length_seconds">%1$d秒</string>
+    <string name="replay_chip_off">最後の瞬間の録音</string>
+    <string name="replay_chip_on">最後の瞬間の録音</string>
+    <string name="replay_failed">再生を停止しました。録画を続けるには、もう一度 ON にしてください。</string>
+    <string name="replay_length">期間</string>
+    <string name="replay_length_capped">この解像度でメモリを解放すると、%1$s への再生が許可されるため、%1$s が保持されます。</string>
+    <string name="replay_length_custom">他の長さ(1:30または1.5)</string>
+    <string name="replay_length_min">最短再生時間は %1$d 秒です。</string>
+    <string name="replay_length_wrong">1:30、または1.5などの分と秒を入力します。</string>
+    <string name="replay_max_length">この解像度では、再生は最大 %1$s まで継続できます。</string>
+    <string name="replay_no_encoder">再生するには、この PC に付属していない、または OFF になっているグラフィックス カードのビデオ エンコーダーが必要です。</string>
+    <string name="replay_recording_text">最後の %1$s を保持します。</string>
+    <string name="replay_recording_title">最後の瞬間の記録はオンです</string>
+    <string name="replay_resolution">解像度</string>
+    <string name="replay_restarted">新しい設定で再生が終了しました。</string>
+    <string name="replay_save">録画を保存</string>
+    <string name="replay_save_failed">再生を保存できませんでした。もう一度お試しください。</string>
+    <string name="replay_saved">再生はムービー/再生に保存されています。</string>
+    <string name="replay_status_off">最後の瞬間の記録はオフです。</string>
+    <string name="replay_status_recording">再生はオンです。ここから、またはその通知から保存します。</string>
+    <string name="replay_summary">画面と音の最後の瞬間を保ち、ムービー/リプレイに保存できるようにします。</string>
+    <string name="replay_title">最後の瞬間の記録</string>
+    <string name="replay_turn_off">OFF にする</string>
+    <string name="replay_turn_on">ON にする</string>
+    <string name="resolution_screen">画面</string>
+    <string name="search_hint">ゲーム名</string>
+    <string name="shelf_android">Android ゲーム</string>
+    <string name="shelf_linux">Linux ゲーム</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">බාසල්</string>
+    <string name="custom_n">අභිරුචි %1$d</string>
+    <string name="device_line_out">පේළිගත කරන්න</string>
+    <string name="devices">උපාංග</string>
+    <string name="multimedia">බහුමාධ් ය</string>
+    <string name="picker_title">සංගීත බලපෑම් පාලන පැනලය</string>
+    <string name="remove_custom_preset_warning_message">%1$s ඉවත් කිරීමට අවශ් ය බව ඔබට විශ්වාසද?</string>
+    <string name="rename">යළි නම් කරන්න</string>
+    <string name="snack_bar_not_default">AudioFX ඔබේ පෙරනිමි බලපෑම් පාලන පැනලය නොවේ.</string>
+    <string name="snack_bar_not_default_not_now">දැන් නොවේ</string>
+    <string name="snack_bar_not_default_set">පෙරනිමි ලෙස සකසන්න</string>
+    <string name="virtualizer">අතථ් ය</string>
+</resources>

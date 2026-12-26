@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">앱 정보</string>
+    <string name="action_key_mapper">게임 키보드 매핑</string>
+    <string name="action_play">재생</string>
+    <string name="action_uninstall">제거</string>
+    <string name="app_name">게임</string>
+    <string name="cannot_open">%1$s을(를) 열 수 없습니다.</string>
+    <string name="channel_notices">저장된 녹음</string>
+    <string name="channel_recording">마지막 순간 녹화 중</string>
+    <string name="empty_library">아직 게임이 없습니다. Play 스토어 또는 Linux 컨테이너에서 설치한 게임이 여기에 표시됩니다.</string>
+    <string name="empty_search">\"%1$s\" 게임과 일치하는 게임이 없습니다.</string>
+    <string name="hint_options">옵션</string>
+    <string name="hint_search">검색</string>
+    <string name="length_minutes">%1$d분</string>
+    <string name="length_seconds">%1$d초</string>
+    <string name="replay_chip_off">마지막 순간 녹화 중</string>
+    <string name="replay_chip_on">마지막 순간 녹화 중</string>
+    <string name="replay_failed">재생이 중지되었습니다. 녹화를 계속하려면 다시 사용 설정하세요.</string>
+    <string name="replay_length">지속 시간</string>
+    <string name="replay_length_capped">이 해상도의 메모리는 %1$s까지의 메모리를 허용하므로 재생 시간은 %1$s입니다.</string>
+    <string name="replay_length_custom">다른 길이 (1:30 또는 1,5)</string>
+    <string name="replay_length_min">가장 짧은 재생 시간은 %1$d초입니다.</string>
+    <string name="replay_length_wrong">1,5와 같은 1분 및 1초를 입력합니다.</string>
+    <string name="replay_max_length">이 해상도에서 재생을 %1$s까지 유지할 수 있습니다.</string>
+    <string name="replay_no_encoder">재생하려면 이 PC가 사용 중지하거나 사용 중지한 그래픽 카드의 비디오 인코더가 필요합니다.</string>
+    <string name="replay_recording_text">마지막 %1$s을 보관합니다.</string>
+    <string name="replay_recording_title">마지막 순간 녹화 중</string>
+    <string name="replay_resolution">해상도</string>
+    <string name="replay_restarted">재생은 새 설정으로 시작되었습니다.</string>
+    <string name="replay_save">녹음 저장</string>
+    <string name="replay_save_failed">재생을 저장할 수 없습니다. 다시 시도하십시오.</string>
+    <string name="replay_saved">재생은 영화/재생에 저장됩니다.</string>
+    <string name="replay_status_off">마지막 순간 녹화가 완료되었습니다.</string>
+    <string name="replay_status_recording">재생이 켜져 있습니다. 여기에서 또는 알림에서 저장하세요.</string>
+    <string name="replay_summary">화면과 소리의 마지막 순간을 유지하여 영화/재생에 저장할 수 있습니다.</string>
+    <string name="replay_title">마지막 순간 녹화</string>
+    <string name="replay_turn_off">사용 중지</string>
+    <string name="replay_turn_on">사용</string>
+    <string name="resolution_screen">화면</string>
+    <string name="search_hint">게임 이름</string>
+    <string name="shelf_android">Android 게임</string>
+    <string name="shelf_linux">Linux 게임</string>
+    <string name="source_linux">리눅스, %1$s</string>
+</resources>

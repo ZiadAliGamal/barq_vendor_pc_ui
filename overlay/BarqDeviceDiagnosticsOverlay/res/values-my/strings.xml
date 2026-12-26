@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">ခဏရပ်ရန်</string>
+    <string name="settingslib_action_label_resume">ဆက်လုပ်ရန်</string>
+    <string name="settingslib_illustration_content_description">လှုပ်ရှားသက်ဝင်ပုံ</string>
+</resources>

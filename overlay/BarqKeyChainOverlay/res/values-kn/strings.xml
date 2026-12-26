@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_expanded_content_description">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ಓವರ್‌ಫ್ಲೋ ಮೆನು</string>
+    <string name="nav_rail_collapsed_a11y_label">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="nav_rail_expanded_a11y_label">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+</resources>

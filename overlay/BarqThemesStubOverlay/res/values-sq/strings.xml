@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fruit1_color_name">Ngjyra e verdhë dhe e kuqe me dy ngjyra</string>
+    <string name="fruit2_color_name">Ngjyra jeshile dhe portokalli me dy ngjyra</string>
+    <string name="fruit3_color_name">Ngjyra blu dhe jeshile me dy ngjyra</string>
+    <string name="fruit4_color_name">Dritë vjollcë dhe blu me dy ngjyra</string>
+    <string name="fruit5_color_name">Rozë dhe indifuzion me dy ngjyra</string>
+    <string name="red_color_name">Berry i kuq</string>
+    <string name="wht_color_name">mjegulla</string>
+</resources>

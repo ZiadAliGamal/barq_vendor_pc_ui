@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqDeviceDiagnosticsOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Po shkarkohet...</string>
+    <string name="file_operation_rejected_m3">Veprimi nuk mbështetet</string>
+    <string name="no_results_m3">Nuk përputhet asnjë rezultat</string>
+    <string name="sync_error_description_m3">Nuk mund të sinkronizohej</string>
+    <string name="synced_description_m3">Sinkronizuar</string>
+    <string name="upload_description_m3">Në dispozicion për t\'u sinkronizuar</string>
+    <string name="uploading_description_m3">Po ngarkohet...</string>
+</resources>

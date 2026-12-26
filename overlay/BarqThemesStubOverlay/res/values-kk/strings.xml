@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">Ландшафт</string>
+    <string name="bundle1_color_name">Көміртек</string>
+    <string name="bundle2_color_name">Қағаз</string>
+    <string name="bundle3_color_name">Күн</string>
+    <string name="default_color_name">Классика</string>
+    <string name="fruit1_color_name">Сары және қызыл екі түсті тұсқағаз</string>
+    <string name="fruit2_color_name">Жасыл және қызғылт түсті екі түсті тұсқағаз</string>
+    <string name="fruit3_color_name">Көк және жасыл екі түсті тұсқағаз</string>
+    <string name="fruit4_color_name">Ашық күлгін және көк екі түсті тұсқағаз</string>
+    <string name="fruit5_color_name">Қызғылт және индиго екі түсті тұсқағаз</string>
+    <string name="indigo_color_name">Индиго</string>
+    <string name="iris_color_name">Ирис</string>
+    <string name="jade_color_name">Джейд</string>
+    <string name="lemongrass_color_name">Ландшафт</string>
+    <string name="moonstone_color_name">Айнстон</string>
+    <string name="obsidian_color_name">Обсидиан</string>
+    <string name="peony_color_name">Перне</string>
+    <string name="porcelain_color_name">Оркелан</string>
+    <string name="red_color_name">Берри қызыл</string>
+    <string name="wht_color_name">Фог</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">ଲାଭେଣ୍ଡର</string>
+    <string name="bundle1_color_name">କ୍ୟାବନ୍‍</string>
+    <string name="bundle2_color_name">କାଗଜର</string>
+    <string name="bundle3_color_name">ରବି</string>
+    <string name="default_color_name">କ୍ଲାସିକ୍</string>
+    <string name="fruit1_color_name">ଭ୍ୟୁ ଏବଂ ଲାଇଡ ଦୁଇ- ରଙ୍ଗ ପେଲ</string>
+    <string name="fruit2_color_name">ସବୁଜ ଓ ନାଡୁରିଆ ଦୁଇ- ରଙ୍ଗ ପେଲ</string>
+    <string name="fruit3_color_name">ବ୍ଲୁ ଏବଂ ସବୁଜ ଥିବା ଦୁଇ- ରଙ୍ଗ ପେଲ</string>
+    <string name="fruit4_color_name">ଲାଇଟରାଜୀ ଏବଂ ବୁଲ ଦୁଇ- ରଙ୍ଗ ପେଲ</string>
+    <string name="fruit5_color_name">ପାନକ ଓ ଇଣ୍ଡିগো ଦୁଇ- ରଙ୍ଗ ପେଲ</string>
+    <string name="indigo_color_name">ଇଣ୍ଡିଗୋ</string>
+    <string name="iris_color_name">ଇରିସ</string>
+    <string name="jade_color_name">ଜାଡେ</string>
+    <string name="lemongrass_color_name">ଲେମୋନଗ୍ରାସ</string>
+    <string name="moonstone_color_name">ଭ୍ୟୁଷ୍ଟୋନ</string>
+    <string name="obsidian_color_name">ପ୍ରିଡିଓନName</string>
+    <string name="peony_color_name">ପେନି</string>
+    <string name="porcelain_color_name">ପର୍ସଲେଇନ</string>
+    <string name="red_color_name">ବେରି ଲାଡ</string>
+    <string name="wht_color_name">ଘନ କୁହୁଡି</string>
+</resources>

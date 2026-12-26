@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leikepöytä</string>
+    <string name="back">Takaisin</string>
+    <string name="clear_all">Tyhjennä kaikki</string>
+    <string name="copied">Kopioitu. Liitä se Ctrl+V:llä.</string>
+    <string name="empty_hint">Kopioi teksti tai kuva ja se näkyy täällä.</string>
+    <string name="empty_title">Mikään ei ole vielä kopioitu</string>
+    <string name="history_size">Leikepöydän historian koko</string>
+    <string name="history_size_hint">Vanhemmat kohteet poistetaan, kun historia on täynnä.</string>
+    <string name="history_size_items">%1$d kohdetta</string>
+    <string name="image">Kuva</string>
+    <string name="panel_title">Leikepöytä</string>
+    <string name="remove">Poista</string>
+    <string name="settings">Asetukset</string>
+</resources>

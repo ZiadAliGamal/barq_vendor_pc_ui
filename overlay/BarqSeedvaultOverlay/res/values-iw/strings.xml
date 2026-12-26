@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_app_check_error_has_snapshots">מצאנו צילומי גיבוי של %1$d, חלקם פגומים או שיש להם שגיאות. להלן הגיבויים שניתן לשחזר.</string>
+    <string name="backup_app_check_error_no_result">איבדנו את התוצאות המפורטות. האם עבר זמן רב מאז הבדיקה? כדאי לנסות להריץ שוב.</string>
+    <string name="backup_app_check_error_no_snapshots">לא הצלחנו למצוא אף גיבוי. נא להריץ גיבוי מוצלח קודם ואז לנסות לבדוק שוב.</string>
+    <string name="backup_app_check_error_only_broken_snapshots">מצאנו %1$d תמונות מצב של גיבויים. למרות זאת, כולן היו פגומות. נא להריץ גיבוי מוצלח ואז לנסות לבדוק שוב.</string>
+    <string name="backup_app_check_success_disclaimer">הערה: איננו יכולים לאמת אם אפליקציות בודדות כוללות את כל נתוני המשתמש שלהן בגיבוי.</string>
+    <string name="backup_app_check_success_intro">%1$d תמונות מצב נמצאו ו־%2$d%% מהנתונים שלהן (%3$s) אומתו בהצלחה:</string>
+    <string name="backup_app_stopped_button">פתיחת האפליקציה</string>
+    <string name="backup_app_stopped_no_intent">לא ניתן להפעיל את האפליקציה</string>
+    <string name="mtrl_button_collapsed_content_description">מכווץ</string>
+    <string name="mtrl_button_expanded_content_description">מורחב</string>
+    <string name="mtrl_button_overflow_icon_content_description">אפשרויות נוספות</string>
+    <string name="nav_rail_collapsed_a11y_label">מכווץ</string>
+    <string name="nav_rail_expanded_a11y_label">מורחב</string>
+    <string name="notification_checking_action">פרטים</string>
+    <string name="notification_checking_error_text">נגיעה לקבלת פרטים. בדקנו %1$s במהירות ממוצעת של %2$s.</string>
+    <string name="notification_failed_metered_text">הגיבוי בוטל. האם אתה משתמש בנתונים ניידים? אפשר להתחבר ל-Wi-Fi כדי להמשיך.</string>
+    <string name="notification_finalizing_text">סיום הגיבוי…</string>
+    <string name="notification_pruning_blobs_title">הסרת נתוני גיבוי ישנים…</string>
+    <string name="notification_usb_monitor_text">ברגע שהכונן ה-USB שלך יהיה זמין, נתחיל בגיבוי.</string>
+    <string name="notification_usb_monitor_title">מחכה לכונן USB…</string>
+    <string name="restore_recycle_backup_button_no">יצירת גיבוי חדש</string>
+    <string name="restore_recycle_backup_button_yes">גיבוי חוזר</string>
+    <string name="restore_recycle_backup_text">אפשר לשחזר את הגיבוי \'%s\' שרק שוחזר במכשיר הזה. זה יעשה גיבויים חדשים מהר יותר וישתמש בפחות נתונים. המכשיר הישן שלך יאבד את הגישה לגיבוי הזה. אם ברצונך לשמור את הגישה למכשיר הישן, תוכל ליצור גיבוי חדש במקום זאת. זה ישתמש יותר בנתונים מאשר בשימוש חוזר בגיבוי הקיים.</string>
+    <string name="restore_recycle_backup_title">להשתמש מחדש בגיבוי הזה?</string>
+    <string name="restore_restore_set_apks">כולל אפליקציות %1$d (%2$s)</string>
+    <string name="restore_restore_set_apks_no_size">כולל אפליקציות %1$d</string>
+    <string name="restore_restore_set_apps">יש נתוני משתמשים עבור אפליקציות %1$d (%2$s)</string>
+    <string name="restore_restore_set_apps_no_size">יש נתוני משתמשים עבור אפליקציות %1$d</string>
+    <string name="restore_restore_set_can_not_get_restored">בגיבוי הזה יש כמה שגיאות. אולי אפשר לחלץ אותו חלקית.</string>
+    <string name="restore_set_bad_decrypt">לא ניתן לפענח גיבויים. סביר להניח שקוד השחזור הנוכחי לא היה זה ששימש לביצוע הגיבוי.</string>
+    <string name="restore_set_button_restart">התחלה</string>
+    <string name="restore_set_button_try_again">כדאי לנסות שוב</string>
+    <string name="settings_backup_metered_text">הגיבוי לא ימשיך מכיוון שהמכשיר שלך משתמש בנתונים ניידים. אפשר להפעיל גיבויים בנתונים ניידים תחת \"תזמון הגיבוי\".</string>
+    <string name="settings_backup_nothing_selected_text">לא בחרת שום דבר לגבות. יש להפעיל תחילה את \"גיבוי האפליקציות שלי\" או את \"גיבוי הקבצים שלי\".</string>
+    <string name="settings_backup_nothing_selected_title">אין מה לגבות</string>
+    <string name="settings_file_check_text">כאן ניתן להפעיל בדיקה חד-פעמית כדי לאמת את הגיבוי של הקובץ.</string>
+    <string name="settings_file_check_title">אימות שלמות הגיבוי של הקובץ</string>
+    <string name="storage_round_sync_summary_prefix">RoundSync מרוחק:</string>
+</resources>

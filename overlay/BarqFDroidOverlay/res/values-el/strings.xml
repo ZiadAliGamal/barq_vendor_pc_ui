@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="collapse">Σύμπτυξη</string>
+    <string name="expand">Ανάπτυξη</string>
+    <string name="export_log_error">Σφάλμα αποθήκευσης λογάριθμου</string>
+    <string name="export_log_success">Αποθηκευμένο αρχείο καταγραφής με επιτυχία</string>
+    <string name="no_handler_app_generic">Δεν έχετε καμία διαθέσιμη εφαρμογή που να μπορεί να το χειριστεί.</string>
+    <string name="pref_export_log_summary">Δημιουργεί ένα αρχείο με έξοδο logcat χρήσιμο για αποσφαλμάτωση. Προσεκτικά, θα μπορούσε να περιέχει ευαίσθητες πληροφορίες!</string>
+    <string name="pref_export_log_title">Καταγραφή σφαλμάτων</string>
+    <string name="repo_archive_check">Έλεγχος αρχείου</string>
+    <string name="repo_archive_unknown">Αυτό το αρχείο δεν φαίνεται να έχει αρχείο.</string>
+    <string name="repo_basic_auth_edit">Επεξεργασία</string>
+    <string name="repo_basic_auth_password">Κωδικός πρόσβασης: ***</string>
+    <string name="repo_basic_auth_title">Βασικός μύθος</string>
+    <string name="repo_basic_auth_username">Όνομα χρήστη: %s</string>
+    <string name="repo_confirm_delete_mirror_body">Μπορείτε να συνεχίσετε να εγκαθιστάτε εφαρμογές από αυτό το αποθετήριο χρησιμοποιώντας τους άλλους καθρέφτες.</string>
+    <string name="repo_confirm_delete_mirror_title">Διαγραφή καθρέφτη;</string>
+    <string name="repo_details_info_text">Το αποθετήριο είναι μια πηγή εφαρμογών. Οι καθρέφτες χρησιμοποιούνται για τη διανομή του φορτίου των εφαρμογών λήψης σε πολλούς διακομιστές. Οι καθρέφτες πιο κοντά σας μπορεί να είναι πιο γρήγοροι. Οι επίσημοι καθρέφτες ορίζονται από τον κάτοχο του αποθηκευτικού χώρου. Δεν είναι δυνατή η διαγραφή, μόνο απενεργοποιημένη. Μπορείτε να ορίσετε επιπλέον προσαρμοσμένους καθρέφτες προσθέτοντας τους ακριβώς όπως ένα κανονικό αποθετήριο.</string>
+    <string name="repo_last_update_check">Τελευταίος έλεγχος για ενημέρωση επαναγοράς: %s</string>
+    <string name="repo_last_update_index">Τελευταία ενημέρωση επαναγοράς: %s</string>
+    <string name="share_mirror">Κοινή χρήση καθρέφτη</string>
+    <string name="show_repository_qr">Εμφάνιση κωδικού Αποθετηρίου QR</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 εφαρμογή</item>
+        <item quantity="other">%d εφαρμογές</item>
+    </plurals>
+</resources>

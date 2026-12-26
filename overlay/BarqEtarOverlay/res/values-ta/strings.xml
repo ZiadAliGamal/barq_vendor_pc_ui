@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">காலெண்டரில் இருந்து .ics கோப்பிற்கு அனைத்து நிகழ்வுகளையும் ஏற்றுமதி செய்யுங்கள்</string>
+    <string name="cal_export_calendar_title">நாட்காட்டியை ஏற்றுமதி செய்</string>
+    <string name="cal_export_select_calendar_title">ஏற்றுமதி செய்ய காலெண்டரைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="custom_reminder_label">தனிப்பயன்…</string>
+    <string name="custom_reminder_title">நினைவூட்டும் நேரத்தை அமை</string>
+    <string name="event_status_canceled">ரத்துசெய்யப்பட்டது</string>
+    <string name="event_status_confirmed">உறுதிப்படுத்தப்பட்டது</string>
+    <string name="event_status_label">நிலை</string>
+    <string name="event_status_none">நிலை இல்லை</string>
+    <string name="event_status_tentative">உறுதியில்லா</string>
+    <string name="month_widget_description">நிகழ்வு அடையாளங்களுடன் நடப்பு மாதத்தைக் காட்டும்</string>
+    <string name="month_widget_label">நாட்காட்டி மாதக் காட்சி</string>
+    <string name="mtrl_button_collapsed_content_description">சுருக்கப்பட்டது</string>
+    <string name="mtrl_button_expanded_content_description">விரிவாக்கப்பட்டது</string>
+    <string name="mtrl_button_overflow_icon_content_description">கூடுதல் விருப்பங்கள்</string>
+    <string name="nav_rail_collapsed_a11y_label">சுருக்கப்பட்டது</string>
+    <string name="nav_rail_expanded_a11y_label">விரிவாக்கப்பட்டது</string>
+    <string name="preferences_staggered_display_summary">ஒரு அடுக்கப்பட்ட அமைப்பில் ஏற்படும் நிகழ்வுகளைக் காட்டும்</string>
+    <string name="preferences_staggered_display_title">ஸ்வெட்டர் காட்சி</string>
+    <string name="preferences_view_switch_buttons">கருவிப்பட்டியில் உள்ள பொத்தான்களைக் காட்டு</string>
+    <string name="preferences_view_switch_buttons_summary">ஒரு தாவலில் நாள், வாரம் மற்றும் மாதக் காட்சிகளுக்கு இடையே மாற்று (தலைப்புகளில் மாதங்கள் சுருக்கப்பட்டுள்ளன)</string>
+    <string name="reminder_after">%1$s க்குப் பிறகு</string>
+    <string name="reminder_alarm">அலறிமணி</string>
+    <string name="reminder_before">%1$s முன்</string>
+    <string name="reminder_email">மின்னஞ்சல்</string>
+    <string name="reminder_email_suffix">மின்னஞ்சலாக</string>
+    <string name="reminder_notification">அறிவிப்பு</string>
+    <string name="reminder_unit_days">நாட்கள்</string>
+    <string name="reminder_unit_hours">மணிநேரம்</string>
+    <string name="reminder_unit_minutes">நிமிடங்கள்</string>
+    <string name="reminder_unit_weeks">வாரங்கள்</string>
+    <string name="week_widget_description">நிகழ்வு நேரங்கள் மற்றும் விவரங்களுடன் தற்போதைய வாரத்தைக் காட்டுகிறது</string>
+    <string name="week_widget_label">நாட்காட்டி வாரக் காட்சி</string>
+    <string name="widget_configure_description">இந்த விட்ஜெட்டில் நிகழ்வுகள் காட்டப்பட வேண்டிய காலெண்டரைத் தேர்ந்தெடுக்கவும்:</string>
+    <string name="widget_configure_title">விட்ஜெட் காலெண்டர்கள்</string>
+    <string name="widget_event_overflow">மேலும் %d</string>
+</resources>

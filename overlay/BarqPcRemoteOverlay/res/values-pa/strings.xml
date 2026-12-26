@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ਪਹੁੰਚ ਅਧਿਕਾਰ</string>
+    <string name="action_back">ਪਿੱਛੇ</string>
+    <string name="action_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="action_copy">ਕਾਪੀ ਕਰੋ</string>
+    <string name="action_disconnect">ਡਿਸਕਨੈਕਟ ਕਰੋ</string>
+    <string name="action_save">ਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="app_name">ਰਿਮੋਟ ਡੈਸਕਟਾਪ</string>
+    <string name="channel_connected">ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਕਨੈਕਸ਼ਨਾਂ</string>
+    <string name="channel_listening">ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਚਾਲੂ ਹੈ</string>
+    <string name="client_unknown">ਅਗਿਆਤ ਐਡਰੈੱਸ</string>
+    <string name="client_user">%1$s ਵਜੋਂ</string>
+    <string name="clients_none">ਕੋਈ ਕਨੈਕਟ ਨਹੀਂ ਹੈ।</string>
+    <string name="clients_title">ਹੁਣ ਕਨੈਕਟ ਕੀਤਾ ਗਿਆ</string>
+    <string name="connect_no_network">ਇਹ ਕੰਪਿਊਟਰ ਨੈੱਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੈ।</string>
+    <string name="connect_text">ਕਿਸੇ ਹੋਰ ਕੰਪਿਊਟਰ \'ਤੇ ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਐਪ ਵਿੱਚ, ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਐਡਰੈੱਸ ਟਾਈਪ ਕਰੋ, ਫਿਰ ਹੇਠਾਂ ਵਰਤੋਂਕਾਰ ਅਤੇ ਪਾਸਵਰਡ ਟਾਈਪ ਕਰੋ।</string>
+    <string name="connect_title">ਕਨੈਕਟ ਕਿਵੇਂ ਕਰੀਏ</string>
+    <string name="label_address">ਪਤਾ</string>
+    <string name="label_password">ਪਾਸਵਰਡ</string>
+    <string name="label_password_again">ਦੁਬਾਰਾ ਪਾਸਵਰਡ ਕਰੋ</string>
+    <string name="label_port">ਪੋਰਟ</string>
+    <string name="label_user">ਵਰਤੋਂਕਾਰ</string>
+    <string name="notification_connected">ਕੋਈ ਇਸ ਕੰਪਿਊਟਰ ਨੂੰ દૂરસ્થ ਤੌਰ \'ਤੇ ਵਰਤ ਰਿਹਾ ਹੈ</string>
+    <string name="notification_no_network">ਨੈੱਟਵਰਕ ਦੀ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</string>
+    <string name="notification_on">ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਚਾਲੂ ਹੈ</string>
+    <string name="notification_on_text">%1$s ਨਾਲ ਕਨੈਕਟ ਕਰੋ</string>
+    <string name="password_not_set">ਸੈੱਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਸੈੱਟ ਕਰੋ।</string>
+    <string name="password_set">ਸੈੱਟ ਕਰੋ</string>
+    <string name="password_text">ਘੱਟੋ-ਘੱਟ %1$d ਅੱਖਰ ਵਰਤੋ। ਇਸ ਪਾਸਵਰਡ ਅਤੇ ਐਡਰੈੱਸ ਦੀ ਵਰਤੋਂ ਕਰਨ ਵਾਲੇ ਕੋਈ ਵੀ ਵਿਅਕਤੀ ਇਸ ਕੰਪਿਊਟਰ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦਾ ਹੈ।</string>
+    <string name="password_title">ਰਿਮੋਟ ਪਹੁੰਚ ਲਈ ਪਾਸਵਰਡ</string>
+    <string name="password_yours">ਤੁਸੀਂ ਰਿਮੋਟ ਪਹੁੰਚ ਲਈ ਸੈੱਟ ਕੀਤਾ ਹੈ</string>
+    <string name="status_connected">ਕੋਈ ਹੁਣ ਕਨੈਕਟ ਹੈ।</string>
+    <string name="status_failed">ਚਾਲੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਕੋਈ ਹੋਰ ਪੋਰਟ ਵਰਤ ਕੇ ਦੇਖੋ।</string>
+    <string name="status_listening">ਚਾਲੂ। ਕਨੈਕਸ਼ਨ ਦੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ।</string>
+    <string name="status_off">ਬੰਦ ਹੈ। ਹੋਰ ਕੰਪਿਊਟਰ ਕਨੈਕਟ ਨਹੀਂ ਕਰ ਸਕਦੇ।</string>
+    <string name="status_starting">ਚਾਲੂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="switch_title">ਰਿਮੋਟ ਡੈਸਕਟਾਪ</string>
+</resources>

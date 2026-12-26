@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pref_location_timeline_summary">Rekam informasi lokasi Anda secara berkala dan sediakan untuk Google Maps Timeline.</string>
+    <string name="pref_location_timeline_title">Aktifkan histori lokasi</string>
+    <string name="pref_location_timeline_upload_summary">Sinkronisasi histori lokasi ke server Google, sehingga dapat ditampilkan di perangkat lain.</string>
+    <string name="pref_location_timeline_upload_title">Sinkronisasi ke akun Google</string>
+    <string name="prefcat_location_timeline_title">Waktu Peta Google</string>
+</resources>

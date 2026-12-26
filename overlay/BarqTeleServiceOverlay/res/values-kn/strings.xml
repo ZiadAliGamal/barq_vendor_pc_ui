@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alert_dialog_exit_ecm">{count, plural, =1 {ಫೋನ್ ಎಮರ್ಜೆನ್ಸಿ ಕಾಲ್ ಬ್ಯಾಕ್ ಮೋಡ್ ನಲ್ಲಿ ಒಂದು ನಿಮಿಷ ಇರಲಿದೆ. ಈ ಮೋಡ್ನಲ್ಲಿ ಡೇಟಾ ಸಂಪರ್ಕವನ್ನು ಬಳಸಿಕೊಂಡು ಯಾವುದೇ ಆ್ಯಪ್ ಗಳನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ. ನೀವು ಈಗ ಹೊರಹೋಗಲು ಬಯಸುವಿರಾ?} other {%s ನಿಮಿಷಗಳ ಕಾಲ ಫೋನ್ ಎಮರ್ಜೆನ್ಸಿ ಕಾಲ್ ಬ್ಯಾಕ್ ಮೋಡ್ನಲ್ಲಿರುತ್ತದೆ. ಈ ಮೋಡ್ನಲ್ಲಿ ಡೇಟಾ ಸಂಪರ್ಕವನ್ನು ಬಳಸಿಕೊಂಡು ಯಾವುದೇ ಅಪ್ಲಿಕೇಶನ್ಗಳನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ. ನೀವು ಈಗ ಹೊರಹೋಗಲು ಬಯಸುವಿರಾ?}}</string>
+    <string name="alert_dialog_exit_ecm_without_data_restriction_hint">{count, plural, =1 {ಫೋನ್ ಒಂದು ನಿಮಿಷ ತುರ್ತು ಕರೆ ಮೋಡ್ನಲ್ಲಿರುತ್ತದೆ. ನೀವು ಈಗ ನಿರ್ಗಮಿಸಲು ಬಯಸುವಿರಾ?} other {ಫೋನ್ %s ನಿಮಿಷಗಳ ಕಾಲ ತುರ್ತು ಕಾಲ್ಬ್ಯಾಕ್ ಮೋಡ್ನಲ್ಲಿರುತ್ತದೆ. ನೀವು ಈಗ ನಿರ್ಗಮಿಸಲು ಬಯಸುತ್ತೀರಾ?}}</string>
+    <string name="alert_dialog_not_avaialble_in_ecm">{count, plural, =1 {ತುರ್ತು ಕಾಲ್ಬ್ಯಾಕ್ ಮೋಡ್ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಲಾದ ಕ್ರಿಯೆಯು ಲಭ್ಯವಿಲ್ಲ. ಫೋನ್ ಒಂದು ನಿಮಿಷ ಈ ಕ್ರಮದಲ್ಲಿರುತ್ತದೆ. ನೀವು ಈಗ ಹೊರಹೋಗಲು ಬಯಸುವಿರಾ?} other {ತುರ್ತು ಕಾಲ್ಬ್ಯಾಕ್ ಮೋಡ್ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಲಾದ ಕ್ರಿಯೆಯು ಲಭ್ಯವಿಲ್ಲ. ಫೋನ್ %s ನಿಮಿಷಗಳ ಕಾಲ ಈ ಮೋಡ್ನಲ್ಲಿರುತ್ತದೆ. ನೀವು ಈಗ ಹೊರಹೋಗಲು ಬಯಸುವಿರಾ?}}</string>
+    <string name="any_boolean_type_description">ಬೂಲಿಯನ್ ಮೌಲ್ಯ.</string>
+    <string name="any_int_type_description">ಒಟ್ಟಾರೆ ಮೌಲ್ಯ.</string>
+    <string name="any_string_type_description">ಸ್ಟ್ರಿಂಗ್ ಮೌಲ್ಯ.</string>
+    <string name="display_id_type_description">ಸಿಸ್ಟಮ್ ಗುರುತಿಸುವಿಕೆಯನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ ( ಕಾನ್ಫಿಗರೇಶನ್ ಆಧಾರದ ಮೇಲೆ ಆಂತರಿಕ ಅಥವಾ ಬಾಹ್ಯವಾಗಿರಬಹುದು).</string>
+    <string name="installed_package_name_type_description">ಸಾಧನದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾದ ಯಾವುದೇ ಪ್ಯಾಕೇಜ್.</string>
+    <string name="int_in_range_type_description_between">%1$d, %2$d, ಹಂತ %3$d ನೊಂದಿಗೆ ನಿರ್ದಿಷ್ಟ ವ್ಯಾಪ್ತಿಯಲ್ಲಿರುವ ಪೂರ್ಣಾಂಕ.</string>
+    <string name="int_in_range_type_description_from">%2$d ಹಂತದೊಂದಿಗೆ %1$d ಗಿಂತ ಹೆಚ್ಚಿನ ಅಥವಾ ಸಮನಾಗಿರುತ್ತದೆ.</string>
+    <string name="int_in_range_type_description_to">%2$d ಹಂತದೊಂದಿಗೆ %1$d ಗಿಂತ ಕಡಿಮೆ ಅಥವಾ ಸಮನಾಗಿರುತ್ತದೆ.</string>
+    <string name="mtrl_button_collapsed_content_description">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_expanded_content_description">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ಓವರ್‌ಫ್ಲೋ ಮೆನು</string>
+    <string name="nav_rail_collapsed_a11y_label">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="nav_rail_expanded_a11y_label">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="radio_info_carrier_id_label">ವಾಹಕ ID:</string>
+    <string name="radio_info_gid1_label">GID:</string>
+    <string name="settingslib_action_label_pause">ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="settingslib_action_label_resume">ಪುನರಾರಂಭಿಸಿ</string>
+    <string name="settingslib_illustration_content_description">ಆ್ಯನಿಮೇಶನ್</string>
+    <string name="sim_slot_id_type_description">ಮಾನ್ಯ SIM ಸ್ಲಾಟ್ ID.</string>
+    <string name="subscription_id_type_description">ಮಾನ್ಯ ಚಂದಾದಾರಿಕೆ ID.</string>
+    <string name="telephony_attribution_tag">ಟೆಲಿಫೋನಿ</string>
+    <string name="time_duration_type_description">ಸೆಕೆಂಡುಗಳ ನಿಖರತೆಯೊಂದಿಗೆ ಕಾಲಾನುಕ್ರಮದಲ್ಲಿ ಪ್ರತಿನಿಧಿಸುವ ಅವಧಿ.</string>
+    <string name="time_of_day_type_description">ದಿನದ ಸಮಯವನ್ನು 24 ಗಂಟೆಗಳ ಸ್ವರೂಪ ಎಚ್ಹೆಚ್:ಎಂಎಂ ವ್ಯಾಖ್ಯಾನಿಸಿದೆ.</string>
+    <string name="wifi_ssid_type_description">ವೈ-ಫೈ ನೆಟ್ವರ್ಕ್ನ SSID.</string>
+</resources>

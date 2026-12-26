@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Appinligting</string>
+    <string name="action_key_mapper">Sleutelbordkaarte vir speletjies</string>
+    <string name="action_play">Speel</string>
+    <string name="action_uninstall">Deïnstalleer</string>
+    <string name="app_name">Speletjies</string>
+    <string name="cannot_open">%1$s kon nie oopgemaak word nie.</string>
+    <string name="channel_notices">Geredde opnames</string>
+    <string name="channel_recording">Opname van die laaste oomblikke loop</string>
+    <string name="empty_library">Geen speletjies nog nie. Speletjies wat jy vanaf die Play-winkel of in \'n Linux-houer installeer, verskyn hier.</string>
+    <string name="empty_search">Geen wedstryd wedstryde “%1$s” nie.</string>
+    <string name="hint_options">Opsies</string>
+    <string name="hint_search">Soek</string>
+    <string name="length_minutes">%1$d min.</string>
+    <string name="length_seconds">%1$d sekondes</string>
+    <string name="replay_chip_off">Opname van die laaste oomblikke af</string>
+    <string name="replay_chip_on">Opname van die laaste oomblikke op</string>
+    <string name="replay_failed">Replay het opgehou. Skakel dit weer aan om opname te hou.</string>
+    <string name="replay_length">Duur</string>
+    <string name="replay_length_capped">Die geheue vry by hierdie resolusie laat tot %1$s toe, so die herhaling hou %1$s.</string>
+    <string name="replay_length_custom">Ander lengte (1:30 of 1,5)</string>
+    <string name="replay_length_min">Die kortste herlaai is %1$d sekondes.</string>
+    <string name="replay_length_wrong">Tik minute en sekondes, soos 1:30, of minute, soos 1,5.</string>
+    <string name="replay_max_length">By hierdie resolusie kan die herhaling tot %1$s hou.</string>
+    <string name="replay_no_encoder">Replay het die grafiese kaart se video-opnemer nodig, wat hierdie rekenaar nie het of afgeskakel het nie.</string>
+    <string name="replay_recording_text">Hou die laaste %1$s.</string>
+    <string name="replay_recording_title">Opname van die laaste oomblikke is aan</string>
+    <string name="replay_resolution">Resolusie</string>
+    <string name="replay_restarted">Die terugslag het met die nuwe instellings begin.</string>
+    <string name="replay_save">Stoor die opname</string>
+    <string name="replay_save_failed">Die herhaling kon nie gered word nie. Probeer weer.</string>
+    <string name="replay_saved">Replay is in films/herhalings gestoor.</string>
+    <string name="replay_status_off">Rekordering van die laaste oomblikke is af.</string>
+    <string name="replay_status_recording">Replay is aan. Slaan dit van hier of van sy kennisgewing af.</string>
+    <string name="replay_summary">Hou die laaste oomblikke van die skerm en die klank, gereed om in Movies/Replays te stoor.</string>
+    <string name="replay_title">Opname van die laaste oomblikke</string>
+    <string name="replay_turn_off">Skakel af</string>
+    <string name="replay_turn_on">Skakel aan</string>
+    <string name="resolution_screen">Skerm</string>
+    <string name="search_hint">Spelnaam</string>
+    <string name="shelf_android">Android-speletjies</string>
+    <string name="shelf_linux">Linux-speletjies</string>
+</resources>

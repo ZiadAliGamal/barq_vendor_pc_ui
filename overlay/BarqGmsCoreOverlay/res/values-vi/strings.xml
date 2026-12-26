@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pref_location_timeline_summary">Đã ghi lại thông tin vị trí của bạn một cách thường xuyên và cung cấp cho Google Maps Timeline.</string>
+    <string name="pref_location_timeline_title">Bật nhật ký vị trí</string>
+    <string name="pref_location_timeline_upload_summary">Xác định vị trí lịch sử cho máy chủ Google, do đó có thể hiển thị trên các thiết bị khác.</string>
+    <string name="pref_location_timeline_upload_title">Đồng bộ hóa với tài khoản Google</string>
+    <string name="prefcat_location_timeline_title">Thời gian biểu của Google Maps</string>
+</resources>

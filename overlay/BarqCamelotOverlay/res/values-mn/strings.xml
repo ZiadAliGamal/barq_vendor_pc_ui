@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF харилцагч</string>
+    <string name="download">Татах</string>
+    <string name="download_error">Файлыг татаж байхад алдаа гарлаа</string>
+    <string name="download_successful">Татаж авах амжилттай</string>
+    <string name="find_in_page">Хуудсыг хайх</string>
+    <string name="open_with">Нээх…</string>
+    <string name="pdf_document">PDF бичиг баримт</string>
+    <string name="print">Хэвлэх</string>
+    <string name="share">Хуваалцах</string>
+</resources>

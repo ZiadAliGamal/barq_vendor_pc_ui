@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="build_date">Byg dato</string>
+    <string name="charging_speed">Opladningshastighed</string>
+    <string name="charging_speed_fast">Hurtig</string>
+    <string name="charging_speed_slow">Langsom</string>
+    <string name="charging_speed_super_fast">Superhurtig</string>
+    <string name="keyhandler_name_settings">Indstillinger</string>
+    <string name="permdesc_trustInterface">Tillader, at en app viser Trust-advarsler og -forslag</string>
+    <string name="permlab_trustInterface">få adgang til Trust-grænsefladen</string>
+    <string name="trust_notification_content_selinux">SELinux håndhæver ikke, din sikkerhed er blevet svækket</string>
+    <string name="trust_notification_title_security">Tillid • Systemsikkerhed</string>
+</resources>

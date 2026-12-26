@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Уруксаттар</string>
+    <string name="action_back">Артка</string>
+    <string name="action_cancel">Жокко чыгаруу</string>
+    <string name="action_copy">Көчүрүү</string>
+    <string name="action_disconnect">Ажыратуу</string>
+    <string name="action_save">Сактоо</string>
+    <string name="app_name">Алыскы иш тактасы</string>
+    <string name="channel_connected">Учурдагы иш такта туташуулары</string>
+    <string name="channel_listening">Қашықтағы иш такта күйүк</string>
+    <string name="client_unknown">Белгисиз дарек</string>
+    <string name="client_user">%1$s катары</string>
+    <string name="clients_none">Эч ким туташпайт.</string>
+    <string name="clients_title">Туташып жатат</string>
+    <string name="connect_no_network">Бул компьютер тармакка туташкан жок.</string>
+    <string name="connect_text">Коштомодогу компьютердин колдонмосунда бул даректердин бирин, андан соң колдонуучу менен сырсөздү териңиз.</string>
+    <string name="connect_title">Байланыш</string>
+    <string name="label_address">Дареги</string>
+    <string name="label_password">Сырсөз</string>
+    <string name="label_password_again">Сырсөз кайра</string>
+    <string name="label_port">Оюкча</string>
+    <string name="label_user">Колдонуучу</string>
+    <string name="notification_connected">Бул компьютердин тармагы менен кимдир бирөө иштеп жатат</string>
+    <string name="notification_no_network">Тармак күтүлүүдө</string>
+    <string name="notification_on">Қашықтағы иш такта күйүк</string>
+    <string name="notification_on_text">%1$s менен байланышуу</string>
+    <string name="password_not_set">Орнотулган жок. Ыкчам иш тактасын күйгүзүңүз.</string>
+    <string name="password_set">Коюу</string>
+    <string name="password_text">Кеминде %1$d символун колдонуңуз. Бул сырсөз менен дареги бул компьютерди колдоно алат.</string>
+    <string name="password_title">Ыкчам кирүү үчүн сырсөз</string>
+    <string name="password_yours">Ыкчам кирүү үчүн тандаганыңыз</string>
+    <string name="status_connected">Азыр кимдир бирөө туташып жатат.</string>
+    <string name="status_failed">Өчүрүлгөн жок. Дагы бир портту колдонуп көрүңүз.</string>
+    <string name="status_listening">Байланыш күтүлүүдө.</string>
+    <string name="status_off">Башка компьютерлер туташпай жатат.</string>
+    <string name="status_starting">Күйгүзүлүүдө…</string>
+    <string name="switch_title">Алыскы иш тактасы</string>
+</resources>

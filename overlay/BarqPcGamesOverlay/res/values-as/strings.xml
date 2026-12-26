@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">এপ্ সম্পৰ্কীয় তথ্য</string>
+    <string name="action_key_mapper">গে’মসমূহৰ বাবে কীব’ৰ্ড মেপিং</string>
+    <string name="action_play">প্লে কৰক</string>
+    <string name="action_uninstall">আনইনষ্টল কৰক</string>
+    <string name="app_name">গে’ম</string>
+    <string name="cannot_open">%1$s খুলিব পৰা নগ’ল।</string>
+    <string name="channel_notices">ৰেকৰ্ডিং ছেভ কৰি থকা হৈছে</string>
+    <string name="channel_recording">অন্তিম মুহূৰ্তৰ ৰেকৰ্ডিং চলি আছে</string>
+    <string name="empty_library">এতিয়াও কোনো খেল নাই। আপুনি প্লে’ Storeৰ পৰা ইনষ্টল কৰে অথবা এটা Linux কণ্টেইনাৰত দেখা যায়।</string>
+    <string name="empty_search">\"%1$s\"ৰ জৰিয়তে কোনো খেল নাই।</string>
+    <string name="hint_options">বিকল্প</string>
+    <string name="hint_search">সন্ধান কৰক</string>
+    <string name="length_minutes">%1$d মিনিট</string>
+    <string name="length_seconds">%1$d ছেকেণ্ড</string>
+    <string name="replay_chip_off">শেষৰ মুহূৰ্তটো ৰেকৰ্ড কৰি থকা হৈছে</string>
+    <string name="replay_chip_on">শেষ মুহূৰ্তটো ৰেকৰ্ড কৰি থকা হৈছে</string>
+    <string name="replay_failed">পুনৰ প্লে’ কৰা বন্ধ হৈছে। ৰেকৰ্ড কৰাটো অব্যাহত ৰাখিবলৈ ইয়াক পুনৰ অন কৰক।</string>
+    <string name="replay_length">অৱধি</string>
+    <string name="replay_length_capped">এই সংশোধনটোত থকা মেমৰিটো %1$sলৈ অনুমতি দিয়ে, যাতে ৰিষ্টা প্লে’ত %1$s থাকে।</string>
+    <string name="replay_length_custom">অন্য দৈৰ্ঘ্য (১০০ বা ১,৫৫)</string>
+    <string name="replay_length_min">ক্ষিপ্ৰ প্লে’টো %1$d ছেকেণ্ড হয়।</string>
+    <string name="replay_length_wrong">মিনিট আৰু ছেকেণ্ড টাইপ কৰক, যেনে ১.৫ মিনিট।</string>
+    <string name="replay_max_length">এই সংশোধনটোত ৰিপ্লে’টটো %1$sলৈ থাকিব পাৰে।</string>
+    <string name="replay_no_encoder">গ্ৰাফিক্স কাৰ্ডৰ ভিডিঅ’ এনক’ডাৰৰ গ্ৰাফিক্সৰ প্ৰয়োজন, যিটো PCত নাই বা অফ কৰিছে।</string>
+    <string name="replay_recording_text">অন্তিম %1$sটো বজাই ৰখা হৈছে।</string>
+    <string name="replay_recording_title">অন্তিম সময় ৰেকৰ্ড কৰি থকাটো অন আছে</string>
+    <string name="replay_resolution">ৰিজ’লিউশ্বন</string>
+    <string name="replay_restarted">নতুন ছেটিঙৰ জৰিয়তে পুনৰ প্লে’ আৰম্ভ কৰা হ’ল।</string>
+    <string name="replay_save">ৰেকৰ্ডিং ছেভ কৰক</string>
+    <string name="replay_save_failed">replay ছেভ কৰিব পৰা নগ’ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="replay_saved">চলচ্চিত্ৰ/ৰিপ্লেছত ৰিপ্লেশ্ব কৰা হ’ল।</string>
+    <string name="replay_status_off">শেষৰ মুহূৰ্তটো ৰেকৰ্ড কৰি থকাটো অফ হৈ আছে।</string>
+    <string name="replay_status_recording">ৰিমপ্লেশ্বন অন আছে। ইয়াতৰ পৰা বা ইয়াৰ জাননীৰ পৰা ৰক্ষা কৰক।</string>
+    <string name="replay_summary">স্ক্ৰীন আৰু ধ্বনিৰ অন্তিম মুহূৰ্তসমূহ সলনি কৰে, ফিল্ম/ৰিপ্লেছত ছেভ কৰিবলৈ সাজু।</string>
+    <string name="replay_title">অন্তিম মুহূৰ্ত ৰেকৰ্ড কৰি থকা হৈছে</string>
+    <string name="replay_turn_off">অফ কৰক</string>
+    <string name="replay_turn_on">অন কৰক</string>
+    <string name="resolution_screen">স্ক্ৰীন</string>
+    <string name="search_hint">খেলাৰ নাম</string>
+    <string name="shelf_android">Androidৰ খেল</string>
+    <string name="shelf_linux">Linuxৰ খেল</string>
+    <string name="source_linux">ලින්ক্স, %1$s</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Aplikazioari buruzko informazioa</string>
+    <string name="action_key_mapper">Jokoetarako teklatua</string>
+    <string name="action_play">Erreproduzitu</string>
+    <string name="action_uninstall">Desinstalatu</string>
+    <string name="app_name">Jokoak</string>
+    <string name="cannot_open">Ezin izan da %1$s ireki.</string>
+    <string name="channel_notices">Gordetako erregistroak</string>
+    <string name="channel_recording">Azken uneen erregistroa exekutatzen ari da</string>
+    <string name="empty_library">Ez dago jokorik oraindik. Play Store-tik edo Linux-eko edukiontzi batean instalatzen dituzun jokoak hemen agertzen dira.</string>
+    <string name="empty_search">Ez dago \"%1$s\" jokoarekin bat datorrenik.</string>
+    <string name="hint_options">Aukerak</string>
+    <string name="hint_search">Bilatu</string>
+    <string name="length_seconds">%1$d segundo</string>
+    <string name="replay_chip_off">Azken momentuen erregistroa desaktibatuta</string>
+    <string name="replay_chip_on">Azken uneen erregistroa</string>
+    <string name="replay_failed">Errepikatzea gelditu da. Aktibatu berriro grabatzen jarraitzeko.</string>
+    <string name="replay_length">Iraupena</string>
+    <string name="replay_length_capped">Bereizmen honetako memoria librea %1$s da, beraz, erreprodukzioak %1$s mantentzen du.</string>
+    <string name="replay_length_custom">Beste luzera (1: 30 edo 1,5)</string>
+    <string name="replay_length_min">Berreskurapen laburrena %1$d segundo da.</string>
+    <string name="replay_length_wrong">Idatzi minutu eta segundoak, adibidez 1:30, edo 1,5.</string>
+    <string name="replay_max_length">Ebazpen honetan, erreprodukzioak %1$s arte iraun dezake.</string>
+    <string name="replay_no_encoder">Birbideratzeak txartel grafikoaren bideo-kodetzailea behar du, hau da, PCak ez dauka edo desaktibatu egin da.</string>
+    <string name="replay_recording_text">Mantendu azken %1$s.</string>
+    <string name="replay_recording_title">Azken uneen erregistroa aktibatuta dago</string>
+    <string name="replay_resolution">Bereizmena</string>
+    <string name="replay_restarted">Erreprodukzioa ezarpen berriekin hasi da.</string>
+    <string name="replay_save">Gorde grabazioa</string>
+    <string name="replay_save_failed">Ezin izan da erreprodukzioa gorde. Saiatu berriro.</string>
+    <string name="replay_saved">Erreproduzitu bideo/erreprodukzioetan gordetakoak.</string>
+    <string name="replay_status_off">Azken uneen erregistroa desaktibatuta dago.</string>
+    <string name="replay_status_recording">Erreprodukzioa aktibatuta dago. Gorde ezazu hemen edo haren jakinarazpenetik.</string>
+    <string name="replay_summary">Pantailaren eta soinuaren azken uneak mantentzen ditu, filmak/Erreprodukzioak gordetzeko prest.</string>
+    <string name="replay_title">Azken uneen erregistroa</string>
+    <string name="replay_turn_off">Desaktibatu</string>
+    <string name="replay_turn_on">Aktibatu</string>
+    <string name="resolution_screen">Pantaila</string>
+    <string name="search_hint">Jokoaren izena</string>
+    <string name="shelf_android">Android-jokoak</string>
+    <string name="shelf_linux">Linux-jokoak</string>
+</resources>

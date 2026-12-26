@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_menu_space_shortcut_label">espaciu</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="bottomsheet_state_collapsed">Contráxose</string>
+    <string name="bottomsheet_state_expanded">Espandióse</string>
+    <string name="collapsed">Contráxose</string>
+    <string name="expanded">Espandióse</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Comprobación parcial</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+    <string name="reset">Reafitar</string>
+    <string name="sud_accessibility_button_label">Accesibilidá</string>
+    <string name="sud_back_button_label">Atrás</string>
+    <string name="sud_lottie_animation_view_accessibility_action_pause">Posar</string>
+    <string name="sud_lottie_animation_view_accessibility_action_resume">Siguir</string>
+    <string name="sud_lottie_animation_view_accessibility_description">Animación</string>
+</resources>

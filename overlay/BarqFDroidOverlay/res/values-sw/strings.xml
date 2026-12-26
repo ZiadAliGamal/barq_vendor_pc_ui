@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apk_permissions_mismatch">Programu imeruhusiwa: %s</string>
+    <string name="collapse">Kunja</string>
+    <string name="expand">Panua</string>
+    <string name="export_log_error">Hitilafu ya uhifadhi</string>
+    <string name="export_log_success">Logcat imeokolewa kwa mafanikio</string>
+    <string name="menu_share_apk">Shiriki faili ya APK</string>
+    <string name="no_handler_app_generic">Huna programu yoyote inayopatikana inayoweza kushughulikia hili.</string>
+    <string name="pref_export_log_summary">Huunda faili iliyo na pato la kuingia linalofaa kwa uingizaji hewa. Kwa uangalifu, inaweza kuwa na maelezo nyeti!</string>
+    <string name="pref_export_log_title">logi ya Debug</string>
+    <string name="preferForeign">Tumia vioo vya nje</string>
+    <string name="preferForeignSummary">Jaribu vioo vilivyo nje ya nchi yako kwanza, kwa mfano ikiwa ulinzi wa kigeni una nguvu.</string>
+    <string name="repo_archive_check">Angalia kwa kumbukumbu</string>
+    <string name="repo_archive_unknown">Ishara hii haionekani kuwa na kumbukumbu.</string>
+    <string name="repo_basic_auth_edit">Badilisha</string>
+    <string name="repo_basic_auth_password">Nenosiri:*</string>
+    <string name="repo_basic_auth_title">Auth ya msingi</string>
+    <string name="repo_basic_auth_username">Jina la mtumiaji: %s</string>
+    <string name="repo_confirm_delete_mirror_body">Unaweza kuendelea kusanikisha programu kutoka kwenye skrini hii ukitumia vioo vingine.</string>
+    <string name="repo_confirm_delete_mirror_title">Je, futa kioo?</string>
+    <string name="repo_details_info_text">Kichupo ni chanzo cha apps. Vioo hutumiwa kusambaza mzigo wa programu za kupakua kwenye seva nyingi. Vioo vilivyo karibu nawe vinaweza kuwa vya haraka zaidi. Vioo rasmi vinafafanuliwa na mmiliki wa kifaa. Haziwezi kufutwa, zimezimwa tu. Unaweza kufafanua vioo vya ziada vya desturi kwa kuviongeza kama vichupo vya kawaida.</string>
+    <string name="repo_last_update_check">Angalia mwisho kwa sasisho la repo: %s</string>
+    <string name="repo_last_update_index">Sasisho la sasisho la mwisho: %s</string>
+    <string name="share_mirror">Kushiriki kioo</string>
+    <string name="show_repository_qr">Onyesha msimbo wa QR</string>
+    <string name="swap_bluetooth_permissions">Tafadhali toa ruhusa ya Bluetooth au kifaa kilicho karibu!</string>
+    <string name="zxing_app_name">Kichupo cha Barcode</string>
+    <string name="zxing_msg_camera_framework_bug">Sorry, kamera ya Android ilikabiliwa na tatizo. Huenda ukahitaji kuwasha kifaa hicho.</string>
+    <string name="zxing_msg_default_status">Weka barcode ndani ya skrini ya mtazamaji ili uichunguze.</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">Programu ya 1</item>
+        <item quantity="other">Programu za %d</item>
+    </plurals>
+</resources>

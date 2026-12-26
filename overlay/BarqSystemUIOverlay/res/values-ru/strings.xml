@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_bluetooth_device_battery">%1$s: %2$s батареи</string>
+    <string name="accessibility_clipboard_history">История буфера обмена</string>
+    <string name="accessibility_linux_tray_overflow">Ещё значки</string>
+    <string name="clock_default_name">По умолчанию</string>
+    <string name="global_action_switch_user">Сменить пользователя</string>
+    <string name="group_system_access_clipboard_history">Посмотреть историю буфера</string>
+    <string name="group_system_open_game_hub">Открыть игры</string>
+    <string name="group_system_save_game_replay">Сохранить воспроизведение</string>
+    <string name="handle_menu_always_on_top_text">Всегда сверху</string>
+    <string name="handle_menu_new_desk_text">Перейти на новый рабочий стол</string>
+    <string name="manage_windows_icon_text">Открыть окно %1$d</string>
+    <string name="pc_media_open_app">Открыть приложение \"%1$s\"</string>
+    <string name="pc_media_output_headphones">Наушники</string>
+    <string name="pc_media_output_speakers">Динамики</string>
+    <string name="pc_media_queue">Добавить в очередь</string>
+    <string name="pc_media_queue_less">Меньше очереди</string>
+    <string name="pc_media_queue_more">Подробнее</string>
+    <string name="pc_media_show_session">Показать папку \"%1$s\"</string>
+    <string name="pc_media_shuffle">Перемешивание</string>
+    <string name="phone_hub_answer">Ответить</string>
+    <string name="phone_hub_call_ringing">Вызов с %1$s</string>
+    <string name="phone_hub_call_talking">Во время звонка с %1$s</string>
+    <string name="phone_hub_connecting">Подключение к сети Barq Connect…</string>
+    <string name="phone_hub_decline">Отклонить</string>
+    <string name="phone_hub_disconnected">Не подключено</string>
+    <string name="phone_hub_disconnected_hint">Открыть Barq Connect на телефоне, в той же сети, что и этот компьютер.</string>
+    <string name="phone_hub_dismiss">Закрыть</string>
+    <string name="phone_hub_hang_up">Завершить</string>
+    <string name="phone_hub_install_text">Установите Barq Connect на телефоне и откройте его в одной и той же сети.</string>
+    <string name="phone_hub_install_title">Подключите телефон</string>
+    <string name="phone_hub_messages">Сообщения</string>
+    <string name="phone_hub_messages_all">Показать все</string>
+    <string name="phone_hub_next">Далее</string>
+    <string name="phone_hub_notifications">Уведомления</string>
+    <string name="phone_hub_open_link">Открыть последнюю ссылку</string>
+    <string name="phone_hub_pause">Приостановить</string>
+    <string name="phone_hub_photos">Недавние фотографии</string>
+    <string name="phone_hub_play">Воспроизвести</string>
+    <string name="phone_hub_previous">Предыдущий трек</string>
+    <string name="phone_hub_qr_description">QR-код для установки Barq Connect на телефоне</string>
+    <string name="phone_hub_reply">Ответить</string>
+    <string name="phone_hub_reply_hint">Написать ответ</string>
+    <string name="phone_hub_ring">Сделать звонок</string>
+    <string name="phone_hub_save_photo">Сохранить</string>
+    <string name="phone_hub_send">Отправить</string>
+    <string name="phone_hub_send_clipboard">Отправить скопированный текст</string>
+    <string name="phone_hub_send_files">Отправить файлы</string>
+    <string name="phone_hub_settings">Настройки</string>
+    <string name="phone_hub_silence">Отключить звук</string>
+    <string name="quick_settings_ime_label">Клавиатура</string>
+    <string name="quick_settings_pc_mobile_mode_label">Режим набора номера.</string>
+    <string name="quick_settings_pc_mobile_mode_this_pc">Этот ПК</string>
+    <string name="quick_settings_pc_tablet_mode_label">Режим планшета</string>
+    <string name="settingslib_action_label_pause">приостановить</string>
+    <string name="settingslib_action_label_resume">возобновить</string>
+    <string name="settingslib_illustration_content_description">Анимация</string>
+    <string name="status_bar_calendar_all_day_event">%1$s, весь день</string>
+    <string name="status_bar_calendar_no_events">Никаких предстоящих мероприятий</string>
+    <string name="status_bar_calendar_open">Открыть календарь</string>
+    <string name="status_bar_calendar_untitled_event">(Нет заголовка)</string>
+    <string name="system_desktop_mode_toggle_always_on_top_window">Всегда сохранять окно сверху</string>
+    <plurals name="notification_rules_from_items">
+        <item quantity="one">от β1</item>
+        <item quantity="other">от β1 + {2</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="one">содержимое \"{1\"</item>
+        <item quantity="other">в которых содержится ещё β1¶2</item>
+    </plurals>
+    <plurals name="pc_media_sessions">
+        <item quantity="one">%1$s %2$d сеанса</item>
+        <item quantity="other">%1$s: %2$d сеанса</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">Sguir dheth</string>
+    <string name="keyhandler_name_apps">Aplacaidean</string>
+    <string name="keyhandler_name_input">Ion-chur</string>
+    <string name="keyhandler_name_settings">Roghainnean</string>
+</resources>

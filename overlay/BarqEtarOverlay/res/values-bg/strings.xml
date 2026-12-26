@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_picker_default_title">Изберете цвят</string>
+    <string name="color_swatch_description">Цвят %1$d</string>
+    <string name="color_swatch_description_selected">Колер %1$d выбраны</string>
+    <string name="custom_reminder_label">Персонализиране…</string>
+    <string name="custom_reminder_title">Задаване на време за напомняне</string>
+    <string name="month_widget_description">Показва текущия месец с индикатори за събития</string>
+    <string name="month_widget_label">Изглед на календарния месец</string>
+    <string name="mtrl_button_collapsed_content_description">Свито</string>
+    <string name="mtrl_button_expanded_content_description">Разгънато</string>
+    <string name="mtrl_button_overflow_icon_content_description">Меню при препълване</string>
+    <string name="nav_rail_collapsed_a11y_label">Свито</string>
+    <string name="nav_rail_expanded_a11y_label">Разгънато</string>
+    <string name="reminder_after">%1$s след</string>
+    <string name="reminder_alarm">Будилник</string>
+    <string name="reminder_before">%1$s преди</string>
+    <string name="reminder_email">Имейл</string>
+    <string name="reminder_email_suffix">като имейл</string>
+    <string name="reminder_notification">Известие</string>
+    <string name="reminder_unit_days">Дни</string>
+    <string name="reminder_unit_hours">часа</string>
+    <string name="reminder_unit_minutes">Минути</string>
+    <string name="reminder_unit_weeks">седмици</string>
+    <string name="week_widget_description">Показва текущата седмица с часове и подробности за събитията</string>
+    <string name="week_widget_label">Изглед на календарната седмица</string>
+    <string name="widget_configure_description">Изберете календарите, чиито събития трябва да се показват в тази джаджа:</string>
+    <string name="widget_configure_title">Календари за джаджи</string>
+    <string name="widget_event_overflow">+ още %d</string>
+</resources>

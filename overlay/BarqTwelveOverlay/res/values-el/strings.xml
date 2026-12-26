@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_network_permissions_toast">Να επιτρέπεται η πρόσβαση σε διακομιστές στο τοπικό δίκτυο.</string>
+</resources>

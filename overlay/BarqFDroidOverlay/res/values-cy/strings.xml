@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Rhagor o ddewisiadau</string>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_activity_chooser_view_see_all">Gweld y cwbl</string>
+    <string name="abc_activitychooserview_choose_application">Dewis ap</string>
+    <string name="abc_menu_space_shortcut_label">bwlch</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="call_notification_answer_action">Ateb</string>
+    <string name="call_notification_answer_video_action">Fideo</string>
+    <string name="call_notification_decline_action">Gwrthod</string>
+    <string name="copy">Copïo</string>
+    <string name="default_error_message">Mewnbwn annilys</string>
+    <string name="default_popup_window_title">Ffenestr Pop-Up</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="ipfsgw_add_add">Ychwanegu</string>
+    <string name="m3c_date_input_label">Dyddiad</string>
+    <string name="m3c_date_input_no_input_description">Dim</string>
+    <string name="m3c_date_picker_no_selection_description">Dim</string>
+    <string name="m3c_dropdown_menu_collapsed">Lleihawyd</string>
+    <string name="m3c_dropdown_menu_expanded">Ehangwyd</string>
+    <string name="m3c_search_bar_search">Chwilio</string>
+    <string name="m3c_snackbar_dismiss">Diystyru</string>
+    <string name="m3c_time_picker_hour_24h_suffix">%1$d awr</string>
+    <string name="m3c_time_picker_minute_suffix">%1$d munud</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="mtrl_picker_cancel">Diddymu</string>
+    <string name="mtrl_picker_save">Cadw</string>
+    <string name="mtrl_picker_text_input_date_hint">Dyddiad</string>
+    <string name="mtrl_timepicker_cancel">Diddymu</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="not_set">Heb ei osod</string>
+    <string name="password_toggle_content_description">Dangos cyfrinair</string>
+    <string name="paste">Gludo</string>
+    <string name="repo_basic_auth_edit">Golygu</string>
+    <string name="repositories_last_update_never">Byth</string>
+    <string name="search_menu_title">Chwilio</string>
+    <string name="searchview_navigation_content_description">Nôl</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="state_empty">Gwag</string>
+    <string name="state_off">I ffwrdd</string>
+    <string name="state_on">Ymlaen</string>
+    <string name="switch_role">Newid</string>
+</resources>

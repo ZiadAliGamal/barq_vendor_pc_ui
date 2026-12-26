@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kujtesa e fragmenteve</string>
+    <string name="back">Pas</string>
+    <string name="clear_all">Pastroji të gjitha</string>
+    <string name="copied">Kopjo. Ngjite me Ctrl+V.</string>
+    <string name="empty_hint">Kopjoni një tekst ose një imazh dhe ai shfaqet këtu.</string>
+    <string name="empty_title">Asgjë nuk është kopjuar ende</string>
+    <string name="history_size">Madhësia e historisë së clipboard</string>
+    <string name="history_size_hint">Artikujt më të vjetër hiqen kur historia është e plotë.</string>
+    <string name="history_size_items">%1$d artikuj</string>
+    <string name="image">Imazh</string>
+    <string name="panel_title">Kujtesa e fragmenteve</string>
+    <string name="remove">Hiq</string>
+    <string name="settings">Cilësimet</string>
+</resources>

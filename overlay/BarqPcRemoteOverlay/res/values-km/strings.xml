@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">សិទ្ធិចូលប្រើ</string>
+    <string name="action_back">ថយក្រោយ</string>
+    <string name="action_cancel">បោះបង់</string>
+    <string name="action_copy">ចម្លង</string>
+    <string name="action_disconnect">ផ្ដាច់</string>
+    <string name="action_save">រក្សាទុក</string>
+    <string name="app_name">ដេសថបពីចម្ងាយ</string>
+    <string name="channel_connected">ការ តភ្ជាប់ ផ្ទៃតុ ពី ចម្ងាយ</string>
+    <string name="channel_listening">ផ្ទៃតុ ពី ចម្ងាយ ត្រូវបាន បើក</string>
+    <string name="client_unknown">មិន ស្គាល់ អាសយដ្ឋាន</string>
+    <string name="client_user">ជា %1$s</string>
+    <string name="clients_none">គ្មាន នរណា បាន ភ្ជាប់ទេ។</string>
+    <string name="clients_title">បាន ភ្ជាប់ ឥឡូវ</string>
+    <string name="connect_no_network">កុំព្យូទ័រនេះ មិនត្រូវបានភ្ជាប់ទៅបណ្ដាញទេ។</string>
+    <string name="connect_text">ក្នុង កម្មវិធី ផ្ទៃតុ ពី ចម្ងាយ នៅ លើ កុំព្យូទ័រ ផ្សេងទៀត សូម វាយ អាសយដ្ឋាន មួយ បន្ទាប់ មក អ្នក ប្រើ និង ពាក្យ សម្ងាត់ ខាងក្រោម។</string>
+    <string name="connect_title">របៀបភ្ជាប់</string>
+    <string name="label_address">អាសយដ្ឋាន</string>
+    <string name="label_password">ពាក្យសម្ងាត់​</string>
+    <string name="label_password_again">ពាក្យសម្ងាត់ ម្ដង ទៀត</string>
+    <string name="label_port">ច្រក</string>
+    <string name="label_user">អ្នក​ប្រើប្រាស់</string>
+    <string name="notification_connected">មាន នរណា ម្នាក់ កំពុងប្រើកុំព្យូទ័រ នេះ</string>
+    <string name="notification_no_network">កំពុង រង់ចាំ បណ្ដាញ</string>
+    <string name="notification_on">ផ្ទៃតុ ពី ចម្ងាយ ត្រូវបាន បើក</string>
+    <string name="notification_on_text">តភ្ជាប់ %1$s</string>
+    <string name="password_not_set">មិន បានកំណត់។ កំណត់ មួយ ដើម្បីបើក ផ្ទៃតុ ពី ចម្ងាយ។</string>
+    <string name="password_set">កំណត់</string>
+    <string name="password_text">ប្រើតួអក្សរ %1$d យ៉ាង ហោចណាស់ %1$d។ នរណាម្នាក់ មានពាក្យ សម្ងាត់នេះ និង អាសយដ្ឋាន អាចប្រើកុំព្យូទ័រនេះ បាន។</string>
+    <string name="password_title">ពាក្យសម្ងាត់សម្រាប់ការចូលប្រើពី ចម្ងាយ</string>
+    <string name="password_yours">កម្មវិធី ដែល អ្នក បាន កំណត់ សម្រាប់ ចូលប្រើ ពី ចម្ងាយ</string>
+    <string name="status_connected">មាន គេ ភ្ជាប់ ឥឡូវ នេះ។</string>
+    <string name="status_failed">មិនអាចបើកបានទេ។ សូមព្យាយាម ច្រក ផ្សេងទៀត។</string>
+    <string name="status_listening">បើក។ កំពុងរង់ចាំ ការតភ្ជាប់។</string>
+    <string name="status_off">បិទ។ កុំព្យូទ័រ ផ្សេងទៀត មិន អាច ភ្ជាប់។</string>
+    <string name="status_starting">កំពុង​បើក</string>
+    <string name="switch_title">ដេសថបពីចម្ងាយ</string>
+</resources>

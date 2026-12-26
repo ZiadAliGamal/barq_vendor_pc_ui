@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fonds d\'écran Barq</string>
+    <string name="aurora_ice">Lumières nordiques, glace</string>
+    <string name="aurora_night">Lumières nordiques, nuit</string>
+    <string name="aurora_sea">Feux du Nord, mer</string>
+    <string name="bolt_day">Flash de foudre, jour</string>
+    <string name="bolt_night">Éclairage, nuit</string>
+    <string name="bolt_sky">Éclairage, ciel</string>
+    <string name="calm_day">Calme, jour</string>
+    <string name="calm_night">Calme, nuit</string>
+    <string name="calm_sky">Calme, ciel</string>
+    <string name="folds_day">Jour</string>
+    <string name="folds_night">Nuit</string>
+    <string name="folds_sea">La mer</string>
+    <string name="folds_sunrise">Lever de soleil</string>
+    <string name="glass_day">Glace, jour</string>
+    <string name="glass_night">Verre, nuit</string>
+    <string name="glass_sky">Verre, ciel</string>
+    <string name="lines_day">Lignes de détour, jour</string>
+    <string name="lines_night">Contourner les lignes, nuit</string>
+    <string name="lines_sky">Raccourcis, ciel</string>
+    <string name="logo_day">Logo, jour</string>
+    <string name="logo_night">Logo, nuit</string>
+    <string name="set_1">Foudre</string>
+    <string name="set_2">Feux du Nord</string>
+    <string name="set_3">Raccourcis</string>
+    <string name="set_4">Matériel en verre</string>
+    <string name="set_5">Pierre de cristal</string>
+    <string name="set_6">Calmement</string>
+    <string name="stone_day">Cristal, jour</string>
+    <string name="stone_night">Cristal, nuit</string>
+    <string name="stone_sky">Cristal, ciel</string>
+</resources>

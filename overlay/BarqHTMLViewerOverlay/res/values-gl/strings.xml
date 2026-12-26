@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">Visor de HTML</string>
+    <string name="cannot_open_link">Ningunha aplicación pode abrir este enlace.</string>
+</resources>

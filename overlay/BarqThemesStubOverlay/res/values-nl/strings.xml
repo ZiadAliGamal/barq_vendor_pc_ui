@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fruit1_color_name">Geel en rood tweekleurig palet</string>
+    <string name="fruit2_color_name">Groen en oranje tweekleurig palet</string>
+    <string name="fruit3_color_name">Tweekleurig palet voor blauw en groen</string>
+    <string name="fruit4_color_name">Licht paars en blauw palet met 2 kleuren</string>
+    <string name="fruit5_color_name">Tweekleurig palet voor roze en indigo</string>
+    <string name="lemongrass_color_name">Citroengras</string>
+    <string name="moonstone_color_name">Maansteen</string>
+    <string name="obsidian_color_name">Obsidiaan</string>
+    <string name="porcelain_color_name">Porselein</string>
+    <string name="red_color_name">Bessenrood</string>
+    <string name="wht_color_name">Mist</string>
+</resources>

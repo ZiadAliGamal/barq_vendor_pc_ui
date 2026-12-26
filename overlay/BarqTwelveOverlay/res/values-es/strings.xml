@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_network_permissions_toast">Permitir el acceso a los servidores de la red local.</string>
+</resources>

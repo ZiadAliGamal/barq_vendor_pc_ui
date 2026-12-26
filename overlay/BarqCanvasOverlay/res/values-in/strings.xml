@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel_action">Batalkan aksi</string>
+    <string name="category_drawing">Menggambar alat</string>
+    <string name="category_transformation">Ubah gambar</string>
+    <string name="color_cyan">Sian</string>
+    <string name="confirm_action">Konfirmasi tindakan</string>
+    <string name="edit_mode_highlighter">Penanda</string>
+    <string name="edit_mode_marker">Penanda</string>
+    <string name="edit_mode_saturation">Saturasi</string>
+    <string name="edit_mode_tint">Warna</string>
+    <string name="edit_mode_warmth">Warna</string>
+    <string name="filter_cool">Warna dingin</string>
+    <string name="filter_fade">Memudar, warna pucat</string>
+    <string name="filter_negative">Gambar negatif</string>
+    <string name="filter_noir">Foto hitam-putih</string>
+    <string name="filter_none">Asli</string>
+    <string name="filter_punch">Warna yang tajam</string>
+    <string name="filter_select_hint">Pilih penyaring untuk dipratinjau</string>
+    <string name="filter_tap_again_to_adjust">Ketuk filter yang dipilih lagi untuk menyesuaikan</string>
+    <string name="history">Histori</string>
+    <string name="history_mirror">Cerminkan</string>
+    <string name="history_mirror_both">Cerminkan secara horizontal dan vertikal</string>
+    <string name="history_mirror_horizontal">Cerminkan secara horizontal</string>
+    <string name="history_mirror_vertical">Cerminkan secara vertikal</string>
+    <string name="history_original">Gambar asli</string>
+    <string name="mirror_horizontally">Cerminkan secara horizontal</string>
+    <string name="mirror_vertically">Cerminkan secara vertikal</string>
+    <string name="redo">Ulangi</string>
+    <string name="rotate_clockwise">Putar searah jarum jam</string>
+    <string name="rotate_counterclockwise">Putar berlawanan jarum jam</string>
+    <string name="text_color_cyan">Sian</string>
+    <string name="text_decoration_strikethrough">Coret</string>
+    <string name="undo">Urungkan</string>
+</resources>

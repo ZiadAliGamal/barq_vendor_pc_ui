@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_back">گەڕانەوە</string>
+    <string name="action_cancel">پاشگەزبوونەوە</string>
+    <string name="action_copy">کۆپی</string>
+    <string name="action_disconnect">پچڕاندنی پەیوەندی</string>
+    <string name="action_save">پاشەکەوتکردن</string>
+    <string name="app_name">ڕوومێزی دوور</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="label_address">ناونیشان</string>
+    <string name="label_password">تێپەڕەوشە</string>
+    <string name="label_port">دەروازە</string>
+    <string name="label_user">بەکارهێنەر</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="notification_on_text">پەیوەستبوون بە %1$s</string>
+    <string name="password_set">دانان</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="state_empty">خاڵی</string>
+    <string name="state_off">ناچالاکە</string>
+    <string name="state_on">چالاکە</string>
+    <string name="status_starting">پێکردن لە ڕاییکردندایە…</string>
+    <string name="switch_role">گۆڕین</string>
+    <string name="switch_title">ڕوومێزی دوور</string>
+</resources>

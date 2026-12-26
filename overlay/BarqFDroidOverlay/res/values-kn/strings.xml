@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="antitetherednet">ಟೆಥರ್ಡ್ ನೆಟ್ ವರ್ಕ್ ಸೇವೆಗಳು</string>
+    <string name="antitetherednetlist">ಈ ಆ್ಯಪ್ ನೆಟ್ ವರ್ಕ್ ಸೇವೆಯ ನಿರ್ದಿಷ್ಟ ನಿದರ್ಶನವನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅವಲಂಬಿಸಿದೆ</string>
+    <string name="apk_permissions_mismatch">ಆ್ಯಪ್ ಅನಿರೀಕ್ಷಿತ ಅನುಮತಿಯನ್ನು ಹೊಂದಿದೆ: %s</string>
+    <string name="auto_update_time">ಆರಂಭಿಕ ಮುಂದಿನ ಅಪ್ ಡೇಟ್: %s</string>
+    <string name="auto_update_time_past">ಷರತ್ತುಗಳನ್ನು ಪೂರೈಸಿದಾಗ ಮುಂದಿನ ಅಪ್ ಡೇಟ್</string>
+    <string name="collapse">ಕುಗ್ಗಿಸಿ</string>
+    <string name="expand">ವಿಸ್ತೃತಗೊಳಿಸಿ</string>
+    <string name="export_log_error">ಲಾಗ್ಕ್ಯಾಟ್ ಅನ್ನು ಉಳಿಸುವಲ್ಲಿ ದೋಷ</string>
+    <string name="export_log_success">ಲಾಗ್ಕ್ಯಾಟ್ ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="menu_share_apk">APK ಫೈಲ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="no_handler_app_generic">ಇದನ್ನು ನಿಭಾಯಿಸಲು ನಿಮಗೆ ಲಭ್ಯವಿರುವ ಯಾವುದೇ ಆ್ಯಪ್ ಇಲ್ಲ.</string>
+    <string name="pref_export_log_summary">ಡೀಬಗ್ ಮಾಡಲು ಉಪಯುಕ್ತವಾದ ಲಾಗ್ಕ್ಯಾಟ್ ಔಟ್ಪುಟ್ ಹೊಂದಿರುವ ಫೈಲ್ ಅನ್ನು ರಚಿಸಿ. ಎಚ್ಚರಿಕೆಯಿಂದ, ಇದು ಸೂಕ್ಷ್ಮ ಮಾಹಿತಿಯನ್ನು ಒಳಗೊಂಡಿರಬಹುದು!</string>
+    <string name="pref_export_log_title">ಡೀಬಗ್ ಲಾಗ್</string>
+    <string name="preferForeign">ವಿದೇಶಿ ಕನ್ನಡಿಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡಿ</string>
+    <string name="preferForeignSummary">ನಿಮ್ಮ ದೇಶದ ಹೊರಗೆ ಇರುವ ಕನ್ನಡಿಗಳನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸಿ, ಉದಾಹರಣೆಗೆ ವಿದೇಶಿ ರಕ್ಷಣೆಗಳು ಪ್ರಬಲವಾಗಿದ್ದರೆ.</string>
+    <string name="repo_add_repo_and_mirror">ರೆಪೊಸಿಟರಿ ಮತ್ತು ಮಿರರ್ ಸೇರಿಸಿ</string>
+    <string name="repo_and_mirror_add_both_info">ನೀವು ಸೇರಿಸಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ URL (%s) ಹೊಸ ರೆಪೊಸಿಟರಿಯ ಕನ್ನಡಿಯಾಗಿದೆ. ಮೂಲ ರೆಪೊಸಿಟರಿ ಮತ್ತು ಮಿರರ್ ಎರಡನ್ನೂ ಸೇರಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="repo_archive_check">ಆರ್ಕೈವ್ ಗಾಗಿ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="repo_archive_unknown">ಈ ರೆಪೊಸಿಟರಿಯು ಆರ್ಕೈವ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ ಎಂದು ತೋರುತ್ತಿಲ್ಲ.</string>
+    <string name="repo_basic_auth_edit">ಎಡಿಟ್</string>
+    <string name="repo_basic_auth_password">ಪಾಸ್ ವರ್ಡ್:*</string>
+    <string name="repo_basic_auth_title">ಬೇಸಿಕ್ ಔತ್</string>
+    <string name="repo_basic_auth_username">ಬಳಕೆದಾರರ ಹೆಸರು: %s</string>
+    <string name="repo_confirm_delete_mirror_body">ಇತರ ಕನ್ನಡಿಗಳನ್ನು ಬಳಸಿಕೊಂಡು ನೀವು ಈ ರೆಪೊಸಿಟರಿಯಿಂದ ಆ್ಯಪ್ ಗಳನ್ನು ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವುದನ್ನು ಮುಂದುವರಿಸಬಹುದು.</string>
+    <string name="repo_confirm_delete_mirror_title">ಕನ್ನಡಿಯನ್ನು ಅಳಿಸುವುದೇ?</string>
+    <string name="repo_details_info_text">ರೆಪೊಸಿಟರಿ ಆ್ಯಪ್ ಗಳ ಮೂಲವಾಗಿದೆ. ಅನೇಕ ಸರ್ವರ್ ಗಳಲ್ಲಿ ಆ್ಯಪ್ ಗಳನ್ನು ಡೌನ್ ಲೋಡ್ ಮಾಡಲು ಮಿರರ್ ಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ. ನಿಮಗೆ ಹತ್ತಿರವಿರುವ ಕನ್ನಡಿಗಳು ವೇಗವಾಗಿರಬಹುದು. ಅಧಿಕೃತ ಕನ್ನಡಿಗಳನ್ನು ರೆಪೊಸಿಟರಿ ಮಾಲೀಕರು ವ್ಯಾಖ್ಯಾನಿಸಿದ್ದಾರೆ. ಅವುಗಳನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ಕೇವಲ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ಸಾಮಾನ್ಯ ರೆಪೊಸಿಟರಿಯಂತೆ ಅವುಗಳನ್ನು ಸೇರಿಸುವ ಮೂಲಕ ನೀವು ಹೆಚ್ಚುವರಿ ಕಸ್ಟಮ್ ಕನ್ನಡಿಗಳನ್ನು ವ್ಯಾಖ್ಯಾನಿಸಬಹುದು.</string>
+    <string name="repo_last_update_check">ರೆಪೊ ಅಪ್ ಡೇಟ್ ಗಾಗಿ ಕೊನೆಯ ಪರಿಶೀಲನೆ: %s</string>
+    <string name="repo_last_update_index">ಕೊನೆಯ ರೆಪೊ ಅಪ್ ಡೇಟ್: %s</string>
+    <string name="repo_mirror_add_info">ನೀವು ಸೇರಿಸಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ URL (%s) ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ರೆಪೊಸಿಟರಿಯ ಕನ್ನಡಿಯಾಗಿದೆ.</string>
+    <string name="repo_mirror_exists">ಈ ಕನ್ನಡಿಯನ್ನು ಈಗಾಗಲೇ ಸೇರಿಸಲಾಗಿದೆ (%s).</string>
+    <string name="repo_preview_included_apps">ಆ್ಯಪ್ ಗಳನ್ನು ಸೇರಿಸಿ:</string>
+    <string name="repo_scan_qr_code">QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    <string name="repo_view_repo">ರೆಪೊಸಿಟರಿ ವೀಕ್ಷಿಸಿ</string>
+    <string name="share_mirror">ಕನ್ನಡಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="show_repository_qr">ರೆಪೊಸಿಟರಿ QR ಕೋಡ್ ಅನ್ನು ತೋರಿಸಿ</string>
+    <string name="swap_bluetooth_permissions">ದಯವಿಟ್ಟು ಬ್ಲೂಟೂತ್ ಅಥವಾ ಹತ್ತಿರದ ಸಾಧನ ಅನುಮತಿಯನ್ನು ನೀಡಿ!</string>
+    <string name="warning_no_compat_versions">ಆಯ್ದ ರೆಪೊಸಿಟರಿಗೆ ಹೊಂದಾಣಿಕೆಯ ಆ್ಯಪ್ ಆವೃತ್ತಿಗಳಿಲ್ಲ. ನವೀಕರಣಗಳನ್ನು ಸ್ವೀಕರಿಸಲು, ಹೊಂದಾಣಿಕೆಯ ಆವೃತ್ತಿಗಳೊಂದಿಗೆ ರೆಪೊಸಿಟರಿಯನ್ನು ಆದ್ಯತೆ ನೀಡಿ.</string>
+    <string name="zxing_app_name">ಬಾರ್ಕೋಡ್ ಸ್ಕ್ಯಾನರ್</string>
+    <string name="zxing_msg_camera_framework_bug">ಕ್ಷಮಿಸಿ, Android ಕ್ಯಾಮೆರಾವು ಸಮಸ್ಯೆಯನ್ನು ಎದುರಿಸಿದೆ. ನೀವು ಸಾಧನವನ್ನು ಮರುಪ್ರಾರಂಭಿಸಬೇಕಾಗಬಹುದು.</string>
+    <string name="zxing_msg_default_status">ಅದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಲು ವ್ಯೂಫೈಂಡರ್ ಆಯತದೊಳಗೆ ಬಾರ್ಕೋಡ್ ಅನ್ನು ಇರಿಸಿ.</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 ಆ್ಯಪ್</item>
+        <item quantity="other">%d ಆ್ಯಪ್‌ಗಳು</item>
+    </plurals>
+</resources>

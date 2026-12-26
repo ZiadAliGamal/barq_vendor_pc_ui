@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ബാസ്</string>
+    <string name="custom_n">ഇഷ്‌ടാനുസൃതം %1$d</string>
+    <string name="device_line_out">ലൈൻ ഔട്ട്</string>
+    <string name="devices">ഉപകരണങ്ങൾ</string>
+    <string name="picker_title">സംഗീത ഇഫക്റ്റുകൾ നിയന്ത്രണ പാനൽ</string>
+    <string name="remove_custom_preset_warning_message">%1$s ഇല്ലാതാക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെന്ന് ഉറപ്പാണോ?</string>
+    <string name="rename">പേര് മാറ്റുക</string>
+    <string name="snack_bar_not_default">AudioFX നിങ്ങളുടെ ഡിഫോൾട്ട് കൺട്രോൾ പാനലല്ല.</string>
+    <string name="snack_bar_not_default_not_now">ഇപ്പോൾ വേണ്ട</string>
+    <string name="snack_bar_not_default_set">ഡിഫോൾട്ട് ആയി സജ്ജീകരിക്കൂ</string>
+    <string name="virtualizer">വിർച്ച്വലൈസർ</string>
+</resources>

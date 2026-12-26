@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">पहुँच अधिकार</string>
+    <string name="action_back">पछाडि</string>
+    <string name="action_cancel">रद्द गर्नुहोस्</string>
+    <string name="action_copy">कपी गर्नुहोस्</string>
+    <string name="action_disconnect">डिस्कनेक्ट गर्नुहोस्</string>
+    <string name="action_save">सुरक्षित गर्नु</string>
+    <string name="app_name">रिमोट डेस्कटप</string>
+    <string name="channel_connected">टाढाको डेस्कटप जडानहरू</string>
+    <string name="channel_listening">टाढाको डेस्कटपमा छ</string>
+    <string name="client_unknown">अज्ञात ठेगाना</string>
+    <string name="client_user">%1$s को रूपमा</string>
+    <string name="clients_none">कसैसँग कनेक्ट गरिएको छैन।</string>
+    <string name="clients_title">अहिले जडान गरिएको छ</string>
+    <string name="connect_no_network">यो कम्प्युटर कुनै पनि नेटवर्कमा कनेक्ट गरिएको छैन।</string>
+    <string name="connect_text">अर्को कम्प्युटरमा रिमोट डेस्कटप एपमा यी ठेगानाहरू मध्ये एउटा टाइप गर्नुहोस्, त्यसपछि तल प्रयोगकर्ता र पासवर्ड।</string>
+    <string name="connect_title">कसरी कनेक्ट गर्ने</string>
+    <string name="label_address">ठेगाना</string>
+    <string name="label_password">पासवर्ड</string>
+    <string name="label_password_again">पासवर्ड फेरि</string>
+    <string name="label_port">पोर्ट</string>
+    <string name="label_user">प्रयोगकर्ता</string>
+    <string name="notification_connected">कसैले यो कम्प्युटर टाढाबाट प्रयोग गरिरहेको छ</string>
+    <string name="notification_no_network">एक नेटवर्क को लागी प्रतीक्षा गर्दै</string>
+    <string name="notification_on">टाढाको डेस्कटपमा छ</string>
+    <string name="notification_on_text">%1$s मा जोड्नुहोस्</string>
+    <string name="password_not_set">सेट गरिएको छैन। रिमोट डेस्कटप अन गर्न एक सेट गर्नुहोस्।</string>
+    <string name="password_set">सेट गर्नुहोस्</string>
+    <string name="password_text">कम्तिमा %1$d वर्णहरू प्रयोग गर्नुहोस्। यो पासवर्ड र ठेगाना प्रयोग गर्ने जोकोहीले यो कम्प्युटर प्रयोग गर्न सक्छ।</string>
+    <string name="password_title">रिमोट एक्सेसका लागि पासवर्ड</string>
+    <string name="password_yours">तपाईंले रिमोट एक्सेसका लागि सेट गर्नुभएको एक</string>
+    <string name="status_connected">अहिले कोही जोडिएको छ।</string>
+    <string name="status_failed">अन गर्न सकिएन। अर्को पोर्ट प्रयास गर्नुहोस्।</string>
+    <string name="status_listening">जडानको प्रतिक्षा गर्नुहोस्।</string>
+    <string name="status_off">अन्य कम्प्युटरले कनेक्ट गर्न सक्दैनन्।</string>
+    <string name="status_starting">… अन गरिँदै छ</string>
+    <string name="switch_title">रिमोट डेस्कटप</string>
+</resources>

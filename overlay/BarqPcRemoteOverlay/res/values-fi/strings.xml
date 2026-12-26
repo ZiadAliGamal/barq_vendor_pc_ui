@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Pääsyoikeudet</string>
+    <string name="action_back">Takaisin</string>
+    <string name="action_cancel">Peru</string>
+    <string name="action_copy">Kopioi</string>
+    <string name="action_disconnect">Katkaise yhteys</string>
+    <string name="action_save">Tallenna</string>
+    <string name="app_name">Etätyöpöytä</string>
+    <string name="channel_connected">Etätyöpöytäyhteydet</string>
+    <string name="channel_listening">Etätyöpöytä on päällä</string>
+    <string name="client_unknown">Tuntematon osoite</string>
+    <string name="client_user">Kuten %1$s</string>
+    <string name="clients_none">Kukaan ei ole yhteydessä.</string>
+    <string name="clients_title">Yhdistetty nyt</string>
+    <string name="connect_no_network">Tätä tietokonetta ei ole yhdistetty verkkoon.</string>
+    <string name="connect_text">Kirjoita toisessa tietokoneessa olevaan etätyöpöytäsovellukseen jokin näistä osoitteista, sitten käyttäjä ja salasana.</string>
+    <string name="connect_title">Miten muodostaa yhteys</string>
+    <string name="label_address">Osoite</string>
+    <string name="label_password">Salasana</string>
+    <string name="label_password_again">Salasana uudelleen</string>
+    <string name="label_port">Portti</string>
+    <string name="label_user">Käyttäjä</string>
+    <string name="notification_connected">Joku käyttää tätä tietokonetta etänä</string>
+    <string name="notification_no_network">Odottaa verkkoa</string>
+    <string name="notification_on">Etätyöpöytä on päällä</string>
+    <string name="notification_on_text">Yhdistä profiiliin %1$s</string>
+    <string name="password_not_set">Ei asetettu. Aseta työpöytä päälle.</string>
+    <string name="password_set">Aseta</string>
+    <string name="password_text">Käytä vähintään %1$d merkkiä. Kuka tahansa, jolla on tämä salasana ja osoite, voi käyttää tätä tietokonetta.</string>
+    <string name="password_title">Salasana etäkäyttöä varten</string>
+    <string name="password_yours">Se, jonka määrität etäkäyttöä varten</string>
+    <string name="status_connected">Joku on nyt yhteydessä.</string>
+    <string name="status_failed">Ei voitu laittaa päälle. Kokeile toista porttia.</string>
+    <string name="status_listening">Odottaa yhteyttä.</string>
+    <string name="status_off">Pois päältä. Muita tietokoneita ei voi yhdistää.</string>
+    <string name="status_starting">Laitetaan päälle…</string>
+    <string name="switch_title">Etätyöpöytä</string>
+</resources>

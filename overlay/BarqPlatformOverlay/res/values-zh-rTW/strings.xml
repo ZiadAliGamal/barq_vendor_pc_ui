@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_speed">充電速度</string>
+    <string name="charging_speed_fast">快</string>
+    <string name="charging_speed_slow">慢</string>
+    <string name="charging_speed_super_fast">極速</string>
+    <string name="keyhandler_name_apps">應用</string>
+    <string name="keyhandler_name_input">輸入</string>
+    <string name="keyhandler_name_settings">設定</string>
+    <string name="keyhandler_name_tv">電視</string>
+</resources>

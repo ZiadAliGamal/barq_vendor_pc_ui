@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">डाउनलोड गरिँदै छ...</string>
+    <string name="file_operation_rejected_m3">यो कारबाही गर्न मिल्दैन।</string>
+    <string name="menu_add_shortcut">लन्चर सर्टकट थप्नुहोस्</string>
+    <string name="no_results_m3">कुनै पनि मिल्दोजुल्दो परिणाम भेटिएन</string>
+    <string name="sync_error_description_m3">समक्रमण गर्न सकिएन</string>
+    <string name="synced_description_m3">समक्रमण गरियो</string>
+    <string name="upload_description_m3">सिंक गर्न उपलब्ध छ</string>
+    <string name="uploading_description_m3">अपलोड गर्दै...</string>
+</resources>

@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_add_attendee">Додајте присутни</string>
+    <string name="accessibility_add_reminder">Додајте потсетник</string>
+    <string name="accessibility_all_day">Целодневен настан</string>
+    <string name="accessibility_pick_end_date">Краен датум</string>
+    <string name="accessibility_pick_end_time">Време на завршување</string>
+    <string name="accessibility_pick_recurrence">Повторувај го настанот</string>
+    <string name="accessibility_pick_start_date">Почетен датум</string>
+    <string name="accessibility_pick_start_time">Време на започнување</string>
+    <string name="accessibility_pick_time_zone">Временска зона</string>
+    <string name="accessibility_reminder_privacy">Приватност</string>
+    <string name="accessibility_reminder_showmeas">Покажи ми како</string>
+    <string name="accessibility_reminder_time">Време на потсетување</string>
+    <string name="accessibility_reminder_type">Тип на потсетник</string>
+    <string name="accessibility_remove_attendee">Отстранете ја посетеноста</string>
+    <string name="accessibility_remove_reminder">Отстрани потсетник</string>
+    <string name="acessibility_recurrence_choose_end_date_description">Променете го крајниот датум</string>
+    <string name="acessibility_selected_marker_description">Избрани настани</string>
+    <string name="add_calendar">Додајте календар</string>
+    <string name="after_start_of_event">По почетокот на настанот</string>
+    <string name="agenda_today">Денес, %1$s</string>
+    <string name="agenda_tomorrow">Утре, %1$s</string>
+    <string name="agenda_view">Агенда</string>
+    <string name="agenda_yesterday">Вчера, %1$s</string>
+    <string name="alert_title">Известувања за календарот</string>
+    <string name="app_copyright">© 2015-%1$s Проектот Етар. Делови © 2005-%1$s Проектот со отворен код на Android.</string>
+    <string name="app_label">Календар</string>
+    <string name="authors">Автори</string>
+    <string name="cal_export_calendar_summary">Извезете ги сите настани од календар во датотека .ics</string>
+    <string name="cal_export_calendar_title">Календар за извоз</string>
+    <string name="cal_export_error">Не успеа да извезува настани</string>
+    <string name="cal_export_event_title">Извези настан</string>
+    <string name="cal_export_select_calendar_title">Изберете календар за извоз</string>
+    <string name="cal_export_succ_msg">Настанот е успешно извезен</string>
+    <string name="cal_export_success">Настанот е успешно извезен</string>
+    <string name="cal_import_error_date_msg">Не може да се разбере дадениот датум: %s</string>
+    <string name="cal_import_error_msg">Увезувањето во календарот не успеа</string>
+    <string name="cal_import_error_time_zone_msg">Не може да се разбере дадената временска зона: %s</string>
+    <string name="cal_import_menu_title">Увези настан</string>
+    <string name="cal_nothing_to_import">Нема увоз</string>
+    <string name="cal_pick_ics">Изберете датотека за увоз</string>
+    <string name="cal_share_intent_title">Испратете го настанот на:</string>
+    <string name="calendar_color_picker_dialog_title">Боја на календарот</string>
+    <string name="calendar_permission_not_granted">Потребните дозволи беа одбиени, овозможувајќи им од апликацијата Поставки да ги уредуваат настаните</string>
+    <string name="calendar_refresh">Освежи</string>
+    <string name="calendar_square_color_picker_description">Избирач на бои</string>
+    <string name="calendars">Календари</string>
+    <string name="call_label">Повикај</string>
+    <string name="cancel">Откажи</string>
+    <string name="change_response_title">Променете го одговорот</string>
+    <string name="changelog">Промена на лозинка</string>
+    <string name="chips_action_cancel">Откажи</string>
+    <string name="choose_event_color_label">Изберете боја на настанот</string>
+    <string name="color_picker_default_title">Изберете боја</string>
+    <string name="color_swatch_description">Боја %1$d</string>
+    <string name="color_swatch_description_selected">Избрана боја %1$d</string>
+    <string name="copy_db">Испрати база на податоци</string>
+    <string name="create_event_dialog_save">Зачувај</string>
+    <string name="creating_event">Настанот е создаден.</string>
+    <string name="creating_event_with_guest">Поканите ќе бидат испратени.</string>
+    <string name="custom">Прилагодено (не може да се прилагоди на телефон)</string>
+    <string name="custom_reminder_label">Приспособен…</string>
+    <string name="custom_reminder_title">Поставете време за потсетување</string>
+    <string name="day_view">Ден</string>
+    <string name="day_view_new_event_hint">+ Нов настан</string>
+    <string name="default_start_last">Претходно користен приказ</string>
+    <string name="default_start_title">Стандарден приказ</string>
+    <string name="delete_label">Избриши</string>
+    <string name="delete_recurring_event_title">Избришете %s?</string>
+    <string name="delete_this_event_title">Избришете го настанот?</string>
+    <string name="directory_searching_fmt">Пребарување %s…</string>
+    <string name="discard">Отфрли</string>
+    <string name="discard_event_changes">Дали сакате да се откажете од промените?</string>
+    <string name="discard_label">Откажи</string>
+    <string name="dismiss_all_label">Отфрли ги сите</string>
+    <string name="display_location">Прикажи локација</string>
+    <string name="display_options">Опции за екранот</string>
+    <string name="display_time">Прикажи време</string>
+    <string name="does_not_repeat">Еднократен настан</string>
+    <string name="duplicate_label">Направи дупликат</string>
+    <string name="edit_event_all_day_label">Цел ден</string>
+    <string name="edit_event_calendar_label">Календар</string>
+    <string name="edit_event_label">Детали</string>
+    <string name="edit_label">Изменете</string>
+    <string name="email_guests_label">Гости на е-пошта</string>
+    <string name="email_organizer_label">Организатор на е-пошта</string>
+    <string name="email_picker_label">Е-пошта со</string>
+    <string name="empty_event">Празниот настан не е создаден.</string>
+    <string name="endByDate">; до %s</string>
+    <string name="error_generating_ics">Проблеми со кои се соочуваат додека го споделуваат настанот</string>
+    <string name="event_color_picker_dialog_title">Боја на настанот</string>
+    <string name="event_color_set_to_default">Постави на стандардната боја на календарот</string>
+    <string name="event_create">Нов настан</string>
+    <string name="event_delete">Избриши го настанот</string>
+    <string name="event_edit">Уредете го настанот</string>
+    <string name="event_info_organizer">Означување:</string>
+    <string name="event_info_reminders_label">Потсетници</string>
+    <string name="event_info_title">Прикажи го настанот</string>
+    <string name="event_info_title_invite">Покана за средба</string>
+    <string name="event_not_found">Настанот не е пронајден.</string>
+    <string name="event_status_canceled">Откажано</string>
+    <string name="event_status_confirmed">Потврдено</string>
+    <string name="event_status_label">Статус</string>
+    <string name="event_status_none">Нема статус</string>
+    <string name="event_status_tentative">Претпазливо</string>
+    <string name="event_view">Прикажи го настанот</string>
+    <string name="every_weekday">Секој работен ден (Mon-Fri)</string>
+    <string name="fifteen_minutes">15 минути</string>
+    <string name="five_days">5 дена</string>
+    <string name="foreground_notification_channel_description">Потребни се известувања за внатрешна синхронизација. Можете безбедно да го скриете овој канал.</string>
+    <string name="foreground_notification_channel_name">Задоцнети задачи</string>
+    <string name="foreground_notification_title">Закажува нови потсетници…</string>
+    <string name="four_days">4 дена</string>
+    <string name="gadget_no_events">Нема претстојните календарски настани</string>
+    <string name="goto_date">Оди…</string>
+    <string name="goto_today">Денес</string>
+    <string name="hide_controls">Скриј ги контролите</string>
+    <string name="hint_attendees">Гости</string>
+    <string name="hint_description">Опис</string>
+    <string name="hint_what">Име на настанот</string>
+    <string name="hint_where">Локација</string>
+    <string name="license">Лиценца</string>
+    <string name="loading">Се вчитува...</string>
+    <string name="map_label">Мапа</string>
+    <string name="maximum_number_of_lines">Максимален број на линии во настанот</string>
+    <string name="menu_info">Информации</string>
+    <string name="menu_preferences">Поставки</string>
+    <string name="modify_all">Променете ги сите настани во серијата</string>
+    <string name="modify_all_following">Променете го ова и сите идни настани</string>
+    <string name="modify_event">Променете го само овој настан</string>
+    <string name="month_view">Месец</string>
+    <string name="month_widget_description">Го прикажува тековниот месец со индикатори за настани</string>
+    <string name="month_widget_label">Поглед на календарскиот месец</string>
+    <string name="monthly">Месечно</string>
+    <string name="mtrl_button_collapsed_content_description">Собрано</string>
+    <string name="mtrl_button_expanded_content_description">Проширено</string>
+    <string name="mtrl_button_overflow_icon_content_description">Проширено мени</string>
+    <string name="nav_rail_collapsed_a11y_label">Собрано</string>
+    <string name="nav_rail_expanded_a11y_label">Проширено</string>
+    <string name="new_event_dialog_label">Нов настан</string>
+    <string name="new_event_dialog_option">Нов настан</string>
+    <string name="no_calendars_found">Пред да можете да додадете настан, мора да додадете барем еден календар на уредот</string>
+    <string name="no_map">Не е инсталирана апликација за мапи</string>
+    <string name="no_reminder_label">Нема</string>
+    <string name="no_snooze_label">Нема</string>
+    <string name="no_syncable_calendars">Нема календари</string>
+    <string name="no_title_label">(Без наслов)</string>
+    <string name="offline_account_name">Надворешен календар</string>
+    <string name="one_and_a_half_hours">1.5 часа</string>
+    <string name="one_hour">1 час</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_off">Секогаш користете стандардно доцнење на сноузата</string>
+    <string name="preferences_alerts_custom_snooze_delay_summary_on">Прашај за одложување на сноуирањето секогаш кога ќе се потсетат на сноуирање</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Прашај за потсетување на доцнењето на сноузата</string>
+    <string name="preferences_alerts_popup_title">Известување за pop-up</string>
+    <string name="preferences_alerts_ringtone_title">Звук</string>
+    <string name="preferences_alerts_title">Известувања</string>
+    <string name="preferences_alerts_vibrateWhen_title">Вибрации</string>
+    <string name="preferences_black_theme">Црна</string>
+    <string name="preferences_build_version">Изгради верзија</string>
+    <string name="preferences_calendar_account">%1$s сметка</string>
+    <string name="preferences_calendar_account_local">Надворешен календар</string>
+    <string name="preferences_calendar_color">Во боја</string>
+    <string name="preferences_calendar_color_warning_button">Јас разбирам</string>
+    <string name="preferences_calendar_color_warning_message">Промената на бојата може да се врати кога календарот повторно се синхронизира. Во DAVx5 \"Управувајте со боите на календарот\" може да се оневозможи за да се спречи ова.</string>
+    <string name="preferences_calendar_color_warning_title">Опомена</string>
+    <string name="preferences_calendar_configure_account">Конфигурирајте го календарот во %1$s</string>
+    <string name="preferences_calendar_delete">Избриши го календарот</string>
+    <string name="preferences_calendar_delete_cancel">Откажи</string>
+    <string name="preferences_calendar_delete_delete">Избриши го календарот</string>
+    <string name="preferences_calendar_delete_message">Дали навистина сакате да го избришете календарот?</string>
+    <string name="preferences_calendar_display_name">Променете го името</string>
+    <string name="preferences_calendar_info_category">Информации за календарот</string>
+    <string name="preferences_calendar_no_display_name">Неименуван календар</string>
+    <string name="preferences_calendar_number_of_events">%1$d настани</string>
+    <string name="preferences_calendar_synchronize">Синхронизирајте го календарот</string>
+    <string name="preferences_calendar_visible">Прикажи настани</string>
+    <string name="preferences_clear_search_history_summary">Отстранете ги сите пребарувања што сте ги извршиле</string>
+    <string name="preferences_clear_search_history_title">Јасна историја на пребарување</string>
+    <string name="preferences_color">Примарна боја</string>
+    <string name="preferences_color_pick">Примарна боја</string>
+    <string name="preferences_dark_theme">Темен</string>
+    <string name="preferences_days_per_week_dialog">Денови во неделата</string>
+    <string name="preferences_days_per_week_title">Денови во неделата</string>
+    <string name="preferences_default_event_duration_title">Стандардно времетраење на настанот</string>
+    <string name="preferences_default_reminder_dialog">Стандардно време на потсетник</string>
+    <string name="preferences_default_reminder_title">Стандардно време на потсетник</string>
+    <string name="preferences_default_snooze_delay_dialog">Стандардно доцнење на душникот</string>
+    <string name="preferences_default_snooze_delay_title">Стандардно време на доцнење на snooze</string>
+    <string name="preferences_do_not_check_battery_optimization">Не ја проверувајте оптимизацијата на батеријата</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">Користете го на ваш сопствен ризик! Известувањата повеќе нема да работат, графичката картичка повеќе нема да се ажурира и услугите во заднина ќе се урнат. Но, нема да бидете прашани повторно ако сакате да ја овозможите услугата за заднина.</string>
+    <string name="preferences_experimental_category">Експериментално</string>
+    <string name="preferences_general_title">Поставување на приказот на календарот</string>
+    <string name="preferences_hide_declined_title">Скриј ги одбиените настани</string>
+    <string name="preferences_home_tz_title">Домашна временска зона</string>
+    <string name="preferences_issues">Пријави ги проблемите</string>
+    <string name="preferences_light_theme">Слабо</string>
+    <string name="preferences_list_add_offline">Додајте офлајн календар</string>
+    <string name="preferences_list_add_offline_button">Додајте календар</string>
+    <string name="preferences_list_add_offline_cancel">Откажи</string>
+    <string name="preferences_list_add_offline_error_empty">Внесете име на календар!</string>
+    <string name="preferences_list_add_offline_message">Офлајн календарите не се синхронизирани на облак-услугата и се достапни само на вашиот компјутер.</string>
+    <string name="preferences_list_add_offline_name">Име</string>
+    <string name="preferences_list_add_offline_title">Додајте офлајн календар</string>
+    <string name="preferences_list_add_remote">Додај CalDAV календар</string>
+    <string name="preferences_list_add_remote_etesync">Додај EteSync календар</string>
+    <string name="preferences_list_calendar_summary_invisible">Настаните не се прикажуваат</string>
+    <string name="preferences_list_calendar_summary_sync_off">Не е синхронизирано</string>
+    <string name="preferences_list_general">Општи поставки</string>
+    <string name="preferences_manage_notifications">Управувајте со известувањата</string>
+    <string name="preferences_menu_about">За Етар</string>
+    <string name="preferences_menu_about_lineage">За календарот</string>
+    <string name="preferences_month_view_landscape">Распоред на месечен преглед (Пештерија)</string>
+    <string name="preferences_month_view_portrait">Распоред за месечен преглед (портрет)</string>
+    <string name="preferences_pure_black_night_mode">Режим на чиста црна ноќ</string>
+    <string name="preferences_real_event_colors">Користете бои за вистински настани</string>
+    <string name="preferences_reminder_title">Известувања и потсетници</string>
+    <string name="preferences_reminders_responded_dialog">Прескокнете ги потсетниците</string>
+    <string name="preferences_reminders_responded_label">Прескокнете ги потсетниците</string>
+    <string name="preferences_show_week_num_title">Прикажи го бројот на неделата</string>
+    <string name="preferences_staggered_display_summary">Прикажувајте настани со преклопување во зашеметен распоред</string>
+    <string name="preferences_staggered_display_title">Затегнат дисплеј</string>
+    <string name="preferences_system_theme">Стандарден за системот</string>
+    <string name="preferences_theme">Тема</string>
+    <string name="preferences_title">Поставки</string>
+    <string name="preferences_use_home_tz_descrip">Прикажува календари и периоди на настани во домашната временска зона кога патувате</string>
+    <string name="preferences_use_home_tz_title">Користи домашна временска зона</string>
+    <string name="preferences_view_switch_buttons">Прикажи ги копчињата во лентата со алатки</string>
+    <string name="preferences_view_switch_buttons_summary">Префрлете се помеѓу прегледите на денот, неделата и месецот во една чешма (месеците се преклопени во насловот)</string>
+    <string name="preferences_week_start_day_dialog">Неделата започнува</string>
+    <string name="preferences_week_start_day_title">Неделата започнува</string>
+    <string name="presence_label">Покажи ми како</string>
+    <string name="privacy_label">Приватност</string>
+    <string name="quick_response_custom_msg">Напиши ја твојата…</string>
+    <string name="quick_response_dialog_title">Изберете брз одговор</string>
+    <string name="quick_response_email_failed">Не успеа да најде програма за е-пошта</string>
+    <string name="quick_response_settings">Брзи одговори</string>
+    <string name="quick_response_settings_edit_title">Брз одговор</string>
+    <string name="quick_response_settings_summary">Уредете ги стандардните одговори при испраќањето гости</string>
+    <string name="recurrence_end_continously">Засекогаш</string>
+    <string name="recurrence_end_count_label">За голем број настани</string>
+    <string name="recurrence_end_date">До %s</string>
+    <string name="recurrence_end_date_label">До датумот</string>
+    <string name="recurrence_month_pattern_by_day">Секој ден во ист ден</string>
+    <string name="reminder_after">%1$s по</string>
+    <string name="reminder_alarm">Аларм</string>
+    <string name="reminder_before">%1$s пред</string>
+    <string name="reminder_email">Е-пошта</string>
+    <string name="reminder_email_suffix">како е-пошта</string>
+    <string name="reminder_notification">Известување</string>
+    <string name="reminder_unit_days">Денови</string>
+    <string name="reminder_unit_hours">часа</string>
+    <string name="reminder_unit_minutes">Минути</string>
+    <string name="reminder_unit_weeks">седмици</string>
+    <string name="reminders_label">Додајте потсетник</string>
+    <string name="response_maybe">Можеби</string>
+    <string name="response_no">Не</string>
+    <string name="response_yes">Да</string>
+    <string name="rsvp_accepted">Одговорено да.</string>
+    <string name="rsvp_declined">Одговори не.</string>
+    <string name="rsvp_tentative">Одговори можеби.</string>
+    <string name="save_label">Готово</string>
+    <string name="saving_event">Настанот е зачуван.</string>
+    <string name="saving_event_with_guest">Ажурирањата ќе бидат испратени.</string>
+    <string name="search">Пребарај</string>
+    <string name="search_history_cleared">Историјата на пребарување е расчистена.</string>
+    <string name="search_title">Пребарајте ги моите календари</string>
+    <string name="select_synced_calendars_button">Календари за синхронизација</string>
+    <string name="seven_days">7 дена</string>
+    <string name="share_label">Сподели</string>
+    <string name="show_controls">Прикажи ги контролите</string>
+    <string name="show_day_view">Прикажи ден</string>
+    <string name="show_newer_events">Допрете за да ги видите настаните по %1$s</string>
+    <string name="show_older_events">Допрете за да ги видите настаните пред %1$s</string>
+    <string name="show_time_no">Не покажувај време</string>
+    <string name="show_time_start">Само стартувајте го времето</string>
+    <string name="show_time_start_end">Започнување и завршување на времето</string>
+    <string name="show_time_start_end_below">Започни и заврши го времето под настанот</string>
+    <string name="six_days">6 дена</string>
+    <string name="snooze_delay_dialog_title">Поставете одложување на snooze</string>
+    <string name="snooze_label">Одложи аларм</string>
+    <string name="source_code">Извор</string>
+    <string name="template_announce_item_index">Настанот %1$s на %2$s.</string>
+    <string name="thirty_minutes">30 минути</string>
+    <string name="three_days">3 дена</string>
+    <string name="today">Денес</string>
+    <string name="today_at_time_fmt">Денес во %s</string>
+    <string name="tomorrow">Утре</string>
+    <string name="tomorrow_at_time_fmt">Утре во %s</string>
+    <string name="two_days">2 дена</string>
+    <string name="two_hours">2 часа</string>
+    <string name="user_rejected_calendar_write_permission">Етар бара дозвола за читање и пишување календар за да работи правилно. Обидете се повторно.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Календарот бара да се читаат и пишуваат дозволи за правилно работење. Обидете се повторно.</string>
+    <string name="view_event_calendar_label">Календар:</string>
+    <string name="view_event_organizer_label">Означување:</string>
+    <string name="view_event_response_label">Присуствувам?</string>
+    <string name="view_settings">Прикажи ги поставките</string>
+    <string name="visibility_confidential">Доверливо</string>
+    <string name="visibility_default">Стандарден</string>
+    <string name="visibility_private">Приватен</string>
+    <string name="visibility_public">Јавно</string>
+    <string name="week_start_locale_default">Стандардно место</string>
+    <string name="week_view">седмица</string>
+    <string name="week_widget_description">Ја прикажува тековната недела со времињата и деталите за настанот</string>
+    <string name="week_widget_label">Прикажи ја неделата на календарот</string>
+    <string name="when_label">Кога</string>
+    <string name="widget_configure_description">Изберете ги календарите чии настани треба да се прикажат во овој додаток:</string>
+    <string name="widget_configure_save">Зачувај</string>
+    <string name="widget_configure_title">Виџетски календари</string>
+    <string name="widget_event_overflow">и уште %d</string>
+    <string name="widget_no_title">(Без наслов)</string>
+    <string name="yearly_plain">Годишно</string>
+    <string name="zero_minutes">0 минути</string>
+    <plurals name="N_remaining_events">
+        <item quantity="one">+1 настан</item>
+        <item quantity="other">+%d настани</item>
+    </plurals>
+    <plurals name="Ndays">
+        <item quantity="one">1 ден</item>
+        <item quantity="other">%d дена</item>
+    </plurals>
+    <plurals name="Nevents">
+        <item quantity="one">1 настан</item>
+        <item quantity="other">%d настани</item>
+    </plurals>
+    <plurals name="Nhours">
+        <item quantity="one">1 час</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
+    <plurals name="Nmins">
+        <item quantity="one">1 мин</item>
+        <item quantity="other">%d мин.</item>
+    </plurals>
+    <plurals name="Nminutes">
+        <item quantity="one">1 минута</item>
+        <item quantity="other">%d минути</item>
+    </plurals>
+    <plurals name="Nweeks">
+        <item quantity="one">1 недела</item>
+        <item quantity="other">%d недели</item>
+    </plurals>
+    <plurals name="daily">
+        <item quantity="one">Дејли</item>
+        <item quantity="other">Секој %d дена</item>
+    </plurals>
+    <plurals name="endByCount">
+        <item quantity="one">; за едно време</item>
+        <item quantity="other">; за %d пати</item>
+    </plurals>
+    <plurals name="recurrence_end_count">
+        <item quantity="one">За %d настан</item>
+        <item quantity="other">За %d настани</item>
+    </plurals>
+    <plurals name="recurrence_interval_daily">
+        <item quantity="one">Секој %d ден</item>
+        <item quantity="other">Секој %d дена</item>
+    </plurals>
+    <plurals name="recurrence_interval_monthly">
+        <item quantity="one">Секој %d месец</item>
+        <item quantity="other">Секој %d месец</item>
+    </plurals>
+    <plurals name="recurrence_interval_weekly">
+        <item quantity="one">Секоја %d недела</item>
+        <item quantity="other">Секој %d недели</item>
+    </plurals>
+    <plurals name="recurrence_interval_yearly">
+        <item quantity="one">Секоја %d година</item>
+        <item quantity="other">Секој %d години</item>
+    </plurals>
+    <plurals name="weekN">
+        <item quantity="other">Недела %d</item>
+    </plurals>
+    <plurals name="weekly">
+        <item quantity="one">Недела на %2$s</item>
+        <item quantity="other">Секоја %1$d недела на %2$s</item>
+    </plurals>
+    <string-array name="availability">
+        <item>Зафатени</item>
+        <item>Достапна</item>
+        <item>Претпазливо</item>
+    </string-array>
+    <string-array name="buttons_list">
+        <item>Ден</item>
+        <item>седмица</item>
+        <item>Месец</item>
+        <item>Агенда</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>Само овој настан</item>
+        <item>Сите настани во серијата</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>Само овој настан</item>
+        <item>Овој и идните настани</item>
+        <item>Сите настани</item>
+    </string-array>
+    <string-array name="preferences_skip_reminders_labels">
+        <item>Само ако се одбие</item>
+        <item>Ако се одбие или не се одговори</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>Доцнат само неколку минути.</item>
+        <item>Бидете таму за околу 10 минути.</item>
+        <item>Оди напред и почни без мене.</item>
+        <item>Извини, не можам да успеам.</item>
+    </string-array>
+    <string-array name="recurrence_freq">
+        <item>ПОВТОРЕТЕ СЕКОЈДНЕВНО</item>
+        <item>ПОВТОРУВАЈ НЕДЕЛНО</item>
+        <item>ПОВТОРЕТЕ МЕСЕЧНО</item>
+        <item>ПОВТОРУВАЈ ГО ГОДИШНО</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>Известување</item>
+        <item>Е-пошта</item>
+        <item>Аларм</item>
+        <item>\</item>
+    </string-array>
+    <string-array name="response_labels1">
+        <item>Нема одговор</item>
+        <item>Да</item>
+        <item>Можеби</item>
+        <item>Не</item>
+    </string-array>
+</resources>

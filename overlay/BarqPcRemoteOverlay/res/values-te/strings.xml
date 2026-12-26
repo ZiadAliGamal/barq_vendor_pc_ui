@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">యాక్సెస్ హక్కులు</string>
+    <string name="action_back">వెనుకకు</string>
+    <string name="action_cancel">రద్దు చేయండి</string>
+    <string name="action_copy">కాపీ చేయండి</string>
+    <string name="action_disconnect">డిస్‌కనెక్ట్ చేయి</string>
+    <string name="action_save">సేవ్ చేయండి</string>
+    <string name="app_name">రిమోట్ డెస్క్‌టాప్</string>
+    <string name="channel_connected">రిమోట్ డెస్క్టాప్ కనెక్షన్లు</string>
+    <string name="channel_listening">రిమోట్ డెస్క్టాప్ ఆన్ లో ఉంది</string>
+    <string name="client_unknown">తెలియని చిరునామా</string>
+    <string name="client_user">%1$sగా ఉంది</string>
+    <string name="clients_none">ఎవరూ కనెక్ట్ కాలేదు.</string>
+    <string name="clients_title">ఇప్పుడు కనెక్ట్ చేయబడింది</string>
+    <string name="connect_no_network">ఈ కంప్యూటర్ నెట్ వర్క్ కు కనెక్ట్ కాలేదు.</string>
+    <string name="connect_text">ఇతర కంప్యూటర్లో రిమోట్ డెస్క్టాప్ అనువర్తనంలో, ఈ చిరునామాలలో ఒకదాన్ని టైప్ చేయండి, తరువాత వినియోగదారు మరియు పాస్వర్డ్ క్రింద ఉంది.</string>
+    <string name="connect_title">ఎలా కనెక్ట్ చేయాలి</string>
+    <string name="label_address">అడ్రస్‌</string>
+    <string name="label_password">పాస్‌వర్డ్</string>
+    <string name="label_password_again">మళ్లీ పాస్ వర్డ్</string>
+    <string name="label_port">పోర్ట్</string>
+    <string name="label_user">యూజర్</string>
+    <string name="notification_connected">ఎవరైనా ఈ కంప్యూటర్ను రిమోట్గా ఉపయోగిస్తున్నారు</string>
+    <string name="notification_no_network">నెట్ వర్క్ కోసం ఎదురుచూస్తున్నారు</string>
+    <string name="notification_on">రిమోట్ డెస్క్టాప్ ఆన్ లో ఉంది</string>
+    <string name="notification_on_text">%1$sకి కనెక్ట్ చేయండి</string>
+    <string name="password_not_set">సెట్ చేయబడలేదు. రిమోట్ డెస్క్టాప్ ను ఆన్ చేయడానికి ఒకదాన్ని సెట్ చేయండి.</string>
+    <string name="password_set">సెట్ చేయి</string>
+    <string name="password_text">కనీసం %1$d అక్షరాలను ఉపయోగించండి. ఈ పాస్వర్డ్, అడ్రస్ ఉన్న ఎవరైనా ఈ కంప్యూటర్ను ఉపయోగించవచ్చు.</string>
+    <string name="password_title">రిమోట్ యాక్సెస్ కోసం పాస్ వర్డ్</string>
+    <string name="password_yours">రిమోట్ యాక్సెస్ కోసం మీరు సెట్ చేసినది</string>
+    <string name="status_connected">ఇప్పుడు ఎవరో ఒకరు కనెక్ట్ అవుతున్నారు.</string>
+    <string name="status_failed">ఆన్ చేయడం సాధ్యపడలేదు. మరొక పోర్ట్ ను ట్రై చేయండి.</string>
+    <string name="status_listening">ఒక కనెక్షన్ కోసం వేచి ఉండండి.</string>
+    <string name="status_off">ఆఫ్. ఇతర కంప్యూటర్లు కనెక్ట్ కాలేదు.</string>
+    <string name="status_starting">ఆన్ అవుతోంది…</string>
+    <string name="switch_title">రిమోట్ డెస్క్‌టాప్</string>
+</resources>

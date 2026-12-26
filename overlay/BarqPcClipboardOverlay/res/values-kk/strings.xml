@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Аралық сақтағыш</string>
+    <string name="back">Артқа</string>
+    <string name="clear_all">Барлығын өшіру</string>
+    <string name="copied">Көшірілді. Ctrl+V түймесін басыңыз.</string>
+    <string name="empty_hint">Мәтінді немесе суретті көшіріп, осында көрсетіледі.</string>
+    <string name="empty_title">Әлі аударылған жоқ</string>
+    <string name="history_size">Скриншот тарихының өлшемі</string>
+    <string name="history_size_hint">Ескі заттар тарих аяқталған кезде жойылады.</string>
+    <string name="history_size_items">%1$d элемент</string>
+    <string name="image">Сурет</string>
+    <string name="panel_title">Аралық сақтағыш</string>
+    <string name="remove">Жою</string>
+    <string name="settings">Параметрлер</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ප් රවේශ අයිතිවාසිකම්</string>
+    <string name="action_back">ආපසු</string>
+    <string name="action_cancel">අවලංගු කරන්න</string>
+    <string name="action_copy">පිටපත් කරන්න</string>
+    <string name="action_disconnect">විසන්ධි කරන්න</string>
+    <string name="action_save">සුරකින්න</string>
+    <string name="app_name">දුරස්ථ ඩෙස්ක්ටොප්</string>
+    <string name="channel_connected">දුරස්ථ ඩෙස්ක්ටොප් සම්බන්ධතා</string>
+    <string name="channel_listening">දුරස්ථ ඩෙස්ක්ටොප් එක ක් රියාත්මකයි</string>
+    <string name="client_unknown">නොදන්නා ලිපිනය</string>
+    <string name="client_user">%1$s ලෙස</string>
+    <string name="clients_none">කවුරුවත් සම්බන්ධ වෙලා නැහැ.</string>
+    <string name="clients_title">දැන් සම්බන්ධ කර ඇත</string>
+    <string name="connect_no_network">මෙම පරිගණකය ජාලයකට සම්බන්ධ නොවේ.</string>
+    <string name="connect_text">අනෙක් පරිගණකයේ දුරස්ථ ඩෙස්ක්ටොප් යෙදුමක් තුළ, මෙම ලිපින වලින් එකක් ටයිප් කරන්න, පසුව පරිශීලකයා සහ මුරපදය පහත දැක්වේ.</string>
+    <string name="connect_title">සම්බන්ධ වන්නේ කෙසේද</string>
+    <string name="label_address">ලිපිනය</string>
+    <string name="label_password">මුරපදය</string>
+    <string name="label_password_again">මුරපදය නැවත</string>
+    <string name="label_port">තොට</string>
+    <string name="label_user">පරිශීලක</string>
+    <string name="notification_connected">කවුරුහරි මෙම පරිගණකය දුරස්ථව භාවිතා කරයි</string>
+    <string name="notification_no_network">ජාලයක් සඳහා බලා සිටීම</string>
+    <string name="notification_on">දුරස්ථ ඩෙස්ක්ටොප් එක ක් රියාත්මකයි</string>
+    <string name="notification_on_text">%1$s වෙත සම්බන්ධ කරන්න</string>
+    <string name="password_not_set">සකසා නැත. දුරස්ථ ඩෙස්ක්ටොප් සක්රිය කිරීමට එකක් සකසන්න.</string>
+    <string name="password_set">සකසන්න</string>
+    <string name="password_text">අවම වශයෙන් %1$d අක්ෂර භාවිතා කරන්න. මෙම මුරපදය සහ ලිපිනය ඇති ඕනෑම කෙනෙකුට මෙම පරිගණකය භාවිතා කළ හැක.</string>
+    <string name="password_title">දුරස්ථ ප් රවේශය සඳහා මුරපදය</string>
+    <string name="password_yours">ඔබ දුරස්ථ ප් රවේශය සඳහා සකසා ඇති එක්</string>
+    <string name="status_connected">දැන් කවුරු හරි සම්බන්ධ වෙලා.</string>
+    <string name="status_failed">ක් රියාත්මක කිරීමට නොහැකි විය. වෙනත් වරායක් උත්සාහ කරන්න.</string>
+    <string name="status_listening">ඔන්. සම්බන්ධතාවයක් සඳහා බලා සිටීම.</string>
+    <string name="status_off">ඕෆ්. වෙනත් පරිගණක සම්බන්ධ කළ නොහැක.</string>
+    <string name="status_starting">ක්‍රියාත්මක කරමින්…</string>
+    <string name="switch_title">දුරස්ථ ඩෙස්ක්ටොප්</string>
+</resources>

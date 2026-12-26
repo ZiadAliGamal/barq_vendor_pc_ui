@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Nilai boolean.</string>
+    <string name="any_int_type_description">Nilai integer.</string>
+    <string name="any_string_type_description">Nilai string.</string>
+    <string name="display_id_type_description">Pengenal layar sistem (bisa berupa internal atau eksternal berdasarkan konfigurasi).</string>
+    <string name="installed_package_name_type_description">Paket apa pun yang diinstal di perangkat.</string>
+    <string name="int_in_range_type_description_between">Integer dalam kisaran yang diberikan [%1$d, %2$d], dengan langkah %3$d.</string>
+    <string name="int_in_range_type_description_from">Integer lebih besar dari atau setara dengan %1$d, dengan langkah %2$d.</string>
+    <string name="int_in_range_type_description_to">Integer kurang dari atau sama dengan %1$d, dengan langkah %2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Diciutkan</string>
+    <string name="mtrl_button_expanded_content_description">Diluaskan</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menu tambahan</string>
+    <string name="nav_rail_collapsed_a11y_label">Diciutkan</string>
+    <string name="nav_rail_expanded_a11y_label">Diluaskan</string>
+    <string name="radio_info_carrier_id_label">ID Pembawa:</string>
+    <string name="settingslib_action_label_pause">jeda</string>
+    <string name="settingslib_action_label_resume">lanjutkan</string>
+    <string name="settingslib_illustration_content_description">Animasi</string>
+    <string name="sim_slot_id_type_description">ID SIM yang valid.</string>
+    <string name="subscription_id_type_description">ID langganan yang valid.</string>
+    <string name="telephony_attribution_tag">Telefon</string>
+    <string name="time_duration_type_description">Durasi waktu yang diwakili dalam integer dengan presisi detik.</string>
+    <string name="time_of_day_type_description">Waktu yang ditentukan oleh format 24 jam HH:mm.</string>
+    <string name="wifi_ssid_type_description">SSID dari jaringan Wi-Fi.</string>
+</resources>

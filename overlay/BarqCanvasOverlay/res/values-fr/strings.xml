@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edit_mode_tint">Couleur</string>
+    <string name="edit_mode_warmth">Chaleur des couleurs</string>
+    <string name="filter_cool">Couleurs froides</string>
+    <string name="filter_fade">Couleurs pâles</string>
+    <string name="filter_negative">Image négative</string>
+    <string name="filter_noir">Photo noir et blanc foncé</string>
+    <string name="filter_punch">Couleurs vives</string>
+    <string name="history">Historique</string>
+    <string name="history_mirror">Dupliquer</string>
+    <string name="history_mirror_both">Miroir horizontalement et verticalement</string>
+    <string name="history_mirror_horizontal">Miroir horizontalement</string>
+    <string name="history_mirror_vertical">Miroir verticalement</string>
+    <string name="history_original">Image originale</string>
+    <string name="mirror_horizontally">Miroir horizontalement</string>
+    <string name="mirror_vertically">Miroir verticalement</string>
+</resources>

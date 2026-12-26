@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Portapapeis</string>
+    <string name="back">Atrás</string>
+    <string name="clear_all">Borrar todo</string>
+    <string name="copied">Copiado. Pegalo con Ctrl+V.</string>
+    <string name="empty_hint">Copia un texto ou unha imaxe e aparece aquí.</string>
+    <string name="empty_title">Nada copiado aínda</string>
+    <string name="history_size">Tamaño do historial do portátil</string>
+    <string name="history_size_hint">Os elementos máis antigos elimínase cando o historial está cheo.</string>
+    <string name="history_size_items">%1$d elementos</string>
+    <string name="image">Imaxe</string>
+    <string name="panel_title">Portapapeis</string>
+    <string name="remove">Quitar</string>
+    <string name="settings">Configuración</string>
+</resources>

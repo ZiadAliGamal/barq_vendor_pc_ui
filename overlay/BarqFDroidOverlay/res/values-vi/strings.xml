@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="collapse">Thu gọn</string>
+    <string name="expand">Mở rộng</string>
+    <string name="ipfsgw_add_add">Thêm</string>
+    <string name="ipfsgw_add_title">Thêm cổng IPFS</string>
+    <string name="ipfsgw_caption_custom_gateways">Cổng IPFS tùy chỉnh</string>
+    <string name="ipfsgw_caption_official_gateways">Cổng IPFS chính thức</string>
+    <string name="ipfsgw_explainer">Tải xuống các ứng dụng từ các điểm cuối web của IPFS. (Chỉ hoạt động cho các điểm truy cập F-Dragon với hỗ trợ IPFS.)</string>
+    <string name="ipfsgw_summary_disabled">Tải xuống các ứng dụng sử dụng điểm cuối trên web của IPFS: Đã tắt</string>
+    <string name="menu_share_apk">Chia sẻ tệp APK</string>
+    <string name="repo_basic_auth_edit">Chỉnh sửa</string>
+    <string name="repo_basic_auth_password">Mật khẩu: ***</string>
+    <string name="repo_basic_auth_title">Xác thực cơ bản</string>
+    <string name="repo_basic_auth_username">Tên người dùng: %s</string>
+    <string name="share_mirror">Chia sẻ gương</string>
+    <string name="show_repository_qr">Hiển thị mã QR của kho</string>
+    <string name="swap_bluetooth_permissions">Vui lòng cấp quyền cho Bluetooth hoặc thiết bị lân cận!</string>
+    <string name="warning_no_compat_versions">Kho đã chọn không có phiên bản ứng dụng tương thích. Để nhận bản cập nhật, hãy ưu tiên một kho lưu trữ có phiên bản tương thích.</string>
+    <string name="zxing_app_name">Máy quét mã vạch</string>
+    <string name="zxing_msg_camera_framework_bug">Rất tiếc, máy ảnh Android gặp sự cố. Bạn có thể cần khởi động lại thiết bị.</string>
+    <string name="zxing_msg_default_status">Đặt một mã vạch trong bảng chữ cái để quét mã vạch.</string>
+    <plurals name="ipfsgw_summary">
+        <item quantity="other">Tải xuống các ứng dụng sử dụng điểm cuối web IPFS: %1$d đã bật</item>
+    </plurals>
+</resources>

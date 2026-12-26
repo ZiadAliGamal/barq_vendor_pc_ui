@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dialog_permissions_mic_notifications">O gravador necesita permiso de micrófono para gravar o permiso de audio e de autorización para mostrar controis de gravación</string>
+    <string name="dialog_permissions_mic_phone_notifications">O gravador necesita permiso de micrófono para gravar audio, acceso ao estado do teléfono para impedir que esta aplicación se rexistre mentres se está chamando e permiso de autorización para mostrar controis de gravación</string>
+    <string name="dialog_permissions_notifications">O gravador necesita permiso autorizado para mostrar controis de gravación</string>
+    <string name="dialog_permissions_phone_notifications">O rexistrador necesita acceso ao estado do teléfono para evitar que esta aplicación se rexistre mentres está chamando e permiso de autorización para mostrar controis de gravación</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">Contacto seleccionado: %d</item>
+        <item quantity="other">Contacto seleccionado: %d</item>
+    </plurals>
+</resources>

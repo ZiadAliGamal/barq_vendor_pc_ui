@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ক্লিপব’ৰ্ড</string>
+    <string name="back">উভতি যাওক</string>
+    <string name="clear_all">আটাইবোৰ মচক</string>
+    <string name="copied">প্ৰতিলিপি কৰা হ’ল। Ctrl+Vৰ জৰিয়তে পেইস্ট কৰক।</string>
+    <string name="empty_hint">এটা পাঠ অথবা প্ৰতিচ্ছবি প্ৰতিলিপি কৰক আৰু ইয়াত এইটো দেখা যায়।</string>
+    <string name="empty_title">একো প্ৰতিলিপি কৰা হোৱা নাই</string>
+    <string name="history_size">ক্লিপব’ৰ্ডৰ ইতিহাসৰ আকাৰ</string>
+    <string name="history_size_hint">ইতিহাস পূৰ্ণ হ’লে পুৰণি বস্তু মচি পেলোৱা হয়।</string>
+    <string name="history_size_items">%1$dটা বস্তু</string>
+    <string name="image">ছবি</string>
+    <string name="panel_title">ক্লিপব’ৰ্ড</string>
+    <string name="remove">আঁতৰাওক</string>
+    <string name="settings">ছেটিং</string>
+</resources>

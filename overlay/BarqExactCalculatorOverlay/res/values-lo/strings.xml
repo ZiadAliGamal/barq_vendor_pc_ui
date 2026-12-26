@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desc_paren">ຮູບແບບເຄື່ອງ</string>
+    <string name="mtrl_button_collapsed_content_description">ຫຍໍ້ແລ້ວ</string>
+    <string name="mtrl_button_expanded_content_description">ຂະຫຍາຍແລ້ວ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ເມ​ນູລົ້ນ</string>
+    <string name="nav_rail_collapsed_a11y_label">ຫຍໍ້ແລ້ວ</string>
+    <string name="nav_rail_expanded_a11y_label">ຂະຫຍາຍແລ້ວ</string>
+</resources>

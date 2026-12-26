@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Informació de l\'app</string>
+    <string name="action_key_mapper">Cartografia de teclat per a jocs</string>
+    <string name="action_play">Reprodueix</string>
+    <string name="action_uninstall">Desinstal·la</string>
+    <string name="app_name">Jocs</string>
+    <string name="cannot_open">%1$s no s\'ha pogut obrir.</string>
+    <string name="channel_notices">Gravació desada</string>
+    <string name="channel_recording">La gravació dels últims moments s\'està executant</string>
+    <string name="empty_library">Encara no hi ha jocs. Els jocs que instal·lis des de la Play Store o en un contenidor de Linux es mostren aquí.</string>
+    <string name="empty_search">No hi ha partits de joc \"%1$s\".</string>
+    <string name="hint_options">Opcions</string>
+    <string name="hint_search">Cerca</string>
+    <string name="length_seconds">%1$d segons</string>
+    <string name="replay_chip_off">Gravació dels últims moments</string>
+    <string name="replay_chip_on">Gravació dels últims moments</string>
+    <string name="replay_failed">S\'ha aturat la reproducció. Torna-la a activar per continuar gravant.</string>
+    <string name="replay_length">Durada</string>
+    <string name="replay_length_capped">La memòria lliure en aquesta resolució permet fins a %1$s, de manera que la reproducció manté %1$s.</string>
+    <string name="replay_length_custom">Altres longituds (1:30 o 1,5)</string>
+    <string name="replay_length_min">La repetició més curta és de %1$d segons.</string>
+    <string name="replay_length_wrong">Escriu minuts i segons, com ara 13:30 o minuts, com 1,5.</string>
+    <string name="replay_max_length">En aquesta resolució, la reproducció pot mantenir-se fins a %1$s.</string>
+    <string name="replay_no_encoder">Replay necessita el codificador de vídeo de la targeta gràfica, que aquest PC no té o ha desactivat.</string>
+    <string name="replay_recording_text">Mantén l\'últim %1$s.</string>
+    <string name="replay_recording_title">La gravació dels últims moments està activada</string>
+    <string name="replay_resolution">Resolució</string>
+    <string name="replay_restarted">La repetició va començar amb la nova configuració.</string>
+    <string name="replay_save">Desa la gravació</string>
+    <string name="replay_save_failed">No s\'ha pogut desar la reproducció. Torna-ho a provar.</string>
+    <string name="replay_saved">Reprodueix desats en Pel·lícules/Replays.</string>
+    <string name="replay_status_off">La gravació dels últims moments està desactivada.</string>
+    <string name="replay_status_recording">La reproducció està activada. Deseu-la d\'aquí o des de la notificació.</string>
+    <string name="replay_summary">Mantén els últims moments de la pantalla i el so, a punt per desar en Pel·lícules/Replays.</string>
+    <string name="replay_title">Gravació dels últims moments</string>
+    <string name="replay_turn_off">Desactiva</string>
+    <string name="replay_turn_on">Activa</string>
+    <string name="resolution_screen">Pantalla</string>
+    <string name="search_hint">Nom del joc</string>
+    <string name="shelf_android">Jocs d\'Android</string>
+    <string name="shelf_linux">Jocs de Linux</string>
+</resources>

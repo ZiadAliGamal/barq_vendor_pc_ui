@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_most_played_artists">En çok oynanan sanatçılar</string>
+    <string name="activity_most_played_genres">En çok oynanan türler</string>
+    <string name="ampache_compatible">Uyumlu</string>
+    <string name="fullscreen_mode">Tam ekran modu</string>
+    <string name="fullscreen_mode_summary">Tam ekran modunu etkinleştir. Bu işlem, gezinme çubuğunu ve durum çubuğunu gizler ancak yine de dokunmatik içeriğin ekran kesintileriyle örtüşmeyeceğinden emin olur</string>
+    <string name="local_network_permissions_toast">Yerel ağdaki sunuculara erişime izin verin.</string>
+</resources>

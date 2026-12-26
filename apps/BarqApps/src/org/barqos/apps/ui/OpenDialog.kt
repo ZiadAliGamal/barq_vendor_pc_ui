@@ -24,33 +24,33 @@ import org.barqos.apps.R
 @Composable
 fun OpenDialog(opening: StateFlow<Opening>, onInstall: () -> Unit, onTurnOn: (Part) -> Unit, onClose: () -> Unit) {
     val now by opening.collectAsState()
-    val isWorking = (now as? Opening.Deb)?.isWorking == true
+    val isWorking = (now as? Opening.Package)?.isWorking == true
     AlertDialog(
         onDismissRequest = { if (!isWorking) onClose() },
         title = { Text(titleOf(now)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 textOf(now)?.let { Text(it) }
-                val deb = now as? Opening.Deb
+                val its = now as? Opening.Package
                 when {
                     now is Opening.Looking -> LinearProgressIndicator(Modifier.fillMaxWidth())
-                    deb?.isWorking == true -> {
-                        Text(percentText(deb.done), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleMedium)
-                        Bar(deb.done)
+                    its?.isWorking == true -> {
+                        Text(percentText(its.done), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleMedium)
+                        Bar(its.done)
                     }
-                    deb != null -> Text(stringResource(R.string.deb_warning), style = MaterialTheme.typography.bodySmall)
+                    its != null -> Text(stringResource(if (its.version == null) R.string.appimage_warning else R.string.deb_warning), style = MaterialTheme.typography.bodySmall)
                 }
             }
         },
         confirmButton = {
             when (val it = now) {
                 is Opening.Missing -> Button({ onTurnOn(it.part) }) { Text(stringResource(R.string.turn_on)) }
-                is Opening.Deb -> Button(onInstall, enabled = !it.isWorking) { Text(stringResource(R.string.install)) }
+                is Opening.Package -> Button(onInstall, enabled = !it.isWorking) { Text(stringResource(R.string.install)) }
                 else -> TextButton(onClose) { Text(stringResource(if (it is Opening.Looking) R.string.cancel else R.string.close)) }
             }
         },
         dismissButton = {
-            if (now is Opening.Missing || now is Opening.Deb && !isWorking) TextButton(onClose) { Text(stringResource(R.string.cancel)) }
+            if (now is Opening.Missing || now is Opening.Package && !isWorking) TextButton(onClose) { Text(stringResource(R.string.cancel)) }
         },
     )
 }
@@ -65,7 +65,7 @@ private fun titleOf(now: Opening): String = when (now) {
             else -> R.string.ubuntu_missing_title
         },
     )
-    is Opening.Deb -> stringResource(if (now.isWorking) R.string.installing_title else R.string.install_title, now.fields.getValue("package"))
+    is Opening.Package -> stringResource(if (now.isWorking) R.string.installing_title else R.string.install_title, named(now.name))
     is Opening.Installed -> stringResource(R.string.installed_title, named(now.name))
     is Opening.Failed -> stringResource(R.string.open_failed_title)
 }
@@ -77,11 +77,11 @@ private fun textOf(now: Opening): String? = when (now) {
         when (now.part) {
             Part.WINDOWS -> R.string.windows_missing_text
             Part.MAC -> R.string.mac_missing_text
-            else -> R.string.ubuntu_missing_text
+            else -> if (now.isAppImage) R.string.appimage_missing_text else R.string.ubuntu_missing_text
         },
         now.file,
     )
-    is Opening.Deb -> now.fields.getValue("about") + "\n" + stringResource(R.string.version, now.fields.getValue("version"))
+    is Opening.Package -> now.version?.let { now.about.orEmpty() + "\n" + stringResource(R.string.version, it) }
     is Opening.Installed -> stringResource(R.string.installed_text)
     is Opening.Failed -> LocalContext.current.failureText(now.reason)
 }

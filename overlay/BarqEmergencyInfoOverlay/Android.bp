@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqEmergencyInfoOverlay",
+    product_specific: true,
+}

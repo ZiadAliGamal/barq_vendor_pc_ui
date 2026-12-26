@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mtrl_button_collapsed_content_description">Ocultada</string>
+    <string name="mtrl_button_expanded_content_description">Mostrada</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menú adicional</string>
+    <string name="nav_back">Volver</string>
+    <string name="nav_rail_collapsed_a11y_label">Ocultada</string>
+    <string name="nav_rail_expanded_a11y_label">Mostrada</string>
+    <string name="settings_backup_nothing_selected_text">No has seleccionado nada para hacer una copia de seguridad. Activa \"Backup my apps\" o \"Backup my files\" primero.</string>
+    <string name="settings_backup_nothing_selected_title">No hay nada que hacer</string>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_network_permissions_toast">Cho phép truy cập vào các máy chủ trong mạng cục bộ.</string>
+</resources>

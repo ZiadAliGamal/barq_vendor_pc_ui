@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Chofoza ngamanani amakhulu</string>
+    <string name="clock_bignum_name">Izinombolo ezinkulu</string>
+    <string name="clock_calligraphy_description">Amadijithi olimi lwama-talic</string>
+    <string name="clock_calligraphy_name">I-Calligraph</string>
+    <string name="clock_growth_description">Amadijithi amade namasethingi</string>
+    <string name="clock_growth_name">Isitayela sesistimu</string>
+    <string name="clock_inflate_description">Amadijithi ajikelezayo</string>
+    <string name="clock_inflate_name">Isitayela se-Balloon</string>
+    <string name="clock_metro_description">Imivo edwetshiwe njengemigqa yokuhambisa</string>
+    <string name="clock_metro_name">Isithuthi somphakathi</string>
+    <string name="clock_numoverlap_description">Amadijithi amakhulu afakwe ngemibala emibili</string>
+    <string name="clock_numoverlap_name">Ukushaya ngokweqile</string>
+    <string name="clock_weather_description">Isikhathi nosuku nesimo sezulu</string>
+    <string name="clock_weather_name">Isimo sezulu</string>
+</resources>

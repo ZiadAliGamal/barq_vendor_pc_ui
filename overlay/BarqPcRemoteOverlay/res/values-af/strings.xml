@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Toegangsregte</string>
+    <string name="action_back">Terug</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_copy">Kopieer</string>
+    <string name="action_disconnect">Ontkoppel</string>
+    <string name="action_save">Stoor</string>
+    <string name="app_name">Afgeleë werkskerm</string>
+    <string name="channel_connected">Afgeleë lessenaarverbindings</string>
+    <string name="channel_listening">Afgeleë lessenaar is aan</string>
+    <string name="client_unknown">Onbekende adres</string>
+    <string name="clients_none">Niemand is verbind nie.</string>
+    <string name="clients_title">Verbind nou</string>
+    <string name="connect_no_network">Hierdie rekenaar is nie aan ’n netwerk gekoppel nie.</string>
+    <string name="connect_text">In \'n afgeleë lessenaarapp op die ander rekenaar, tik een van hierdie adresse, dan die gebruiker en wagwoord hieronder.</string>
+    <string name="connect_title">Hoe om aan te sluit</string>
+    <string name="label_address">Adres</string>
+    <string name="label_password">Wagwoord</string>
+    <string name="label_password_again">Wagwoord weer</string>
+    <string name="label_port">Poort</string>
+    <string name="label_user">Gebruiker</string>
+    <string name="notification_connected">Iemand gebruik hierdie rekenaar op afstand</string>
+    <string name="notification_no_network">Wag vir ’n netwerk</string>
+    <string name="notification_on">Afgeleë lessenaar is aan</string>
+    <string name="notification_on_text">Koppel aan %1$s</string>
+    <string name="password_not_set">Nie ingestel nie. Stel een op om afgeleë lessenaar aan te skakel.</string>
+    <string name="password_set">Stel</string>
+    <string name="password_text">Gebruik ten minste %1$d karakters. Enigeen met hierdie wagwoord en die adres kan hierdie rekenaar gebruik.</string>
+    <string name="password_title">Wagwoord vir afgeleë toegang</string>
+    <string name="password_yours">Die een wat jy vir afgeleë toegang gestel het</string>
+    <string name="status_connected">Iemand is nou verbind.</string>
+    <string name="status_failed">Kon nie aanskakel nie. Probeer nog ’n poort.</string>
+    <string name="status_listening">Wag vir \'n verbinding.</string>
+    <string name="status_off">Off. Ander rekenaars kan nie koppel nie.</string>
+    <string name="status_starting">Skakel tans aan …</string>
+    <string name="switch_title">Afgeleë werkskerm</string>
+</resources>

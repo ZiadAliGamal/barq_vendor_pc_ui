@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">Analogais disks ar lieliem skaitļiem</string>
+    <string name="clock_bignum_name">Lieli skaitļi</string>
+    <string name="clock_calligraphy_description">Itālijas serifu cipari</string>
+    <string name="clock_calligraphy_name">Kalcijs</string>
+    <string name="clock_growth_description">Pagrieziet ciparus ar trafaretu izcirtņiem</string>
+    <string name="clock_growth_name">Stencila stils</string>
+    <string name="clock_inflate_description">Apaļie skaitliski cipari</string>
+    <string name="clock_inflate_name">Balonu stils</string>
+    <string name="clock_metro_description">Cipari, kas apzīmēti kā tranzīta līnijas</string>
+    <string name="clock_metro_name">Sabiedriskais transports</string>
+    <string name="clock_numoverlap_description">Liels skaitlis divās krāsās</string>
+    <string name="clock_numoverlap_name">Pārklāšanās</string>
+    <string name="clock_weather_description">Laiks ar datumu un laika apstākļiem</string>
+    <string name="clock_weather_name">Laikapstākļi</string>
+</resources>

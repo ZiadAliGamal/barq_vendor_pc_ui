@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">زانیاریی بەرنامە</string>
+    <string name="action_play">لێدان</string>
+    <string name="action_uninstall">سڕینەوە</string>
+    <string name="app_name">یارییەکان</string>
+    <string name="hint_options">بژاردەکان</string>
+    <string name="hint_search">گەڕان</string>
+    <string name="in_progress">لە کاردایە</string>
+    <string name="length_minutes">%1$d خولەک</string>
+    <string name="length_seconds">%1$d چرکە</string>
+    <string name="not_selected">دیاری نەکراوە</string>
+    <string name="replay_resolution">ڕوونی</string>
+    <string name="replay_turn_off">ناچالاککردن</string>
+    <string name="replay_turn_on">چالاککردن</string>
+    <string name="resolution_screen">ڕوونما</string>
+    <string name="selected">هەڵبژێردراو</string>
+    <string name="state_empty">خاڵی</string>
+</resources>

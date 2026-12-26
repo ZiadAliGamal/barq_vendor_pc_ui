@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="copy">Copie</string>
+    <string name="double_tap_to_seek_enabled_description">Doppie tap sul lato sinistro o destro del video per saltare indietro o in avanti</string>
+    <string name="double_tap_to_seek_enabled_title">Ative double-tap to see</string>
+    <string name="double_tap_to_seek_seconds_description">Secondi da saltare quando si tocca il video</string>
+    <string name="double_tap_to_seek_seconds_title">Doppie-tap per cercare la durata di salto</string>
+    <string name="edge_tap_navigation_enable_title">Navigazione tocensis</string>
+    <string name="edge_tap_navigation_enabled_description">Tocca il bordo sinistro o destro dello schermo per navigare tra i supporti</string>
+    <string name="exo_controls_next_description">Indenant</string>
+    <string name="exo_controls_play_description">Riprodûs</string>
+    <string name="exo_controls_playback_speed">Velocità</string>
+    <string name="exo_controls_previous_description">Precedent</string>
+    <string name="exo_controls_settings_description">Impostazions</string>
+    <string name="exo_track_selection_none">Nissune</string>
+    <string name="exo_track_unknown">No cognossût</string>
+    <string name="general_header">Gjenerâls</string>
+    <string name="hide_native_seek_buttons_description">Nasconde i pulsanti e i pulsanti rapidi dai controlli del riproduttore video</string>
+    <string name="hide_native_seek_buttons_title">Nasconde i pulsanti di ricerca nativi</string>
+    <string name="m3_loading_indicator_content_description">Daûr a cjariâ</string>
+    <string name="mtrl_button_snackbar_close_content_description">Siere</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Parzialmente controllato</string>
+    <string name="not_set">No configurât</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="remember_video_playback_position_enabled_description">Riprende i video dall\'ultima posizione fermata</string>
+    <string name="remember_video_playback_position_enabled_title">Si ricorda la posizione di riproduzione</string>
+    <string name="title_activity_settings">Impostazions</string>
+</resources>

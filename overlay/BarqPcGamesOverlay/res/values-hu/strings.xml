@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Alkalmazásinfó</string>
+    <string name="action_key_mapper">Billentyűzet-térképezés játékokhoz</string>
+    <string name="action_play">Lejátszás</string>
+    <string name="action_uninstall">Eltávolítás</string>
+    <string name="app_name">Játékok</string>
+    <string name="cannot_open">A(z) %1$s nem sikerült megnyitni.</string>
+    <string name="channel_notices">Mentett felvételek</string>
+    <string name="channel_recording">Az utolsó pillanatok rögzítése fut</string>
+    <string name="empty_library">Még nincsenek játékok. A Play Store-ból vagy a Linux-tartályba telepített játékok itt jelennek meg.</string>
+    <string name="empty_search">Nincs egyezés a következővel: %1$s.</string>
+    <string name="hint_options">Opciók</string>
+    <string name="hint_search">Keresés</string>
+    <string name="length_minutes">%1$d perc</string>
+    <string name="length_seconds">%1$d másodperc</string>
+    <string name="replay_chip_off">Az utolsó pillanat rögzítése kikapcsolva</string>
+    <string name="replay_chip_on">Felvétel az utolsó pillanatokról</string>
+    <string name="replay_failed">A visszajátszás leállt. A felvétel folytatásához kapcsolja be újra.</string>
+    <string name="replay_length">Időtartam</string>
+    <string name="replay_length_capped">A szabad memória ezen a felbontáson legfeljebb %1$s lehet, így a visszajátszás megtartja a(z) %1$s értéket.</string>
+    <string name="replay_length_custom">Egyéb hossza (1:30 vagy 1,5)</string>
+    <string name="replay_length_min">A legrövidebb visszajátszás %1$d másodperc.</string>
+    <string name="replay_length_wrong">Írja be a perceket és a másodperceket, például 1:30-at, vagy a percet, például 1,5-et.</string>
+    <string name="replay_max_length">Ezen a felbontáson a visszajátszás %1$s-ig tarthat.</string>
+    <string name="replay_no_encoder">A visszajátszásnak szüksége van a grafikus kártya videokódolójára, amelyet ez a számítógép nem használ vagy nem kapcsol ki.</string>
+    <string name="replay_recording_text">Az utolsó %1$s megtartása.</string>
+    <string name="replay_recording_title">Az utolsó pillanatok rögzítése be van kapcsolva</string>
+    <string name="replay_resolution">Felbontás</string>
+    <string name="replay_restarted">A visszajátszás az új beállításokkal kezdődött.</string>
+    <string name="replay_save">Felvétel mentése</string>
+    <string name="replay_save_failed">A visszajátszás nem menthető meg. Próbálja újra.</string>
+    <string name="replay_saved">Visszajátszás mentve a Movies/Replay-ben.</string>
+    <string name="replay_status_off">Az utolsó pillanat felvétele ki van kapcsolva.</string>
+    <string name="replay_status_recording">A visszajátszás be van kapcsolva. Mentse el innen vagy az értesítéstől.</string>
+    <string name="replay_summary">Megtartja a képernyő utolsó pillanatait és a hangot, készen áll a filmek/visszajátszások mentésére.</string>
+    <string name="replay_title">Az utolsó pillanat rögzítése</string>
+    <string name="replay_turn_off">Kikapcsolás</string>
+    <string name="replay_turn_on">Bekapcsolom</string>
+    <string name="resolution_screen">Képernyő</string>
+    <string name="search_hint">Játéknév</string>
+    <string name="shelf_android">Android játékok</string>
+    <string name="shelf_linux">Linux játékok</string>
+</resources>

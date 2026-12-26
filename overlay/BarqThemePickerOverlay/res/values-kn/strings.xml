@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">ಹಿಂತಿರುಗಿ</string>
+    <string name="accessibility_close_overlay_box_description">ಹಿಂದಕ್ಕೆ</string>
+    <string name="clock_default_name">ಇದ್ದಾಯ್ಕೆ</string>
+    <string name="dest_title">ಗಮ್ಯಸ್ಥಾನ ಶೀರ್ಷಿಕೆ</string>
+    <string name="manage_windows_icon_text">ವಿಂಡೋ %1$d ಅನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="mtrl_button_collapsed_content_description">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_expanded_content_description">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="mtrl_button_overflow_icon_content_description">ಓವರ್‌ಫ್ಲೋ ಮೆನು</string>
+    <string name="nav_rail_collapsed_a11y_label">ಕುಗ್ಗಿಸಲಾಗಿದೆ</string>
+    <string name="nav_rail_expanded_a11y_label">ವಿಸ್ತೃತಗೊಳಿಸಲಾಗಿದೆ</string>
+</resources>

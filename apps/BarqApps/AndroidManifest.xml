@@ -97,11 +97,101 @@
             <meta-data android:name="com.android.settings.summary" android:resource="@string/startup_summary" />
         </activity>
 
+        <!-- The same work in every system: a page of Settings, under System, and of this app. -->
+        <activity
+            android:name=".SpeedActivity"
+            android:exported="true"
+            android:label="@string/compare_title"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="760dp"
+                android:defaultHeight="700dp"
+                android:minWidth="360dp"
+                android:minHeight="320dp" />
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.system" />
+            <meta-data android:name="com.android.settings.order" android:value="-10" />
+            <meta-data android:name="com.android.settings.icon" android:resource="@drawable/ic_speed" />
+            <meta-data android:name="com.android.settings.title" android:resource="@string/compare_title" />
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/compare_summary" />
+        </activity>
+
+        <!-- 123 or the digits of the language: a page of Settings, under System. Off until the language has some (Digits.kt). -->
+        <activity
+            android:name=".DigitsActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:label="@string/digits_title"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="760dp"
+                android:defaultHeight="560dp"
+                android:minWidth="360dp"
+                android:minHeight="320dp" />
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.system" />
+            <meta-data android:name="com.android.settings.group_key" android:value="languages_input_category" />
+            <meta-data android:name="com.android.settings.order" android:value="10" />
+            <meta-data android:name="com.android.settings.icon" android:resource="@drawable/ic_digits" />
+            <meta-data android:name="com.android.settings.title" android:resource="@string/digits_title" />
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/digits_summary" />
+        </activity>
+
+        <!-- The same as a question, right after the language was chosen. The first setup opens it by itself. -->
+        <activity
+            android:name=".DigitsDialog"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Apps.Open">
+            <intent-filter>
+                <action android:name="org.barqos.apps.action.DIGITS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".FontsActivity"
+            android:exported="false"
+            android:label="@string/fonts_title"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="760dp"
+                android:defaultHeight="700dp"
+                android:minWidth="360dp"
+                android:minHeight="320dp" />
+        </activity>
+
         <receiver
             android:name=".StartupReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".SystemReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- From the part of the system that shows the windows of the container's programs, which sees every change of the look. -->
+        <receiver
+            android:name=".LookReceiver"
+            android:exported="true"
+            android:permission="org.lineageos.pcterminal.permission.RUN">
+            <intent-filter>
+                <action android:name="org.barqos.apps.action.LOOK" />
             </intent-filter>
         </receiver>
 
@@ -131,6 +221,16 @@
                 <data android:mimeType="application/vnd.debian.binary-package" />
                 <data android:mimeType="application/x-debian-package" />
                 <data android:mimeType="application/x-deb" />
+                <data android:mimeType="application/vnd.appimage" />
+                <data android:mimeType="application/x-iso9660-appimage" />
+            </intent-filter>
+            <!-- Android has no type of its own for these. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:host="*" android:mimeType="application/octet-stream" />
+                <data android:pathSuffix=".AppImage" />
+                <data android:pathSuffix=".appimage" />
             </intent-filter>
         </activity>
 

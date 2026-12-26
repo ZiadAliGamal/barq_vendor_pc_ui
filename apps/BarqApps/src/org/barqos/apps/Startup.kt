@@ -27,7 +27,7 @@ import org.barqos.apps.core.StartupList
 /** An app of the start menu: [id] is an activity, or the entry of a program for Ubuntu, Windows or Mac. */
 class StartApp(val id: String, val label: String, val icon: Drawable?)
 
-/** An installed app that asks the system to wake it at every start. */
+/** An installed app that asks the system to wake it at every start; or a Windows program that asks Windows for that, after [Startup.WINDOWS]. */
 class SelfStarter(val packageName: String, val label: String, val icon: Drawable?, val isOn: Boolean)
 
 /** What opens when a person signs in: each account has its own list. */
@@ -37,6 +37,8 @@ object Startup {
     /** The part of the system that shows the windows of the container's programs, and has an entry for each of them. */
     private const val PROGRAMS = "org.lineageos.pcwayland"
     private const val ENTRY = "entry:"
+
+    const val WINDOWS = "windows:"
 
     /** Then the entry: how that part of the system names the window of one of these programs. */
     private const val WINDOW_OF = "$PROGRAMS.app:"
@@ -76,9 +78,30 @@ object Startup {
     fun selfStarters(context: Context): List<SelfStarter> = receivers(context).groupBy { it.packageName }.map { (name, all) ->
         val app = all.first().applicationInfo
         SelfStarter(name, app.loadLabel(context.packageManager).toString(), app.loadIcon(context.packageManager), all.any { isOn(context, it) })
-    }.sortedBy { it.label.lowercase() }
+    }.plus(windowsStarters(context)).sortedBy { it.label.lowercase() }
+
+    /** The container with the Windows programs, started. Null without them. */
+    private fun windows(context: Context): Container? {
+        Setup.look(context)
+        if (Setup.states.value[Part.WINDOWS]?.isUsable != true) return null
+        return Setup.container()?.also { Containers.start(context, it.name) }
+    }
+
+    private fun windowsStarters(context: Context): List<SelfStarter> = runCatching {
+        val icon = context.getDrawable(R.drawable.ic_windows)?.apply { setTint(context.getColor(android.R.color.system_accent1_600)) }
+        windows(context)?.let { Windows.starters(it) }.orEmpty().map { (name, isOn) -> SelfStarter(WINDOWS + name, name, icon, isOn) }
+    }.onFailure { Log.w(TAG, "Windows: $it") }.getOrDefault(emptyList())
+
+    /** What Windows does when a person signs in. Blocks. */
+    fun beginWindows(context: Context) {
+        runCatching { windows(context)?.let { Windows.tellSystem(context, it); Windows.begin(it) } }.onFailure { Log.w(TAG, "Windows: $it") }
+    }
 
     fun setSelfStarter(context: Context, packageName: String, isOn: Boolean) {
+        if (packageName.startsWith(WINDOWS)) {
+            runCatching { windows(context)?.let { Windows.setStarter(it, packageName.removePrefix(WINDOWS), isOn) } }.onFailure { Log.w(TAG, "$packageName: $it") }
+            return
+        }
         val state = if (isOn) PackageManager.COMPONENT_ENABLED_STATE_DEFAULT else PackageManager.COMPONENT_ENABLED_STATE_DISABLED
         for (info in receivers(context).filter { it.packageName == packageName }) {
             runCatching { context.packageManager.setComponentEnabledSetting(ComponentName(info.packageName, info.name), state, PackageManager.DONT_KILL_APP) }
@@ -161,10 +184,11 @@ object Startup {
 class StartupReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != Intent.ACTION_BOOT_COMPLETED) return
-        if (Startup.list(context).any { it.isOn }) context.startService(Intent(context, StartupService::class.java))
+        context.startService(Intent(context, StartupService::class.java))
         val result = goAsync()
         thread {
             Defaults.keep(context)
+            runCatching { Digits.onLanguage(context, isNew = false) }.onFailure { Log.w("BarqApps", "digits: $it") }
             result.finish()
         }
     }
@@ -183,6 +207,7 @@ class StartupService : Service() {
             for (entry in withContext(Dispatchers.IO) { Startup.list(this@StartupService) }.filter { it.isOn }) {
                 runCatching { Startup.open(this@StartupService, entry) }.onFailure { Log.w("BarqApps", "${entry.id}: $it") }
             }
+            withContext(Dispatchers.IO) { Startup.beginWindows(this@StartupService) }
             stopSelf()
         }
         return START_NOT_STICKY

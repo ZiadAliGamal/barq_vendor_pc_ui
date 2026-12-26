@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">ବିରତ କରନ୍ତୁ</string>
+    <string name="settingslib_action_label_resume">ରିଜ୍ୟୁମ କରନ୍ତୁ</string>
+    <string name="settingslib_illustration_content_description">ଆନିମେସନ</string>
+</resources>

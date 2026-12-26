@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">డౌన్‌లోడ్ చేయబడుతోంది...</string>
+    <string name="file_operation_rejected_m3">చర్యకు సపోర్ట్ లేదు</string>
+    <string name="menu_add_shortcut">లాంచర్ షార్ట్ కట్ ను జోడించండి</string>
+    <string name="no_results_m3">మ్యాచ్ అయ్యే ఫలితాలు ఏవీ లేవు</string>
+    <string name="sync_error_description_m3">సింక్ చేయబడలేదు</string>
+    <string name="synced_description_m3">సింక్ చేయబడింది</string>
+    <string name="upload_description_m3">సింక్ చేయడానికి అందుబాటులో ఉంది</string>
+    <string name="uploading_description_m3">అప్‌లోడ్ చేస్తోంది...</string>
+</resources>

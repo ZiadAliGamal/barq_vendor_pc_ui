@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">ಬಾಸ್</string>
+    <string name="device_line_out">ಲೈನ್ ಔಟ್</string>
+    <string name="picker_title">ಮ್ಯೂಸಿಕ್ ಎಫೆಕ್ಟ್ಸ್ ಕಂಟ್ರೋಲ್ ಪ್ಯಾನಲ್</string>
+    <string name="remove_custom_preset_warning_message">ನೀವು %1$s ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</string>
+    <string name="snack_bar_not_default_set">ಡೀಫಾಲ್ಟ್ ಆಗಿ ಸೆಟ್ ಮಾಡಿ</string>
+    <string name="virtualizer">ವರ್ಚುವಲೈಸೇಶನ್</string>
+</resources>

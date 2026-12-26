@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Iawn</string>
+    <string name="abc_searchview_description_search">Chwilio</string>
+    <string name="in_progress">Ar y gweill</string>
+    <string name="indeterminate">Gwiriwyd yn rhannol</string>
+    <string name="not_selected">Heb ei ddewis</string>
+    <string name="selected">Dewiswyd</string>
+    <string name="state_empty">Gwag</string>
+</resources>

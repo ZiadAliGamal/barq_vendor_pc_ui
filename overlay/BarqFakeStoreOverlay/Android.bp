@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqFakeStoreOverlay",
+    product_specific: true,
+}

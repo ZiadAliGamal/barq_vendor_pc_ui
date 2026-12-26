@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyhandler_name_apps">Tətbiqlər</string>
+    <string name="keyhandler_name_input">Daxiletmə</string>
+    <string name="keyhandler_name_settings">Ayarlar</string>
+</resources>

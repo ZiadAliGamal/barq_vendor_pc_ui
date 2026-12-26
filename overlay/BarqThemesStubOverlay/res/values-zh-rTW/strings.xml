@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bue_color_name">薰衣草藍</string>
+    <string name="fruit1_color_name">黃紅雙色圖案</string>
+    <string name="fruit2_color_name">綠色和橙色雙色圖案</string>
+    <string name="fruit3_color_name">藍綠雙色圖案</string>
+    <string name="fruit4_color_name">淺紫色和藍色雙色圖案</string>
+    <string name="fruit5_color_name">粉色和靛藍色雙色圖案</string>
+    <string name="indigo_color_name">靛藍</string>
+    <string name="iris_color_name">鳶尾花</string>
+    <string name="jade_color_name">翡翠</string>
+    <string name="lemongrass_color_name">檸檬香茅</string>
+    <string name="moonstone_color_name">月光石</string>
+    <string name="obsidian_color_name">黑曜石</string>
+    <string name="peony_color_name">牡丹</string>
+    <string name="porcelain_color_name">瓷器</string>
+    <string name="red_color_name">莓果紅</string>
+    <string name="wht_color_name">霧白</string>
+</resources>

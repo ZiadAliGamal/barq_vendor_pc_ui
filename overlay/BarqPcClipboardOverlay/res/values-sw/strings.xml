@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ubao wa kunakili</string>
+    <string name="back">Nyuma</string>
+    <string name="clear_all">Futa yote</string>
+    <string name="copied">Imenakiliwa. Inaweka kwenye Ctrl+V.</string>
+    <string name="empty_hint">Andika maandishi au picha na inaonyesha hapa.</string>
+    <string name="empty_title">Hakuna kilichonakiliwa bado</string>
+    <string name="history_size">Ukubwa wa historia ya ubao wa picha</string>
+    <string name="history_size_hint">Vitu vya zamani vinaondolewa wakati historia imekamilika.</string>
+    <string name="history_size_items">Vipengee %1$d</string>
+    <string name="image">Picha</string>
+    <string name="panel_title">Ubao wa kunakili</string>
+    <string name="remove">Ondoa</string>
+    <string name="settings">Mipangilio</string>
+</resources>

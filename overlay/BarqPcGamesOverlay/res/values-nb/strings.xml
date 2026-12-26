@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Info om appen</string>
+    <string name="action_key_mapper">Tastaturkartlegging for spill</string>
+    <string name="action_play">Spill av</string>
+    <string name="action_uninstall">Avinstaller</string>
+    <string name="app_name">Spill</string>
+    <string name="cannot_open">%1$s kunne ikke åpnes.</string>
+    <string name="channel_notices">Lagrede opptak</string>
+    <string name="channel_recording">Opptak av de siste øyeblikkene kjører</string>
+    <string name="empty_library">Ingen spill ennå. Spill du installerer fra Play Store eller i en Linux-beholder vises her.</string>
+    <string name="empty_search">Ingen kamper \"%1$s\".</string>
+    <string name="hint_options">Alternativer</string>
+    <string name="hint_search">Søk</string>
+    <string name="length_seconds">%1$d sekunder</string>
+    <string name="replay_chip_off">Opptak av de siste øyeblikkene</string>
+    <string name="replay_chip_on">Opptak av de siste øyeblikkene på</string>
+    <string name="replay_failed">Spill av på nytt. Slå den på igjen for å fortsette opptaket.</string>
+    <string name="replay_length">Varighet</string>
+    <string name="replay_length_capped">Minnet som er gratis i denne oppløsningen, tillater opptil %1$s, så repetisjonen holder %1$s.</string>
+    <string name="replay_length_custom">Annen lengde (1:30 eller 1,5)</string>
+    <string name="replay_length_min">Den korteste repetisjonen er %1$d sekunder.</string>
+    <string name="replay_length_wrong">Skriv inn minutter og sekunder, for eksempel 1:30 eller minutter, som 1,5.</string>
+    <string name="replay_max_length">På denne oppløsningen kan repetisjonen beholde opptil %1$s.</string>
+    <string name="replay_no_encoder">Replay trenger grafikkortets videokoder, som denne PC-en ikke har eller har slått av.</string>
+    <string name="replay_recording_text">Beholder den siste %1$s.</string>
+    <string name="replay_recording_title">Opptak av de siste øyeblikkene er på</string>
+    <string name="replay_resolution">Oppløsning</string>
+    <string name="replay_restarted">Gjengivelsen startet på nytt med de nye innstillingene.</string>
+    <string name="replay_save">Lagre opptaket</string>
+    <string name="replay_save_failed">Gjentagelsen kunne ikke lagres. Prøv på nytt.</string>
+    <string name="replay_saved">Spill av på nytt i Filmer/Replays.</string>
+    <string name="replay_status_off">Opptak av de siste øyeblikkene er slått av.</string>
+    <string name="replay_status_recording">Spill av på nytt. Lagre det herfra eller fra varselet.</string>
+    <string name="replay_summary">Holder de siste øyeblikkene på skjermen og lyden, klar til å lagre i Filmer/Replays.</string>
+    <string name="replay_title">Opptak av de siste øyeblikkene</string>
+    <string name="replay_turn_off">Slå av</string>
+    <string name="replay_turn_on">Slå på</string>
+    <string name="resolution_screen">Skjerm</string>
+    <string name="search_hint">Spillnavn</string>
+    <string name="shelf_android">Android-spill</string>
+    <string name="shelf_linux">Linux-spill</string>
+</resources>

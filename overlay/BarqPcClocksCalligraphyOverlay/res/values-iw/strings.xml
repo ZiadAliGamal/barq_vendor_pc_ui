@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">חיוג אנלוגי עם מספרים גדולים</string>
+    <string name="clock_bignum_name">מספרים גדולים</string>
+    <string name="clock_calligraphy_description">ספרות סריפיות איטלקיות</string>
+    <string name="clock_calligraphy_name">קליגרפיה</string>
+    <string name="clock_growth_description">ספרות גבוהות עם חתכים בסטנסיל</string>
+    <string name="clock_growth_name">סגנון הסטנסיל</string>
+    <string name="clock_inflate_description">ספרות חופפות עגולות</string>
+    <string name="clock_inflate_name">סגנון הבלון</string>
+    <string name="clock_metro_description">ספרות מצוירות כקווי מעבר</string>
+    <string name="clock_metro_name">תחבורה ציבורית</string>
+    <string name="clock_numoverlap_description">ספרות חופפות גדולות בשני צבעים</string>
+    <string name="clock_numoverlap_name">חופפים</string>
+    <string name="clock_weather_description">זמן עם התאריך ומזג האוויר</string>
+    <string name="clock_weather_name">מזג אוויר</string>
+</resources>

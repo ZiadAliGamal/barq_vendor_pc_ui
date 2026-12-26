@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_network_permissions_toast">אפשר גישה לשרתים ברשת המקומית.</string>
+</resources>

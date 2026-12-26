@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">Raddir settar upp</string>
+    <string name="current_tts_locale">Sjálfgefin rödd</string>
+    <string name="engine_settings">eSpeak TTS-stillingar</string>
+    <string name="error_message">Því miður tókst eSpeak ekki að byrja.</string>
+    <string name="installing_voice_data">Setja upp raddgögn…</string>
+    <string name="loading">Hleðsla, bíddu…</string>
+    <string name="sample_text">Þetta er sýnishorn af texta sem er talað í %s</string>
+    <string name="set_default_message">eSpeak er ekki stillt sem sjálfgefin texta- í talvél.</string>
+    <string name="setting_default_pitch">Tónhæð</string>
+    <string name="setting_default_rate">Talhraði</string>
+    <string name="tts_settings">Almennar TTS-stillingar</string>
+    <string name="tts_settings_label">eSpeak TTS-stillingar</string>
+    <string name="voice_data_failed_message">eSpeak tókst ekki að setja upp raddgögn. Athugaðu SD-kortið þitt.</string>
+</resources>

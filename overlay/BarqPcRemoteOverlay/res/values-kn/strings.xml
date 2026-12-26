@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ಪ್ರವೇಶದ ಹಕ್ಕುಗಳು</string>
+    <string name="action_back">ಹಿಂದೆ</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="action_copy">ಕಾಪಿ ಮಾಡಿ</string>
+    <string name="action_disconnect">ಡಿಸ್‌ಕನೆಕ್ಟ್ ಮಾಡಿ</string>
+    <string name="action_save">ಸೇವ್ ಮಾಡಿ</string>
+    <string name="app_name">ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್</string>
+    <string name="channel_connected">ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಸಂಪರ್ಕಗಳು</string>
+    <string name="channel_listening">ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="client_unknown">ಅಪರಿಚಿತ ವಿಳಾಸ</string>
+    <string name="client_user">%1$s ನಂತೆ</string>
+    <string name="clients_none">ಯಾರೂ ಸಂಪರ್ಕ ಹೊಂದಿಲ್ಲ.</string>
+    <string name="clients_title">ಈಗ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ</string>
+    <string name="connect_no_network">ಈ ಕಂಪ್ಯೂಟರ್ ನೆಟ್ ವರ್ಕ್ ಗೆ ಕನೆಕ್ಟ್ ಆಗಿಲ್ಲ.</string>
+    <string name="connect_text">ಇತರ ಕಂಪ್ಯೂಟರ್ನಲ್ಲಿ ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಅಪ್ಲಿಕೇಶನ್ನಲ್ಲಿ, ಈ ವಿಳಾಸಗಳಲ್ಲಿ ಒಂದನ್ನು ಟೈಪ್ ಮಾಡಿ, ನಂತರ ಬಳಕೆದಾರರು ಮತ್ತು ಪಾಸ್ವರ್ಡ್ ಕೆಳಗೆ.</string>
+    <string name="connect_title">ಹೇಗೆ ಸಂಪರ್ಕಿಸುವುದು</string>
+    <string name="label_address">ವಿಳಾಸ</string>
+    <string name="label_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="label_password_again">ಮತ್ತೆ ಪಾಸ್ ವರ್ಡ್</string>
+    <string name="label_port">ಪೋರ್ಟ್</string>
+    <string name="label_user">ಬಳಕೆದಾರರು</string>
+    <string name="notification_connected">ಯಾರಾದರೂ ಈ ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ದೂರದಿಂದಲೇ ಬಳಸುತ್ತಿದ್ದಾರೆ</string>
+    <string name="notification_no_network">ನೆಟ್ ವರ್ಕ್ ಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ</string>
+    <string name="notification_on">ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="notification_on_text">%1$s ಗೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="password_not_set">ಹೊಂದಿಸಲಾಗಿಲ್ಲ. ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಅನ್ನು ಆನ್ ಮಾಡಲು ಒಂದನ್ನು ಹೊಂದಿಸಿ.</string>
+    <string name="password_set">ಹೊಂದಿಸು</string>
+    <string name="password_text">ಕನಿಷ್ಠ %1$d ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿ. ಈ ಪಾಸ್ ವರ್ಡ್ ಮತ್ತು ವಿಳಾಸ ಹೊಂದಿರುವ ಯಾರಾದರೂ ಈ ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಬಳಸಬಹುದು.</string>
+    <string name="password_title">ದೂರಸ್ಥ ಪ್ರವೇಶಕ್ಕಾಗಿ ಪಾಸ್ ವರ್ಡ್</string>
+    <string name="password_yours">ದೂರಸ್ಥ ಪ್ರವೇಶಕ್ಕಾಗಿ ನೀವು ಹೊಂದಿಸಿರುವ ಒಂದು</string>
+    <string name="status_connected">ಈಗ ಯಾರೋ ಕನೆಕ್ಟ್ ಆಗಿದ್ದಾರೆ.</string>
+    <string name="status_failed">ಆನ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೊಂದು ಪೋರ್ಟ್ ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="status_off">ಆಫ್. ಇತರ ಕಂಪ್ಯೂಟರ್ಗಳು ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="status_starting">ಆನ್ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="switch_title">ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್</string>
+</resources>

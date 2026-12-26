@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bundle1_color_name">Carbono</string>
+    <string name="bundle2_color_name">Papel</string>
+    <string name="default_color_name">Clásico</string>
+    <string name="fruit1_color_name">Amarelo e vermello de dúas cores</string>
+    <string name="fruit2_color_name">Cores verdes e laranxas</string>
+    <string name="fruit3_color_name">Cores azul e verde</string>
+    <string name="fruit4_color_name">púrpura claro e azul de dúas cores</string>
+    <string name="fruit5_color_name">Vermello e índice de dúas cores</string>
+    <string name="indigo_color_name">Índigo</string>
+    <string name="jade_color_name">Xade</string>
+    <string name="lemongrass_color_name">Limongrass</string>
+    <string name="obsidian_color_name">obsidiana</string>
+    <string name="red_color_name">Berry vermello</string>
+    <string name="wht_color_name">Néboa</string>
+</resources>

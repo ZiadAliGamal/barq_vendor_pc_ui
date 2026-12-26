@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">एपका बारेमा जानकारी</string>
+    <string name="action_key_mapper">खेलहरूका लागि किबोर्ड किबोर्ड</string>
+    <string name="action_play">चलाउनुहोस्</string>
+    <string name="action_uninstall">अनइन्स्टल गर्नुहोस्</string>
+    <string name="app_name">गेमहरू</string>
+    <string name="cannot_open">%1$s खोल्न सकिएन।</string>
+    <string name="channel_notices">रेकर्डहरू बचत गरियो</string>
+    <string name="channel_recording">अन्तिम क्षणहरुको रेकर्डिङ चलिरहेको छ</string>
+    <string name="empty_library">कुनै खेलहरू छैनन्। तपाईंले Play Store बाट वा लिनक्स कन्टेनरमा यहाँ देखाउनुभएको खेलहरू।</string>
+    <string name="empty_search">\"%1$s\" सँग कुनै खेल मेल खाँदैन।</string>
+    <string name="hint_options">विकल्पहरू</string>
+    <string name="hint_search">खोज्नुहोस्</string>
+    <string name="length_minutes">%1$d मिनेट</string>
+    <string name="length_seconds">%1$d सेकेन्ड</string>
+    <string name="replay_chip_off">अन्तिम क्षणहरुको रेकर्डिङ</string>
+    <string name="replay_chip_on">अन्तिम क्षणहरुको रेकर्डिङ</string>
+    <string name="replay_failed">रिप्ले बन्द भयो। रेकर्डिङ गर्न फेरि खोल्नुहोस्।</string>
+    <string name="replay_length">अवधि</string>
+    <string name="replay_length_capped">यो रिजोलुसनमा रहेको मेमोरीले %1$s सम्म अनुमति दिन्छ, त्यसैले रिप्लेले %1$s राख्छ।</string>
+    <string name="replay_length_custom">अन्य लम्बाई (३ः३० वा १.५)</string>
+    <string name="replay_length_min">सबैभन्दा छोटो रिप्ले %1$d सेकेन्ड हो।</string>
+    <string name="replay_length_wrong">टाइप गर्नुहोस् मिनेट र सेकेन्डहरू, जस्तै:30०, वा मिनेटहरू, १ 1.5।</string>
+    <string name="replay_max_length">यो रिजोलुसनमा रिप्लेले %1$s सम्म राख्न सक्छ।</string>
+    <string name="replay_no_encoder">Replay लाई ग्राफिक्स कार्डको भिडियो एन्कोडर चाहिन्छ, जुन यो पीसीसँग छैन वा बन्द गरिएको छैन।</string>
+    <string name="replay_recording_text">अन्तिम %1$s कायम राख्दै।</string>
+    <string name="replay_recording_title">अन्तिम क्षणहरुको रेकर्डिङ भइरहेको छ</string>
+    <string name="replay_resolution">रिजोल्युसन</string>
+    <string name="replay_restarted">नयाँ सेटिंग्सको साथ पुनः प्ले गर्न सुरु भयो।</string>
+    <string name="replay_save">रेकर्डिङ बचत गर्नुहोस्</string>
+    <string name="replay_save_failed">रिप्ले बचत गर्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="replay_saved">चलचित्रहरू/रिप्लेसमा सेभ गरिएका रिप्लेहरू</string>
+    <string name="replay_status_off">अन्तिम क्षण रेकर्ड गर्न बाँकी छ।</string>
+    <string name="replay_status_recording">Replay अन छ। यहाँ वा यसको सूचनाबाट यसलाई सुरक्षित गर्नुहोस्।</string>
+    <string name="replay_summary">स्क्रिनको अन्तिम क्षण र ध्वनीलाई फिल्म/रिप्लेसमा सेभ गर्ने तयारी गर्नुहोस्।</string>
+    <string name="replay_title">अन्तिम क्षणहरुको रेकर्डिङ</string>
+    <string name="replay_turn_off">अफ गर्नुहोस्</string>
+    <string name="replay_turn_on">सक्रिय गर्नुहोस्</string>
+    <string name="resolution_screen">स्क्रिन</string>
+    <string name="search_hint">खेल नाम</string>
+    <string name="shelf_android">Android खेलहरू</string>
+    <string name="shelf_linux">लिनक्सका खेलहरू</string>
+    <string name="source_linux">लिनक्स, %1$s</string>
+</resources>

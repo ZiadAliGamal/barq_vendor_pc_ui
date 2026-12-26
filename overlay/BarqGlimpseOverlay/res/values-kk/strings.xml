@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">Таңдаулылар</string>
+    <string name="album_photos">Суреттер</string>
+    <string name="album_reels">Рельс</string>
+    <string name="album_trash">Себет</string>
+    <string name="album_videos">Бейнелер</string>
+    <string name="albums_title">Альбом</string>
+    <string name="app_name">Галерея</string>
+    <string name="app_permissions_toast">Пайдаланушы рұқсат бермеген.</string>
+    <string name="categories_title">Санаттар</string>
+    <string name="double_tap_to_seek_enabled_description">Бейненің сол немесе оң жақ жағын артқа немесе алға жылжыту үшін екі рет түртіңіз</string>
+    <string name="double_tap_to_seek_enabled_title">Іздеу үшін екі рет түртіңіз</string>
+    <string name="double_tap_to_seek_seconds_description">Видеоны екі рет түсіру үшін секундтар</string>
+    <string name="double_tap_to_seek_seconds_title">Трафикті іздеу үшін екі рет түртіңіз</string>
+    <string name="edge_tap_navigation_enable_title">Бүйірлік ағын навигациясы</string>
+    <string name="edge_tap_navigation_enabled_description">медиа арасында ұшу үшін сол немесе оң жақ экранды түртіңіз</string>
+    <string name="file_action_add_to_favorites">Сүйіктілерге қосу</string>
+    <string name="file_action_delete_forever">Біржола жою</string>
+    <string name="file_action_edit">Өзгерту</string>
+    <string name="file_action_empty_trash">Себетті босату</string>
+    <string name="file_action_information">Ақпарат</string>
+    <string name="file_action_move_to_trash">Себетке жіберу</string>
+    <string name="file_action_remove_from_favorites">Сүйіктілерден өшіру</string>
+    <string name="file_action_restore_from_trash">Себеттен қалпына келтіру</string>
+    <string name="file_action_share">Бөлісу</string>
+    <string name="file_action_undo_action">Қайтару</string>
+    <string name="file_action_use_as">Қолданба ретінде пайдалану</string>
+    <string name="general_header">Жалпы</string>
+    <string name="hide_native_seek_buttons_description">Бейне ойнатқышты басқару элементтерінен қайта қосу және жылдам алға жылжу батырмаларын жасыру</string>
+    <string name="hide_native_seek_buttons_title">Туған іздеу түймелерін жасыру</string>
+    <string name="intent_action_not_supported">Әрекет қарастырылмаған</string>
+    <string name="intent_media_not_found">Медиа табылмады</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Жүйелі фермер жоқ</string>
+    <string name="intent_wallpaper_cannot_be_changed">Wallpaper өзгерту мүмкін емес</string>
+    <string name="library_title">Жинақ</string>
+    <string name="manage_media_permission_message">Суреттер мен бейнелерді жақсырақ басқару үшін қолданбаға медиа файлдарын басқаруға рұқсат беріңіз</string>
+    <string name="manage_media_permission_title">Медиа рұқсатты басқару</string>
+    <string name="media_info_add_description_hint">Сипаттаманы қосу</string>
+    <string name="media_info_location_loading_placeholder">Жүктелуде…</string>
+    <string name="media_info_location_open_with">Орынды бірге көру</string>
+    <string name="media_info_unknown">Белгісіз</string>
+    <string name="media_info_write_description_failed">Медиа сипаттамасын өзгерту мүмкін болмады</string>
+    <string name="motion_photo_show_photo">Фотосуретті көрсету</string>
+    <string name="motion_photo_show_video">Бейне көрсету</string>
+    <string name="no_media">Медиа жоқ</string>
+    <string name="pick_a_media">Медианы таңдау</string>
+    <string name="pick_a_photo">Фотосуретті таңдау</string>
+    <string name="pick_a_video">Бейнені таңдау</string>
+    <string name="picker_done">Дайын</string>
+    <string name="reels_title">Рельс</string>
+    <string name="remember_video_playback_position_enabled_description">Соңғы тоқтатылған позициядан бейнелерді қалпына келтіру</string>
+    <string name="remember_video_playback_position_enabled_title">Ойнату күйін есте сақтау</string>
+    <string name="set_wallpaper">Тұсқағаз орнату</string>
+    <string name="set_wallpaper_both">Басты және құлыптау экраны</string>
+    <string name="set_wallpaper_dialog_title">Тұсқағаз ретінде орнату</string>
+    <string name="set_wallpaper_home_screen">Негізгі экран</string>
+    <string name="set_wallpaper_label">Артқы фоны</string>
+    <string name="set_wallpaper_lock_screen">Құлыптаулы экран</string>
+    <string name="title_activity_settings">Параметрлер</string>
+    <string name="video_header">Бейне</string>
+    <string name="warning_bin_time_period">Файлдар 30 күннен кейін біржола жойылады.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d элементі</item>
+        <item quantity="other">%d элемент</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Бұл файлды біржола жойғыңыз келетініне сенімдісіз бе?</item>
+        <item quantity="other">%d файлдарын біржола жойғыңыз келгені рас па?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Файл біржола жойылды</item>
+        <item quantity="other">%d файлдары біржола жойылды</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Файл біржола өшірілмеді</item>
+        <item quantity="other">%d файлдары біржола өшірілмеді</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Бір файлды қоқыс жәшігіне жылжытқыңыз келгені рас па?</item>
+        <item quantity="other">%d файлдарын қоқыс жәшігіне жылжытқыңыз келгені рас па?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Файл қоқыс жәшігіне көшірілді</item>
+        <item quantity="other">%d файлдары қоқысқа жылжытылды</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Файл қоқыс жәшігіне көшірілмеді</item>
+        <item quantity="other">%d файлдары өшірілген жоқ</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Бір файлды қоқыстан қалпына келтіргіңіз келетініне сенімдісіз бе?</item>
+        <item quantity="other">%d файлдарын қоқыстан қалпына келтіргіңіз келгені рас па?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Файл қоқыстан қалпына келтірілді</item>
+        <item quantity="other">%d файлдары қоқыстан қалпына келтірілді</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Файл қоқыстан қалпына келтірілмеді</item>
+        <item quantity="other">%d файлдары қоқыстан қалпына келтірілмеді</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d атты контакт таңдалды.</item>
+        <item quantity="other">%d атты контакт таңдалды.</item>
+    </plurals>
+</resources>

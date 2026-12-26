@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settingslib_action_label_pause">পজ কৰক</string>
+    <string name="settingslib_action_label_resume">পুনৰ আৰম্ভ কৰক</string>
+    <string name="settingslib_illustration_content_description">এনিমেশ্বন</string>
+</resources>

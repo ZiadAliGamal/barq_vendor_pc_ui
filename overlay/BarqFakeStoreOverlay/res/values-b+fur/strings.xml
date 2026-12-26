@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_menu_overflow_description">Altris opzions</string>
+    <string name="abc_action_mode_done">Fat</string>
+    <string name="abc_menu_space_shortcut_label">spazi</string>
+    <string name="abc_searchview_description_search">Cîr</string>
+    <string name="app_install_permission_allowed">Permet</string>
+    <string name="app_install_refuse_permission_remind_sub">È possibile modificare i permessi di stato di autorizzazione in qualsiasi momento in microG Service Impostazions.</string>
+    <string name="call_notification_answer_action">Rispuint</string>
+    <string name="call_notification_decline_action">Refude</string>
+    <string name="default_error_message">Ingresso non valido</string>
+    <string name="default_popup_window_title">Finestre a comparsa</string>
+    <string name="download_notification_tips">Scaricamento</string>
+    <string name="in_progress">In cors</string>
+    <string name="indeterminate">Parzialmente controllato</string>
+    <string name="list_item_see_all">Viôt dut</string>
+    <string name="list_no_item_none">Nissune</string>
+    <string name="mtrl_picker_cancel">Anule</string>
+    <string name="mtrl_picker_save">Salve</string>
+    <string name="not_selected">No selezionât</string>
+    <string name="not_set">No configurât</string>
+    <string name="password_toggle_content_description">Mostre password</string>
+    <string name="search_menu_title">Cîr</string>
+    <string name="selected">Selezionât</string>
+    <string name="switch_role">Passe a</string>
+    <string name="vending_overview_row_action_install">Instale</string>
+    <string name="vending_overview_row_action_uninstall">Disinstale</string>
+    <string name="vending_overview_row_action_update">Inzorne</string>
+</resources>

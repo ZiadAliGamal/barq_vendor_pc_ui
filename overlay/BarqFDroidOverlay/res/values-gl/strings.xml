@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apk_permissions_mismatch">A aplicación ten un permiso inesperado: %s</string>
+    <string name="collapse">Contrae</string>
+    <string name="expand">Despregar</string>
+    <string name="export_log_error">Produciuse un erro ao gardar o localizador</string>
+    <string name="export_log_success">Logcat gardado con éxito</string>
+    <string name="menu_share_apk">Compartir ficheiro APK</string>
+    <string name="no_handler_app_generic">Non tes ningunha aplicación dispoñible que poida xestionar isto.</string>
+    <string name="pref_export_log_summary">Crea un ficheiro con saída logática útil para desinstalar. Coidado, podería conter información confidencial!</string>
+    <string name="pref_export_log_title">Rexistro de depuración</string>
+    <string name="preferForeign">Prefire espellos estraños</string>
+    <string name="preferForeignSummary">Probe espellos que están localizados fóra do seu país primeiro, por exemplo, se as proteccións estranxeiras son máis fortes.</string>
+    <string name="repo_archive_check">Comproba o arquivo</string>
+    <string name="repo_archive_unknown">Este repositorio non parece ter un arquivo.</string>
+    <string name="repo_basic_auth_edit">Editar</string>
+    <string name="repo_basic_auth_password">Contrasinal: ***</string>
+    <string name="repo_basic_auth_title">Autoría básica</string>
+    <string name="repo_basic_auth_username">Nome de usuario: %s</string>
+    <string name="repo_confirm_delete_mirror_body">Podes seguir instalando aplicacións deste repositorio usando os outros espellos.</string>
+    <string name="repo_confirm_delete_mirror_title">Queres eliminar o espello?</string>
+    <string name="repo_details_info_text">Un repositorio é unha fonte de aplicacións. Os espellos utilízanse para distribuír a carga de aplicacións de descarga en varios servidores. Os espellos próximos a ti poden ser máis rápidos. Os espellos oficiais están definidos polo propietario do repositorio. Non se poden eliminar, só se desactivan. Podes definir espellos personalizados adicionais engadindo-los como un repositorio normal.</string>
+    <string name="repo_last_update_check">Última comprobación para a actualización do repo: %s</string>
+    <string name="repo_last_update_index">Última actualización: %s</string>
+    <string name="share_mirror">Compartir o espello</string>
+    <string name="show_repository_qr">Mostrar o código QR do repositorio</string>
+    <string name="zxing_app_name">Escaneador de Barcode</string>
+    <string name="zxing_msg_camera_framework_bug">Perdón, a cámara Android atopou un problema. Pode que necesite reiniciar o dispositivo.</string>
+    <string name="zxing_msg_default_status">Pon unha barra de barras dentro do escáner de busca para examinala.</string>
+    <plurals name="repo_num_apps_text">
+        <item quantity="one">1 aplicación</item>
+        <item quantity="other">Aplicacións de %d</item>
+    </plurals>
+</resources>

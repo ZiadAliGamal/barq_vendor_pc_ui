@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="any_boolean_type_description">Inani le-boolean.</string>
+    <string name="any_int_type_description">Inani elipheleleyo.</string>
+    <string name="any_string_type_description">Inani lentambo.</string>
+    <string name="display_id_type_description">Isibonisi sesistimu (singaba sangaphakathi noma sangaphandle).</string>
+    <string name="installed_package_name_type_description">Noma yiliphi iphasela elifakiwe kudivayisi.</string>
+    <string name="int_in_range_type_description_between">Isibalo esinikeziwe [%1$d, %2$d], nesinyathelo esingu-%3$d.</string>
+    <string name="int_in_range_type_description_from">Isibalo esingaphezulu noma esilingana ne-%1$d, esinenyathelo elingu-%2$d.</string>
+    <string name="int_in_range_type_description_to">Isibalo esingaphansi noma esilingana ne-%1$d, esinenyathelo elingu-%2$d.</string>
+    <string name="mtrl_button_collapsed_content_description">Kugoqiwe</string>
+    <string name="mtrl_button_expanded_content_description">Kunwetshiwe</string>
+    <string name="mtrl_button_overflow_icon_content_description">Imenyu yakho konke</string>
+    <string name="nav_rail_collapsed_a11y_label">Kugoqiwe</string>
+    <string name="nav_rail_expanded_a11y_label">Kunwetshiwe</string>
+    <string name="settingslib_action_label_pause">misa</string>
+    <string name="settingslib_action_label_resume">qhubeka</string>
+    <string name="settingslib_illustration_content_description">Opopayi</string>
+    <string name="sim_slot_id_type_description">I-ID yokudlala ye-SIM evumelekile.</string>
+    <string name="subscription_id_type_description">I-ID yesikhokhelo esemthethweni.</string>
+    <string name="time_duration_type_description">Ubude besikhathi obumele ngokwenani elipheleleyo ngokulunga kwemizuzwana.</string>
+    <string name="time_of_day_type_description">Isikhathi sosuku esichazwa ifomethi yamahora angu-24 ye-H:mm</string>
+    <string name="wifi_ssid_type_description">I-SSID yenethiwekhi ye-Wi-Fi.</string>
+</resources>

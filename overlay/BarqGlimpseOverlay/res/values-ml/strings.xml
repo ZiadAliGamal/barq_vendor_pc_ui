@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_favorites">പ്രിയപ്പെട്ടവ</string>
+    <string name="album_photos">ഫോട്ടോകൾ</string>
+    <string name="album_reels">റീൽസ്</string>
+    <string name="album_trash">ട്രാഷ്</string>
+    <string name="album_videos">വീഡിയോകൾ</string>
+    <string name="albums_title">ആൽബങ്ങൾ</string>
+    <string name="app_name">ഗാലറി</string>
+    <string name="app_permissions_toast">ഉപയോക്താവ് അനുമതി നൽകിയിട്ടില്ല.</string>
+    <string name="categories_title">വിഭാഗങ്ങള്‍</string>
+    <string name="double_tap_to_seek_enabled_description">പിന്നിലേക്ക് അല്ലെങ്കിൽ മുന്നോട്ട് പോകാൻ വീഡിയോയുടെ ഇടതുവശത്തോ വലതുവശത്തോ ഇരട്ട ടാപ്പ് ചെയ്യുക</string>
+    <string name="double_tap_to_seek_enabled_title">തിരയുന്നതിന് ഇരട്ട-ടാപ്പ് പ്രവർത്തനക്ഷമമാക്കുക</string>
+    <string name="double_tap_to_seek_seconds_description">വീഡിയോ ഇരട്ട ടാപ്പുചെയ്യുമ്പോൾ സെക്കൻഡ് ഓഫ് ചെയ്യുക</string>
+    <string name="double_tap_to_seek_seconds_title">സ് കേപ്പ് ദൈർഘ്യം തേടുന്നതിന് ഇരട്ട ടാപ്പ്</string>
+    <string name="edge_tap_navigation_enable_title">എഡ്ജ് ടാപ്പ് നാവിഗേഷൻ</string>
+    <string name="edge_tap_navigation_enabled_description">മീഡിയകൾക്കിടയിൽ നാവിഗേറ്റ് ചെയ്യാൻ സ്ക്രീനിന്റെ ഇടതുവശത്തോ വലതുവശത്തോ ടാപ്പ് ചെയ്യുക</string>
+    <string name="file_action_add_to_favorites">പ്രിയപ്പെട്ടവയിലേക്ക് ചേർക്കുക</string>
+    <string name="file_action_delete_forever">ശാശ്വതമായി ഇല്ലാതാക്കുക</string>
+    <string name="file_action_edit">എഡിറ്റ് ചെയ്യുക</string>
+    <string name="file_action_empty_trash">ട്രാഷ് ശൂന്യമാക്കുക</string>
+    <string name="file_action_information">വിവരം</string>
+    <string name="file_action_move_to_trash">ട്രാഷിലേക്ക് നീക്കുക</string>
+    <string name="file_action_remove_from_favorites">പ്രിയങ്കരങ്ങളിൽ നിന്ന് നീക്കംചെയ്യുക</string>
+    <string name="file_action_restore_from_trash">ട്രാഷിൽ നിന്നും പുനഃസ്ഥാപിക്കുക</string>
+    <string name="file_action_share">പങ്കിടുക</string>
+    <string name="file_action_undo_action">പഴയപടിയാക്കുക</string>
+    <string name="file_action_use_as">ഉപയോഗിക്കുക</string>
+    <string name="general_header">പൊതുവായ കാര്യങ്ങൾ</string>
+    <string name="hide_native_seek_buttons_description">വീഡിയോ പ്ലെയർ നിയന്ത്രണങ്ങളിൽ നിന്ന് റിവൈൻഡ്, ഫാസ്റ്റ് ഫോർവേഡ് ബട്ടണുകൾ മറയ്ക്കുക</string>
+    <string name="hide_native_seek_buttons_title">നേറ്റീവ് തിരയൽ ബട്ടണുകൾ മറയ്ക്കുക</string>
+    <string name="intent_action_not_supported">പ്രവർത്തനം പിന്തുണയ്‌ക്കുന്നില്ല</string>
+    <string name="intent_media_not_found">മീഡിയ കണ്ടെത്തിയില്ല</string>
+    <string name="intent_no_system_wallpaper_cropper_available">സിസ്റ്റം വിള ലഭ്യമല്ല</string>
+    <string name="intent_wallpaper_cannot_be_changed">വാൾപേപ്പറുകൾ മാറ്റാൻ കഴിയില്ല</string>
+    <string name="library_title">ലൈബ്രറി</string>
+    <string name="manage_media_permission_message">നിങ്ങളുടെ ചിത്രങ്ങളും വീഡിയോകളും നന്നായി മാനേജ് ചെയ്യാൻ, നിങ്ങളുടെ മീഡിയ ഫയലുകൾ മാനേജ് ചെയ്യാൻ അപ്ലിക്കേഷനെ അനുവദിക്കുക</string>
+    <string name="manage_media_permission_title">മാധ്യമ അനുമതി മാനേജ് ചെയ്യുക</string>
+    <string name="media_info_add_description_hint">വിവരണം ചേർക്കുക</string>
+    <string name="media_info_location_loading_placeholder">ലോഡുചെയ്യുന്നു...</string>
+    <string name="media_info_location_open_with">കൂടെ സ്ഥാനം കാണുക</string>
+    <string name="media_info_unknown">അജ്ഞാതം</string>
+    <string name="media_info_write_description_failed">മീഡിയ വിവരണം മാറ്റുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="motion_photo_show_photo">ഫോട്ടോ കാണിക്കുക</string>
+    <string name="motion_photo_show_video">വീഡിയോ കാണിക്കുക</string>
+    <string name="no_media">മാധ്യമങ്ങള് ഇല്ല</string>
+    <string name="pick_a_media">മീഡിയ തിരഞ്ഞെടുക്കുക</string>
+    <string name="pick_a_photo">ഒരു ഫോട്ടോ എടുക്കുക</string>
+    <string name="pick_a_video">ഒരു വീഡിയോ തിരഞ്ഞെടുക്കുക</string>
+    <string name="picker_done">പൂർത്തിയായി</string>
+    <string name="reels_title">റീൽസ്</string>
+    <string name="remember_video_playback_position_enabled_description">അവസാന സ്റ്റോപ്പ് സ്ഥാനത്ത് നിന്ന് വീഡിയോകൾ പുനരാരംഭിക്കുക</string>
+    <string name="remember_video_playback_position_enabled_title">പ്ലേബാക്ക് സ്ഥാനം ഓർക്കുക</string>
+    <string name="set_wallpaper">വാൾപേപ്പർ സജ്ജീകരിക്കുക</string>
+    <string name="set_wallpaper_both">ഹോം, ലോക്ക് സ്ക്രീൻ</string>
+    <string name="set_wallpaper_dialog_title">വാൾപേപ്പർ ആയി സജ്ജീകരിക്കുക</string>
+    <string name="set_wallpaper_home_screen">ഹോം സ്‌ക്രീൻ</string>
+    <string name="set_wallpaper_label">വാൾപേപ്പർ</string>
+    <string name="set_wallpaper_lock_screen">ലോക്ക് സ്‌ക്രീൻ</string>
+    <string name="title_activity_settings">ക്രമീകരണം</string>
+    <string name="video_header">വീഡിയോ</string>
+    <string name="warning_bin_time_period">30 ദിവസത്തിന് ശേഷം ഫയലുകൾ ശാശ്വതമായി ഇല്ലാതാക്കും.</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ഇനം</item>
+        <item quantity="other">%d ഇനങ്ങൾ</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">ഈ ഫയൽ ശാശ്വതമായി ഇല്ലാതാക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെന്ന് ഉറപ്പാണോ?</item>
+        <item quantity="other">%d ഫയലുകൾ ശാശ്വതമായി ഇല്ലാതാക്കാൻ നിങ്ങൾക്ക് ഉറപ്പാണോ?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">ഫയൽ ശാശ്വതമായി ഇല്ലാതാക്കി</item>
+        <item quantity="other">%d ഫയലുകൾ ശാശ്വതമായി ഇല്ലാതാക്കി</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">ഫയൽ ശാശ്വതമായി ഇല്ലാതാക്കാൻ കഴിഞ്ഞില്ല</item>
+        <item quantity="other">%d ഫയലുകൾ ശാശ്വതമായി ഇല്ലാതാക്കാൻ കഴിഞ്ഞില്ല</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">നിങ്ങൾ ട്രാഷിലേക്ക് ഒരു ഫയൽ നീക്കാൻ ആഗ്രഹിക്കുന്നുവെന്ന് ഉറപ്പാണോ?</item>
+        <item quantity="other">%d ഫയലുകൾ ട്രാഷിലേക്ക് നീക്കാൻ നിങ്ങൾക്ക് ഉറപ്പാണോ?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">ഫയൽ ചവറ്റുകുട്ടയിലേക്ക് നീക്കി</item>
+        <item quantity="other">%d ഫയലുകൾ ചവറ്റുകുട്ടയിലേക്ക് നീക്കി</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">ഫയൽ ട്രാഷിലേക്ക് നീക്കാൻ കഴിഞ്ഞില്ല</item>
+        <item quantity="other">%d ഫയലുകൾ ചവറ്റുകുട്ടയിലേക്ക് നീക്കാൻ കഴിഞ്ഞില്ല</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">നിങ്ങൾ ട്രാഷ് നിന്ന് ഒരു ഫയൽ പുനഃസ്ഥാപിക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ?</item>
+        <item quantity="other">%d ഫയലുകൾ മാലിന്യത്തിൽ നിന്ന് പുനഃസ്ഥാപിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെന്ന് ഉറപ്പാണോ?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">അഴുക്കുചാലിൽ നിന്ന് ഫയൽ പുനഃസ്ഥാപിച്ചു</item>
+        <item quantity="other">%d ഫയലുകൾ മാലിന്യത്തിൽ നിന്ന് പുനഃസ്ഥാപിച്ചു</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ഫയൽ ട്രാഷിൽ നിന്ന് പുനഃസ്ഥാപിക്കാൻ കഴിഞ്ഞില്ല</item>
+        <item quantity="other">%d ഫയലുകൾ മാലിന്യത്തിൽ നിന്ന് പുനഃസ്ഥാപിക്കാൻ കഴിഞ്ഞില്ല</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d തിരഞ്ഞെടുത്തു</item>
+        <item quantity="other">%d തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Exportar todos los eventos de un calendario a un archivo .ics</string>
+    <string name="cal_export_calendar_title">Exportar calendario</string>
+    <string name="cal_export_select_calendar_title">Seleccionar calendario para exportar</string>
+    <string name="color_picker_default_title">Selecciona un color</string>
+    <string name="color_swatch_description_selected">Color %1$d seleccionado</string>
+    <string name="custom_reminder_label">Personalizado…</string>
+    <string name="custom_reminder_title">Fijar hora de recordatorio</string>
+    <string name="event_status_canceled">Cancelada</string>
+    <string name="event_status_confirmed">Confirmada</string>
+    <string name="event_status_label">Estado</string>
+    <string name="event_status_none">Sin estado</string>
+    <string name="event_status_tentative">Provisional</string>
+    <string name="month_widget_description">Muestra el mes actual con indicadores de eventos</string>
+    <string name="month_widget_label">Vista de mes de calendario</string>
+    <string name="mtrl_button_collapsed_content_description">Ocultada</string>
+    <string name="mtrl_button_expanded_content_description">Mostrada</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menú adicional</string>
+    <string name="nav_rail_collapsed_a11y_label">Ocultada</string>
+    <string name="nav_rail_expanded_a11y_label">Mostrada</string>
+    <string name="preferences_view_switch_buttons">Ver botones en la barra de herramientas</string>
+    <string name="preferences_view_switch_buttons_summary">Cambiar entre las vistas de día, semana y mes en un solo toque (los meses se abrevian en el título)</string>
+    <string name="reminder_after">%1$s después</string>
+    <string name="reminder_alarm">Alarma</string>
+    <string name="reminder_before">%1$s antes</string>
+    <string name="reminder_email">Correo</string>
+    <string name="reminder_email_suffix">como correo</string>
+    <string name="reminder_notification">Notificación</string>
+    <string name="reminder_unit_days">Días</string>
+    <string name="reminder_unit_hours">horas</string>
+    <string name="reminder_unit_minutes">Minutos</string>
+    <string name="reminder_unit_weeks">semanas</string>
+    <string name="week_widget_description">Muestra la semana actual con los tiempos y detalles del evento</string>
+    <string name="week_widget_label">Vista de semana del calendario</string>
+    <string name="widget_configure_description">Selecciona los calendarios cuyos eventos deberían mostrarse en este widget:</string>
+    <string name="widget_configure_title">Calendarios de widgets</string>
+    <string name="widget_event_overflow">y %d más</string>
+</resources>

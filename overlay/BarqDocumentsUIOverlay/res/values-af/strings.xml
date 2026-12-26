@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloading_description_m3">Laai tans af …</string>
+    <string name="file_operation_rejected_m3">Handeling word nie gesteun nie</string>
+    <string name="menu_add_shortcut">Voeg sakrekenaarkortpad by</string>
+    <string name="no_results_m3">Geen passende resultate nie</string>
+    <string name="sync_error_description_m3">Kon nie sinchroniseer nie</string>
+    <string name="synced_description_m3">Gesynchroniseerd</string>
+    <string name="upload_description_m3">Beskikbaar om te sinchroniseer</string>
+    <string name="uploading_description_m3">Laai tans op …</string>
+</resources>

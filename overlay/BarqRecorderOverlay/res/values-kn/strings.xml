@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ರೆಕಾರ್ಡರ್</string>
+    <string name="confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string name="confirm_result_message">ನೀವು ಕೊನೆಯ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಬಳಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="confirm_result_title">ರೆಕಾರ್ಡಿಂಗ್ ಬಳಸಿ?</string>
+    <string name="delete_all">ಎಲ್ಲವನ್ನು ಅಳಿಸಿ</string>
+    <string name="delete_all_message">ನೀವು ಎಲ್ಲಾ ರೆಕಾರ್ಡಿಂಗ್ ಗಳನ್ನು ಅಳಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಇದನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ</string>
+    <string name="delete_all_title">ಎಲ್ಲವನ್ನು ಅಳಿಸಿ</string>
+    <string name="delete_recording_message">ಈ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಇದನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ</string>
+    <string name="delete_selected">ಆಯ್ದವುಗಳನ್ನು ಅಳಿಸಿ</string>
+    <string name="delete_selected_message">ಆಯ್ದ ರೆಕಾರ್ಡಿಂಗ್ ಗಳನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ? ಇದನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ</string>
+    <string name="delete_selected_title">ಆಯ್ದವುಗಳನ್ನು ಅಳಿಸಿ</string>
+    <string name="dialog_permissions_location">ಅವುಗಳನ್ನು ಸಂಘಟಿಸಲು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್ ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಟ್ಯಾಗ್ ಮಾಡಲು ರೆಕಾರ್ಡರ್ ಗೆ ಸ್ಥಳ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_mic">ಆಡಿಯೋ ರೆಕಾರ್ಡ್ ಮಾಡಲು ರೆಕಾರ್ಡರ್ ಗೆ ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿಯ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_mic_notifications">ರೆಕಾರ್ಡಿಂಗ್ ನಿಯಂತ್ರಣಗಳನ್ನು ತೋರಿಸಲು ಆಡಿಯೋ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳ ಅನುಮತಿಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ರೆಕಾರ್ಡರ್ಗೆ ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_mic_phone">ನೀವು ಕರೆ ಮಾಡುವಾಗ ಈ ಆ್ಯಪ್ ರೆಕಾರ್ಡಿಂಗ್ ಮಾಡುವುದನ್ನು ತಡೆಯಲು ಆಡಿಯೋ ಮತ್ತು ಫೋನ್ ಸ್ಟೇಟಸ್ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ರೆಕಾರ್ಡರ್ ಗೆ ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_mic_phone_notifications">ನೀವು ಕರೆ ಮಾಡುವಾಗ ಈ ಆ್ಯಪ್ ಅನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ಆಡಿಯೋ, ಫೋನ್ ಸ್ಟೇಟಸ್ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲು ಮತ್ತು ರೆಕಾರ್ಡಿಂಗ್ ನಿಯಂತ್ರಣಗಳನ್ನು ತೋರಿಸಲು ನೋಟಿಫಿಕೇಶನ್ ಅನುಮತಿಯ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_notifications">ರೆಕಾರ್ಡಿಂಗ್ ನಿಯಂತ್ರಣಗಳನ್ನು ತೋರಿಸಲು ರೆಕಾರ್ಡರ್ಗೆ ಅಧಿಸೂಚನೆಗಳ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_phone">ನೀವು ಕರೆ ಮಾಡುವಾಗ ಈ ಆ್ಯಪ್ ಅನ್ನು ರೆಕಾರ್ಡಿಂಗ್ ಮಾಡುವುದನ್ನು ತಡೆಯಲು ರೆಕಾರ್ಡರ್ ಗೆ ಫೋನ್ ಸ್ಥಿತಿ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_phone_notifications">ರೆಕಾರ್ಡಿಂಗ್ ನಿಯಂತ್ರಣಗಳನ್ನು ತೋರಿಸಲು ನೀವು ಕರೆ ಮಾಡುವಾಗ ಮತ್ತು ಅಧಿಸೂಚನೆಗಳನ್ನು ಅನುಮತಿಸುತ್ತಿರುವಾಗ ಈ ಆ್ಯಪ್ ಅನ್ನು ರೆಕಾರ್ಡಿಂಗ್ ಮಾಡುವುದನ್ನು ತಡೆಯಲು ರೆಕಾರ್ಡರ್ ಗೆ ಫೋನ್ ಸ್ಟೇಟಸ್ ಆ್ಯಕ್ಸೆಸ್ ಅಗತ್ಯವಿದೆ</string>
+    <string name="dialog_permissions_title">ಅನುಮತಿಗಳು</string>
+    <string name="discard">ತ್ಯಜಿಸಿ</string>
+    <string name="list_edit_confirm">ಬದಲಾಯಿಸಿ</string>
+    <string name="list_edit_title">ರೆಕಾರ್ಡಿಂಗ್ ಹೆಸರನ್ನು ಸಂಪಾದಿಸಿ</string>
+    <string name="list_error_empty">ನಿಮ್ಮ ಎಲ್ಲಾ ರೆಕಾರ್ಡಿಂಗ್ ಗಳನ್ನು ಇಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ</string>
+    <string name="list_item_menu">ಇನ್ನಷ್ಟು ಕ್ರಿಯೆಗಳು</string>
+    <string name="list_title">ನನ್ನ ರೆಕಾರ್ಡಿಂಗ್ ಗಳು</string>
+    <string name="main_sound_action">ಧ್ವನಿ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="pause">ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="play">ಪ್ಲೇ ಮಾಡು</string>
+    <string name="record_again">ಮತ್ತೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="rename">ಮರುಹೆಸರಿಸು</string>
+    <string name="resume">ಪುನರಾರಂಭಿಸಿ</string>
+    <string name="settings_location_message">ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸ್ಥಾನದೊಂದಿಗೆ ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್ಗಳನ್ನು ಟ್ಯಾಗ್ ಮಾಡಿ</string>
+    <string name="settings_quality_high">ಉತ್ತಮ ಗುಣಮಟ್ಟದಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="share_selected">ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="snack_permissions_no_permission">ಅಗತ್ಯವಿರುವ ಅನುಮತಿಗಳನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ, ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು ಸೆಟ್ಟಿಂಗ್ಸ್ ಆ್ಯಪ್ ನಿಂದ ಅವರನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="snack_permissions_no_permission_location">ಸ್ಥಳ ಅನುಮತಿಯನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ, ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್ ಗಳನ್ನು ಟ್ಯಾಗ್ ಮಾಡಲು ಸೆಟ್ಟಿಂಗ್ ಗಳ ಆ್ಯಪ್ ನಿಂದ ಅದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="sound_notification_title">ಸೌಂಡ್ ರೆಕಾರ್ಡರ್</string>
+    <string name="sound_recording_title_paused">ವಿರಾಮಿಸಲಾಗಿದೆ</string>
+    <string name="sound_recording_title_working">ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="stop">ನಿಲ್ಲಿಸಿ</string>
+    <plurals name="recording_selection_count">
+        <item quantity="one">%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+    </plurals>
+</resources>

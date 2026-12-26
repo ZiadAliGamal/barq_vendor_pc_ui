@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Información da app</string>
+    <string name="action_key_mapper">Mapa de fotocopias para os xogos</string>
+    <string name="action_play">Reproducir</string>
+    <string name="action_uninstall">Desinstalar</string>
+    <string name="app_name">Xogos</string>
+    <string name="cannot_open">Non se puido abrir %1$s.</string>
+    <string name="channel_notices">Gravacións gardadas</string>
+    <string name="channel_recording">A gravación dos últimos momentos está en marcha</string>
+    <string name="empty_library">Aínda non hai xogos. Os xogos que instalas na Play Store ou nun contedor de Linux aparecen aquí.</string>
+    <string name="empty_search">Ningún xogo coincide con \"%1$s\".</string>
+    <string name="hint_options">Opcións</string>
+    <string name="hint_search">Realiza buscas</string>
+    <string name="length_minutes">%1$d minutos</string>
+    <string name="length_seconds">%1$d segundos</string>
+    <string name="replay_chip_off">Gravación dos últimos momentos</string>
+    <string name="replay_chip_on">Gravación dos últimos momentos</string>
+    <string name="replay_failed">Reiniciar parado. Xire de novo para manter a gravación.</string>
+    <string name="replay_length">Duración</string>
+    <string name="replay_length_capped">A memoria libre desta resolución permite ata %1$s, polo que a reprodución mantén %1$s.</string>
+    <string name="replay_length_custom">Duración (1:30 ou 1.5)</string>
+    <string name="replay_length_min">A reprodución máis curta é %1$d segundos.</string>
+    <string name="replay_length_wrong">Minutos e segundos, como 1:30, ou minutos, como 1.5.</string>
+    <string name="replay_max_length">Nesta resolución, a reprodución pode manterse ata %1$s.</string>
+    <string name="replay_no_encoder">Replay necesita o codificador de vídeo da tarxeta gráfica, que este PC non ten ou se apagou.</string>
+    <string name="replay_recording_text">Manter o último %1$s.</string>
+    <string name="replay_recording_title">A gravación dos últimos momentos está en</string>
+    <string name="replay_resolution">Resolución</string>
+    <string name="replay_restarted">A reprodución comezou coa nova configuración.</string>
+    <string name="replay_save">Gardar a gravación</string>
+    <string name="replay_save_failed">Non se puido gardar a reprodución. Téntaa de novo.</string>
+    <string name="replay_saved">Reproducir gardado en películas/replays.</string>
+    <string name="replay_status_off">A gravación dos últimos momentos está desactivada.</string>
+    <string name="replay_status_recording">A reprodución está en marcha. Gardala desde aquí ou desde a súa notificación.</string>
+    <string name="replay_summary">Mantén os últimos momentos da pantalla e o son, listo para gardar nas películas/replays.</string>
+    <string name="replay_title">Gravación dos últimos momentos</string>
+    <string name="replay_turn_off">Desactivar</string>
+    <string name="replay_turn_on">Activar</string>
+    <string name="resolution_screen">Pantalla</string>
+    <string name="search_hint">Nome do xogo</string>
+    <string name="shelf_android">Xogos de Android</string>
+    <string name="shelf_linux">Xogos de Linux</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_killed_message">Applikasjonen er drept</string>
+    <string name="build_date">Bygg dato</string>
+    <string name="charging_control_notification_cancel_once">Avbryt</string>
+    <string name="charging_control_notification_channel">Ladingskontroll</string>
+    <string name="charging_control_notification_content_limit">Batteriet belastes %1$d %%</string>
+    <string name="charging_control_notification_content_limit_reached">Batteriet lades til %1$d %%</string>
+    <string name="charging_control_notification_content_target">Batteriet vil bli fulladet på %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Batteriet lades</string>
+    <string name="charging_control_notification_title">Ladingskontroll</string>
+    <string name="charging_speed">Ladehastighet</string>
+    <string name="charging_speed_fast">Rask</string>
+    <string name="charging_speed_slow">Treg</string>
+    <string name="charging_speed_super_fast">Superrask</string>
+    <string name="keyhandler_name_apps">Apper</string>
+    <string name="keyhandler_name_input">Inndata</string>
+    <string name="keyhandler_name_settings">Innstillinger</string>
+    <string name="lineage_api_level">Barq OS API-nivå</string>
+    <string name="lineage_updates">Barq OS oppdateringer</string>
+    <string name="lineage_vendor_security_patch">Sikkerhetsoppdateringsnivå for leverandører</string>
+    <string name="lineage_version">Barq OS versjon</string>
+    <string name="permdesc_trustInterface">Lar en app vise tillitsvarsler og forslag</string>
+    <string name="permdesc_useHardwareFramework">Gir en app tilgang til maskinvarerammeverket Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Lar en app endre Barq OS sikre systeminnstillinger. Ikke for bruk av vanlige apper.</string>
+    <string name="permdesc_writeSettings">Lar en app endre systeminnstillingene Barq OS.</string>
+    <string name="permlab_trustInterface">få tilgang til Trust-grensesnittet</string>
+    <string name="permlab_writeSecureSettings">endre Barq OS sikre systeminnstillinger</string>
+    <string name="permlab_writeSettings">endre Barq OS systeminnstillinger</string>
+    <string name="trust_feature_name">Angi som pålitelig</string>
+    <string name="trust_notification_action_manage">Administrer varsler</string>
+    <string name="trust_notification_channel">Stol på varsler</string>
+    <string name="trust_notification_content_keys">Denne bygningen ble signert med offentlige nøkler</string>
+    <string name="trust_notification_content_selinux">SELinux håndhever ikke, sikkerheten din er svekket</string>
+    <string name="trust_notification_title_security">Tillit • Systemsikkerhet</string>
+    <string name="unknown">Ukjent</string>
+</resources>

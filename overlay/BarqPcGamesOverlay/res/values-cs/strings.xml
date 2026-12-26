@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">O aplikaci</string>
+    <string name="action_key_mapper">Mapování klávesnice pro hry</string>
+    <string name="action_play">Přehrát</string>
+    <string name="action_uninstall">Odinstalovat</string>
+    <string name="app_name">Hry</string>
+    <string name="cannot_open">%1$s se nepodařilo otevřít.</string>
+    <string name="channel_notices">Uložené nahrávky</string>
+    <string name="channel_recording">Nahrávání posledních okamžiků je spuštěno</string>
+    <string name="empty_library">Zatím žádné hry. Zde se objevují hry, které si nainstalujete z obchodu Play nebo kontejneru Linux.</string>
+    <string name="empty_search">Žádná hra se neshoduje s %1$s.</string>
+    <string name="hint_options">Možnosti</string>
+    <string name="hint_search">Hledat</string>
+    <string name="length_seconds">%1$d sekund</string>
+    <string name="replay_chip_off">Nahrávání posledních chvil je vypnuto</string>
+    <string name="replay_chip_on">Nahrávání posledních okamžiků</string>
+    <string name="replay_failed">Přehrát se zastavilo. Zapněte ji znovu, abyste mohli pokračovat v nahrávání.</string>
+    <string name="replay_length">Trvání</string>
+    <string name="replay_length_capped">V tomto rozlišení je volná paměť až do %1$s, takže REPLAY udržuje %1$s.</string>
+    <string name="replay_length_custom">Jiná délka (1:30 nebo 1,5)</string>
+    <string name="replay_length_min">Nejkratší opakování je %1$d sekundy.</string>
+    <string name="replay_length_wrong">Zadejte minuty a sekundy, asi v 1:30, nebo v minutě, asi 1,5.</string>
+    <string name="replay_max_length">V tomto rozlišení může REPLAY držet až %1$s.</string>
+    <string name="replay_no_encoder">Replay potřebuje videokodér grafické karty, který tento počítač nemá ani jej nevypnul.</string>
+    <string name="replay_recording_text">Uchovávání posledního %1$s.</string>
+    <string name="replay_recording_title">Nahrávání posledních okamžiků je zapnuté</string>
+    <string name="replay_resolution">Rozlišení</string>
+    <string name="replay_restarted">Přehrávání začalo novým nastavením.</string>
+    <string name="replay_save">Uložit nahrávání</string>
+    <string name="replay_save_failed">Replay se nepodařilo uložit. Zkuste to znovu.</string>
+    <string name="replay_saved">Přehrát uloženo v kině/přehrávce.</string>
+    <string name="replay_status_off">Nahrávání posledních momentů je vypnuté.</string>
+    <string name="replay_status_recording">Replay je zapnutá. Uložte ji odtud nebo z oznámení.</string>
+    <string name="replay_summary">Udržuje poslední momenty obrazovky a zvuku, připravené k uložení ve filmech/přehrávách.</string>
+    <string name="replay_title">Nahrávání posledních okamžiků</string>
+    <string name="replay_turn_off">Vypnout</string>
+    <string name="replay_turn_on">Zapnout</string>
+    <string name="resolution_screen">Displej</string>
+    <string name="search_hint">Název hry</string>
+    <string name="shelf_android">Hry pro Android</string>
+    <string name="shelf_linux">Linuxové hry</string>
+</resources>

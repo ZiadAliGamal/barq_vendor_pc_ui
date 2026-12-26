@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Fecho</string>
+    <string name="abc_menu_space_shortcut_label">espaciu</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="copy">Copiar</string>
+    <string name="double_tap_to_seek_enabled_description">Dublea la parte izquierda o drecha del vídeo pa saltar hacia atrás</string>
+    <string name="double_tap_to_seek_enabled_title">Activar el doble tap pa buscar</string>
+    <string name="double_tap_to_seek_seconds_description">Segundos pa saltar al copiar el vídeo</string>
+    <string name="double_tap_to_seek_seconds_title">Duble tap pa saltar la duración</string>
+    <string name="edge_tap_navigation_enable_title">Navegación del borde</string>
+    <string name="edge_tap_navigation_enabled_description">Toca\'l borde esquierdu o drechu de la pantalla pa navegar ente los medios</string>
+    <string name="exo_controls_next_description">Siguiente</string>
+    <string name="exo_controls_pause_description">Posar</string>
+    <string name="exo_controls_play_description">Reproducir</string>
+    <string name="exo_controls_playback_speed">Velocidá</string>
+    <string name="exo_controls_previous_description">Anterior</string>
+    <string name="exo_controls_settings_description">Configuración</string>
+    <string name="exo_track_selection_none">Nada</string>
+    <string name="exo_track_selection_title_audio">Audiu</string>
+    <string name="exo_track_unknown">Desconozse</string>
+    <string name="general_header">Xeneral</string>
+    <string name="hide_native_seek_buttons_description">Anubrir los botones rebobinados y rápidos de los controles del reproductor de vídeo</string>
+    <string name="hide_native_seek_buttons_title">Anubrir los botones de gueta nativu</string>
+    <string name="item_view_role_description">Tabulador</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
+    <string name="media_info_unknown">Desconozse</string>
+    <string name="mtrl_button_snackbar_close_content_description">Zarrar</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Comprobación parcial</string>
+    <string name="not_set">Non activau</string>
+    <string name="password_toggle_content_description">Amosar la contraseña</string>
+    <string name="remember_video_playback_position_enabled_description">Reanudar vídeos de la última posición detenida</string>
+    <string name="remember_video_playback_position_enabled_title">Recordar la posición de la reproducción</string>
+    <string name="title_activity_settings">Configuración</string>
+    <string name="video_header">Videu</string>
+</resources>

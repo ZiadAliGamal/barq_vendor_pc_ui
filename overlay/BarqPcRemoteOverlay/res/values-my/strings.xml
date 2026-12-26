@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">ခွင့်ပြုချက်</string>
+    <string name="action_back">နောက်သို့</string>
+    <string name="action_cancel">မလုပ်တော့</string>
+    <string name="action_copy">ကူးရန်</string>
+    <string name="action_disconnect">ချိတ်ဆက်မှုဖြုတ်ရန်</string>
+    <string name="action_save">သိမ်းရန်</string>
+    <string name="app_name">အဝေးထိန်း ဒက်စ်တော့</string>
+    <string name="channel_connected">မိုဘိုင်း ချိတ်ဆက်မှု</string>
+    <string name="channel_listening">မိုဘိုင်း ဖွင့်ထားသည်</string>
+    <string name="client_unknown">အမည်မသိ လိပ်စာ</string>
+    <string name="client_user">%1$s အဖြစ်</string>
+    <string name="clients_none">မည်သူ မျှ ချိတ်ဆက်မထားပါ။</string>
+    <string name="clients_title">ယခု ချိတ်ဆက်ထားသည်</string>
+    <string name="connect_no_network">ဤကွန်ရက်ကို ကွန်ရက်နှင့် ချိတ်ဆက်မထားပါ။</string>
+    <string name="connect_text">အခြားကွန်ပျူတာပေါ်ရှိ မိုဘိုင်းအက်ပ်တစ်ခုတွင် ဤဝဘ်ဆိုက်တစ်ခုကို ရိုက်ပြီးနောက် အောက်တွင်အသုံးပြုသူနှင့် စကားဝှက်ကို ရိုက်ပါ။</string>
+    <string name="connect_title">ချိတ်ဆက်ခြင်း</string>
+    <string name="label_address">လိပ်စာ</string>
+    <string name="label_password">စကားဝှက်</string>
+    <string name="label_password_again">ထပ်မံ စကားဝှက်</string>
+    <string name="label_port">ပို့တ်</string>
+    <string name="label_user">အသုံးပြုသူ</string>
+    <string name="notification_connected">ဤကွန်ပျူတာကို အသုံးပြုနေသည်</string>
+    <string name="notification_no_network">ကွန်ရက်ကို စောင့်နေသည်</string>
+    <string name="notification_on">မိုဘိုင်း ဖွင့်ထားသည်</string>
+    <string name="notification_on_text">%1$s နှင့် ချိတ်ဆက်ခြင်း</string>
+    <string name="password_not_set">သတ်မှတ်မထားပါ။ မိုဘိုင်းဖုန်းဖွင့်ရန် တစ်ခုကို သတ်မှတ်ပါ။</string>
+    <string name="password_set">သတ်မှတ်ရန်</string>
+    <string name="password_text">အနည်းဆုံး အက္ခရာ %1$d ကို သုံးပါ။ ဤစကားဝှက်နှင့် လိပ်စာဖြင့် မည်သည့်သူမဆို ဤကွန်ပျူတာကို သုံးနိုင်သည်။</string>
+    <string name="password_title">မိုဘိုင်းသုံးရန် စကားဝှက်</string>
+    <string name="password_yours">မိုဘိုင်းသုံးခွင့်ပြုမှုအတွက် သင်ပြင်ဆင်သည့်အရာ</string>
+    <string name="status_connected">တစ်ယောက်ယောက်ကို ယခုချိတ်ဆက်ထားသည်။</string>
+    <string name="status_failed">ဖွင့်၍ မရပါ။ နောက်တစ်ပေါက်စမ်းကြည့်ပါ။</string>
+    <string name="status_listening">ဖွင့်ပါ။ ချိတ်ဆက်မှုကို စောင့်နေသည်။</string>
+    <string name="status_off">အခြားကွန်ပျူတာများ ချိတ်ဆက်၍မရပါ။</string>
+    <string name="status_starting">ဖွင့်နေသည်…</string>
+    <string name="switch_title">အဝေးထိန်း ဒက်စ်တော့</string>
+</resources>

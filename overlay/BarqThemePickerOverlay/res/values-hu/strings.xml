@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_close_overlay_action">vissza</string>
+    <string name="accessibility_close_overlay_box_description">vissza</string>
+    <string name="clock_default_name">Alapértelmezett</string>
+    <string name="dest_title">rendeltetési hely címe</string>
+    <string name="manage_windows_icon_text">Ablak megnyitása %1$d</string>
+    <string name="mtrl_button_collapsed_content_description">Összecsukva</string>
+    <string name="mtrl_button_expanded_content_description">Kibontva</string>
+    <string name="mtrl_button_overflow_icon_content_description">További elemeket tartalmazó menü</string>
+    <string name="nav_rail_collapsed_a11y_label">Összecsukva</string>
+    <string name="nav_rail_expanded_a11y_label">Kibontva</string>
+</resources>

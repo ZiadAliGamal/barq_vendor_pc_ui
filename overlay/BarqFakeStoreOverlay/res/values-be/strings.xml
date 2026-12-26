@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_install_allow_to_install_third_app">Дазволіць \"microG Companion\" ўсталёўваць праграмы, загружаныя з \"%1$s\"</string>
+    <string name="app_install_needs_permissions_title">Усталёўшчык праграмы</string>
+    <string name="app_install_not_remind_again">Трымаеце гэты выбар і больш не пытай</string>
+    <string name="app_install_permission_allowed">Дазволіць</string>
+    <string name="app_install_refuse_permission_remind">Калі вы зменшыце яго, ўстаноўка прыкладання будзе няўдалай.</string>
+    <string name="app_install_refuse_permission_remind_sub">Вы можаце змяніць дазвол на статус-кво ў любы час у наладах \"microG Service\".</string>
+    <string name="billing_permission_desc">Дазваляе карыстальніку купляць тавары праз Google Play знутры гэтай праграмы.</string>
+    <string name="billing_permission_label">Сэрвіс білінгу Google Play</string>
+    <string name="download_notification_attachment_file">Дадатковыя файлы для %s</string>
+    <string name="download_notification_tips">Ідзе спампоўванне</string>
+    <string name="error_retry">Паўтарыць спробу</string>
+    <string name="installer_dependency_noun">Неабходныя кампаненты для %s</string>
+    <string name="installer_notification_channel_description">Паказвае прагрэс ўстаноўкі праграм і кампанентаў, поспехі і паведамленні пра няўдачы.</string>
+    <string name="installer_notification_channel_name">Праграма і ўстаноўка кампанентаў</string>
+    <string name="installer_notification_progress_commiting">Ўстаноўка \"%s\"</string>
+    <string name="installer_notification_progress_complete">Усталявана \"%s\"</string>
+    <string name="installer_notification_progress_downloading">Загрузка \"%s\"</string>
+    <string name="installer_notification_progress_failed">Не ўдалося ўсталяваць \"%s\"</string>
+    <string name="installer_notification_progress_splitinstall_click_install">Націсніце, каб усталяваць кампаненты, неабходныя для %s</string>
+    <string name="installer_notification_progress_splitinstall_commiting">Ўстаноўка неабходных кампанентаў для %s</string>
+    <string name="installer_notification_progress_splitinstall_downloading">Загрузка неабходных кампанентаў для %s</string>
+    <string name="menu_game_managed">Кіраванне ўліковымі запісамі</string>
+    <string name="vending_activity_name">Праца крамы праграм</string>
+    <string name="vending_overview_enterprise_no_apps_available">Няма праграм, даступных адміністратарам.</string>
+    <string name="vending_overview_enterprise_no_apps_available_wait">Гэта можа заняць некалькі гадзін пасля налады працоўнага профілю, перш чым праграмы будуць гатовыя да загрузкі.</string>
+    <string name="vending_overview_enterprise_row_mandatory">Патрабуецца ўстаноўка</string>
+    <string name="vending_overview_enterprise_row_mandatory_hint">Ваш адміністратар патрабуе, каб гэтыя праграмы былі ўсталяваны ў вашым кіраваным профілі.</string>
+    <string name="vending_overview_enterprise_row_mandatory_missing_hint">У вашай прыладзе адсутнічаюць абавязковыя праграмы, выбраныя адміністратарам.</string>
+    <string name="vending_overview_enterprise_row_offered">Даступныя праграмы</string>
+    <string name="vending_overview_enterprise_row_offered_hint">Гэта ўсе праграмы, даступныя вашым прадпрыемствам.</string>
+    <string name="vending_overview_row_action_install">Усталяваць</string>
+    <string name="vending_overview_row_action_uninstall">Выдаліць</string>
+    <string name="vending_overview_row_action_update">Абнавіць</string>
+    <string name="vending_overview_row_installed">Усталяваныя праграмы</string>
+    <string name="vending_overview_row_update_available">Даступна абнаўленне</string>
+</resources>

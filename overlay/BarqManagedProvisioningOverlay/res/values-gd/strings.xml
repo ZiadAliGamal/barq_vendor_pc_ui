@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_mode_done">Deiseil</string>
+    <string name="abc_menu_space_shortcut_label">spàs</string>
+    <string name="abc_searchview_description_search">Lorg</string>
+    <string name="bottomsheet_state_collapsed">Lùghdaichte</string>
+    <string name="bottomsheet_state_expanded">Fàgadh</string>
+    <string name="collapsed">Lùghdaichte</string>
+    <string name="expanded">Fàgadh</string>
+    <string name="m3_loading_indicator_content_description">’Ga luchdadh</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Chaidh an chuid eile a dhearbhadh</string>
+    <string name="password_toggle_content_description">Seall am facal-faire</string>
+    <string name="sud_accessibility_button_label">So-ruigsinneachd</string>
+    <string name="sud_back_button_label">Air ais</string>
+    <string name="sud_lottie_animation_view_accessibility_action_pause">Cuir ’na stad</string>
+    <string name="sud_lottie_animation_view_accessibility_action_resume">Lean air</string>
+    <string name="sud_lottie_animation_view_accessibility_description">Beochan</string>
+</resources>

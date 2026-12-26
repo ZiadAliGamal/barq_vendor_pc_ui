@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_bignum_description">큰 숫자의 아날로그 다이얼</string>
+    <string name="clock_bignum_name">큰 숫자</string>
+    <string name="clock_calligraphy_description">세리프자리</string>
+    <string name="clock_calligraphy_name">캘리그래피</string>
+    <string name="clock_growth_description">스텐슬 컷으로 키 큰 숫자</string>
+    <string name="clock_growth_name">스텐슬 스타일</string>
+    <string name="clock_inflate_description">둥근 점자</string>
+    <string name="clock_inflate_name">풍선 스타일</string>
+    <string name="clock_metro_description">횡단선으로 그려진 숫자</string>
+    <string name="clock_metro_name">대중교통</string>
+    <string name="clock_numoverlap_description">두 가지 색상으로 크게 겹치는 숫자</string>
+    <string name="clock_numoverlap_name">오버클립</string>
+    <string name="clock_weather_description">날짜와 날씨 시간</string>
+    <string name="clock_weather_name">날씨</string>
+</resources>

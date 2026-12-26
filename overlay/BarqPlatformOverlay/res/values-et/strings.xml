@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="charging_control_notification_cancel_once">Tühista</string>
+    <string name="charging_control_notification_channel">Laadimisjuhtimine</string>
+    <string name="charging_control_notification_content_limit">Aku laetakse %1$d%%-le</string>
+    <string name="charging_control_notification_content_limit_reached">Aku laetakse %1$d%%-le</string>
+    <string name="charging_control_notification_content_target">Aku laetakse täielikult aadressil %1$s</string>
+    <string name="charging_control_notification_content_target_reached">Aku on laetud</string>
+    <string name="charging_control_notification_title">Laadimisjuhtimine</string>
+    <string name="charging_speed">Laadimiskiirus</string>
+    <string name="charging_speed_fast">Kiire</string>
+    <string name="charging_speed_slow">Aeglane</string>
+    <string name="charging_speed_super_fast">Super kiire</string>
+    <string name="keyhandler_name_apps">Rakendused</string>
+    <string name="keyhandler_name_input">Sisend</string>
+    <string name="keyhandler_name_settings">Seaded</string>
+</resources>

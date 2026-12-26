@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="close_sheet">Tett ark</string>
+    <string name="default_error_message">Ugyldig inngang</string>
+    <string name="default_popup_window_title">Oppgraderingsvindauget</string>
+    <string name="in_progress">Pågår</string>
+    <string name="indeterminate">Justert kontrollert</string>
+    <string name="m3c_bottom_sheet_collapse_description">Kollektande botnark</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Fjern ark</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Dra-handtak</string>
+    <string name="m3c_bottom_sheet_expand_description">Utvid ark</string>
+    <string name="m3c_bottom_sheet_pane_title">Botn ark</string>
+    <string name="m3c_floating_toolbar_collapse">Kollaps verktøylinje</string>
+    <string name="m3c_floating_toolbar_expand">Utvid verktøylinje</string>
+    <string name="not_selected">Ikkje valt</string>
+    <string name="selected">Valt</string>
+    <string name="state_empty">Tomt</string>
+    <string name="state_off">Av</string>
+    <string name="state_on">På</string>
+    <string name="switch_role">Byt</string>
+    <string name="template_percent">%1$d prosent.</string>
+    <string name="tooltip_description">Verktøytips</string>
+    <string name="tooltip_label">Vis verktøy</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="done_google_apps_missing">未添加 Google 应用程序。请在初次启动时或在系统更新中添加此应用程序。</string>
+    <string name="downloading_google_apps_title">正在下载 Google 应用…</string>
+    <string name="error_google_apps_missing">此版本的 Google 应用程序尚未可用。请关闭 Google 应用程序，并在首次启动后添加。</string>
+    <string name="error_google_apps_offline">无法取得 Google 应用程序。连接网络，或关闭 Google 应用程序。</string>
+    <string name="google_apps_failed_body">检查网络连接并重新按下安装，或无 Google 应用程序安装。</string>
+    <string name="google_apps_failed_room">内存不足，无法下载。无需安装 Google 应用程序，请在首次启动后添加。</string>
+    <string name="google_apps_failed_skip">不使用此功能安装</string>
+    <string name="google_apps_failed_title">Google 应用程序未下载</string>
+    <string name="google_apps_hint_download">初次启动时，播放存储和 Google 应用已准备就绪。这些应用将在安装期间下载。</string>
+    <string name="google_apps_hint_stick">首次启动时，播放存储和 Google 应用即可。它们会从 USB 驱动器中复制。</string>
+    <string name="google_apps_switch">包含 Google 应用</string>
+    <string name="google_apps_title">Google 应用</string>
+    <string name="stage_addon">Google 应用</string>
+    <string name="step_addon">正在添加 Google 应用</string>
+    <string name="summary_google_apps">Google 应用</string>
+    <string name="summary_google_apps_download">包含在安装时已下载</string>
+    <string name="summary_google_apps_stick">已包含，已从 USB 驱动器中复制</string>
+</resources>

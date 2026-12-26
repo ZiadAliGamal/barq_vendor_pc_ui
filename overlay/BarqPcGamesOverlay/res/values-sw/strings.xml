@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Maelezo ya programu</string>
+    <string name="action_key_mapper">Kiashiria cha kibodi kwa ajili ya michezo</string>
+    <string name="action_play">Cheza</string>
+    <string name="action_uninstall">Ondoa</string>
+    <string name="app_name">Michezo</string>
+    <string name="cannot_open">%1$s haikuweza kufunguliwa.</string>
+    <string name="channel_notices">Imehifadhiwa rekodi</string>
+    <string name="channel_recording">Rekodi ya nyakati za mwisho inaendesha</string>
+    <string name="empty_library">Hakuna michezo bado. Michezo unayoweka kutoka kwenye Duka la Play au kwenye chombo cha Linux inaonyesha hapa.</string>
+    <string name="empty_search">Hakuna mechi za mchezo \"%1$s.\"</string>
+    <string name="hint_options">Chaguo</string>
+    <string name="hint_search">Tafuta</string>
+    <string name="length_minutes">Dak %1$d</string>
+    <string name="length_seconds">Sekunde %1$d</string>
+    <string name="replay_chip_off">Rekodi ya nyakati za mwisho</string>
+    <string name="replay_chip_on">Rekodi ya nyakati za mwisho</string>
+    <string name="replay_failed">Replay imesimamishwa. Washa tena ili uendelee kurekodi.</string>
+    <string name="replay_length">Kipindi</string>
+    <string name="replay_length_capped">Kumbukumbu ya bure kwenye azimio hili inaruhusu hadi %1$s, kwa hivyo usawazishaji unaendelea %1$s.</string>
+    <string name="replay_length_custom">Urefu mwingine (1:30 au 1,5)</string>
+    <string name="replay_length_min">Kipindi cha mpito ni sekunde %1$d.</string>
+    <string name="replay_length_wrong">Panga dakika na sekunde, kama vile 1:30, au dakika, kama 1,5.</string>
+    <string name="replay_max_length">Katika azimio hili, marekebisho yanaweza kuendelea hadi %1$s.</string>
+    <string name="replay_no_encoder">Replay inahitaji encoder ya video ya kadi ya graphics, ambayo PC hii haina au imezima.</string>
+    <string name="replay_recording_text">Weka %1$s ya mwisho.</string>
+    <string name="replay_recording_title">Rekodi ya nyakati za mwisho inapatikana</string>
+    <string name="replay_resolution">Ubora</string>
+    <string name="replay_restarted">Hatua ya kwanza inaanza na mipangilio mipya.</string>
+    <string name="replay_save">Hifadhi rekodi</string>
+    <string name="replay_save_failed">Kichupo hakikuweza kuokolewa. Jaribu tena.</string>
+    <string name="replay_saved">Replay imehifadhiwa kwenye filamu/Replays.</string>
+    <string name="replay_status_off">Rekodi ya nyakati za mwisho imeondolewa.</string>
+    <string name="replay_status_recording">Replay imewashwa. Ihifadhi kutoka hapa au kwenye arifa yake.</string>
+    <string name="replay_summary">Weka dakika za mwisho za skrini na sauti, tayari kuhifadhi kwenye Filamu/Replays.</string>
+    <string name="replay_title">Rekodi ya nyakati za mwisho</string>
+    <string name="replay_turn_off">Zima</string>
+    <string name="replay_turn_on">Washa</string>
+    <string name="resolution_screen">Skrini</string>
+    <string name="search_hint">Jina la mchezo</string>
+    <string name="shelf_android">Michezo ya Android</string>
+    <string name="shelf_linux">Michezo ya Linux</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">رسائی کے حقوق</string>
+    <string name="action_back">پیچھے</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="action_copy">کاپی کریں</string>
+    <string name="action_disconnect">منقطع کریں</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="app_name">ریموٹ ڈیسک ٹاپ</string>
+    <string name="channel_connected">ریموٹ ڈیسک ٹاپ کنکشنز</string>
+    <string name="channel_listening">ریموٹ ڈیسک ٹاپ آن ہے</string>
+    <string name="client_unknown">نامعلوم پتہ</string>
+    <string name="client_user">%1$s کے بطور</string>
+    <string name="clients_none">کوئی بھی منسلک نہیں ہے۔</string>
+    <string name="clients_title">ابھی منسلک ہے</string>
+    <string name="connect_no_network">یہ کمپیوٹر کسی نیٹ ورک سے منسلک نہیں ہے۔</string>
+    <string name="connect_text">دوسرے کمپیوٹر پر ریموٹ ڈیسک ٹاپ ایپ میں، ان میں سے ایک پتے، پھر صارف اور ذیل میں پاس ورڈ ٹائپ کریں۔</string>
+    <string name="connect_title">منسلک کرنے کا طریقہ</string>
+    <string name="label_address">پتہ</string>
+    <string name="label_password">پاس ورڈ</string>
+    <string name="label_password_again">دوبارہ پاس ورڈ</string>
+    <string name="label_port">پورٹ</string>
+    <string name="label_user">صارف</string>
+    <string name="notification_connected">کوئی اس کمپیوٹر کو دور سے استعمال کر رہا ہے</string>
+    <string name="notification_no_network">ایک نیٹ ورک کا انتظار ہے</string>
+    <string name="notification_on">ریموٹ ڈیسک ٹاپ آن ہے</string>
+    <string name="notification_on_text">%1$s سے مربوط کریں</string>
+    <string name="password_not_set">سیٹ نہیں کیا گیا۔ ریموٹ ڈیسک ٹاپ کو آن کرنے کے لیے ایک سیٹ کریں۔</string>
+    <string name="password_set">سیٹ کریں</string>
+    <string name="password_text">کم از کم %1$d حروف استعمال کریں۔ اس پاس ورڈ اور پتہ والا کوئی بھی اس کمپیوٹر کا استعمال کر سکتا ہے۔</string>
+    <string name="password_title">ریموٹ رسائی کے لیے پاس ورڈ</string>
+    <string name="password_yours">جسے آپ نے ریموٹ رسائی کے لیے سیٹ کیا ہے</string>
+    <string name="status_connected">ابھی کوئی منسلک ہے۔</string>
+    <string name="status_failed">آن نہیں ہو سکا۔ کوئی اور بندرگاہ آزمائیں۔</string>
+    <string name="status_listening">آن۔ ایک کنکشن کا انتظار ہے۔</string>
+    <string name="status_off">آف ہے۔ دیگر کمپیوٹرز منسلک نہیں ہو سکتے۔</string>
+    <string name="status_starting">آن ہو رہا ہے…</string>
+    <string name="switch_title">ریموٹ ڈیسک ٹاپ</string>
+</resources>

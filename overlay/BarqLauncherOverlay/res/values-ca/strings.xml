@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_apps_library_accessibility">Accessibilitat</string>
+    <string name="all_apps_library_accessibility_short">Accessibilitat</string>
+    <string name="all_apps_library_audio">Música i àudio</string>
+    <string name="all_apps_library_audio_short">Música</string>
+    <string name="all_apps_library_edit">Edita</string>
+    <string name="all_apps_library_edit_done">Fet</string>
+    <string name="all_apps_library_edit_hint">Mantén premuda una aplicació i deixa-la caure en una altra per fer una carpeta</string>
+    <string name="all_apps_library_folder_hint">Arrossega una aplicació per treure-la de la carpeta</string>
+    <string name="all_apps_library_games">Jocs</string>
+    <string name="all_apps_library_games_short">Jocs</string>
+    <string name="all_apps_library_images">Fotos i imatges</string>
+    <string name="all_apps_library_images_short">Fotos</string>
+    <string name="all_apps_library_linux">Aplicacions per a Linux</string>
+    <string name="all_apps_library_maps">Mapes i navegació</string>
+    <string name="all_apps_library_mode_tiles">Rajoles de configuració ràpida</string>
+    <string name="all_apps_library_news">Notícies i lectura</string>
+    <string name="all_apps_library_news_short">Notícies</string>
+    <string name="all_apps_library_other">Altres</string>
+    <string name="all_apps_library_other_short">Altres</string>
+    <string name="all_apps_library_productivity">Productivitat i finances</string>
+    <string name="all_apps_library_productivity_short">Productivitat</string>
+    <string name="all_apps_library_recent">Afegit recentment</string>
+    <string name="all_apps_library_recent_short">Recents</string>
+    <string name="all_apps_library_social">Xarxes socials i comunicació</string>
+    <string name="all_apps_library_stores">Botigues d\'aplicacions</string>
+    <string name="all_apps_library_stores_short">Botigues d\'aplicacions</string>
+    <string name="all_apps_library_system">Sistema</string>
+    <string name="all_apps_library_system_short">Sistema</string>
+    <string name="all_apps_library_utilities">Utilitats</string>
+    <string name="all_apps_library_utilities_short">Utilitats</string>
+    <string name="all_apps_library_video">Pel·lícules i vídeos</string>
+    <string name="all_apps_library_video_short">Vídeo</string>
+    <string name="all_apps_search_files">Fitxers</string>
+    <string name="all_apps_search_settings">Configuració</string>
+    <string name="desktop_arrange_label">Ordena per nom</string>
+    <string name="desktop_change_wallpaper_label">Canvia el fons de pantalla</string>
+    <string name="desktop_empty_trash_label">Buida la paperera</string>
+    <string name="desktop_files_cut_label">Retalla</string>
+    <string name="desktop_files_no_app">No hi ha aplicació que obri aquest fitxer.</string>
+    <string name="desktop_files_open_with_label">Obre amb</string>
+    <string name="desktop_files_show_in_files_label">Mostra en fitxers</string>
+    <string name="desktop_grid_automatic">Automàtic</string>
+    <string name="desktop_grid_columns_title">Columnes d\'icones a l\'escriptori</string>
+    <string name="desktop_grid_rows_title">Files d\'icones a l\'escriptori</string>
+    <string name="desktop_icon_size_large">Gran</string>
+    <string name="desktop_icon_size_medium">Normal</string>
+    <string name="desktop_icon_size_small">Petit</string>
+    <string name="desktop_icon_size_title">Mida de la icona de l\'escriptori</string>
+    <string name="desktop_paste_failed">No s\'han pogut enganxar alguns elements. Torna-ho a provar.</string>
+    <string name="desktop_paste_label">Enganxa</string>
+    <string name="drawer_default_view_title">Obre el calaix de l\'aplicació</string>
+    <string name="handoff_suggestion_label">%1$s a %2$s</string>
+    <string name="icon_edit_change_icon">Canvia la icona</string>
+    <string name="icon_edit_image_failed">No s\'ha pogut utilitzar aquesta imatge.</string>
+    <string name="icon_edit_label">Edita</string>
+    <string name="icon_edit_name_hint">Nom</string>
+    <string name="icon_edit_pack_empty">No s\'han trobat icones.</string>
+    <string name="icon_edit_pack_search">Cerca les icones</string>
+    <string name="icon_edit_pick_title">Tria una icona</string>
+    <string name="icon_edit_reset">Restableix</string>
+    <string name="icon_edit_save">Desa</string>
+    <string name="icon_edit_source_app">Icona de l\'aplicació</string>
+    <string name="icon_edit_source_gallery">Galeria o fitxers</string>
+    <string name="icon_edit_title">Edita l\'aplicació</string>
+    <string name="icon_pack_system_default">Valor predeterminat del sistema</string>
+    <string name="icon_pack_title">Pack d\'icones</string>
+    <string name="manage_windows_icon_text">Obre la finestra %1$d</string>
+    <string name="minimize_app_taskbar">Minimitza</string>
+    <string name="move_to_new_desk_taskbar">Mou-te a l\'escriptori nou</string>
+    <string name="mtrl_button_overflow_icon_content_description">Menú de desbordament</string>
+    <string name="open_in_new_desk_taskbar">Obre en un escriptori nou</string>
+    <string name="overview_desk_drop_label">Escriptori virtual %1$d</string>
+    <string name="pc_bar_menu_settings">Configuració de la barra de tasques</string>
+    <string name="pc_bar_menu_task_manager">Gestor de tasques</string>
+    <string name="pc_hide_bar">Amaga la barra de tasques</string>
+    <string name="pc_phone_hub_away">Barq Connect: el telèfon no està connectat</string>
+    <string name="pc_phone_hub_battery">Barq Connect: telèfon a %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: telèfon connectat</string>
+    <string name="pc_show_bar">Manté la barra de tasques mostrada</string>
+    <string name="remove_from_desktop_label">Suprimeix de l\'escriptori</string>
+    <string name="send_to_desktop_label">Envia a l\'escriptori</string>
+    <string-array name="drawer_default_view_entries">
+        <item>L\'últim utilitzat</item>
+        <item>Categories</item>
+        <item>Rajoles de configuració ràpida</item>
+        <item>A–Z</item>
+    </string-array>
+</resources>

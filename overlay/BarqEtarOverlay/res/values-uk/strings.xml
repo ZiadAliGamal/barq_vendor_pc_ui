@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cal_export_calendar_summary">Експортувати всі події з календаря в файл .ics</string>
+    <string name="color_picker_default_title">Вибрати колір</string>
+    <string name="color_swatch_description">Колір: %1$d</string>
+    <string name="color_swatch_description_selected">Колір %1$d вибрано</string>
+    <string name="custom_reminder_label">Власний…</string>
+    <string name="custom_reminder_title">Установити час нагадування</string>
+    <string name="event_status_canceled">Скасовано</string>
+    <string name="event_status_confirmed">Підтверджено</string>
+    <string name="event_status_label">Статус</string>
+    <string name="event_status_none">Немає статусу</string>
+    <string name="event_status_tentative">Під питанням</string>
+    <string name="month_widget_description">Показувати поточний місяць за допомогою індикаторів подій</string>
+    <string name="month_widget_label">Переглянути місяць календаря</string>
+    <string name="mtrl_button_collapsed_content_description">Згорнуто</string>
+    <string name="mtrl_button_expanded_content_description">Розгорнуто</string>
+    <string name="mtrl_button_overflow_icon_content_description">Додаткове меню</string>
+    <string name="nav_rail_collapsed_a11y_label">Згорнуто</string>
+    <string name="nav_rail_expanded_a11y_label">Розгорнуто</string>
+    <string name="preferences_view_switch_buttons">Переглянути кнопки на панелі інструментів</string>
+    <string name="preferences_view_switch_buttons_summary">Перемикатися між днем, тижнем і місяцем в один дотик (місяці скорочено в назві)</string>
+    <string name="reminder_after">%1$s після</string>
+    <string name="reminder_alarm">Будильник</string>
+    <string name="reminder_before">%1$s раніше</string>
+    <string name="reminder_email">Електронна пошта</string>
+    <string name="reminder_email_suffix">як електронна пошта</string>
+    <string name="reminder_notification">Сповіщення</string>
+    <string name="reminder_unit_days">Дні</string>
+    <string name="reminder_unit_hours">год</string>
+    <string name="reminder_unit_minutes">Хвилини</string>
+    <string name="reminder_unit_weeks">тижн</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Календар потребує належного читання й запису дозволів. Повторіть спробу.</string>
+    <string name="week_widget_description">Відображає поточний тиждень з часом і деталями події</string>
+    <string name="week_widget_label">Переглянути тиждень календаря</string>
+    <string name="widget_configure_description">Виберіть календарі, події яких мають відображатися в цьому віджеті:</string>
+    <string name="widget_configure_title">Календарі віджетів</string>
+    <string name="widget_event_overflow">і ще %d</string>
+</resources>

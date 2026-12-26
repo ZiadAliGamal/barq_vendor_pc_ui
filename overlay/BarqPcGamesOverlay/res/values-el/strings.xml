@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_info">Πληροφορίες εφαρμογής</string>
+    <string name="action_key_mapper">Χαρτογράφηση πληκτρολογίου για παιχνίδια</string>
+    <string name="action_play">Αναπαραγωγή</string>
+    <string name="action_uninstall">Απεγκατάσταση</string>
+    <string name="app_name">Παιχνίδια</string>
+    <string name="cannot_open">Δεν ήταν δυνατό το άνοιγμα του %1$s.</string>
+    <string name="channel_notices">Αποθηκευμένες εγγραφές</string>
+    <string name="channel_recording">Η εγγραφή των τελευταίων στιγμών εκτελείται</string>
+    <string name="empty_library">Δεν υπάρχουν ακόμα παιχνίδια. Τα παιχνίδια που εγκαθιστάτε από το Play Store ή σε ένα κοντέινερ Linux εμφανίζονται εδώ.</string>
+    <string name="empty_search">Κανένα παιχνίδι δεν ταιριάζει με το \"%1$s.\"</string>
+    <string name="hint_options">Επιλογές</string>
+    <string name="hint_search">Αναζήτηση</string>
+    <string name="length_minutes">%1$d λεπτά</string>
+    <string name="length_seconds">%1$d δευτερόλεπτα</string>
+    <string name="replay_chip_off">Εγγραφή των τελευταίων στιγμών</string>
+    <string name="replay_chip_on">Ηχογράφηση των τελευταίων στιγμών</string>
+    <string name="replay_failed">Η αναπαραγωγή σταμάτησε. Ενεργοποιήστε ξανά για να συνεχίσετε την εγγραφή.</string>
+    <string name="replay_length">Διάρκεια</string>
+    <string name="replay_length_capped">Η μνήμη ελεύθερη σε αυτή την ανάλυση επιτρέπει έως %1$s, οπότε η επανάληψη παραμένει %1$s.</string>
+    <string name="replay_length_custom">Άλλο μήκος (1:30 ή 1,5)</string>
+    <string name="replay_length_min">Η συντομότερη επανάληψη είναι %1$d δευτερόλεπτα.</string>
+    <string name="replay_length_wrong">Πληκτρολογήστε λεπτά και δευτερόλεπτα, όπως 1:30 ή λεπτά, περίπου 1,5.</string>
+    <string name="replay_max_length">Σε αυτή την ανάλυση, η επανάληψη μπορεί να συνεχιστεί έως %1$s.</string>
+    <string name="replay_no_encoder">Η αναπαραγωγή χρειάζεται τον κωδικοποιητή βίντεο της κάρτας γραφικών, τον οποίο δεν έχει ή δεν έχει απενεργοποιηθεί.</string>
+    <string name="replay_recording_text">Κρατώντας το τελευταίο %1$s.</string>
+    <string name="replay_recording_title">Η εγγραφή των τελευταίων στιγμών είναι ενεργή</string>
+    <string name="replay_resolution">Ανάλυση</string>
+    <string name="replay_restarted">Η επανάληψη ξεκίνησε με τις νέες ρυθμίσεις.</string>
+    <string name="replay_save">Αποθήκευση εγγραφής</string>
+    <string name="replay_save_failed">Η επανάληψη δεν ήταν δυνατή. Δοκιμάστε ξανά.</string>
+    <string name="replay_saved">Η αναπαραγωγή αποθηκεύτηκε στις Κινηματογράφους/Replay.</string>
+    <string name="replay_status_off">Η εγγραφή των τελευταίων στιγμών είναι απενεργοποιημένη.</string>
+    <string name="replay_status_recording">Η αναπαραγωγή είναι ενεργή. Αποθηκεύστε την από εδώ ή από την ειδοποιησή της.</string>
+    <string name="replay_summary">Κρατάει τις τελευταίες στιγμές της οθόνης και του ήχου, έτοιμες να αποθηκεύσουν στις Κινηματογράφους/Replay.</string>
+    <string name="replay_title">Καταγραφή των τελευταίων στιγμών</string>
+    <string name="replay_turn_off">Απενεργοποίηση</string>
+    <string name="replay_turn_on">Ενεργοποίηση</string>
+    <string name="resolution_screen">Οθόνη</string>
+    <string name="search_hint">Όνομα παιχνιδιού</string>
+    <string name="shelf_android">Android παιχνίδια</string>
+    <string name="shelf_linux">Παιχνίδια Linux</string>
+</resources>

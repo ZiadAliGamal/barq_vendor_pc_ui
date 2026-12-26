@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">बास</string>
+    <string name="custom_n">कस्टम %1$d</string>
+    <string name="device_line_out">लाइन आउट</string>
+    <string name="devices">डिव्हाइस</string>
+    <string name="multimedia">मल्टीमीडिया</string>
+    <string name="picker_title">संगीत प्रभाव नियंत्रण पॅनेल</string>
+    <string name="remove_custom_preset_warning_message">तुम्हाला नक्की %1$s काढून टाकायचे आहे का?</string>
+    <string name="rename">नाव बदला</string>
+    <string name="snack_bar_not_default">AudioFX हे तुमचे डीफॉल्ट प्रभाव नियंत्रण पॅनेल नाही.</string>
+    <string name="snack_bar_not_default_not_now">आता नको</string>
+    <string name="snack_bar_not_default_set">डीफॉल्ट म्हणून सेट करा</string>
+    <string name="virtualizer">वर्च्युअलायझर</string>
+</resources>

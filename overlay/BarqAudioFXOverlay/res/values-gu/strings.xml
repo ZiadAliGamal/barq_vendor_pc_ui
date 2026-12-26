@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bass">બાસ</string>
+    <string name="custom_n">કસ્ટમ %1$d</string>
+    <string name="device_line_out">લાઇન આઉટ</string>
+    <string name="devices">ડિવાઇસ</string>
+    <string name="multimedia">મલ્ટીમીડિયા</string>
+    <string name="picker_title">મ્યુઝિક ઇફેક્ટ્સ કંટ્રોલ પેનલ</string>
+    <string name="remove_custom_preset_warning_message">શું તમે ખરેખર %1$s દૂર કરવા માંગો છો?</string>
+    <string name="rename">નામ બદલો</string>
+    <string name="snack_bar_not_default">AudioFX એ તમારી ડિફૉલ્ટ ઇફેક્ટ્સ કંટ્રોલ પેનલ નથી.</string>
+    <string name="snack_bar_not_default_not_now">હમણાં નહીં</string>
+    <string name="snack_bar_not_default_set">ડિફૉલ્ટ સેટ કરો</string>
+    <string name="virtualizer">વર્ચ્યુઅલાઇઝર</string>
+</resources>

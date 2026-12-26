@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Utklippstavle</string>
+    <string name="back">Tilbake</string>
+    <string name="clear_all">Fjern alt</string>
+    <string name="copied">Kopiert. Lim den inn med Ctrl+V.</string>
+    <string name="empty_hint">Kopier en tekst eller et bilde, og den vises her.</string>
+    <string name="empty_title">Ingenting er kopiert ennå</string>
+    <string name="history_size">Størrelsen på utklippsloggen</string>
+    <string name="history_size_hint">Eldre elementer fjernes når historien er full.</string>
+    <string name="history_size_items">%1$d elementer</string>
+    <string name="image">Bilde</string>
+    <string name="panel_title">Utklippstavle</string>
+    <string name="remove">Fjern</string>
+    <string name="settings">Innstillinger</string>
+</resources>

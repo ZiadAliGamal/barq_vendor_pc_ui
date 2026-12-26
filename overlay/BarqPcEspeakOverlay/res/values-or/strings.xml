@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_voices">ୱାଇସ ଇନଷ୍ଟଲ୍ କରାଯାଇଛି</string>
+    <string name="current_tts_locale">ଡିଫଲ୍ଟ ଭଏସ</string>
+    <string name="engine_settings">eSpeak TTS ସେଟିଂସ</string>
+    <string name="error_message">සමාවෙන්න, eSpeak ଆରମ୍ଭ କରିବାକୁ ବିଫଳ ହୋଇଛି।</string>
+    <string name="installing_voice_data">ଭଏସ ଡାଟା ଇନଷ୍ଟଲ କରୁଅଛି…</string>
+    <string name="loading">ଧାରଣ କରୁଅଛି, ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ…</string>
+    <string name="sample_text">ଏହା %sରେ ଥିବା ଟେକ୍ସଟର ଗୋଟିଏ નમૂના ଅଟେ</string>
+    <string name="set_default_message">eSpeak ଆପଣଙ୍କ ପୂର୍ବନିର୍ଦ୍ଧାରିତ ଟେକ୍ସଟ-ଟୁ-ସ୍ପେଚ ଇଞ୍ଜିନ ଭାବରେ ସେଟ କରାଯାଇନାହିଁ।</string>
+    <string name="setting_default_pitch">ପିଚ୍‌</string>
+    <string name="setting_default_rate">ସ୍ପିଚ୍‌ ରେଟ୍</string>
+    <string name="tts_settings">ସାଧାରଣ TTS ସେଟିଂସ</string>
+    <string name="tts_settings_label">eSpeak TTS ସେଟିଂସ</string>
+    <string name="voice_data_failed_message">eSpeak ଭଏସ ଡାଟା ଇନଷ୍ଟଲ କରିବାରେ ବିଫଳ ହୋଇଛି। ଦୟାକରି ଆପଣଙ୍କ SD କାର୍ଡ ଯାଞ୍ଚ କରନ୍ତୁ।</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Papurau wal Barq</string>
+    <string name="aurora_ice">Goleuadau\'r gogledd, iâ</string>
+    <string name="aurora_night">Goleuadau\'r gogledd, nos</string>
+    <string name="aurora_sea">Goleuadau\'r gogledd, y môr</string>
+    <string name="bolt_day">Flash o fellten, diwrnod</string>
+    <string name="bolt_night">Flash o fellten, nos</string>
+    <string name="bolt_sky">Flash o fellten, awyr</string>
+    <string name="calm_day">Tawelwch, diwrnod</string>
+    <string name="calm_night">Tawelwch, nos</string>
+    <string name="calm_sky">Tawelwch, awyr</string>
+    <string name="folds_day">Dydd</string>
+    <string name="folds_night">Nos</string>
+    <string name="folds_sea">Y môr</string>
+    <string name="folds_sunrise">Gwawr</string>
+    <string name="glass_day">Gwydr, diwrnod</string>
+    <string name="glass_night">Gwydr, nos</string>
+    <string name="glass_sky">Gwydr, awyr</string>
+    <string name="lines_day">Llinellau cyfuchlin, diwrnod</string>
+    <string name="lines_night">Llinellau cyfuchlin, nos</string>
+    <string name="lines_sky">Llinellau cyfuchlin, awyr</string>
+    <string name="logo_day">Logo, diwrnod</string>
+    <string name="logo_night">Logo, noson</string>
+    <string name="set_1">Mellt</string>
+    <string name="set_2">goleuadau’r gogledd</string>
+    <string name="set_3">Llinellau cyfuchlin</string>
+    <string name="set_4">Deunydd gwydr</string>
+    <string name="set_5">Carreg grisial</string>
+    <string name="set_6">Tawelwch</string>
+    <string name="stone_day">Crystal, diwrnod</string>
+    <string name="stone_night">Crystal, noson</string>
+    <string name="stone_sky">Crystal, awyr</string>
+</resources>

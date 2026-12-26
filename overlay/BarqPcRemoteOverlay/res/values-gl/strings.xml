@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_title">Dereitos de acceso</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_disconnect">Desconectar</string>
+    <string name="action_save">Gardar</string>
+    <string name="app_name">Escritorio remoto</string>
+    <string name="channel_connected">Conexións remotas de escritorio</string>
+    <string name="channel_listening">O escritorio remoto está activado</string>
+    <string name="client_unknown">Enderezo descoñecido</string>
+    <string name="client_user">Como %1$s</string>
+    <string name="clients_none">Ninguén está conectado.</string>
+    <string name="clients_title">Conectado agora</string>
+    <string name="connect_no_network">Este ordenador non está conectado a unha rede.</string>
+    <string name="connect_text">Nunha aplicación de escritorio remoto do outro ordenador, escriba un destes enderezos, a continuación, o usuario e o contrasinal de embaixo.</string>
+    <string name="connect_title">Como conectarse</string>
+    <string name="label_address">Enderezo</string>
+    <string name="label_password">Contrasinal</string>
+    <string name="label_password_again">Contrasinal de novo</string>
+    <string name="label_port">Porto</string>
+    <string name="label_user">Usuario</string>
+    <string name="notification_connected">Alguén está usando este ordenador de forma automática</string>
+    <string name="notification_no_network">Agardando por unha rede</string>
+    <string name="notification_on">O escritorio remoto está activado</string>
+    <string name="notification_on_text">Conectar con %1$s</string>
+    <string name="password_not_set">Non está configurado. Pon un para activar o escritorio remoto.</string>
+    <string name="password_set">Configurar</string>
+    <string name="password_text">Usa polo menos %1$d caracteres. Calquera persoa con este contrasinal e o enderezo poden usar este ordenador.</string>
+    <string name="password_title">Contrasinal para o acceso remoto</string>
+    <string name="password_yours">O único que se pon para o acceso remoto</string>
+    <string name="status_connected">Alguén está conectado agora.</string>
+    <string name="status_failed">Non se puido activar. Proba outro porto.</string>
+    <string name="status_listening">Agardando unha conexión.</string>
+    <string name="status_off">Fóra. Outros ordenadores non poden conectarse.</string>
+    <string name="status_starting">Activando…</string>
+    <string name="switch_title">Escritorio remoto</string>
+</resources>
