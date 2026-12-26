@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="pc_phone_hub_away">Barq Connect: celular desconectado</string>
+    <string name="pc_phone_hub_battery">Barq Connect: celular com %1$d%%</string>
+    <string name="pc_phone_hub_connected">Barq Connect: celular conectado</string>
+    <string name="pc_phone_hub_label">Barq Connect</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Caracteristici Barq OS</string>
+    <string name="update_recovery_description">Actualizează Barq OS Recovery la prima pornire după fiecare actualizare.</string>
+    <string name="update_recovery_setting">Actualizați Barq OS Recovery alături de OS</string>
+    <string name="update_recovery_title">Actualizează Barq OS Recovery</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="anonymous_source_warning">إنّ التطبيقات غير المعروفة تجعل الكمبيوتر وبياناتك الشخصية أكثر عُرضة للهجمات. ويعني تثبيت هذا التطبيق موافقتك على تحمُّل مسؤولية أي ضرر يحدث للكمبيوتر أو فقدان للبيانات قد ينتج عن استخدامه.</string>
+    <string name="install_confirm_question_update_owner_reminder">‏&lt;p&gt;هل تريد تحديث هذا التطبيق من &lt;b&gt;%1$s&lt;/b&gt;؟&lt;/p&gt;&lt;p&gt;يتلقّى هذا التطبيق التحديثات عادةً من &lt;b&gt;%2$s&lt;/b&gt;. من خلال تحديثه مصدر مختلف، قد تتلقّى تحديثات في المستقبل من أي مصدر على الكمبيوتر. قد تتغير وظائف التطبيق.&lt;/p&gt;</string>
+    <string name="install_failed_incompatible">لم يتم تثبيت التطبيق لأنه غير متوافق مع هذا الكمبيوتر. كثير من هذه التطبيقات مخصّص لمعالجات ARM فقط: ابحث عن نسخة x86_64 أو نسخة شاملة (universal).</string>
+    <string name="install_failed_msg">تعذّر تثبيت %1$s على هذا الكمبيوتر.</string>
+    <string name="message_anonymous_source_warning">إنّ التطبيقات غير المعروفة تجعل الكمبيوتر وبياناتك الشخصية أكثر عُرضة للهجمات. ويعني تثبيت هذا التطبيق موافقتك على تحمُّل مسؤولية أي ضرر يحدث للكمبيوتر أو فقدان للبيانات قد ينتج عن استخدامه.</string>
+    <string name="message_external_source_blocked">للحفاظ على أمانك، غير مسموح حاليًا للكمبيوتر بتثبيت تطبيقات غير معروفة من هذا المصدر. ويمكنك تغيير ذلك في الإعدادات.</string>
+    <string name="message_update_owner_change">‏يتلقّى هذا التطبيق التحديثات عادةً من &lt;b&gt;%1$s&lt;/b&gt;. فإذا استخدمت مصدرًا آخر لتحديثه، قد يتلقّى تحديثات في المستقبل من أي مصدر على الكمبيوتر. وقد تتغير وظائف التطبيق.</string>
+    <string name="untrusted_external_source_warning">لأغراض الأمان، غير مسموح حاليًا للكمبيوتر بتثبيت تطبيقات غير معروفة من هذا المصدر. يمكنك تغيير ذلك في \"الإعدادات\".</string>
+</resources>

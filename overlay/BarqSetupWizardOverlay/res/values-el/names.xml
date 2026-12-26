@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Χαρακτηριστικά Barq OS</string>
+    <string name="update_recovery_description">Ενημέρωση της Barq OS Recovery στην πρώτη εκκίνηση μετά από κάθε ενημέρωση.</string>
+    <string name="update_recovery_setting">Ενημέρωση Barq OS Recovery παράλληλα με το λειτουργικό σύστημα</string>
+    <string name="update_recovery_title">Ενημέρωση Barq OS Recovery</string>
+</resources>

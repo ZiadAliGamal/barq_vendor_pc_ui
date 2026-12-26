@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqVpnDialogsOverlay",
+    product_specific: true,
+}

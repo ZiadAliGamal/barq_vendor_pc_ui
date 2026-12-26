@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">רמת ה־API של Barq OS</string>
+    <string name="lineage_updates">עדכוני Barq OS</string>
+    <string name="lineage_version">גרסת Barq OS</string>
+    <string name="lineageos_system_label">מערכת Barq OS</string>
+    <string name="permdesc_useHardwareFramework">אפשר ליישומים גישה לתשתית החומרה של Barq OS.</string>
+    <string name="permdesc_writeSettings">מאפשר ליישום לשנות את הגדרות מערכת Barq OS.</string>
+</resources>

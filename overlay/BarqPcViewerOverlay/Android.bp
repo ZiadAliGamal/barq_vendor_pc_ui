@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcViewerOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the system has no Arabic for. -->
+<resources>
+    <string name="charging_control_notification_cancel_once">إلغاء</string>
+    <string name="charging_control_notification_channel">التحكم في الشحن</string>
+    <string name="charging_control_notification_content_limit">سيتم شحن البطارية حتى %1$d%%</string>
+    <string name="charging_control_notification_content_limit_reached">تم شحن البطارية حتى %1$d%%</string>
+    <string name="charging_control_notification_content_target">سيكتمل شحن البطارية في %1$s</string>
+    <string name="charging_control_notification_content_target_reached">تم شحن البطارية</string>
+    <string name="charging_control_notification_title">التحكم في الشحن</string>
+    <string name="charging_speed">سرعة الشحن</string>
+    <string name="charging_speed_fast">سريع</string>
+    <string name="charging_speed_slow">بطيء</string>
+    <string name="charging_speed_super_fast">سريع جدًا</string>
+    <string name="keyhandler_name_apps">التطبيقات</string>
+    <string name="keyhandler_name_input">الإدخال</string>
+    <string name="keyhandler_name_settings">الإعدادات</string>
+    <string name="keyhandler_name_tv">التلفاز</string>
+</resources>

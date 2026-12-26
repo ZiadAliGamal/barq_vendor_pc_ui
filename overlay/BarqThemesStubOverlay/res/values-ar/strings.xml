@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What ThemesStub has no Arabic for. -->
+<resources>
+    <string name="bue_color_name">خزامى</string>
+    <string name="fruit1_color_name">لوحة ألوان من الأصفر والأحمر</string>
+    <string name="fruit2_color_name">لوحة ألوان من الأخضر والبرتقالي</string>
+    <string name="fruit3_color_name">لوحة ألوان من الأزرق والأخضر</string>
+    <string name="fruit4_color_name">لوحة ألوان من البنفسجي الفاتح والأزرق</string>
+    <string name="fruit5_color_name">لوحة ألوان من الوردي والنيلي</string>
+    <string name="indigo_color_name">نيلي</string>
+    <string name="iris_color_name">سوسني</string>
+    <string name="jade_color_name">يشم</string>
+    <string name="lemongrass_color_name">عشب الليمون</string>
+    <string name="moonstone_color_name">حجر القمر</string>
+    <string name="obsidian_color_name">سبج</string>
+    <string name="peony_color_name">فاوانيا</string>
+    <string name="porcelain_color_name">خزفي</string>
+    <string name="red_color_name">توتي</string>
+    <string name="wht_color_name">ضبابي</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Lefel API Barq OS</string>
+    <string name="lineage_updates">Diweddariadau Barq OS</string>
+    <string name="lineage_version">Fersiwn Barq OS</string>
+    <string name="lineageos_system_label">System Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Mae\'n caniatáu i ap gyrchu fframwaith caledwedd Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Mae\'n caniatáu i ap addasu gosodiadau system ddiogel Barq OS. Dim i\'w ddefnyddio gan apiau arferol.</string>
+    <string name="permdesc_writeSettings">Mae\'n caniatáu i ap addasu gosodiadau system Barq OS.</string>
+    <string name="permlab_writeSecureSettings">addasu gosodiadau system ddiogel Barq OS</string>
+    <string name="permlab_writeSettings">addasu gosodiadau system Barq OS</string>
+</resources>

@@ -1,0 +1,5 @@
+
+    <!-- Barq OS: Arabic in Google Sans, drawn to go with the system's Latin letters. -->
+    <family customizationType="new-locale-family" operation="replace" lang="und-Arab">
+        <font weight="400" style="normal" supportedAxes="wght">GoogleSans-Regular.ttf</font>
+    </family>

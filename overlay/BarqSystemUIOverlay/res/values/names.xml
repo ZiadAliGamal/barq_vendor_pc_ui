@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="phone_hub_connecting">Connecting to Barq Connect…</string>
+    <string name="phone_hub_disconnected_hint">Open Barq Connect on your phone, on the same network as this computer.</string>
+    <string name="phone_hub_install_text">Install Barq Connect on your phone and open it on the same network.</string>
+    <string name="phone_hub_qr_description">QR code to install Barq Connect on your phone</string>
+</resources>

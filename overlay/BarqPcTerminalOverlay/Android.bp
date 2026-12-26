@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcTerminalOverlay",
+    product_specific: true,
+}

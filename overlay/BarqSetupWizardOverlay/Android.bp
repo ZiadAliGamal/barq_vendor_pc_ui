@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqSetupWizardOverlay",
+    product_specific: true,
+}

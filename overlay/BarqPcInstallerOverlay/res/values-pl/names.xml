@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="app_name">Zainstaluj Barq OS</string>
+    <string name="bar_new">Barq OS</string>
+    <string name="boot_kernel_options_body">Opcje są stosowane przy każdym uruchomieniu Barq OS i zachowywane podczas aktualizacji. Zmiany zaczną obowiązywać przy następnym uruchomieniu.</string>
+    <string name="boot_remove_title">Usunąć ten system Barq OS?</string>
+    <string name="disk_empty_body">Zostanie utworzona partycja rozruchowa oraz partycja dla Barq OS.</string>
+    <string name="done_title">Barq OS jest zainstalowany</string>
+    <string name="error_bad_package">Ten plik jest uszkodzony lub nie jest aktualizacją Barq OS. Pobierz go ponownie.</string>
+    <string name="error_efi_failed">System Barq OS został skopiowany, ale nie utworzono pozycji rozruchu. Wybierz Barq OS w menu rozruchowym komputera.</string>
+    <string name="error_fs_unsupported">Systemu Barq OS nie można zainstalować na partycji tego typu. Wybierz inną.</string>
+    <string name="error_lvm">Barq OS nie może odczytać woluminów LVM. Wybierz inną partycję.</string>
+    <string name="error_no_boot_room">Na tym dysku nie ma wolnego miejsca przed pierwszą partycją, potrzebnego do uruchomienia systemu Barq OS. Zostaw tam 1 MB wolnego miejsca lub wybierz inny dysk.</string>
+    <string name="error_no_esp">Ten dysk nie ma partycji rozruchowej. Utwórz ją, aby uruchomić Barq OS.</string>
+    <string name="error_no_menu">Ten komputer nie ma menu rozruchowego Barq OS.</string>
+    <string name="error_no_update_source">Nie znaleziono dysku USB Barq OS. Podłącz go i spróbuj ponownie.</string>
+    <string name="error_not_installed">W tym folderze nie ma systemu Barq OS.</string>
+    <string name="error_raid">Barq OS nie może odczytać partycji RAID. Wybierz inną partycję.</string>
+    <string name="error_running_system">To jest aktualnie używany system Barq OS. Aby go usunąć, uruchom system z pamięci USB.</string>
+    <string name="error_source_missing">Otwórz instalator z dysku USB Barq OS.</string>
+    <string name="error_source_partition">To jest dysk USB Barq OS. Wybierz partycję na komputerze.</string>
+    <string name="forms_update">System Barq OS znajduje się już w tym folderze. Zostanie on zaktualizowany, a Twoje dane zostaną zachowane.</string>
+    <string name="key_needed">Aby uruchomić komputer z włączonym Secure Boot, potrzebny jest klucz Barq OS. Przygotuj go teraz i potwierdź przy następnym uruchomieniu.</string>
+    <string name="loaders_not_ours">Ten komputer nie ma menu rozruchowego Barq OS do ponownej instalacji.</string>
+    <string name="removed_title">System Barq OS został usunięty</string>
+    <string name="space_confirm_title">Utworzyć partycję dla Barq OS?</string>
+    <string name="space_too_small">Za mało miejsca dla Barq OS. Potrzeba %1$s.</string>
+    <string name="space_use">Utwórz tutaj partycję dla Barq OS.</string>
+    <string name="summary_boot">Po uruchomieniu komputera menu pozwoli wybrać Barq OS lub inny system.</string>
+    <string name="uninstall">Usuń ten system Barq OS</string>
+    <string name="uninstall_title">Usunąć Barq OS?</string>
+    <string name="update_body">Podłącz dysk USB z nową wersją systemu Barq OS, a następnie go wyszukaj.</string>
+    <string name="updated_title">System Barq OS został zaktualizowany</string>
+    <string name="updates_welcome_body">Zainstaluj aktualizacje i łatki dla systemu Barq OS.</string>
+    <string name="welcome_body">Barq OS trafi do folderu na partycji, którą już posiadasz. Twoje pliki pozostaną tam, gdzie są.</string>
+    <string name="welcome_title">Zainstaluj Barq OS na tym komputerze</string>
+</resources>

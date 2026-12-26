@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="anonymous_statistics_summary">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_title">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_warning">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="lineageparts_title">Impostazions di Barq OS</string>
+    <string name="trust_feature_security_patches_explain">Lis corezions di sigurece a vegnin publicadis ogni mês di Google in cooperazion cui produtôrs di SoC par risolvi problemis che a podaressin vignî sfrutâts da lis aplicazions malevulis par scjavalgjâ lis restrizions di sigurece e provocâ dams permanents al dispositîf. Lis corezions dadis fûr di Google a son aplicadis a ducj i dispositîfs supuartâts, ma chês relativis ai components proprietaris a puedin jessi aplicadis dome dal produtôr dal dispositîf. Par mantignî il dispositîf sigûr, controle che la tô version di Barq OS e sedi simpri inzornade e in câs controle che i components proprietaris, come i firmwares e la imagjin dal vendidôr, a sedin chei racomandâts di Barq OS.</string>
+</resources>

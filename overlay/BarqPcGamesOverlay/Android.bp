@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcGamesOverlay",
+    product_specific: true,
+}

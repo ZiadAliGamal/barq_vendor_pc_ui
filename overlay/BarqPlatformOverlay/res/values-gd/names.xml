@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Leibheil API Barq OS</string>
+    <string name="lineage_updates">Ùrachaidhean air Barq OS</string>
+    <string name="lineage_version">An tionndadh de Barq OS</string>
+    <string name="lineageos_system_label">Siostam Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Leigidh seo le aplacaid frèam-obrach bathair-chruaidh Barq OS a chleachdadh.</string>
+    <string name="permdesc_writeSecureSettings">Leigidh seo le aplacaid roghainnean siostam Barq OS tèarainte atharrachadh. Na cleachd seo le aplacaidean àbhaisteach.</string>
+    <string name="permdesc_writeSettings">Leigidh seo le aplacaid roghainnean siostam Barq OS atharrachadh.</string>
+    <string name="permlab_writeSecureSettings">roghainnean siostam Barq OS tèarainte atharrachadh</string>
+    <string name="permlab_writeSettings">roghainnean siostam Barq OS atharrachadh</string>
+</resources>

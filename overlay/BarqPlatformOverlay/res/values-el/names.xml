@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Επίπεδο Barq OS API</string>
+    <string name="lineage_updates">Ενημερώσεις Barq OS</string>
+    <string name="lineage_version">Έκδοση Barq OS</string>
+    <string name="lineageos_system_label">Σύστημα Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Επιτρέπει σε μια εφαρμογή την πρόσβαση στο πλαίσιο υλικού του Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Επιτρέπει σε μια εφαρμογή να τροποποιεί τις ασφαλείς ρυθμίσεις συστήματος Barq OS. Δεν χρησιμοποιείται από κανονικές εφαρμογές.</string>
+    <string name="permdesc_writeSettings">Επιτρέπει σε μια εφαρμογή να τροποποιεί τις ρυθμίσεις συστήματος Barq OS.</string>
+    <string name="permlab_writeSecureSettings">τροποποίηση ασφαλών ρυθμίσεων συστήματος Barq OS</string>
+    <string name="permlab_writeSettings">τροποποίηση ρυθμίσεων συστήματος Barq OS</string>
+</resources>

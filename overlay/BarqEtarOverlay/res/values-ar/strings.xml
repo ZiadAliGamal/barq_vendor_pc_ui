@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What Etar has no Arabic for. -->
+<resources>
+    <string name="cal_export_calendar_summary">تصدير كل أحداث تقويم إلى ملف ‎.ics</string>
+    <string name="cal_export_calendar_title">تصدير التقويم</string>
+    <string name="cal_export_error">تعذّر تصدير الحدث</string>
+    <string name="cal_export_select_calendar_title">اختر التقويم المطلوب تصديره</string>
+    <string name="cal_export_success">تم تصدير الحدث بنجاح</string>
+    <string name="color_picker_default_title">اختر لونًا</string>
+    <string name="color_swatch_description">اللون %1$d</string>
+    <string name="color_swatch_description_selected">تم اختيار اللون %1$d</string>
+    <string name="custom_reminder_label">مخصّص…</string>
+    <string name="custom_reminder_title">تعيين وقت التذكير</string>
+    <string name="event_status_canceled">ملغى</string>
+    <string name="event_status_confirmed">مؤكّد</string>
+    <string name="event_status_label">الحالة</string>
+    <string name="event_status_none">بلا حالة</string>
+    <string name="event_status_tentative">مبدئي</string>
+    <string name="month_widget_description">يعرض الشهر الحالي مع علامات الأحداث</string>
+    <string name="month_widget_label">عرض الشهر في التقويم</string>
+    <string name="preferences_staggered_display_summary">عرض الأحداث المتداخلة بترتيب متدرّج</string>
+    <string name="preferences_staggered_display_title">عرض متدرّج</string>
+    <string name="preferences_view_switch_buttons">أزرار العرض في شريط الأدوات</string>
+    <string name="preferences_view_switch_buttons_summary">التبديل بين عرض اليوم والأسبوع والشهر بضغطة واحدة (تُختصر أسماء الشهور في العنوان)</string>
+    <string name="reminder_after">بعد %1$s</string>
+    <string name="reminder_alarm">منبّه</string>
+    <string name="reminder_before">قبل %1$s</string>
+    <string name="reminder_email">بريد إلكتروني</string>
+    <string name="reminder_email_suffix">كبريد إلكتروني</string>
+    <string name="reminder_notification">إشعار</string>
+    <string name="reminder_unit_days">أيام</string>
+    <string name="reminder_unit_hours">ساعات</string>
+    <string name="reminder_unit_minutes">دقائق</string>
+    <string name="reminder_unit_weeks">أسابيع</string>
+    <string name="week_start_locale_default">إعداد اللغة التلقائي</string>
+    <string name="week_widget_description">يعرض الأسبوع الحالي مع أوقات الأحداث وتفاصيلها</string>
+    <string name="week_widget_label">عرض الأسبوع في التقويم</string>
+    <string name="widget_configure_description">اختر التقاويم التي تريد عرض أحداثها في هذه الأداة:</string>
+    <string name="widget_configure_title">تقاويم الأداة</string>
+    <string name="widget_event_overflow">+%d أخرى</string>
+</resources>

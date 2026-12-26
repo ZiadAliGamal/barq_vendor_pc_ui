@@ -1,0 +1,38 @@
+# Built things, images and archives. Barq OS is published as source only.
+out/
+work/
+dist/
+*.img
+*.iso
+*.tar*
+*.zip
+*.apk
+*.aab
+
+# Files that are not ours to publish.
+vendor/proprietary/
+**/libhoudini*
+**/libndk_translation*
+
+# Keys and access tokens.
+*.key
+*.pem
+*.pk8
+*.jks
+*.keystore
+github.properties
+local.properties
+.env
+
+# Caches.
+.gradle/
+build/
+.kotlin/
+.ccache/
+.idea/
+*.iml
+__pycache__/
+.DS_Store
+
+# Drawn by wallpapers/make_wallpapers.py.
+wallpapers/app/res/drawable-nodpi/

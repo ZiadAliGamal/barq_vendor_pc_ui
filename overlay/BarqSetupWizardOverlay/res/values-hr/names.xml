@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Značajke Barq OS-a</string>
+    <string name="update_recovery_description">Ažuriraj Barq OS Recovery pri prvom pokretanju nakon svakog ažuriranja.</string>
+    <string name="update_recovery_setting">Ažuriraj Barq OS Recovery zajedno sa OS</string>
+    <string name="update_recovery_title">Ažuriraj Barq OS Recovery</string>
+</resources>

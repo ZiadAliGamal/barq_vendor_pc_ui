@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="app_name">Установка Barq OS</string>
+    <string name="bar_new">Barq OS</string>
+    <string name="boot_kernel_options_body">Добавляются при каждом запуске Barq OS и сохраняются после обновлений. Применятся при следующем запуске.</string>
+    <string name="boot_remove_title">Удалить эту Barq OS?</string>
+    <string name="disk_empty_body">На нём будут созданы загрузочный раздел и раздел для Barq OS.</string>
+    <string name="done_title">Barq OS установлена</string>
+    <string name="error_bad_package">Этот файл повреждён или не является обновлением Barq OS. Скачайте его заново.</string>
+    <string name="error_efi_failed">Barq OS скопирована, но запись загрузки не создана. Выберите Barq OS в загрузочном меню компьютера.</string>
+    <string name="error_fs_unsupported">На такой раздел установить Barq OS нельзя. Выберите другой.</string>
+    <string name="error_lvm">Barq OS не умеет читать тома LVM. Выберите другой раздел.</string>
+    <string name="error_no_boot_room">На этом диске нет свободного места перед первым разделом для запуска Barq OS. Оставьте там 1 МБ или выберите другой диск.</string>
+    <string name="error_no_esp">На этом диске нет загрузочного раздела. Создайте его, чтобы запускать Barq OS.</string>
+    <string name="error_no_menu">На этом компьютере нет меню загрузки Barq OS.</string>
+    <string name="error_no_update_source">USB-накопитель с Barq OS не найден. Подключите его и попробуйте снова.</string>
+    <string name="error_not_installed">В этой папке нет установленной Barq OS.</string>
+    <string name="error_raid">Barq OS не умеет читать разделы RAID. Выберите другой раздел.</string>
+    <string name="error_running_system">Эта копия Barq OS сейчас запущена. Чтобы удалить её, загрузитесь с USB-накопителя.</string>
+    <string name="error_source_missing">Запустите установщик с USB-накопителя Barq OS.</string>
+    <string name="error_source_partition">Это USB-накопитель с Barq OS. Выберите раздел на компьютере.</string>
+    <string name="forms_update">В этой папке уже есть Barq OS. Система обновится, а ваши данные сохранятся.</string>
+    <string name="key_needed">Для запуска с включённым Secure Boot этому компьютеру нужен ключ Barq OS. Подготовьте его сейчас и подтвердите при следующем включении.</string>
+    <string name="loaders_not_ours">На этом компьютере нет меню загрузки Barq OS для переустановки.</string>
+    <string name="removed_title">Barq OS удалена</string>
+    <string name="space_confirm_title">Создать раздел для Barq OS?</string>
+    <string name="space_too_small">Слишком мало места для Barq OS. Нужно %1$s.</string>
+    <string name="space_use">Создать здесь раздел для Barq OS.</string>
+    <string name="summary_boot">При включении компьютера появится меню выбора между Barq OS и другой системой.</string>
+    <string name="uninstall">Удалить эту Barq OS</string>
+    <string name="uninstall_title">Удалить Barq OS?</string>
+    <string name="update_body">Подключите USB-накопитель с новой версией Barq OS и запустите поиск.</string>
+    <string name="updated_title">Barq OS обновлена</string>
+    <string name="updates_welcome_body">Установка обновлений и патчей для Barq OS.</string>
+    <string name="welcome_body">Barq OS установится в папку на уже существующем разделе. Ваши файлы останутся на месте.</string>
+    <string name="welcome_title">Установить Barq OS на этот компьютер</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="app_name">Install Barq OS</string>
+    <string name="bar_new">Barq OS</string>
+    <string name="boot_kernel_options_body">Added to every Barq OS start and kept by updates. Applies on the next start.</string>
+    <string name="boot_remove_title">Remove this Barq OS?</string>
+    <string name="disk_empty_body">It gets a boot partition and a partition for Barq OS.</string>
+    <string name="done_title">Barq OS is installed</string>
+    <string name="error_bad_package">This file is damaged or is not a Barq OS update. Download it again.</string>
+    <string name="error_efi_failed">Barq OS was copied but the boot entry was not created. Pick Barq OS in the computer\'s boot menu.</string>
+    <string name="error_fs_unsupported">Barq OS cannot be installed on this kind of partition. Choose another one.</string>
+    <string name="error_lvm">Barq OS cannot read LVM volumes. Choose another partition.</string>
+    <string name="error_no_boot_room">This disk has no free space before its first partition to start Barq OS. Leave 1 MB free there, or choose another disk.</string>
+    <string name="error_no_esp">This disk has no boot partition. Create one to start Barq OS.</string>
+    <string name="error_no_menu">This computer has no Barq OS startup menu.</string>
+    <string name="error_no_update_source">No Barq OS USB drive was found. Plug it in and try again.</string>
+    <string name="error_not_installed">There is no Barq OS in this folder.</string>
+    <string name="error_raid">Barq OS cannot read RAID partitions. Choose another partition.</string>
+    <string name="error_running_system">This is the Barq OS in use. To remove it, start from the USB drive.</string>
+    <string name="error_source_missing">Open the installer from the Barq OS USB drive.</string>
+    <string name="error_source_partition">This is the Barq OS USB drive. Choose a partition on the computer.</string>
+    <string name="forms_update">Barq OS is already in this folder. It will be updated and your data kept.</string>
+    <string name="key_needed">To start with Secure Boot on, this computer needs the Barq OS key. Prepare it now and confirm it on the next start.</string>
+    <string name="loaders_not_ours">This computer has no Barq OS startup menu to reinstall.</string>
+    <string name="removed_title">Barq OS was removed</string>
+    <string name="space_confirm_title">Create a partition for Barq OS?</string>
+    <string name="space_too_small">Too small for Barq OS. It needs %1$s.</string>
+    <string name="space_use">Create a partition for Barq OS here.</string>
+    <string name="summary_boot">When the computer starts, a menu lets you choose Barq OS or another system.</string>
+    <string name="uninstall">Remove this Barq OS</string>
+    <string name="uninstall_title">Remove Barq OS?</string>
+    <string name="update_body">Plug in the USB drive with the new version of Barq OS, then search for it.</string>
+    <string name="updated_title">Barq OS is updated</string>
+    <string name="updates_welcome_body">Install updates and patches for Barq OS.</string>
+    <string name="welcome_body">Barq OS goes into a folder on a partition you already have. Your files stay where they are.</string>
+    <string name="welcome_title">Install Barq OS on this computer</string>
+</resources>

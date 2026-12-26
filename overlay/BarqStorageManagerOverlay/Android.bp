@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqStorageManagerOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="services_pp_explanation">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="setup_services">Actualizacións de Barq OS</string>
+    <string name="update_recovery_description">Actualiza o Recuperador do Barq OS no primeiro arranque despois de cada actualización.</string>
+    <string name="update_recovery_setting">Actualizar o Recuperador de Barq OS xunto co sistema operativo</string>
+    <string name="update_recovery_title">Actualizar Recuperador de Barq OS</string>
+</resources>

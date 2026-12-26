@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="anonymous_statistics_summary">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_title">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_warning">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="lineageparts_title">Definições Barq OS</string>
+    <string name="trust_feature_security_patches_explain">Os patches de segurança são lançados mensalmente pela Google em cooperação com os fabricantes de SoC para corrigirem falhas que possam ser exploradas por aplicações maliciosas a fim de contornarem restrições de segurança e causarem danos permanentes no seu dispositivo. Os patches disponibilizados pela Google são aplicados todos os meses em todos os dispositivos suportados, mas os patches a código proprietário só podem ser aplicados pelo fabricante do seu dispositivo. Para manter o seu dispositivo seguro certifique-se de que a sua compilação Barq OS está sempre atualizada e, se aplicável, certifique-se de que a sua imagem do fabricante é atualizada para a mais recente recomendada pela equipa Barq OS.</string>
+</resources>

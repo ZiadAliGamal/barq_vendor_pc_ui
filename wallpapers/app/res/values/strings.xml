@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by make_wallpapers.py. -->
+<resources>
+    <string name="app_name">Barq wallpapers</string>
+    <string name="set_0">Barq OS</string>
+    <string name="folds_night">Night</string>
+    <string name="folds_day">Day</string>
+    <string name="folds_sea">Sea</string>
+    <string name="folds_sunrise">Sunrise</string>
+    <string name="logo_night">Logo, night</string>
+    <string name="logo_day">Logo, day</string>
+    <string name="set_1">Lightning</string>
+    <string name="bolt_night">Lightning, night</string>
+    <string name="bolt_day">Lightning, day</string>
+    <string name="bolt_sky">Lightning, sky</string>
+    <string name="set_2">Northern lights</string>
+    <string name="aurora_night">Northern lights, night</string>
+    <string name="aurora_ice">Northern lights, ice</string>
+    <string name="aurora_sea">Northern lights, sea</string>
+    <string name="set_3">Contours</string>
+    <string name="lines_night">Contours, night</string>
+    <string name="lines_day">Contours, day</string>
+    <string name="lines_sky">Contours, sky</string>
+    <string name="set_4">Glass</string>
+    <string name="glass_night">Glass, night</string>
+    <string name="glass_day">Glass, day</string>
+    <string name="glass_sky">Glass, sky</string>
+    <string name="set_5">Crystal</string>
+    <string name="stone_night">Crystal, night</string>
+    <string name="stone_day">Crystal, day</string>
+    <string name="stone_sky">Crystal, sky</string>
+    <string name="set_6">Calm</string>
+    <string name="calm_night">Calm, night</string>
+    <string name="calm_day">Calm, day</string>
+    <string name="calm_sky">Calm, sky</string>
+    <string name="by" translatable="false">Barq OS</string>
+    <string name="link" translatable="false">https://github.com/ZiadAliGamal/barq-os</string>
+</resources>

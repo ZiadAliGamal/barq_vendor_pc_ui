@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Barq OS சிறப்பியல்புகள்</string>
+    <string name="update_recovery_description">ஒவ்வொரு புதுப்பித்தலுக்குப் பிறகு முதற்தொடக்கத்தில் Barq OS மீட்டெடுப்பைப் புதுப்பிக்கிறது.</string>
+    <string name="update_recovery_setting">OS உடன் இணைந்து Barq OS மீட்டெடுப்பைப் புதுப்பிக்க</string>
+    <string name="update_recovery_title">Barq OS மீட்டெடுப்பைப் புதுப்பிக்க</string>
+</resources>

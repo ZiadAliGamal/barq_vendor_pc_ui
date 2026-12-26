@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cards of the notification panel and quick settings: one radius outside, a softer one between grouped cards. -->
+    <dimen name="notification_corner_radius">26dp</dimen>
+    <dimen name="notification_corner_radius_small">8dp</dimen>
+    <dimen name="notification_scrim_corner_radius">26dp</dimen>
+    <dimen name="qs_corner_radius">26dp</dimen>
+    <dimen name="media_output_dialog_corner_radius">26dp</dimen>
+
+    <!-- Window frames (WM Shell). -->
+    <dimen name="desktop_mode_layout_menu_corner_radius">20dp</dimen>
+    <dimen name="desktop_mode_layout_menu_buttons_radius">8dp</dimen>
+    <dimen name="desktop_mode_layout_menu_buttons_outline_radius">10dp</dimen>
+    <dimen name="desktop_mode_layout_menu_buttons_fill_radius">8dp</dimen>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="settings_info">كل النُسخ الاحتياطية مُعمّاة على الكمبيوتر. للإستعادة من النسخ الاحتياطي سوف تحتاج إلى رمز الاسترداد المكون من 12 كلمة الخاص بك.</string>
+    <string name="storage_internal_warning_message">لقد اخترت وحدة التخزين الداخلية للنسخ الاحتياطي. لن تكون النسخ متاحة عند فقدان الكمبيوتر أو تعطله.</string>
+</resources>

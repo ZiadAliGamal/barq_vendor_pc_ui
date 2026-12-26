@@ -1,0 +1,41 @@
+package {
+    default_applicable_licenses: ["vendor_barq_ui_BarqApps_license"],
+}
+
+license {
+    name: "vendor_barq_ui_BarqApps_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
+// The App center: adds Google Play, turns on Ubuntu and Windows programs, and opens .deb, .exe and .msi files.
+android_app {
+    name: "BarqApps",
+    srcs: ["src/**/*.kt"],
+    asset_dirs: ["assets"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    product_specific: true,
+    static_libs: [
+        "androidx.core_core",
+        "androidx.activity_activity",
+        "androidx.activity_activity-compose",
+        "androidx.lifecycle_lifecycle-viewmodel-ktx",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.foundation_foundation-layout",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.window_window",
+        "kotlinx_coroutines_android",
+        // Ubuntu comes as rootfs.tar.xz.
+        "xz-java",
+    ],
+    optimize: {
+        optimize: true,
+        shrink_resources: true,
+    },
+}

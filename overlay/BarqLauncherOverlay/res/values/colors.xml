@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The line under a running app, and under a minimized one. -->
+    <color name="taskbar_running_app_indicator_color">#2563EB</color>
+    <color name="taskbar_minimized_app_indicator_color">#94A3B8</color>
+</resources>

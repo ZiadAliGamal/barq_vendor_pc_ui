@@ -1,0 +1,187 @@
+--- a/dlls/comctl32/listview.c
++++ b/dlls/comctl32/listview.c
+@@ -5223,6 +5223,8 @@
+             ERR("Failed to create DC for backbuffer\n");
+             return;
+         }
++        /* what is drawn there is to show as it would without it */
++        SetLayout(hdc, GetLayout(hdcOrig));
+         hbmp = CreateCompatibleBitmap(hdcOrig, infoPtr->rcList.right,
+                                       infoPtr->rcList.bottom);
+         if (!hbmp) {
+--- a/dlls/comctl32/tab.c
++++ b/dlls/comctl32/tab.c
+@@ -1698,6 +1698,8 @@
+     else
+       SetTextColor(hdc, comctl32_color.clrBtnText);
+   }
++  else
++    SetTextColor(hdc, comctl32_color.clrBtnText);
+ 
+   /*
+    * if owner draw, tell the owner to draw
+--- a/dlls/comctl32/trackbar.c
++++ b/dlls/comctl32/trackbar.c
+@@ -937,6 +937,7 @@
+     /* try to render offscreen, if we fail, carrry onscreen */
+     hdc = CreateCompatibleDC(hdcDst);
+     if (hdc) {
++        SetLayout(hdc, GetLayout(hdcDst));
+         hOffScreenBmp = CreateCompatibleBitmap(hdcDst, rcClient.right, rcClient.bottom);
+         if (hOffScreenBmp) {
+ 	    hOldBmp = SelectObject(hdc, hOffScreenBmp);
+--- a/dlls/comctl32_v6/static.c
++++ b/dlls/comctl32_v6/static.c
+@@ -859,6 +859,7 @@
+     HDC hMemDC;
+     HBITMAP hBitmap, oldbitmap;
+     RECT rcClient;
++    DWORD layout;
+ 
+     GetClientRect( hwnd, &rcClient );
+     FillRect( hdc, &rcClient, hbrush );
+@@ -890,6 +891,8 @@
+             rcClient.bottom = rcClient.top + bm.bmHeight;
+         }
+ 
++        /* a picture is no text: in a mirrored window it is not to be read in a mirror */
++        layout = SetLayout(hdc, 0);
+         if (extra->image_has_alpha)
+             GdiAlphaBlend(hdc, rcClient.left, rcClient.top, rcClient.right - rcClient.left,
+                    rcClient.bottom - rcClient.top, hMemDC,
+@@ -898,6 +901,7 @@
+             StretchBlt(hdc, rcClient.left, rcClient.top, rcClient.right - rcClient.left,
+                    rcClient.bottom - rcClient.top, hMemDC,
+                    0, 0, bm.bmWidth, bm.bmHeight, SRCCOPY);
++        SetLayout(hdc, layout);
+         SelectObject(hMemDC, oldbitmap);
+         DeleteDC(hMemDC);
+     }
+--- a/dlls/gdi32/dc.c
++++ b/dlls/gdi32/dc.c
+@@ -985,6 +985,29 @@
+ }
+ 
+ /***********************************************************************
++ *           CreateCompatibleDC    (GDI32.@)
++ *
++ * A DC made for a mirrored one is mirrored too: programs that draw into memory first depend on
++ * it, else what they drew shows as in a mirror. Our own libraries set the layout themselves.
++ */
++HDC WINAPI CreateCompatibleDC( HDC hdc )
++{
++    static const char builtin[] = "Wine builtin DLL";
++    HDC ret = NtGdiCreateCompatibleDC( hdc );
++    DWORD layout;
++    HMODULE module;
++
++    if (!ret || !hdc) return ret;
++    layout = GetLayout( hdc );
++    if (layout == GDI_ERROR || !(layout & LAYOUT_RTL)) return ret;
++    if (GetModuleHandleExW( GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
++                            __builtin_return_address(0), &module ) &&
++        !memcmp( (IMAGE_DOS_HEADER *)module + 1, builtin, sizeof(builtin) )) return ret;
++    SetLayout( ret, layout );
++    return ret;
++}
++
++/***********************************************************************
+  *           GetLayout    (GDI32.@)
+  */
+ DWORD WINAPI GetLayout( HDC hdc )
+--- a/dlls/gdi32/gdi32.spec
++++ b/dlls/gdi32/gdi32.spec
+@@ -58,7 +58,7 @@
+ @ stdcall CreateColorSpaceA(ptr)
+ @ stdcall CreateColorSpaceW(ptr)
+ @ stdcall CreateCompatibleBitmap(long long long)
+-@ stdcall CreateCompatibleDC(long) NtGdiCreateCompatibleDC
++@ stdcall CreateCompatibleDC(long)
+ @ stdcall CreateDCA(str str str ptr)
+ @ stdcall CreateDCW(wstr wstr wstr ptr)
+ @ stdcall CreateDIBPatternBrush(long long)
+--- a/dlls/gdi32/objects.c
++++ b/dlls/gdi32/objects.c
+@@ -348,6 +348,12 @@
+         break;
+     case NTGDI_OBJ_BITMAP:
+         ret = NtGdiSelectBitmap( hdc, obj );
++        if (ret && GetLayout( hdc ) != GDI_ERROR && GetLayout( hdc ) & LAYOUT_RTL)
++        {
++            /* a mirrored DC counts from its right border, and that has moved with the size of the bitmap */
++            DWORD layout = NtGdiSetLayout( hdc, -1, 0 );
++            NtGdiSetLayout( hdc, -1, layout );
++        }
+         break;
+     case NTGDI_OBJ_REGION:
+         ret = ULongToHandle(SelectClipRgn( hdc, obj ));
+--- a/dlls/gdi32/text.c
++++ b/dlls/gdi32/text.c
+@@ -971,9 +971,12 @@
+     {
+         UINT bidi_flags;
+         int glyphs_count;
++        BOOL rtl;
+ 
+-        bidi_flags = (dc_attr->text_align & TA_RTLREADING) || (flags & ETO_RTLREADING)
+-            ? WINE_GCPW_FORCE_RTL : WINE_GCPW_FORCE_LTR;
++        rtl = (dc_attr->text_align & TA_RTLREADING) || (flags & ETO_RTLREADING);
++        /* flags that say right or left are reversed in a mirrored DC */
++        if (dc_attr->layout & LAYOUT_RTL) rtl = !rtl;
++        bidi_flags = rtl ? WINE_GCPW_FORCE_RTL : WINE_GCPW_FORCE_LTR;
+ 
+         if (BIDI_Reorder( hdc, str, count, GCP_REORDER, bidi_flags, NULL, 0, NULL,
+                       &glyphs, &glyphs_count, NULL ))
+--- a/dlls/mscms/mscms.spec
++++ b/dlls/mscms/mscms.spec
+@@ -86,7 +86,7 @@
+ @ stdcall UnregisterCMMW(wstr long)
+ @ stub WcsAssociateColorProfileWithDevice
+ @ stub WcsCheckColors
+-@ stub WcsCreateIccProfile
++@ stdcall WcsCreateIccProfile(ptr long)
+ @ stub WcsDisassociateColorProfileFromDevice
+ @ stub WcsEnumColorProfiles
+ @ stdcall WcsEnumColorProfilesSize(long ptr ptr)
+--- a/dlls/mscms/profile.c
++++ b/dlls/mscms/profile.c
+@@ -1438,6 +1438,18 @@
+ }
+ 
+ /******************************************************************************
++ * WcsCreateIccProfile               [MSCMS.@]
++ *
++ * Programs that ask for it go on without the profile, but not past a missing function.
++ */
++HPROFILE WINAPI WcsCreateIccProfile( HPROFILE profile, DWORD options )
++{
++    FIXME( "%p, %#lx\n", profile, options );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return NULL;
++}
++
++/******************************************************************************
+  * WcsGetUsePerUserProfiles               [MSCMS.@]
+  */
+ BOOL WINAPI WcsGetUsePerUserProfiles( const WCHAR* name, DWORD class, BOOL* use_per_user_profile )
+--- a/dlls/uxtheme/buffer.c
++++ b/dlls/uxtheme/buffer.c
+@@ -98,6 +98,7 @@
+     buffer->targetdc = targetdc;
+     buffer->rect = *rect;
+     buffer->memorydc = CreateCompatibleDC(targetdc);
++    SetLayout(buffer->memorydc, GetLayout(targetdc));
+ 
+     switch (format)
+     {
+--- a/dlls/win32u/window.c
++++ b/dlls/win32u/window.c
+@@ -3636,6 +3636,8 @@
+         class_style = get_class_long( winpos->hwnd, GCL_STYLE, FALSE );
+         if (class_style & CS_VREDRAW) wvr_flags |= WVR_VREDRAW;
+         if (class_style & CS_HREDRAW) wvr_flags |= WVR_HREDRAW;
++        /* everything in a mirrored window goes along with its right border */
++        if (get_window_long( winpos->hwnd, GWL_EXSTYLE ) & WS_EX_LAYOUTRTL) wvr_flags |= WVR_HREDRAW;
+ 
+         wvr_flags |= send_message( winpos->hwnd, WM_NCCALCSIZE, TRUE, (LPARAM)&params );
+ 

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pc_google_title">Google Play</string>
+    <string name="pc_google_subtitle">Play 商店和 Google 服务，按需安装，也可以稍后再添加。</string>
+    <string name="pc_google_installed">重启后即可使用 Google Play：请先完成设置，然后重启计算机。</string>
+    <string name="pc_google_offline">您可以稍后在 App center 中安装。</string>
+    <string name="pc_google_error_offline">请连接互联网后再安装，或稍后在 App center 中安装。</string>
+    <string name="pc_google_error_no_room">可用空间不足，请清理空间后稍后在 App center 中重试。</string>
+    <string name="pc_google_error_other">无法安装。您可以稍后在 App center 中重试。</string>
+</resources>

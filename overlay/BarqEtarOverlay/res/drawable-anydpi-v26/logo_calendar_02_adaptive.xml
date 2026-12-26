@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by icons/make_icons.py. The glyph is a Material Symbol by Google (Apache-2.0). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M0,0h108v108h-108z" />
+            <path android:fillColor="#2563EB" android:pathData="M0,0h108v41h-108z" />
+        </vector>
+    </background>
+    <foreground>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M41,31.5a3,3 0,1 0,6 0a3,3 0,1 0,-6 0zM61,31.5a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z" />
+            <path android:fillColor="#1E293B" android:pathData="M45.9 76.5V72.37Q45.98 72.29 46.55 71.7Q47.12 71.11 48 70.17Q48.87 69.24 49.89 68.16Q50.9 67.08 51.89 66.05Q52.88 65.02 53.68 64.18Q54.47 63.34 54.85 62.93Q56.17 61.53 56.71 60.36Q57.25 59.19 57.25 57.92Q57.25 57.08 56.83 56.26Q56.41 55.45 55.6 54.92Q54.79 54.38 53.67 54.38Q52.56 54.38 51.77 54.84Q50.99 55.29 50.5 55.99Q50.02 56.69 49.78 57.48L45.72 55.8Q46 54.85 46.63 53.86Q47.27 52.86 48.27 52.01Q49.27 51.17 50.65 50.66Q52.02 50.15 53.75 50.15Q56.26 50.15 58.06 51.22Q59.87 52.3 60.85 54.02Q61.83 55.73 61.83 57.73Q61.83 59.26 61.29 60.72Q60.75 62.19 59.86 63.49Q58.96 64.79 57.9 65.92Q57.41 66.48 56.72 67.19Q56.04 67.9 55.32 68.67Q54.61 69.44 53.93 70.17Q53.25 70.89 52.71 71.46Q52.17 72.04 51.85 72.33L51.94 72.51H62.14V76.5Z" />
+        </vector>
+    </foreground>
+    <monochrome>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M45.9 76.5V72.37Q45.98 72.29 46.55 71.7Q47.12 71.11 48 70.17Q48.87 69.24 49.89 68.16Q50.9 67.08 51.89 66.05Q52.88 65.02 53.68 64.18Q54.47 63.34 54.85 62.93Q56.17 61.53 56.71 60.36Q57.25 59.19 57.25 57.92Q57.25 57.08 56.83 56.26Q56.41 55.45 55.6 54.92Q54.79 54.38 53.67 54.38Q52.56 54.38 51.77 54.84Q50.99 55.29 50.5 55.99Q50.02 56.69 49.78 57.48L45.72 55.8Q46 54.85 46.63 53.86Q47.27 52.86 48.27 52.01Q49.27 51.17 50.65 50.66Q52.02 50.15 53.75 50.15Q56.26 50.15 58.06 51.22Q59.87 52.3 60.85 54.02Q61.83 55.73 61.83 57.73Q61.83 59.26 61.29 60.72Q60.75 62.19 59.86 63.49Q58.96 64.79 57.9 65.92Q57.41 66.48 56.72 67.19Q56.04 67.9 55.32 68.67Q54.61 69.44 53.93 70.17Q53.25 70.89 52.71 71.46Q52.17 72.04 51.85 72.33L51.94 72.51H62.14V76.5Z" />
+        </vector>
+    </monochrome>
+</adaptive-icon>

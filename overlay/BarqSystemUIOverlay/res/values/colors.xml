@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window handles in brand colors. -->
+    <color name="desktop_mode_caption_handle_bar_light">#F1F5F9</color>
+    <color name="desktop_mode_caption_handle_bar_dark">#1E293B</color>
+    <!-- Behind an app's icon while it starts, when the app picks no color itself. -->
+    <color name="splash_screen_bg_light">#FFFFFF</color>
+    <color name="splash_screen_bg_dark">#0F172A</color>
+</resources>

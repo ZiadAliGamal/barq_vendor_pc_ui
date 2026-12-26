@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Under the accent colors. The first one leaves the system in its own blue (theming_defaults of BarqFrameworkOverlay). -->
+    <string name="pc_appearance_wallpaper_hint">The first color is Barq OS\' own.</string>
+    <string name="pc_google_title">Google Play</string>
+    <string name="pc_google_subtitle">The Play Store with Google’s services, if you want them. You can also add them later.</string>
+    <string name="pc_google_installed">Google Play is ready after the next restart: finish this setup, then restart the computer.</string>
+    <string name="pc_google_offline">You can install it later in the App center.</string>
+    <string name="pc_google_error_offline">Connect to the internet to install it, or install it later in the App center.</string>
+    <string name="pc_google_error_no_room">There is not enough free space. Free up some and try later in the App center.</string>
+    <string name="pc_google_error_other">It could not be installed. You can try later in the App center.</string>
+</resources>

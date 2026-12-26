@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Barq OS API 等級</string>
+    <string name="lineage_updates">Barq OS 更新</string>
+    <string name="lineage_version">Barq OS 版本</string>
+    <string name="lineageos_system_label">Barq OS 系統</string>
+    <string name="permdesc_useHardwareFramework">允許應用程式存取 Barq OS 硬體框架。</string>
+    <string name="permdesc_writeSecureSettings">允許應用程式修改 Barq OS 系統安全設定。僅供偵錯使用。</string>
+    <string name="permdesc_writeSettings">允許應用程式修改 Barq OS 系統設定。</string>
+    <string name="permlab_writeSecureSettings">修改 Barq OS 系統安全設定</string>
+    <string name="permlab_writeSettings">修改 Barq OS 系統設定</string>
+</resources>

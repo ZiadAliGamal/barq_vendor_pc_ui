@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The seed of the whole Material palette: buttons, switches, sliders, panels, light and dark. It is the middle of
+         the logo's gradient, halfway from royal blue to sky; Material turns the royal blue itself into light tints that are
+         lavender. Our patch in frameworks/libs/systemui keeps the palette in this one family of blue. A user can still pick
+         another color, or the wallpaper's, in Wallpaper & style.
+         Format: ro.boot.hardware.color value|style|source. -->
+    <string-array name="theming_defaults" translatable="false">
+        <item>*|VIBRANT|#2E90F1</item>
+    </string-array>
+
+    <!-- Adaptive icons as a rounded square with soft shoulders; upstream uses a circle. -->
+    <string name="config_icon_mask" translatable="false">"M50 0C83 0 100 17 100 50C100 83 83 100 50 100C17 100 0 83 0 50C0 17 17 0 50 0Z"</string>
+</resources>

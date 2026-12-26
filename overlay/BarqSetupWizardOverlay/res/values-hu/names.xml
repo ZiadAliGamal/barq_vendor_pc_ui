@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Barq OS újítások</string>
+    <string name="update_recovery_description">Frissíti a Barq OS Recovery-t minden frissítés utáni első indításkor.</string>
+    <string name="update_recovery_setting">A Barq OS Recovery frissítése az operációs rendszer mellett</string>
+    <string name="update_recovery_title">A Barq OS Recovery frissítése</string>
+</resources>

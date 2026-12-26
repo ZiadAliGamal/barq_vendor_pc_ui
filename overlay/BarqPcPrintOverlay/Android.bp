@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcPrintOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="anonymous_source_warning">Your computer and personal data are more vulnerable to attack by unknown apps. By installing this app, you agree that you are responsible for any damage to your computer or loss of data that may result from its use.</string>
+    <string name="install_confirm_question_update_owner_reminder">&lt;p&gt;Update this app from &lt;b&gt;%1$s&lt;/b&gt;?&lt;/p&gt;&lt;p&gt;This app normally receives updates from &lt;b&gt;%2$s&lt;/b&gt;. By updating from a different source, you may receive future updates from any source on your computer. App functionality may change.&lt;/p&gt;</string>
+    <string name="install_failed_incompatible">The app was not installed, because it is not compatible with this computer. Many such apps are made for ARM processors only: look for a version for x86_64, or a universal one.</string>
+    <string name="install_failed_msg">%1$s couldn\'t be installed on this computer.</string>
+    <string name="message_anonymous_source_warning">Your computer and personal data are more vulnerable to attack by unknown apps. By installing this app, you agree that you are responsible for any damage to your computer or loss of data that may result from its use.</string>
+    <string name="message_external_source_blocked">For your security, your computer currently isn’t allowed to install unknown apps from this source. You can change this in Settings.</string>
+    <string name="message_update_owner_change">This app normally receives updates from &lt;b&gt;%1$s&lt;/b&gt;. By updating using a different source, you may receive future updates from any source on your computer. App functionality may change.</string>
+    <string name="untrusted_external_source_warning">For your security, your computer currently isn’t allowed to install unknown apps from this source. You can change this in Settings.</string>
+</resources>

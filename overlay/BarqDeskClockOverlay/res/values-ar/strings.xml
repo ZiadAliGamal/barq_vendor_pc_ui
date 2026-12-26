@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What DeskClock has no Arabic for. -->
+<resources>
+    <string-array name="clock_color_entries">
+        <item>أبيض</item>
+        <item>أحمر</item>
+        <item>أخضر</item>
+        <item>أزرق</item>
+    </string-array>
+    <string name="add_label">إضافة تسمية</string>
+    <string name="bold_text_title">نص الساعة عريض</string>
+    <string name="clock_color_title">اللون</string>
+    <string name="dialog_permissions_ask">السؤال مرة أخرى</string>
+    <string name="dialog_permissions_no_permission">تم رفض الأذونات المطلوبة، فعّلها من تطبيق الإعدادات</string>
+    <string name="dialog_permissions_post_notifications">يعتمد هذا التطبيق على الإشعارات. لا يمكن تشغيله بدونها!</string>
+    <string name="dialog_permissions_power_off_alarm">بدون هذا الإذن لن يتمكن جهازك من التشغيل تلقائيًا لإطلاق المنبّه</string>
+    <string name="dialog_permissions_settings">الإعدادات</string>
+    <string name="dialog_permissions_title">الأذونات</string>
+    <string name="more_options">خيارات أخرى</string>
+    <string name="night_mode_brightness_text_title">السطوع</string>
+    <string name="night_mode_dnd_summary">يتبع الوضع الليلي حالة «عدم الإزعاج»</string>
+    <string name="night_mode_dnd_title">اتّباع حالة «عدم الإزعاج»</string>
+    <string name="night_mode_enabled_title">مفعّل</string>
+    <string name="screensaver_change_settings">الإعدادات</string>
+    <string name="screensaver_change_settings_summary">يفتح إعدادات شاشة التوقف الخاصة بالساعة</string>
+    <string name="screensaver_daydream_settings">اختيار/تفعيل شاشة التوقف</string>
+    <string name="screensaver_daydream_settings_summary">يفتح إعدادات شاشة التوقف الرئيسية</string>
+    <string name="screensaver_preview">معاينة</string>
+    <string name="screensaver_preview_summary">يبدأ شاشة التوقف فورًا</string>
+    <string name="screensaver_settings_title">شاشة التوقف</string>
+    <string name="selected">محدّد</string>
+    <string name="show_ampm_title">إظهار مؤشر ص/م</string>
+    <string name="widget_choice_title">اختر الشكل</string>
+    <string name="widget_name_solid">بخلفية</string>
+    <string name="widget_name_transparent">بلا خلفية</string>
+</resources>

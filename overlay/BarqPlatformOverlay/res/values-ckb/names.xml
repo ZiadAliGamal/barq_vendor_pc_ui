@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">ئاستی Barq OS API</string>
+    <string name="lineage_updates">نوێکارییەکانی Barq OS</string>
+    <string name="lineage_version">وەشانی Barq OS</string>
+    <string name="lineageos_system_label">سیستمی Barq OS</string>
+    <string name="permdesc_useHardwareFramework">ڕێگە بە بەرنامە دەدات دەستی بگات بە چوارچێوەی ڕەقەکاڵای Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">ڕێگە بە بەرنامە دەدات ڕێکخستنە پارێزراوەکانی سیستمی Barq OS دەستکاری بکات. بۆ بەرنامە ئاساییەکان نییە.</string>
+    <string name="permdesc_writeSettings">ڕێگە بە بەرنامە دەدات ڕێکخستنەکانی سیستمی Barq OS دەستکاری بکات.</string>
+    <string name="permlab_writeSecureSettings">دەستکاریکردنی ڕێکخستنە پارێزراوەکانی سیستمی Barq OS</string>
+    <string name="permlab_writeSettings">دەستکاریکردنی ڕێکخستنەکانی سیستمی Barq OS</string>
+</resources>

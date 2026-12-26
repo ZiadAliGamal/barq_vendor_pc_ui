@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Barq OS features</string>
+    <string name="update_recovery_description">Updates Barq OS Recovery on first boot subsequent to every update.</string>
+    <string name="update_recovery_setting">Update Barq OS Recovery alongside the OS</string>
+    <string name="update_recovery_title">Update Barq OS Recovery</string>
+</resources>

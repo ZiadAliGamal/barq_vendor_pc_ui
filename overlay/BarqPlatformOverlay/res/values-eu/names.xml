@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Barq OS API maila</string>
+    <string name="lineage_updates">Barq OS eguneraketak</string>
+    <string name="lineage_version">Barq OS bertsioa</string>
+    <string name="lineageos_system_label">Barq OS sistema</string>
+    <string name="permdesc_useHardwareFramework">Aplikazioari Barq OS hardware markorako sarbidea gaitzen dio.</string>
+    <string name="permdesc_writeSecureSettings">Barq OS sistemaren ezarpen seguruak aldatzea ahalbidetzen dio aplikazioari. Aplikazio arruntek ez dute behar.</string>
+    <string name="permdesc_writeSettings">Barq OS sistemaren ezarpenak aldatzea ahalbidetzen dio aplikazioari.</string>
+    <string name="permlab_writeSecureSettings">aldatu Barq OS sistemaren ezarpen seguruak</string>
+    <string name="permlab_writeSettings">aldatu Barq OS sistemaren ezarpenak</string>
+</resources>

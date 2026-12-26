@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Рівень API Barq OS</string>
+    <string name="lineage_updates">Оновлення Barq OS</string>
+    <string name="lineage_version">Версія Barq OS</string>
+    <string name="lineageos_system_label">Система Barq OS</string>
+</resources>

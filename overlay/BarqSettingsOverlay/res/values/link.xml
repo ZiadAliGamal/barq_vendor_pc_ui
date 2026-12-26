@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Connected devices > Barq Connect opens this app. -->
+    <string name="capiva_connect_package" translatable="false">org.barqos.connect.pc</string>
+    <string name="capiva_connect_action" translatable="false">org.barqos.connect.pc.action.SETTINGS</string>
+</resources>

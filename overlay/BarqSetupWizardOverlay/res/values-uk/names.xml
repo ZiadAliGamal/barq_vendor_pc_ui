@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Функції Barq OS</string>
+    <string name="update_recovery_description">Оновлює режим відновлення Barq OS за першого запуску після кожного оновлення.</string>
+    <string name="update_recovery_setting">Оновлювати режим відновлення Barq OS разом з ОС</string>
+    <string name="update_recovery_title">Оновлювати режим відновлення Barq OS</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Các tính năng Barq OS</string>
+    <string name="update_recovery_description">Cập nhật Barq OS Recovery khi bật máy lần đầu sau mỗi bản cập nhật.</string>
+    <string name="update_recovery_setting">Cập nhật Barq OS Recovery song song với hệ điều hành</string>
+    <string name="update_recovery_title">Cập nhật Barq OS Recovery</string>
+</resources>

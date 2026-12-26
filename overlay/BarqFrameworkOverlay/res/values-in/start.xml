@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The system calls itself by its name here, not a phone. -->
+<resources>
+    <string name="android_start_title">Barq OS sedang memulai…</string>
+    <string name="android_upgrading_title">Barq OS sedang diupdate…</string>
+</resources>

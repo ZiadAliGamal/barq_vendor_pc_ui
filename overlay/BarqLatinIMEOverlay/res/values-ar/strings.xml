@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What LatinIME has no Arabic for. -->
+<resources>
+    <string name="backspace_trackpad">مفتاح الحذف كلوحة لمس</string>
+    <string name="backspace_trackpad_summary">السحب على مفتاح الحذف لحذف الكلمات</string>
+    <string name="clipboard_suggestion_description">لصق %s</string>
+    <string name="clipboard_suggestion_sensitive_description">لصق النص المنسوخ</string>
+    <string name="enable_split_keyboard_summary">في الوضع الأفقي فقط</string>
+    <string name="floating_keyboard_drag_handle">نقل لوحة المفاتيح</string>
+    <string name="floating_keyboard_hide">إخفاء لوحة المفاتيح</string>
+    <string name="floating_keyboard_reset">إعادة الضبط</string>
+    <string name="floating_keyboard_resize_handle">تغيير حجم لوحة المفاتيح</string>
+    <string name="floating_keyboard_switch_ime">تبديل أسلوب الإدخال</string>
+    <string name="keyboard_theme_material_follow_system">Material - حسب إعدادات النظام</string>
+    <string name="number_row">صف الأرقام</string>
+    <string name="number_row_password">صف الأرقام لكلمات المرور</string>
+    <string name="number_row_password_summary">إظهار صف الأرقام دائمًا عند إدخال كلمة المرور في كل التخطيطات ذات صفوف المفاتيح الأربعة</string>
+    <string name="number_row_summary">إظهار صف الأرقام دائمًا في كل التخطيطات ذات صفوف المفاتيح الأربعة</string>
+    <string name="show_clipboard_suggestions">اقتراحات الحافظة</string>
+    <string name="show_clipboard_suggestions_summary">اقتراح النصوص المنسوخة حديثًا ورموز التحقق</string>
+    <string name="show_emoji_key">إظهار مفتاح الرموز التعبيرية</string>
+    <string name="show_emoji_key_summary">إظهار مفتاح الرموز التعبيرية دائمًا. عند تفعيل هذا الخيار لا يمكن إظهار مفتاح تبديل اللغة.</string>
+    <string name="show_longpress_hints">إظهار تلميحات الضغط المطوّل</string>
+    <string name="show_longpress_hints_summary">إظهار تلميحات الضغط المطوّل للمفاتيح المدعومة</string>
+    <string name="space_trackpad">مفتاح المسافة كلوحة لمس</string>
+    <string name="space_trackpad_summary">السحب على مفتاح المسافة لتحريك المؤشر</string>
+    <string name="split_keyboard_duplicate_keys">تكرار مفاتيح الوسط</string>
+    <string name="split_keyboard_duplicate_keys_summary">إظهار المفاتيح القريبة من الوسط على النصفين</string>
+    <string name="spoken_description_dock_keyboard">تثبيت لوحة المفاتيح</string>
+    <string name="spoken_description_float_keyboard">لوحة مفاتيح عائمة</string>
+    <string name="spoken_description_merge_keyboard">دمج لوحة المفاتيح</string>
+    <string name="spoken_description_split_keyboard">تقسيم لوحة المفاتيح</string>
+    <string name="swipe_down_for_digits">السحب للأسفل للأرقام</string>
+    <string name="swipe_down_for_digits_summary">السحب للأسفل على مفتاح لكتابة الرقم الظاهر عليه</string>
+</resources>

@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcRemoteOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="services_metrics_label">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="setup_services">Funksionet e Barq OS</string>
+    <string name="update_recovery_description">Përditëson Rikuperimin e Barq OS në boot-in e parë pas çdo përditësimi.</string>
+    <string name="update_recovery_setting">Përditësoni rikuperimin Barq OS krahas OS</string>
+    <string name="update_recovery_title">Përditësoni rikuperimin e Barq OS</string>
+</resources>

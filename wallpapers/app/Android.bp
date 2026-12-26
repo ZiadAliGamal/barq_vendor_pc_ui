@@ -1,0 +1,10 @@
+// The wallpapers of Wallpaper & style. make_wallpapers.py draws them.
+android_app {
+    name: "BarqWallpapers",
+    product_specific: true,
+    sdk_version: "current",
+    overrides: [
+        "Backgrounds",
+        "PcWallpapers",
+    ],
+}

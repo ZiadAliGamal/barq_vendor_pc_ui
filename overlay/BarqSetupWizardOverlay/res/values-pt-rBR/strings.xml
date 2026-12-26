@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pc_google_title">Google Play</string>
+    <string name="pc_google_subtitle">A Play Store com os serviços do Google, se você quiser. Também dá para adicionar depois.</string>
+    <string name="pc_google_installed">O Google Play fica pronto depois de reiniciar: termine esta configuração e reinicie o computador.</string>
+    <string name="pc_google_offline">Você pode instalar depois no App center.</string>
+    <string name="pc_google_error_offline">Conecte-se à internet para instalar, ou instale depois no App center.</string>
+    <string name="pc_google_error_no_room">Não há espaço livre suficiente. Libere espaço e tente depois no App center.</string>
+    <string name="pc_google_error_other">Não foi possível instalar. Você pode tentar depois no App center.</string>
+</resources>

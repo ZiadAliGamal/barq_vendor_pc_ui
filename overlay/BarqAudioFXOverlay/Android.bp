@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqAudioFXOverlay",
+    product_specific: true,
+}

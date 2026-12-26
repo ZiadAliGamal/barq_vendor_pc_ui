@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Barq OS API razina</string>
+    <string name="lineage_updates">Barq OS ažuriranja</string>
+    <string name="lineage_version">Barq OS verzija</string>
+    <string name="lineageos_system_label">Barq OS Sustav</string>
+    <string name="permdesc_useHardwareFramework">Dopušta aplikaciji pristupiti Barq OS hardware framework.</string>
+    <string name="permdesc_writeSecureSettings">Dopušta aplikaciji da promjeni Barq OS postavke sigurnosti sustava. Nije za korištenje kod normalnih aplikacija.</string>
+    <string name="permdesc_writeSettings">Dopušta aplikaciji da izmijeni postavke sustava Barq OS.</string>
+    <string name="permlab_writeSecureSettings">promijeni Barq OS postavke sigurnosti sustava</string>
+    <string name="permlab_writeSettings">promijeni Barq OS postavke sigurnosti sustava</string>
+</resources>

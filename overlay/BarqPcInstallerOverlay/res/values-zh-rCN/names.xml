@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="app_name">安装 Barq OS</string>
+    <string name="bar_new">Barq OS</string>
+    <string name="boot_kernel_options_body">每次启动 Barq OS 时都会附加这些参数，并在更新后保留。下次启动时生效。</string>
+    <string name="boot_remove_title">要移除此 Barq OS 吗？</string>
+    <string name="disk_empty_body">将在其中创建一个引导分区和一个 Barq OS 分区。</string>
+    <string name="done_title">Barq OS 安装完成</string>
+    <string name="error_bad_package">此文件已损坏或不是 Barq OS 更新包，请重新下载。</string>
+    <string name="error_efi_failed">Barq OS 已复制，但未能创建启动项。请在电脑的启动菜单中选择 Barq OS。</string>
+    <string name="error_fs_unsupported">无法将 Barq OS 安装到此类型的分区，请选择其他分区。</string>
+    <string name="error_lvm">Barq OS 无法读取 LVM 卷，请选择其他分区。</string>
+    <string name="error_no_boot_room">此磁盘的第一个分区前没有足够空间来启动 Barq OS。请在前方留出 1 MB 空闲空间，或选择其他磁盘。</string>
+    <string name="error_no_esp">此磁盘没有引导分区，请创建一个引导分区以启动 Barq OS。</string>
+    <string name="error_no_menu">此电脑没有 Barq OS 启动菜单。</string>
+    <string name="error_no_update_source">未找到 Barq OS U 盘，请插入后重试。</string>
+    <string name="error_not_installed">此文件夹中没有安装 Barq OS。</string>
+    <string name="error_raid">Barq OS 无法读取 RAID 分区，请选择其他分区。</string>
+    <string name="error_running_system">这是当前正在使用的 Barq OS。如需移除，请从 U 盘启动。</string>
+    <string name="error_source_missing">请从 Barq OS 启动 U 盘打开安装程序。</string>
+    <string name="error_source_partition">这是 Barq OS 启动 U 盘，请选择电脑上的分区。</string>
+    <string name="forms_update">此文件夹中已安装 Barq OS，将执行更新并保留你的数据。</string>
+    <string name="key_needed">若要在开启安全启动（Secure Boot）的情况下启动，此电脑需要 Barq OS 密钥。请现在准备密钥，并在下次开机时确认。</string>
+    <string name="loaders_not_ours">此电脑没有可重新安装的 Barq OS 启动菜单。</string>
+    <string name="removed_title">Barq OS 已移除</string>
+    <string name="space_confirm_title">要为 Barq OS 创建分区吗？</string>
+    <string name="space_too_small">空间过小，无法安装 Barq OS，至少需要 %1$s。</string>
+    <string name="space_use">在此处为 Barq OS 创建分区。</string>
+    <string name="summary_boot">电脑启动时，会显示菜单供你选择 Barq OS 或其他系统。</string>
+    <string name="uninstall">移除此 Barq OS</string>
+    <string name="uninstall_title">要移除 Barq OS 吗？</string>
+    <string name="update_body">插入包含新版 Barq OS 的 U 盘，然后搜索更新。</string>
+    <string name="updated_title">Barq OS 已更新</string>
+    <string name="updates_welcome_body">安装 Barq OS 的系统更新和补丁。</string>
+    <string name="welcome_body">Barq OS 将安装到现有分区的一个文件夹中，你原有的文件会保持不变。</string>
+    <string name="welcome_title">在这台电脑上安装 Barq OS</string>
+</resources>

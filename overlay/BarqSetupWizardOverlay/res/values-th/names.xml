@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">คุณสมบัติ Barq OS</string>
+    <string name="update_recovery_title">อัปเดตรุ่น Barq OS Recovery</string>
+</resources>

@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Programs for Mac in the Ubuntu container, for the App center and the start menu.
+
+  barq-mac open FILE        opens a file: installs what is in a .dmg, .pkg or .zip, runs a program
+  barq-mac run NAME.app     opens an installed program
+  barq-mac list             the installed ones, a line each: NAME.app<TAB>its name
+  barq-mac remove NAME.app
+  barq-mac prepare          makes the folder that they see as their Mac
+  barq-mac menu             brings the start menu up to date
+  barq-mac stop             ends all of them
+
+They run with Darling (docs/licenses.md of the main repository), with its own libraries: nothing here is from Apple's macOS.
+"""
+import hashlib
+import os
+import plistlib
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+PLACE = Path('/var/lib/barq/mac')
+LAYER = Path('/opt/darling/bin')
+PERSON = Path(os.environ.get('HOME', '/home/user'))
+SHARE = Path(os.environ.get('XDG_DATA_HOME') or PERSON / '.local/share')
+MENU, ICONS = SHARE / 'applications', SHARE / 'icons/barq-mac'
+# Its own folder for them: the person's files are on a file system that cannot carry it.
+ENVIRONMENT = {k: v for k, v in os.environ.items() if k != 'DPREFIX'} | {'HOME': str(PLACE), 'PATH': f'{LAYER}:{os.environ.get("PATH", "/usr/bin:/bin")}'}
+IS_ARABIC = os.environ.get('LANG', '').startswith('ar')
+
+
+def inside(path):
+    """Where a program for Mac sees a file of the container."""
+    return f'/Volumes/SystemRoot{Path(path).resolve()}'
+
+
+def darling(*words, **options):
+    return subprocess.run(['darling', *map(str, words)], env=ENVIRONMENT, **options)
+
+
+def shell(script, *words, **options):
+    return darling('shell', 'sh', '-c', script, 'sh', *words, **options)
+
+
+def tell(title, text):
+    if shutil.which('notify-send'):
+        subprocess.run(['notify-send', '-a', 'Mac', title, text], stderr=subprocess.DEVNULL)
+
+
+def installed():
+    done = shell('cd /Applications && ls -d *.app Utilities/*.app 2>/dev/null', capture_output=True, text=True)
+    # What the layer brings along for itself.
+    return [a for a in done.stdout.split('\n') if a.endswith('.app') and a not in ('System Preferences.app',) and not a.startswith('Utilities/')]
+
+
+def entry_of(app):
+    return MENU / f'mac-{hashlib.sha256(app.encode()).hexdigest()[:16]}.desktop'
+
+
+def picture_of(folder):
+    """The largest PNG in the icon that the program names. Older kinds of icons have none."""
+    try:
+        named = plistlib.loads((folder / 'Info.plist').read_bytes()).get('CFBundleIconFile', '')
+    except (OSError, ValueError, plistlib.InvalidFileException):
+        named = ''
+    files = sorted(folder.glob('*.icns'), key=lambda f: f.stem != named.removesuffix('.icns'))
+    data = files[0].read_bytes() if files else b''
+    pictures, at = [], 8
+    while data[:4] == b'icns' and at + 8 <= len(data):
+        size = int.from_bytes(data[at + 4:at + 8])
+        if size < 8:
+            break
+        if data[at + 8:at + 16] == b'\x89PNG\r\n\x1a\n':
+            pictures.append(data[at + 8:at + size])
+        at += size
+    return max(pictures, key=lambda p: (int.from_bytes(p[16:20]) <= 512, int.from_bytes(p[16:20])), default=None)
+
+
+def menu():
+    MENU.mkdir(parents=True, exist_ok=True)
+    ICONS.mkdir(parents=True, exist_ok=True)
+    apps = installed()
+    for old in set(MENU.glob('mac-*.desktop')) - {entry_of(a) for a in apps}:
+        old.unlink()
+        (ICONS / f'{old.stem}.png').unlink(missing_ok=True)
+    for app in apps:
+        entry = entry_of(app)
+        if entry.exists():
+            continue
+        icon = ICONS / f'{entry.stem}.png'
+        with tempfile.TemporaryDirectory(dir=PLACE) as work:
+            # Its description and its pictures, where this can read them.
+            shell('cp "$1/Contents/Info.plist" "$2/"; cp "$1"/Contents/Resources/*.icns "$2/" 2>/dev/null', f'/Applications/{app}', inside(work), stdout=subprocess.DEVNULL)
+            picture = picture_of(Path(work))
+        name = app.removesuffix('.app')
+        lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{app}"', 'Terminal=false', f'StartupWMClass={name}', 'Categories=Mac;']
+        if picture:
+            icon.write_bytes(picture)
+            lines.append(f'Icon={icon}')
+        entry.write_text('\n'.join(lines) + '\n')
+
+
+def install_app(folder):
+    """The program's own folder is all of it."""
+    name = folder.name
+    done = shell('rm -rf "/Applications/$2" && cp -R "$1" /Applications/ && [ -e "/Applications/$2/Contents/Info.plist" ]', inside(folder), name, stdout=subprocess.DEVNULL)
+    entry_of(name).unlink(missing_ok=True)
+    return name if done.returncode == 0 else None
+
+
+def look_through(folder):
+    """The programs and packages that an opened disk image or archive holds."""
+    apps, packages = [], []
+    for at, folders, files in os.walk(folder):
+        here = Path(at)
+        apps += [here / d for d in folders if d.endswith('.app') and not (here / d).is_symlink()]
+        packages += [here / f for f in files if f.endswith('.pkg')] + [here / d for d in folders if d.endswith('.pkg')]
+        folders[:] = [d for d in folders if not d.endswith(('.app', '.pkg', '.framework')) and not (here / d).is_symlink()]
+        if len(here.relative_to(folder).parts) > 3:
+            folders.clear()
+    return apps, packages
+
+
+def install_package(file):
+    return shell('installer -pkg "$1" -target /', inside(file), stdout=subprocess.DEVNULL).returncode == 0
+
+
+def open_file(file):
+    kind, name = file.suffix.lower(), file.name
+    if kind == '.app':
+        return run(install_app(file) or '')
+    if kind not in ('.dmg', '.zip', '.pkg'):
+        return darling(file, stdin=subprocess.DEVNULL).returncode
+    before = set(installed())
+    tell(name, 'جارٍ التثبيت…' if IS_ARABIC else 'Installing…')
+    new = []
+    if kind == '.pkg':
+        install_package(file)
+    else:
+        with tempfile.TemporaryDirectory(dir=PLACE) as work:
+            # Links inside of it stay links; Apple's extra streams of a file are not files of their own.
+            subprocess.run(['7z', 'x', '-y', '-snld', '-sns-', '-xr!__MACOSX', '-xr![HFS+ Private Data]', f'-o{work}', str(file)], stdout=subprocess.DEVNULL)
+            apps, packages = look_through(work)
+            new = [n for n in map(install_app, apps) if n]
+            for package in packages if not apps else []:
+                install_package(package)
+    menu()
+    new = new or sorted(set(installed()) - before)
+    if not new:
+        tell(name, 'لم يُعثر على برنامج يمكن تثبيته.' if IS_ARABIC else 'There is no program in it that can be installed.')
+        return 1
+    tell(', '.join(n.removesuffix('.app') for n in new), 'تم التثبيت. تجده في قائمة ابدأ.' if IS_ARABIC else 'Installed. You find it in the start menu.')
+    return run(new[0])
+
+
+def wait_for_screen():
+    """After a start of the computer the first program comes before the X server that it draws on."""
+    display = os.environ.get('DISPLAY', '')
+    for _ in range(240 if display.startswith(':') else 0):
+        if Path(f'/tmp/.X11-unix/X{display[1:].split(".")[0]}').exists():
+            break
+        time.sleep(0.25)
+
+
+def run(app):
+    wait_for_screen()
+    return darling('open', '-a', f'/Applications/{app}').returncode if app else 1
+
+
+def main():
+    command, *words = sys.argv[1:] or ['help']
+    if command == 'open':
+        sys.exit(open_file(Path(words[0])))
+    if command == 'run':
+        sys.exit(run(words[0]))
+    if command == 'list':
+        # What the start menu has, without starting the layer for it.
+        for entry in sorted(MENU.glob('mac-*.desktop')):
+            app = entry.read_text().split('Exec=barq-mac run "')[1].split('"')[0]
+            print(f'{app}\t{app.removesuffix(".app")}')
+    elif command == 'remove':
+        if '/' in words[0] or not words[0].endswith('.app'):
+            sys.exit(2)
+        shell('rm -rf "/Applications/$1"', words[0])
+        menu()
+    elif command == 'prepare':
+        sys.exit(shell('true').returncode)
+    elif command == 'menu':
+        menu()
+    elif command == 'stop':
+        darling('shutdown')
+    elif command == 'erase':
+        darling('shutdown')
+        for entry in MENU.glob('mac-*.desktop'):
+            entry.unlink()
+        shutil.rmtree(ICONS, ignore_errors=True)
+    else:
+        print(__doc__)
+
+
+if __name__ == '__main__':
+    main()

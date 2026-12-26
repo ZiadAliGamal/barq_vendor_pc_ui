@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Rounder dialogs and pill buttons. -->
+    <dimen name="config_dialogCornerRadius">28dp</dimen>
+    <dimen name="config_bottomDialogCornerRadius">28dp</dimen>
+    <dimen name="config_buttonCornerRadius">22dp</dimen>
+</resources>

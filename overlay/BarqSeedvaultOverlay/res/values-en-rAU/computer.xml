@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="settings_info">All backups are encrypted on your computer. To restore from backup you will need your 12-word recovery code.</string>
+    <string name="storage_internal_warning_message">You have chosen internal storage for your backup. This will not be available when your computer is lost or broken.</string>
+</resources>

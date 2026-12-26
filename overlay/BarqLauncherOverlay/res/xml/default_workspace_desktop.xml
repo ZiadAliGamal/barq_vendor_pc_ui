@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What a new user finds on the desktop and on the taskbar (container -101). As the launcher has it, with the App center in both, since
+     Google Play, Ubuntu and Windows programs begin there. The calendar stays on the taskbar only. -->
+<favorites xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">
+
+    <!-- The desktop, two columns -->
+    <favorite
+        launcher:className="org.barqos.apps.MainActivity"
+        launcher:packageName="org.barqos.apps"
+        launcher:screen="0"
+        launcher:x="0"
+        launcher:y="0" />
+    <resolve launcher:screen="0" launcher:x="1" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_BROWSER;end" />
+        <favorite launcher:uri="http://www.example.com/" />
+    </resolve>
+    <resolve launcher:screen="0" launcher:x="0" launcher:y="1">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_FILES;end" />
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;component=com.android.documentsui/.LauncherActivity;end" />
+    </resolve>
+    <resolve launcher:screen="0" launcher:x="1" launcher:y="1">
+        <favorite launcher:uri="#Intent;action=android.settings.SETTINGS;end" />
+    </resolve>
+    <resolve launcher:screen="0" launcher:x="0" launcher:y="2">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_GALLERY;end" />
+        <favorite launcher:uri="#Intent;type=images/*;end" />
+    </resolve>
+    <resolve launcher:screen="0" launcher:x="1" launcher:y="2">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.android.vending;end" />
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=org.fdroid.fdroid;end" />
+    </resolve>
+
+    <!-- The trash in the last cell, and the clock in the corner across -->
+    <favorite
+        launcher:className="org.lineageos.pcfiles.TrashActivity"
+        launcher:packageName="org.lineageos.pcfiles"
+        launcher:screen="0"
+        launcher:x="-1"
+        launcher:y="-1" />
+    <appwidget
+        launcher:className="com.android.alarmclock.DigitalAppWidgetProvider"
+        launcher:packageName="com.android.deskclock"
+        launcher:screen="0"
+        launcher:spanX="3"
+        launcher:spanY="2"
+        launcher:x="-3"
+        launcher:y="0" />
+
+    <!-- The taskbar. What has no app leaves no gap. -->
+    <resolve launcher:container="-101" launcher:screen="0" launcher:x="0" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_BROWSER;end" />
+        <favorite launcher:uri="http://www.example.com/" />
+    </resolve>
+    <favorite
+        launcher:className="org.barqos.apps.MainActivity"
+        launcher:container="-101"
+        launcher:packageName="org.barqos.apps"
+        launcher:screen="1"
+        launcher:x="1"
+        launcher:y="0" />
+    <resolve launcher:container="-101" launcher:screen="2" launcher:x="2" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_CALENDAR;end" />
+    </resolve>
+    <resolve launcher:container="-101" launcher:screen="3" launcher:x="3" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_EMAIL;end" />
+    </resolve>
+    <resolve launcher:container="-101" launcher:screen="4" launcher:x="4" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MUSIC;end" />
+    </resolve>
+    <resolve launcher:container="-101" launcher:screen="5" launcher:x="5" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_GALLERY;end" />
+        <favorite launcher:uri="#Intent;type=images/*;end" />
+    </resolve>
+    <resolve launcher:container="-101" launcher:screen="6" launcher:x="6" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_FILES;end" />
+        <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;component=com.android.documentsui/.LauncherActivity;end" />
+    </resolve>
+    <resolve launcher:container="-101" launcher:screen="7" launcher:x="7" launcher:y="0">
+        <favorite launcher:uri="#Intent;action=android.settings.SETTINGS;end" />
+    </resolve>
+</favorites>

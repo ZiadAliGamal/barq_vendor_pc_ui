@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="anonymous_statistics_summary">لا يجمع Barq OS أي بيانات عن استخدامك ولا يرسلها إلى أحد.</string>
+    <string name="anonymous_statistics_title">لا يجمع Barq OS أي بيانات عن استخدامك ولا يرسلها إلى أحد.</string>
+    <string name="anonymous_statistics_warning">لا يجمع Barq OS أي بيانات عن استخدامك ولا يرسلها إلى أحد.</string>
+    <string name="lineageparts_title">إعدادات Barq OS</string>
+    <string name="trust_feature_security_patches_explain">تصدر تصحيحات الأمان شهريًا من Google بالتعاون مع موردي SoC لمعالجة العيوب التي يمكن استغلالها من قبل تطبيقات خبيثة لتجاوز القيود الأمنية ويتسبب في ذلك في ضرر دائم لجهازك. التحديثات التي أتاحتها Google تطبق كل شهر على جميع الأجهزة المدعومة، ولكن يمكن تطبيق تصحيحات رمز الملكية فقط من الشركة المصنعة لجهازك. للحفاظ على جعل جهازك آمن برجاء التأكد بأن اصدار Barq OS الخاص بك محدث باستمرار، وضمان تحديث (إذا كان ممكنًا) صورة موردك إلى آخر اصدار موصى به من Barq OS.</string>
+</resources>

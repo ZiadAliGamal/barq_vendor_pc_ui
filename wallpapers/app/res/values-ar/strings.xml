@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by make_wallpapers.py. -->
+<resources>
+    <string name="app_name">خلفيات برق</string>
+    <string name="set_0">برق</string>
+    <string name="folds_night">ليل</string>
+    <string name="folds_day">نهار</string>
+    <string name="folds_sea">بحر</string>
+    <string name="folds_sunrise">شروق</string>
+    <string name="logo_night">الشعار ليلًا</string>
+    <string name="logo_day">الشعار نهارًا</string>
+    <string name="set_1">البرق</string>
+    <string name="bolt_night">برق ليلي</string>
+    <string name="bolt_day">برق نهاري</string>
+    <string name="bolt_sky">برق سماوي</string>
+    <string name="set_2">الشفق</string>
+    <string name="aurora_night">شفق ليلي</string>
+    <string name="aurora_ice">شفق جليدي</string>
+    <string name="aurora_sea">شفق بحري</string>
+    <string name="set_3">خطوط</string>
+    <string name="lines_night">خطوط ليلية</string>
+    <string name="lines_day">خطوط نهارية</string>
+    <string name="lines_sky">خطوط سماوية</string>
+    <string name="set_4">زجاج</string>
+    <string name="glass_night">زجاج ليلي</string>
+    <string name="glass_day">زجاج نهاري</string>
+    <string name="glass_sky">زجاج سماوي</string>
+    <string name="set_5">بلّور</string>
+    <string name="stone_night">بلّور ليلي</string>
+    <string name="stone_day">بلّور نهاري</string>
+    <string name="stone_sky">بلّور سماوي</string>
+    <string name="set_6">هدوء</string>
+    <string name="calm_night">هدوء ليلي</string>
+    <string name="calm_day">هدوء نهاري</string>
+    <string name="calm_sky">هدوء سماوي</string>
+</resources>

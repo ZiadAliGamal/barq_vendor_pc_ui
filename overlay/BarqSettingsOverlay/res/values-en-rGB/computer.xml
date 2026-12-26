@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="battery_usage_screen_advance_footer">Battery usage and screen time are not measured while the computer is charging</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info">Gray-out means not supported by the computer or the headset</string>
+    <string name="direct_boot_unaware_dialog_message">Note: After a restart, this app can\'t start until you sign in</string>
+    <string name="media_transfer_this_device_name">This computer</string>
+    <string name="media_transfer_this_phone">This computer</string>
+    <string name="runningservicedetails_stop_dlg_text">If you stop this service, some features of your computer may stop working correctly until you power it off and then on again.</string>
+    <string name="user_cannot_manage_message">Only the computer’s owner can manage users.</string>
+</resources>

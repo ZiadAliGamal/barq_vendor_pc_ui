@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcRootOverlay",
+    product_specific: true,
+}

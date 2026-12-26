@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Cấp độ API Barq OS</string>
+    <string name="lineage_updates">Cập nhật Barq OS</string>
+    <string name="lineage_version">Phiên bản Barq OS</string>
+    <string name="lineageos_system_label">Hệ thống Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Cho phép ứng dụng truy cập khung làm việc phần cứng Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Cho phép một ứng dụng sửa đổi cài đặt hệ thống bảo mật của Barq OS. Không cho các ứng dụng thông thường sử dụng.</string>
+    <string name="permdesc_writeSettings">Cho phép một ứng dụng chỉnh sửa cài đặt hệ thống Barq OS.</string>
+    <string name="permlab_writeSecureSettings">sửa đổi cài đặt hệ thống bảo mật Barq OS</string>
+    <string name="permlab_writeSettings">sửa đổi cài đặt hệ thống Barq OS</string>
+</resources>

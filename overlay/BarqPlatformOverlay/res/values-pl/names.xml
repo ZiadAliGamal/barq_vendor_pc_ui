@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Poziom API Barq OS</string>
+    <string name="lineage_updates">Aktualizacje Barq OS</string>
+    <string name="lineage_version">Wersja Barq OS</string>
+    <string name="lineageos_system_label">System Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Zezwala aplikacji na dostęp do frameworka sprzętowego Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Zezwala aplikacji na modyfikację ustawień bezpieczeństwa systemu Barq OS. Nieużywane przez zwykłe aplikacje.</string>
+    <string name="permdesc_writeSettings">Zezwól aplikacji na modyfikację ustawień systemu Barq OS.</string>
+    <string name="permlab_writeSecureSettings">modyfikacja ustawień bezpieczeństwa systemu Barq OS</string>
+    <string name="permlab_writeSettings">modyfikacja ustawień systemu Barq OS</string>
+</resources>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The App center: Google Play, and programs for Ubuntu and Windows. Runs as android.uid.system: the service for the containers
+     (pc-containerd, a part of the Terminal) and the one that lays add-ons over the system (pc-installd) only answer the system's own
+     apps. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.barqos.apps"
+    android:sharedUserId="android.uid.system">
+
+    <!-- Ubuntu from images.linuxcontainers.org, Google's apps from gitlab.com; everything else is downloaded inside the container. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- The name servers of the network go into the container. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Goes on while its window is closed. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Google's part is there after the next start: a button for it. -->
+    <uses-permission android:name="android.permission.REBOOT" />
+    <!-- Opens what the person chose when they sign in. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <queries>
+        <package android:name="com.android.vending" />
+        <package android:name="org.lineageos.pcterminal" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Apps">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="820dp"
+                android:defaultHeight="640dp"
+                android:minWidth="380dp"
+                android:minHeight="320dp" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Everything one can set for Windows programs: a page of Settings, after Apps. -->
+        <activity
+            android:name=".WindowsActivity"
+            android:exported="true"
+            android:label="@string/windows_title"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="760dp"
+                android:defaultHeight="700dp"
+                android:minWidth="360dp"
+                android:minHeight="320dp" />
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.homepage" />
+            <meta-data android:name="com.android.settings.group_key" android:value="top_level_personalize_category" />
+            <meta-data android:name="com.android.settings.order" android:value="-55" />
+            <meta-data android:name="com.android.settings.icon" android:resource="@drawable/ic_windows" />
+            <meta-data android:name="com.android.settings.icon_color_scheme" android:value="blue_variant" />
+            <meta-data android:name="com.android.settings.title" android:resource="@string/windows_title" />
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/windows_summary" />
+        </activity>
+
+        <!-- What opens when the computer starts: a page of Settings, after Windows programs. -->
+        <activity
+            android:name=".StartupActivity"
+            android:exported="true"
+            android:label="@string/startup_title"
+            android:configChanges="density|fontScale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize">
+            <layout
+                android:defaultWidth="760dp"
+                android:defaultHeight="700dp"
+                android:minWidth="360dp"
+                android:minHeight="320dp" />
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.homepage" />
+            <meta-data android:name="com.android.settings.group_key" android:value="top_level_personalize_category" />
+            <meta-data android:name="com.android.settings.order" android:value="-54" />
+            <meta-data android:name="com.android.settings.icon" android:resource="@drawable/ic_startup" />
+            <meta-data android:name="com.android.settings.icon_color_scheme" android:value="blue_variant" />
+            <meta-data android:name="com.android.settings.title" android:resource="@string/startup_title" />
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/startup_summary" />
+        </activity>
+
+        <receiver
+            android:name=".StartupReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".StartupService"
+            android:exported="false" />
+
+        <!-- A double click on such a file in Files. -->
+        <activity
+            android:name=".OpenActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Apps.Open">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/x-msdos-program" />
+                <data android:mimeType="application/x-ms-dos-executable" />
+                <data android:mimeType="application/x-msdownload" />
+                <data android:mimeType="application/x-dosexec" />
+                <data android:mimeType="application/vnd.microsoft.portable-executable" />
+                <data android:mimeType="application/x-msi" />
+                <data android:mimeType="application/x-apple-diskimage" />
+                <data android:mimeType="application/vnd.apple.installer+xml" />
+                <data android:mimeType="application/vnd.debian.binary-package" />
+                <data android:mimeType="application/x-debian-package" />
+                <data android:mimeType="application/x-deb" />
+            </intent-filter>
+        </activity>
+
+        <!-- The page for Google's apps in the first setup, which is made for the installer's add-ons, opens this one. -->
+        <activity
+            android:name=".GoogleActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:permission="org.lineageos.pcinstaller.permission.MANAGE_ADDONS"
+            android:theme="@style/Theme.Apps.Open">
+            <intent-filter>
+                <action android:name="org.lineageos.pcinstaller.action.INSTALL_ADDON" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".SetupService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

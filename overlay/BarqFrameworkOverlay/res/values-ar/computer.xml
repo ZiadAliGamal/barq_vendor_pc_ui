@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="android_start_title">جارٍ تجهيز Barq OS…</string>
+    <string name="android_upgrading_title">جارٍ تحديث Barq OS…</string>
+    <string name="battery_saver_charged_notification_summary">البطارية مشحونة بدرجة كافية، وعادت كل الميزات إلى العمل.</string>
+    <string name="default_audio_route_name">هذا الكمبيوتر</string>
+    <string name="enable_explore_by_touch_warning_message">‏يريد %1$s تفعيل ميزة Explore by Touch. عند تفعيل ميزة Explore by Touch، سيكون بإمكانك سماع أو مشاهدة أوصاف لما تحت إصبعك أو إجراء إيماءات للتفاعل مع الكمبيوتر.</string>
+    <string name="global_actions">خيارات الطاقة</string>
+    <string name="hearing_device_switch_phone_mic_notification_title">هل تريد التبديل إلى ميكروفون الكمبيوتر؟</string>
+    <string name="kg_failed_attempts_almost_at_wipe">لقد حاولت فتح قفل الكمبيوتر بشكل غير صحيح %1$d مرة. بعد إجراء %2$d من المحاولات غير الناجحة الأخرى، ستتم إعادة ضبط الكمبيوتر على الإعدادات الأساسية وسيتم فقد جميع بيانات المستخدم.</string>
+    <string name="kg_failed_attempts_now_wiping">لقد حاولت فتح قفل الكمبيوتر بشكل غير صحيح %d مرة. سيتم الآن إعادة ضبط الكمبيوتر على الإعدادات الأساسية.</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe">لقد حاولت فتح قفل الكمبيوتر %1$d من المرات. بعد %2$d من المحاولات غير الناجحة، ستتم إعادة ضبط الكمبيوتر إلى الإعدادات الأساسية وسيتم فقد جميع بيانات المستخدم.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">لقد حاولت فتح قفل الكمبيوتر %d من المرات بشكل غير صحيح. سيتم الآن إعادة ضبط الكمبيوتر إلى الإعدادات الأساسية.</string>
+    <string name="lockscreen_missing_sim_message">لا توجد شريحة SIM في هذا الكمبيوتر.</string>
+    <string name="low_memory">مساحة التخزين ممتلئة. احذف بعض الملفات لإخلاء مساحة.</string>
+    <string name="permdesc_bluetooth">للسماح للتطبيق بعرض إعداد البلوتوث على الكمبيوتر وإجراء اتصالات وقبولها مع الأجهزة المقترنة.</string>
+    <string name="permdesc_bluetoothAdmin">للسماح للتطبيق بإعداد البلوتوث في هذا الكمبيوتر، واكتشاف الأجهزة الأخرى والاقتران بها.</string>
+    <string name="permdesc_broadcastSticky">للسماح للتطبيق بإرسال رسائل بث ثابتة، تظل باقية بعد انتهاء البث. قد يؤدي الإفراط في استخدامها إلى بطء الكمبيوتر أو عدم استقراره بسبب استهلاك قدر كبير من الذاكرة.</string>
+    <string name="permdesc_changeWifiMulticastState">‏للسماح للتطبيق بتلقي الحزم التي يتم إرسالها إلى جميع الأجهزة على شبكة Wi-Fi باستخدام عناوين بث متعدد، وليس باستخدام الكمبيوتر فقط. ويؤدي ذلك إلى استخدام قدر أكبر من الطاقة يفوق وضع البث غير المتعدد.</string>
+    <string name="permdesc_disableKeyguard">للسماح للتطبيق بإيقاف قفل الشاشة وأي حماية بكلمة مرور مرتبطة به.</string>
+    <string name="permdesc_getAccounts">للسماح للتطبيق بالحصول على قائمة بالحسابات التي يعرفها الكمبيوتر. وقد يتضمن ذلك أي حسابات تم إنشاؤها بواسطة التطبيقات التي ثبتها.</string>
+    <string name="permdesc_persistentActivity">للسماح للتطبيق بجعل أجزاء منه ثابتة في الذاكرة. وقد يؤدي هذا إلى تقييد الذاكرة المتاحة للتطبيقات الأخرى مما يؤدي إلى حدوث بطء في الكمبيوتر.</string>
+    <string name="permdesc_readCalendar">يمكن لهذا التطبيق قراءة جميع أحداث التقويم المخزَّنة على الكمبيوتر ومشاركة بيانات التقويم أو حفظها.</string>
+    <string name="permdesc_readContacts">يسمح هذا الإذن للتطبيق بقراءة بيانات حول جهات الاتصال المخزّنة على الكمبيوتر. ويمكن للتطبيقات أيضًا الوصول إلى الحسابات التي تم إنشاء جهات الاتصال من خلالها على الكمبيوتر. ويمكن أن يشمل ذلك الحسابات التي أنشأتها التطبيقات التي ثبتّها. ويتيح هذا الإذن للتطبيقات حفظ بيانات جهة الاتصال، وقد تشارك التطبيقات الضارة بيانات جهة الاتصال بدون علمك.</string>
+    <string name="permdesc_readSms">‏يمكن لهذا التطبيق قراءة جميع الرسائل النصية القصيرة (SMS) المخزّنة على الكمبيوتر.</string>
+    <string name="permdesc_receiveBootCompleted">للسماح للتطبيق ببدء تشغيل نفسه فور بدء النظام. قد يطيل ذلك وقت بدء الكمبيوتر، ويبطئه ما دام التطبيق يعمل.</string>
+    <string name="permdesc_setTimeZone">للسماح للتطبيق بتغيير المنطقة الزمنية للكمبيوتر.</string>
+    <string name="permdesc_transmitIr">للسماح للتطبيق باستخدام مرسل الأشعة تحت الحمراء الخاص بالكمبيوتر.</string>
+    <string name="permdesc_wakeLock">للسماح للتطبيق بمنع الكمبيوتر من الانتقال إلى وضع السكون.</string>
+    <string name="permdesc_writeCalendar">يمكن لهذا التطبيق إضافة أحداث تقويم أو إزالتها أو تغييرها على الكمبيوتر. كما يمكنه إرسال رسائل يبدو أنها واردة من مالكي التقويم، ويمكنه كذلك تغيير الأحداث بدون إشعار مالكيها.</string>
+    <string name="permdesc_writeCallLog">للسماح للتطبيق بتعديل سجل مكالمات الكمبيوتر، بما في ذلك البيانات عن المكالمات الواردة والصادرة. وربما تستخدم التطبيقات الضارة هذا لمحو سجل المكالمات أو تعديله.</string>
+    <string name="permdesc_writeContacts">يسمح هذا الإذن للتطبيق بتعديل البيانات حول جهات الاتصال المخزّنة على الكمبيوتر. ويسمح هذا الإذن للتطبيقات بحذف بيانات جهات الاتصال.</string>
+    <string name="permlab_wakeLock">منع الكمبيوتر من الدخول في وضع السكون</string>
+    <string name="policydesc_watchLogin">مراقبة عدد كلمات المرور غير الصحيحة التي تمت كتابتها عند فتح قفل الشاشة، وتأمين الكمبيوتر ومحو جميع بياناته إذا تمت كتابة عدد أكبر من اللازم من كلمات المرور غير الصحيحة.</string>
+    <string name="policydesc_watchLogin_secondaryUser">يمكنك مراقبة عدد كلمات المرور غير الصحيحة التي تمت كتابتها عند فتح قفل الشاشة، وتأمين الكمبيوتر ومحو جميع بيانات هذا المستخدم إذا تمت كتابة عدد أكبر من اللازم من كلمات المرور غير الصحيحة.</string>
+    <string name="policydesc_wipeData">محو بيانات الكمبيوتر بدون تحذير، وذلك من خلال إعادة ضبط البيانات على الإعدادات الأصلية</string>
+    <string name="policydesc_wipeData_secondaryUser">لمحو بيانات هذا المستخدم على هذا الكمبيوتر بدون تحذير.</string>
+    <string name="power_dialog">خيارات الطاقة</string>
+    <string name="shutdown_confirm">سيتم إيقاف تشغيل الكمبيوتر.</string>
+    <string name="usb_contaminant_not_detected_message">لم يَعُد الكمبيوتر يكتشف سوائل أو شوائب.</string>
+    <string name="usb_unsupported_audio_accessory_message">الجهاز المتصل غير متوافق مع هذا الكمبيوتر. انقر للحصول على المزيد من المعلومات.</string>
+</resources>

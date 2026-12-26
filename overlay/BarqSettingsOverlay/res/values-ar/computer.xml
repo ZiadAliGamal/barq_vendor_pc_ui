@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="battery_usage_screen_advance_footer">لا يتم قياس استخدام البطارية ومدّة مشاهدة الشاشة أثناء شحن الكمبيوتر</string>
+    <string name="bluetooth_select_a2dp_codec_type_help_info">ما يظهر باللون الرمادي لا يتوافق مع الكمبيوتر أو سماعة الرأس</string>
+    <string name="direct_boot_unaware_dialog_message">ملاحظة: بعد إعادة التشغيل، لا يمكن بدء هذا التطبيق إلا بعد تسجيل الدخول</string>
+    <string name="media_transfer_this_device_name">هذا الكمبيوتر</string>
+    <string name="media_transfer_this_phone">هذا الكمبيوتر</string>
+    <string name="runningservicedetails_stop_dlg_text">في حالة إيقاف هذه الخدمة، قد تتوقف بعض ميزات الكمبيوتر عن العمل بشكل صحيح حتى توقف تشغيلها، ثم تشغلها مرة أخرى.</string>
+    <string name="user_cannot_manage_message">يمكن لمالك الكمبيوتر فقط إدارة المستخدمين.</string>
+</resources>

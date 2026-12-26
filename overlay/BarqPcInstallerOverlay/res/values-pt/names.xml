@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="app_name">Instalar o Barq OS</string>
+    <string name="bar_new">Barq OS</string>
+    <string name="boot_kernel_options_body">Entram em toda inicialização do Barq OS e continuam após as atualizações. Vale a partir da próxima inicialização.</string>
+    <string name="boot_remove_title">Remover este Barq OS?</string>
+    <string name="disk_empty_body">Ele ganha uma partição de início e uma para o Barq OS.</string>
+    <string name="done_title">O Barq OS está instalado</string>
+    <string name="error_bad_package">Este arquivo está danificado ou não é uma atualização do Barq OS. Baixe-o de novo.</string>
+    <string name="error_efi_failed">O Barq OS foi copiado, mas a entrada de inicialização não foi criada. Escolha o Barq OS no menu de inicialização do computador.</string>
+    <string name="error_fs_unsupported">O Barq OS não pode ser instalado neste tipo de partição. Escolha outra.</string>
+    <string name="error_lvm">O Barq OS não consegue ler volumes LVM. Escolha outra partição.</string>
+    <string name="error_no_boot_room">Este disco não tem espaço livre antes da primeira partição para iniciar o Barq OS. Deixe 1 MB livre ali ou escolha outro disco.</string>
+    <string name="error_no_esp">Este disco não tem partição de início. Crie uma para iniciar o Barq OS.</string>
+    <string name="error_no_menu">Este computador não tem o menu de inicialização do Barq OS.</string>
+    <string name="error_no_update_source">Nenhum pendrive do Barq OS foi encontrado. Conecte-o e tente de novo.</string>
+    <string name="error_not_installed">Não há um Barq OS nesta pasta.</string>
+    <string name="error_raid">O Barq OS não consegue ler partições de RAID. Escolha outra partição.</string>
+    <string name="error_running_system">Este é o Barq OS em uso. Para removê-lo, inicie pelo pendrive.</string>
+    <string name="error_source_missing">Abra o instalador a partir do pendrive do Barq OS.</string>
+    <string name="error_source_partition">Este é o pendrive do Barq OS. Escolha uma partição do computador.</string>
+    <string name="forms_update">Já existe um Barq OS nesta pasta. Ele será atualizado e seus dados serão mantidos.</string>
+    <string name="key_needed">Para iniciar com a Inicialização Segura ativada, este computador precisa da chave do Barq OS. Prepare-a agora e confirme no próximo início.</string>
+    <string name="loaders_not_ours">Este computador não tem o menu de inicialização do Barq OS para reinstalar.</string>
+    <string name="removed_title">O Barq OS foi removido</string>
+    <string name="space_confirm_title">Criar uma partição para o Barq OS?</string>
+    <string name="space_too_small">Pequeno demais para o Barq OS. Ele precisa de %1$s.</string>
+    <string name="space_use">Criar aqui uma partição para o Barq OS.</string>
+    <string name="summary_boot">Ao ligar, o computador mostra um menu para escolher o Barq OS ou outro sistema.</string>
+    <string name="uninstall">Remover este Barq OS</string>
+    <string name="uninstall_title">Remover o Barq OS?</string>
+    <string name="update_body">Conecte o pendrive com a nova versão do Barq OS e procure por ela.</string>
+    <string name="updated_title">O Barq OS foi atualizado</string>
+    <string name="updates_welcome_body">Instale atualizações e correções do Barq OS.</string>
+    <string name="welcome_body">O Barq OS fica numa pasta de uma partição que você já tem. Seus arquivos continuam onde estão.</string>
+    <string name="welcome_title">Instalar o Barq OS neste computador</string>
+</resources>

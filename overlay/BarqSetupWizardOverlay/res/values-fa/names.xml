@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="update_recovery_description">به روزرسانی ریکاوری Barq OS در اولین بوت پس از هر بروزرسانی.</string>
+    <string name="update_recovery_setting">ریکاوری Barq OS را در کنار سیستم عامل به روز کنید</string>
+    <string name="update_recovery_title">به‌روزرسانی ریکاوری Barq OS</string>
+</resources>

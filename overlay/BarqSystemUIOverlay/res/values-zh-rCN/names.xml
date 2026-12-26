@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="phone_hub_connecting">正在连接 Barq Connect…</string>
+    <string name="phone_hub_disconnected_hint">请在与此电脑处于同一网络的手机上打开 Barq Connect。</string>
+    <string name="phone_hub_install_text">在手机上安装 Barq Connect 并在同一网络下打开。</string>
+    <string name="phone_hub_qr_description">用于在手机上安装 Barq Connect 的二维码</string>
+</resources>

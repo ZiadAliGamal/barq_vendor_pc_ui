@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Funzionalitâts di Barq OS</string>
+    <string name="update_recovery_description">Al inzorne il Recovery di Barq OS al prin inviament sucessîf di ogni inzornament.</string>
+    <string name="update_recovery_setting">Inzorne il Recovery di Barq OS adun cul SO</string>
+    <string name="update_recovery_title">Inzorne Recovery di Barq OS</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Eiginleikar Barq OS</string>
+    <string name="update_recovery_description">Uppfærir Barq OS endurheimtingarmynd í fyrstu ræsingu á eftir hverri uppfærslu.</string>
+    <string name="update_recovery_setting">Uppfæra endurheimtingu Barq OS samhliða uppfærslum stýrikerfis</string>
+    <string name="update_recovery_title">Uppfæra endurheimtingu Barq OS</string>
+</resources>

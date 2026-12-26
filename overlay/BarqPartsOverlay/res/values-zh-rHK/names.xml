@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="anonymous_statistics_summary">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_title">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="anonymous_statistics_warning">Barq OS collects no data about how you use it, and sends none to anyone.</string>
+    <string name="lineageparts_title">Barq OS 設定</string>
+    <string name="trust_feature_security_patches_explain">Google 和 SoC 廠商會每月發佈安全性修補程式，用以修復可能會被惡意應用程式利用、繞過安全限制對您的裝置造成暫時或永久損壞的漏洞。\n由 Google 發布的安全修補每月都會統一更新，但廠商專屬代碼則只由裝置製造商提供。\n要保證您的裝置安全，請使用最新的 Barq OS 版本。</string>
+</resources>

@@ -1,0 +1,558 @@
+#!/bin/bash
+# barq-windows: Windows programs on Barq OS. Barq Apps puts this into the Ubuntu container; it runs as the container's user,
+# and slim and locale as root.
+#   open FILE            an installer or a program: .exe .msi .bat .cmd .lnk .reg
+#   run SHORTCUT         an entry of the start menu that `menu` made
+#   menu                 makes those entries out of what the installers left, and takes back those of removed programs
+#   follow               does that whenever they change, until the last Windows program ends; open and run start it
+#   list                 the installed programs, a line each: ID<TAB>NAME
+#   remove ID            starts the program's own uninstaller
+#   programs             what the start menu has, a line each: FILE.exe<TAB>NAME<TAB>WINDOWS VERSION
+#   tool NAME            a tool of Windows: registry tasks prompt controllers
+#   settings             every setting, a line each: KEY=VALUE
+#   set KEY VALUE        changes one; programs that run already may need a new start
+#   version EXE VALUE    the version of Windows that one program sees, or default
+#   drives               the drives, a line each: LETTER<TAB>FOLDER
+#   drive LETTER FOLDER  gives a folder a letter; without FOLDER the letter goes
+#   parts                the libraries, a line each: NAME<TAB>yes or no
+#   part NAME            installs one of them again
+#   stop                 ends every Windows program at once
+#   erase                stops them and deletes the Windows folder with every program in it
+#   prepare              makes the Windows folder, and brings it up to date after an update of what runs it
+#   locale NAME          makes the system's part of a language, for example ar_EG
+#   slim                 takes out of that what only its developers need
+set -u
+ROOT=/opt/wine-stable
+export WINEPREFIX=/var/lib/barq/windows WINEDEBUG=${WINEDEBUG:--all}
+C=$WINEPREFIX/drive_c
+WINDOWS=$C/windows
+LOOKS=$WINDOWS/resources/themes/barq
+TOOLS=/usr/local/lib/barq
+KEPT=/var/lib/barq/windows.conf
+LOADED=/var/cache/barq/windows
+APPLICATIONS=${XDG_DATA_HOME:-$HOME/.local/share}/applications
+
+# ---- the settings ----
+
+# What each is before anybody changes it. What the person chose is in $KEPT.
+declare -A SETTINGS=(
+    [version]=win10 [language]=auto [codepage]=auto [scale]=auto [smoothing]=rgb [desktop]=off [look]=auto
+    [sound]=on [grab]=off [direct3d]=auto [fps]=off [limit]=0
+    # What the system tells: its scale in percent, and whether its look is dark.
+    [system-scale]=100 [system-dark]=0
+)
+
+load() {
+    local key value
+    [[ -r $KEPT ]] || return 0
+    while IFS='=' read -r key value; do [[ -n ${SETTINGS[$key]+x} ]] && SETTINGS[$key]=$value; done <"$KEPT"
+}
+
+keep() {
+    local key
+    for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort >"$KEPT.new" && mv -f "$KEPT.new" "$KEPT"
+}
+
+percent() { if [[ ${SETTINGS[scale]} == auto ]]; then echo "${SETTINGS[system-scale]}"; else echo "${SETTINGS[scale]}"; fi; }
+is_dark() { [[ ${SETTINGS[look]} == dark || (${SETTINGS[look]} == auto && ${SETTINGS[system-dark]} == 1) ]]; }
+
+# What programs get along when they start.
+environment() {
+    local language=${SETTINGS[language]} codepage=${SETTINGS[codepage]}
+    if [[ $language != auto ]]; then export LANG=$language.UTF-8; unset LC_ALL LANGUAGE; fi
+    if [[ $codepage != auto ]]; then export LC_MESSAGES=$LANG LC_CTYPE=$codepage.UTF-8; unset LC_ALL; fi
+    export DXVK_LOG_LEVEL=none VKD3D_DEBUG=none VKD3D_SHADER_DEBUG=none DXVK_LOG_PATH=none
+    [[ ${SETTINGS[fps]} == on ]] && export DXVK_HUD=fps VKD3D_HUD=fps GALLIUM_HUD=simple,fps
+    [[ ${SETTINGS[limit]} != 0 ]] && export DXVK_FRAME_RATE=${SETTINGS[limit]} VKD3D_FRAME_RATE=${SETTINGS[limit]}
+    # The start menu makes the entries by itself, in `menu`.
+    export WINEDLLOVERRIDES=${WINEDLLOVERRIDES:-}
+}
+
+# In front of a program: the one window for all of them, when the person wants it so.
+# After a start of the computer the first program comes before the X server that it draws on.
+wait_for_screen() {
+    local at=${DISPLAY:-}
+    [[ $at == :* ]] || return 0
+    at=${at#:}
+    for _ in {1..240}; do [[ -e /tmp/.X11-unix/X${at%%.*} ]] && break; sleep 0.25; done
+}
+
+start() {
+    wait_for_screen
+    if [[ ${SETTINGS[desktop]} == off ]]; then wine start "$@"
+    else wine explorer "/desktop=Barq,${SETTINGS[desktop]}" start "$@"; fi
+}
+
+# Without entries in the start menu and without questions about .NET, which the setup brings.
+quiet() { env WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d;mshtml=d' "$@"; }
+until_quiet() { wineserver -w; }
+
+words() { local word; for word; do printf '%s' "$word" | iconv -t UTF-16LE; printf '\0\0'; done | od -An -v -tx1 | tr -s ' \n' ',,' | sed 's/^,//; s/,$//'; }
+
+# A font for menus, titles and messages, as Windows keeps it: 9 points at 100 %, WEIGHT (90,01 plain, 58,02 half bold), NAME
+font() {
+    local name
+    name=$(printf '%s' "$2" | iconv -t UTF-16LE | od -An -v -tx1 | tr -d ' \n' | sed 's/../&,/g')
+    printf 'hex:f4,ff,ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,%s,00,00,00,00,00,01,00,00,00,00,%s' "$1" "$name"
+    printf '00,%.0s' $(seq $((63 - ${#name} / 3)))
+    printf '00'
+}
+
+# Everything that lives in the registry, as a file for it.
+registry() {
+    local override=native,builtin smoothing=2 kind=2 order=1 grab=N name look=barq light=1
+    [[ ${SETTINGS[direct3d]} == opengl ]] && override=builtin
+    case ${SETTINGS[smoothing]} in off) smoothing=0 ;; gray) kind=1 ;; bgr) order=0 ;; esac
+    [[ ${SETTINGS[grab]} == on ]] && grab=Y
+    echo 'Windows Registry Editor Version 5.00'
+    # A driver for a kind of Bluetooth that needs what a container does not have; it only fails.
+    printf '\n[%s]\n' 'HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\winebth'; echo '"Start"=dword:00000004'
+    # No window about a crash, no entry for every kind of file.
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\WineDbg'; echo '"ShowCrashDialog"=dword:00000000'
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\FileOpenAssociations'; echo '"Enable"="N"'
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\X11 Driver'; echo "\"GrabFullscreen\"=\"$grab\""
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\Drivers'
+    if [[ ${SETTINGS[sound]} == on ]]; then echo '"Audio"=-'; else echo '"Audio"=""'; fi
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\DllOverrides'
+    for name in d3d8 d3d9 d3d10core d3d11 dxgi d3d12 d3d12core; do
+        [[ -e $WINDOWS/system32/$name.barq ]] && echo "\"$name\"=\"$override\""
+    done
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Control Panel\Desktop'
+    printf '"LogPixels"=dword:%08x\n"FontSmoothing"="%d"\n"FontSmoothingType"=dword:%08x\n"FontSmoothingOrientation"=dword:%08x\n' \
+        $((96 * $(percent) / 100)) "$smoothing" "$kind" "$order"
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics'
+    for name in MessageFont MenuFont StatusFont IconFont SmCaptionFont CaptionFont; do echo "\"$name\"=$(font 90,01 'Segoe UI')"; done
+    is_dark && look=barq-dark light=0
+    # The shapes and colors of Barq OS (barq-look.py).
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Control Panel\Colors'
+    sed -E 's/(.*)=(.*)/"\1"="\2"/' "$LOOKS/$look.colors"
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\ThemeManager'
+    printf '"ThemeActive"="1"\n"LoadedBefore"="1"\n"ColorName"="Blue"\n"SizeName"="NormalSize"\n"DllName"="C:\\\\windows\\\\resources\\\\themes\\\\barq\\\\%s.msstyles"\n' "$look"
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
+    printf '"AppsUseLightTheme"=dword:%08x\n"SystemUsesLightTheme"=dword:%08x\n' "$light" "$light"
+    # The blue of Barq OS.
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\DWM'
+    printf '"AccentColor"=dword:ffeb6325\n"ColorizationColor"=dword:c42563eb\n'
+}
+
+# Names of fonts that are not here lead to those that are (barq-fonts.py made Windows' most used ones), and letters that a font
+# does not have come from the fonts after it. So no text is a row of boxes.
+fonts() {
+    local name others
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\Fonts\Replacements'
+    while IFS='=' read -r others name; do
+        while IFS= read -r -d ';' other; do echo "\"$other\"=\"$name\""; done <<<"$others;"
+    done <<'NAMES'
+Segoe UI Variable;Segoe UI Variable Text;Segoe UI Variable Display;Segoe UI Variable Small;Leelawadee UI=Segoe UI
+Segoe UI Black=Segoe UI Semibold
+Segoe MDL2 Assets;Segoe Fluent Icons=Symbols
+Segoe UI Symbol;Segoe UI Historic=Noto Sans Symbols2
+Segoe UI Emoji=Noto Color Emoji
+Calibri Light;Aptos;Candara;Corbel=Calibri
+Cambria Math;Constantia=Cambria
+Verdana;Trebuchet MS=DejaVu Sans
+Georgia;Palatino Linotype;Book Antiqua=DejaVu Serif
+Consolas;Lucida Console;Cascadia Mono;Cascadia Code=DejaVu Sans Mono
+Traditional Arabic;Simplified Arabic;Arabic Typesetting;Sakkal Majalla;Arabic Transparent;Andalus=Times New Roman
+MS Gothic;MS PGothic;MS UI Gothic;Meiryo;Meiryo UI;Yu Gothic;Yu Gothic UI;MS Mincho;MS PMincho=Droid Sans Fallback
+SimSun;NSimSun;SimHei;Microsoft YaHei;Microsoft YaHei UI;FangSong;KaiTi;DengXian=Droid Sans Fallback
+MingLiU;PMingLiU;Microsoft JhengHei;Microsoft JhengHei UI;DFKai-SB=Droid Sans Fallback
+Malgun Gothic;Gulim;GulimChe;Dotum;Batang=Droid Sans Fallback
+Leelawadee;Cordia New;Angsana New;Browallia New=Noto Sans Thai
+Nirmala UI;Mangal;Kokila=Noto Sans Devanagari
+Ebrima;Gadugi;Myanmar Text;Javanese Text;Sylfaen=Noto Sans
+NAMES
+    printf '\n[%s]\n' 'HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink'
+    others=$(words 'NotoSans-Regular.ttf,Noto Sans' 'NotoSansThai-Regular.ttf,Noto Sans Thai' 'NotoSansDevanagari-Regular.ttf,Noto Sans Devanagari' \
+        'DroidSansFallbackFull.ttf,Droid Sans Fallback' 'NotoSansSymbols2-Regular.ttf,Noto Sans Symbols2' 'NotoSansSymbols-Regular.ttf,Noto Sans Symbols')
+    for name in Tahoma 'Microsoft Sans Serif' 'Segoe UI' 'Segoe UI Light' 'Segoe UI Semilight' 'Segoe UI Semibold' 'MS Shell Dlg' 'MS Shell Dlg 2' \
+        Arial 'Times New Roman' 'Courier New' Calibri Cambria 'DejaVu Sans' 'DejaVu Serif' 'DejaVu Sans Mono' 'Noto Sans' 'MS Sans Serif' System; do
+        echo "\"$name\"=hex(7):$others,00,00"
+    done
+}
+
+# Puts the settings into the registry.
+apply() {
+    local file=$WINDOWS/temp/barq.reg result
+    mkdir -p "$WINDOWS/temp"
+    { registry; if [[ ${1:-} == fonts ]]; then fonts; fi; } >"$file" && quiet wine reg import 'C:\windows\temp\barq.reg' >/dev/null
+    result=$?
+    rm -f "$file"
+    return "$result"
+}
+
+valid() { # KEY VALUE
+    local letters='^[a-z]{2,3}(_[A-Z]{2})?$'
+    case $1 in
+        version) [[ $2 =~ ^win(11|10|81|8|7|vista|xp|xp64|2003)$ ]] ;;
+        language | codepage) [[ $2 == auto || $2 =~ $letters ]] ;;
+        scale) [[ $2 == auto || ($2 =~ ^[0-9]+$ && $2 -ge 75 && $2 -le 400) ]] ;;
+        system-scale) [[ $2 =~ ^[0-9]+$ && $2 -ge 75 && $2 -le 400 ]] ;;
+        smoothing) [[ $2 =~ ^(rgb|bgr|gray|off)$ ]] ;;
+        desktop) [[ $2 == off || $2 =~ ^[0-9]{3,5}x[0-9]{3,5}$ ]] ;;
+        look) [[ $2 =~ ^(auto|light|dark)$ ]] ;;
+        direct3d) [[ $2 =~ ^(auto|opengl)$ ]] ;;
+        limit) [[ $2 =~ ^[0-9]{1,3}$ ]] ;;
+        sound | grab | fps) [[ $2 =~ ^(on|off)$ ]] ;;
+        system-dark) [[ $2 =~ ^[01]$ ]] ;;
+        *) return 1 ;;
+    esac
+}
+
+set_one() {
+    local before
+    valid "$1" "$2" || { echo "barq-windows: $1 $2?" >&2; return 2; }
+    before=${SETTINGS[$1]}
+    [[ $before == "$2" ]] && return 0
+    SETTINGS[$1]=$2
+    keep || return 1
+    [[ -e $WINDOWS/system32/kernel32.dll ]] || return 0
+    case $1 in
+        version) quiet winecfg -v "$2" ;;
+        language | codepage | fps | limit | desktop) ;; # when a program starts
+        *) apply ;;
+    esac
+}
+
+# ---- what runs them ----
+
+# What only its developers need takes two thirds of it. And its own name and picture do not belong on the person's screen
+# (names.py), nor its entry in "Open with".
+slim() {
+    local library=$ROOT/lib/wine mark=$ROOT/.barq file
+    file=$library/x86_64-windows/ntdll.dll
+    [[ -e $file ]] || return 0
+    [[ -e $mark && ! $file -nt $mark ]] && return 0
+    rm -f "$library"/*/*.a "$ROOT"/share/applications/wine*.desktop /usr/share/applications/wine*.desktop
+    find "$library"/{i386,x86_64}-windows -type f -print0 | xargs -0 -P"$(nproc)" -n40 strip --strip-debug
+    find "$library/x86_64-unix" -type f -print0 | xargs -0 -n40 strip --strip-unneeded
+    # Windows from right to left, mended (mended/README.md); made for this version alone.
+    [[ -d $TOOLS/mended && $(dpkg-query -W -f='${Version}' wine-stable) == "$(<"$TOOLS/mended/version")"* ]] &&
+        cp -r "$TOOLS"/mended/{x86_64-unix,x86_64-windows,i386-windows} "$library/"
+    python3 "$TOOLS/names.py" "$library"
+    touch "$mark"
+}
+
+# It copies all of itself into the Windows folder, half a gigabyte. Links to the same files do as well, but not for what
+# installers bring along and put in place of it: they could not write there. A copy of an older version gets the newer one.
+REPLACED='^(msvc|vc|concrt|ucrt|api-ms|atl|mfc|d3dx|d3dcompiler|xinput|xaudio|x3daudio|xactengine|xapofx|comctl32|comdlg32|oleaut32|olepro32|stdole|msado|oledb|odbc|msxml|gdiplus|riched|msftedit|usp10|dbghelp|jscript|vbscript|scrrun|wsh|[cw]script|mscoree|windowscodecs|asycfilt|comcat|hhctrl|itss|itircl|msvfw|avifil|msacm|quartz|devenum|qedit|dsound|dinput|dplay|dpnet|dm|msi|fusion|sxs|wmv|wma|l3codec|crtdll|msstkprp|wininet|urlmon|winhttp|shlwapi|imagehlp|cabinet|setupapi|advpack|msvidc32|mapi32)'
+
+link_copies() {
+    python3 - "$ROOT/lib/wine" "$WINDOWS" "$REPLACED" <<'LINKS'
+import filecmp, os, re, shutil, sys
+library, windows, replaced = sys.argv[1:]
+for source, folder in ('x86_64-windows', 'system32'), ('i386-windows', 'syswow64'):
+    for place in f'{windows}/{folder}', f'{windows}/{folder}/drivers':
+        for file in list(os.scandir(place)) if os.path.isdir(place) else []:
+            new = f'{library}/{source}/{file.name}'
+            if not file.is_file(follow_symlinks=False) or not os.path.exists(new):
+                continue
+            if not filecmp.cmp(file.path, new, shallow=False):
+                with open(file.path, 'rb') as old:
+                    old.seek(64)
+                    if old.read(16) != b'Wine builtin DLL':
+                        continue
+                shutil.copyfile(new, file.path)
+            if not re.match(replaced, file.name):
+                os.unlink(file.path)
+                os.symlink(new, file.path)
+LINKS
+}
+
+# The person's folders are the ones of Barq OS, so what a program saves is in Files.
+link_folders() {
+    local storage=${PC_STORAGE:-$HOME} mine=$C/users/$USER pair
+    for pair in Desktop:Desktop Documents:Documents Downloads:Download Music:Music Pictures:Pictures Videos:Movies; do
+        [[ -d $storage/${pair#*:} ]] || mkdir -p "$storage/${pair#*:}" || continue
+        [[ -L $mine/${pair%:*} ]] || { rmdir "$mine/${pair%:*}"/* "$mine/${pair%:*}"; ln -s "$storage/${pair#*:}" "$mine/${pair%:*}"; } 2>/dev/null
+    done
+    # And all of them are drive D, unless the person took it away.
+    [[ -e $WINEPREFIX/.drives ]] || { drive D "$storage" && touch "$WINEPREFIX/.drives"; }
+}
+
+# Tells the setup, when it asks for that, what this does and how far it is (common.sh): say share NAME, say part DONE OF
+say() {
+    [[ -n ${SAYS:-} ]] || return 0
+    if [[ $1 == share ]]; then echo "@share $2" >&3; else awk -v done="$2" -v all="$3" 'BEGIN {printf "@part %.3f\n", (done < all ? done / all : 1)}' >&3; fi
+}
+
+prepare() {
+    local counter='' number=0 fonts=28 files=2050
+    say share folder
+    [[ -z ${SAYS:-} ]] || { while sleep 1; do say part "$(find "$WINDOWS" 2>/dev/null | wc -l)" "$files"; done & counter=$!; }
+    # Without a window about it. What starts without a screen stays without one, so it has to end before the first program.
+    DISPLAY='' WAYLAND_DISPLAY='' quiet wineboot --update
+    wineserver -k
+    [[ -z $counter ]] || kill "$counter"
+    [[ -e $WINDOWS/system32/kernel32.dll ]] || return 1
+    say share look
+    link_copies
+    link_folders
+    python3 "$TOOLS/look.py" "$ROOT/lib/wine/x86_64-windows/light.msstyles" "$LOOKS" || return 1
+    say share letters
+    if [[ ! -e $WINDOWS/Fonts/.barq ]]; then
+        while read -r _; do say part $((++number)) $fonts; done < <(PYTHONPATH=$TOOLS/fonttools.whl python3 "$TOOLS/fonts.py" "$WINDOWS/Fonts")
+        [[ $number == "$fonts" ]] && touch "$WINDOWS/Fonts/.barq" || return 1
+    fi
+    [[ -e $KEPT ]] || keep
+    quiet winecfg -v "${SETTINGS[version]}"
+    apply fonts
+}
+
+# After an update of what runs them the first start would bring the folder up to date in a window of its own.
+refresh() { [[ $ROOT/share/wine/wine.inf -nt $WINEPREFIX/.update-timestamp ]] && prepare; return 0; }
+
+# ---- programs ----
+
+# A message in a window like those of Windows: TITLE TEXT
+message() {
+    local file=$WINDOWS/temp/barq.vbs
+    printf 'MsgBox "%s", 48, "%s"\r\n' "${2//\"/\"\"}" "${1//\"/\"\"}" | iconv -t UTF-16 >"$file"
+    WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d' wine wscript //nologo 'C:\windows\temp\barq.vbs'
+}
+
+# The processor a program is made for: x86, x64, arm, or nothing for other files.
+processor() {
+    local at
+    [[ $(head -c 2 "$1" 2>/dev/null) == MZ ]] || return
+    at=$(od -An -tu4 -j60 -N4 "$1")
+    case $(od -An -tx1 -j"$((at))" -N6 "$1" 2>/dev/null | tr -d ' ') in
+        504500004c01) echo x86 ;;
+        504500006486) echo x64 ;;
+        5045000064aa | 50450000c401 | 50450000c001) echo arm ;;
+    esac
+}
+
+open() {
+    local file=$1 result
+    if [[ $(processor "$file") == arm ]]; then
+        case $LANG in
+            ar*) message "$(basename "$file")" "هذا البرنامج مخصّص لأجهزة بمعالج ARM. نزّل نسخة x64 منه." ;;
+            *) message "$(basename "$file")" "This program is made for computers with an ARM processor. Download its x64 version." ;;
+        esac
+        return 1
+    fi
+    refresh
+    cd "$(dirname "$file")" 2>/dev/null || cd "$HOME" || return 1
+    beside follow
+    start /wait /unix "$file"
+}
+
+# A quoted word of an Exec line, by the rules of desktop entries.
+quoted() { printf '"%s"' "$(printf %s "$1" | sed -e 's/\\/\\\\\\\\/g' -e 's/["`$]/\\\\&/g' -e 's/%/%%/g')"; }
+
+value() { sed -n "s/^$2=//p" "$1" | head -1; }
+
+# The shortcut that an entry stands for: the same path in the person's or the common start menu.
+shortcut_of() {
+    local inside=${1#"$APPLICATIONS/wine/"} folder
+    for folder in "$C/users/$USER/AppData/Roaming" "$C/ProgramData"; do
+        folder="$folder/Microsoft/Windows/Start Menu"
+        [[ -e $folder/${inside%.desktop}.lnk ]] && printf %s "$folder/${inside%.desktop}.lnk" && return
+    done
+    return 1
+}
+
+menu() {
+    local entry shortcut class name made keep=()
+    mkdir -p "$APPLICATIONS"
+    while IFS= read -r -d '' entry; do
+        shortcut=$(shortcut_of "$entry") || { rm -f "$entry"; continue; }
+        class=$(value "$entry" StartupWMClass) name=$(value "$entry" Name)
+        # Programs only: manuals, web pages and uninstallers are in the way there.
+        [[ ${class,,} == *.exe && ! ${class,,} =~ ^(unins|uninst|setup) && ! ${name,,} =~ (uninstall|remove) ]] || continue
+        made=windows-$(printf %s "$shortcut" | cksum | cut -d' ' -f1).desktop
+        keep+=("$made")
+        printf '%s\n' '[Desktop Entry]' 'Type=Application' "Name=$name" "Exec=barq-windows run $(quoted "$shortcut")" \
+            "Icon=$(value "$entry" Icon)" "StartupWMClass=$class" 'Categories=Windows;' >"$APPLICATIONS/.$made"
+        if cmp -s "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; then rm -f "$APPLICATIONS/.$made"
+        else mv -f "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; fi
+    done < <(find "$APPLICATIONS/wine" -name '*.desktop' -print0 2>/dev/null)
+    for entry in "$APPLICATIONS"/windows-*.desktop; do
+        [[ -e $entry && " ${keep[*]:-} " != *" ${entry##*/} "* ]] && rm -f "$entry"
+    done
+    # Beside a program's shortcut on the desktop lies the same once more, in a form that is of no use there.
+    for entry in "$C/users/$USER/Desktop"/*.desktop; do
+        [[ -e $entry ]] && grep -q "^Exec=.*$WINEPREFIX" "$entry" && rm -f "$entry"
+    done
+    return 0
+}
+
+# Without the parts that the setup brought.
+# The start menu follows the programs for as long as one runs: an installer writes its shortcuts long after the file that one opened has
+# ended, and others, such as Steam, write some of their own later.
+follow() {
+    local seen='' now
+    exec 8>"/tmp/.barq-menu-$UID"
+    flock -n 8 || return 0
+    for _ in {1..30}; do pgrep -xu "$UID" wineserver >/dev/null && break; sleep 1; done
+    while pgrep -xu "$UID" wineserver >/dev/null; do
+        now=$(find "$APPLICATIONS/wine" -printf '%T@' 2>/dev/null | cksum)
+        [[ $now == "$seen" ]] || { menu; seen=$now; }
+        sleep 3
+    done
+    menu
+}
+
+# Starts one of these commands beside what it was called for.
+beside() { setsid -f "$0" "$@" </dev/null >/dev/null 2>&1; }
+
+list() { quiet wine uninstaller --list 2>&1 | tr -d '\r' | sed -nE '/\|\|\|(Wine |Microsoft Visual C\+\+ )/d; s/\|\|\|/\t/p'; }
+
+programs() {
+    local entry class
+    for entry in "$APPLICATIONS"/windows-*.desktop; do
+        [[ -e $entry ]] || continue
+        class=$(value "$entry" StartupWMClass)
+        printf '%s\t%s\t%s\n' "$class" "$(value "$entry" Name)" "$(version_of "$class")"
+    done | sort -u -t$'\t' -k1,1f
+}
+
+# From the registry's file, which needs nobody to run for it.
+version_of() {
+    awk -v wanted="[software\\\\\\\\wine\\\\\\\\appdefaults\\\\\\\\${1,,}]" 'BEGIN {found = "default"}
+        /^\[/ {inside = index(tolower($0), wanted) == 1}
+        inside && /^"Version"=/ {split($0, part, "\""); found = part[4]}
+        END {print found}' "$WINEPREFIX/user.reg" 2>/dev/null
+}
+
+version_for() { # EXE VALUE
+    local key="HKCU\\Software\\Wine\\AppDefaults\\$1"
+    [[ $1 =~ ^[^\\/]+\.[eE][xX][eE]$ ]] || return 2
+    if [[ $2 == default ]]; then quiet wine reg delete "$key" /v Version /f >/dev/null 2>&1; return 0; fi
+    valid version "$2" && quiet wine reg add "$key" /v Version /d "$2" /f >/dev/null
+}
+
+tool() {
+    refresh
+    case $1 in
+        registry) start regedit ;;
+        tasks) start taskmgr ;;
+        prompt) start cmd ;;
+        controllers) start control joy.cpl ;;
+        *) return 2 ;;
+    esac
+}
+
+drives() {
+    local link
+    for link in "$WINEPREFIX"/dosdevices/?:; do printf '%s\t%s\n' "$(basename "${link%:}" | tr '[:lower:]' '[:upper:]')" "$(readlink "$link")"; done
+}
+
+drive() {
+    local letter=${1,,} link
+    [[ $letter =~ ^[d-y]$ ]] || return 2
+    link=$WINEPREFIX/dosdevices/$letter:
+    rm -f "$link"
+    [[ -z ${2:-} ]] || { [[ -d $2 ]] && ln -s "$2" "$link"; }
+}
+
+# ---- libraries that programs expect ----
+
+# NAME  FILE UNDER system32 OR syswow64 THAT ONLY THE REAL ONE BRINGS  FILES  WORDS FOR A QUIET SETUP
+parts_table() {
+    cat <<'PARTS'
+vc2022 mfc140u.dll vc2022x86.exe,vc2022x64.exe /install /quiet /norestart
+vc2013 mfc120u.dll vc2013x86.exe,vc2013x64.exe /install /quiet /norestart
+vc2012 mfc110u.dll vc2012x86.exe,vc2012x64.exe /install /quiet /norestart
+vc2010 mfc100u.dll vc2010x86.exe,vc2010x64.exe /q /norestart
+vc2008 microsoft.vc90.mfc_* vc2008x86.exe,vc2008x64.exe /q
+vc2005 microsoft.vc80.mfc_* vc2005x86.exe,vc2005x64.exe /q
+PARTS
+}
+
+has_part() {
+    case $1 in
+        dotnet) compgen -G "$ROOT/share/wine/mono/wine-mono-*" >/dev/null ;;
+        web) compgen -G "$ROOT/share/wine/gecko/wine-gecko-*-x86_64" >/dev/null ;;
+        directx) [[ -e $WINDOWS/system32/d3dx9_43.barq ]] ;;
+        vulkan) [[ -e $WINDOWS/system32/d3d11.barq ]] ;;
+        *)
+            local file
+            file=$(parts_table | awk -v name="$1" '$1 == name {print $2}')
+            # Both of it: for programs of 32 and of 64 bits.
+            case $file in
+                '') return 1 ;;
+                *_\*) compgen -G "$WINDOWS/winsxs/x86_$file" >/dev/null && compgen -G "$WINDOWS/winsxs/amd64_$file" >/dev/null ;;
+                *) [[ -e $WINDOWS/syswow64/$file && -e $WINDOWS/system32/$file ]] ;;
+            esac ;;
+    esac
+}
+
+parts() {
+    local name
+    for name in dotnet web vc2022 vc2013 vc2012 vc2010 vc2008 vc2005 directx vulkan; do
+        if has_part "$name"; then printf '%s\tyes\n' "$name"; else printf '%s\tno\n' "$name"; fi
+    done
+}
+
+# The setup downloaded the files into $LOADED. NAME [FILE]: all of a part, or only one of its files
+part() {
+    local file files words
+    case $1 in
+        directx) directx ;;
+        vulkan) vulkan ;;
+        vc20*)
+            read -r _ _ files words < <(parts_table | grep "^$1 ")
+            # shellcheck disable=SC2086 # several words
+            for file in ${2:-${files//,/ }}; do quiet timeout 600 wine "$LOADED/$file" $words; done
+            until_quiet
+            has_part "$1" ;;
+        *) return 2 ;;
+    esac
+}
+
+# The helpers of DirectX 9 to 11 that games bring along or miss. Only those that are newer there than here.
+directx() {
+    local folder=$LOADED/directx cab into file
+    rm -rf "$folder" && mkdir -p "$folder" && cabextract -q -d "$folder" -F '*.cab' "$LOADED/directx.exe" || return 1
+    for into in x86:syswow64 x64:system32; do
+        for cab in "$folder"/*{d3dx9,D3DX9,d3dx10,D3DX10,d3dx11,d3dcompiler,D3DCompiler}*"_${into%:*}.cab"; do
+            [[ -e $cab ]] && cabextract -q -L -d "$folder/${into#*:}" -F '*.dll' "$cab" 2>/dev/null
+        done
+        for file in "$folder/${into#*:}"/*.dll; do
+            [[ -e $file ]] || return 1
+            cp --remove-destination "$file" "$WINDOWS/${into#*:}/"
+        done
+    done
+    [[ -e $LOADED/d3dcompiler_47.dll ]] && cp --remove-destination "$LOADED/d3dcompiler_47.dll" "$WINDOWS/system32/"
+    [[ -e $LOADED/d3dcompiler_47_32.dll ]] && cp --remove-destination "$LOADED/d3dcompiler_47_32.dll" "$WINDOWS/syswow64/d3dcompiler_47.dll"
+    {
+        echo 'Windows Registry Editor Version 5.00'
+        printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\DllOverrides'
+        for file in "$folder/system32"/*.dll x/d3dcompiler_47.dll; do file=${file##*/}; echo "\"${file%.dll}\"=\"native,builtin\""; done
+    } >"$WINDOWS/temp/barq.reg"
+    quiet wine reg import 'C:\windows\temp\barq.reg' >/dev/null && touch "$WINDOWS/system32/d3dx9_43.barq"
+    rm -rf "$folder"
+}
+
+# Direct3D 8 to 12 on Vulkan: $LOADED/vulkan has x64 and x32 with the libraries that fit this graphics chip.
+vulkan() {
+    local pair file
+    for pair in x64:system32 x32:syswow64; do
+        for file in "$LOADED/vulkan/${pair%:*}"/*.dll; do
+            [[ -e $file ]] || return 1
+            cp --remove-destination "$file" "$WINDOWS/${pair#*:}/" && touch "$WINDOWS/${pair#*:}/$(basename "$file" .dll).barq" || return 1
+        done
+    done
+    apply
+}
+
+# ---- the command ----
+
+[[ $# -gt 0 ]] || { sed -n '2,/^set /s/^# \{0,1\}//p' "$0"; exit 2; }
+command=$1; shift
+load
+environment
+case $command in
+    open | list | menu | follow | programs | tool | drives | drive | parts | part | prepare | slim | message) "$command" "$@" ;;
+    run) refresh; beside follow; start /unix "$1" ;;
+    remove) start /wait uninstaller --remove "$1"; until_quiet; menu ;;
+    settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
+    set) set_one "$1" "$2" ;;
+    version) version_for "$1" "$2" ;;
+    stop) wineserver -k; sleep 1 ;;
+    erase) wineserver -k; sleep 1; rm -rf "$WINEPREFIX" "$KEPT" "$APPLICATIONS"/windows-*.desktop "$APPLICATIONS/wine"; mkdir -p "$WINEPREFIX" ;;
+    locale) [[ $1 =~ ^[a-z]{2,3}(_[A-Z]{2})?$ ]] && { locale -a | grep -qix "$1.utf8" || localedef -i "$1" -f UTF-8 "$1.UTF-8"; } ;;
+    *) echo "barq-windows: $command?" >&2; exit 2 ;;
+esac

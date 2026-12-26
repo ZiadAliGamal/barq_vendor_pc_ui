@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by icons/make_icons.py. The glyph is a Material Symbol by Google (Apache-2.0). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M0,0h108v108h-108z" />
+            <path android:fillColor="#2563EB" android:pathData="M0,0h108v41h-108z" />
+        </vector>
+    </background>
+    <foreground>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M41,31.5a3,3 0,1 0,6 0a3,3 0,1 0,-6 0zM61,31.5a3,3 0,1 0,6 0a3,3 0,1 0,-6 0z" />
+            <path android:fillColor="#1E293B" android:pathData="M54.03 77.08Q52.22 77.08 50.41 76.32Q48.61 75.57 47.24 74.06Q45.87 72.55 45.33 70.24L49.38 68.66Q49.8 70.48 50.99 71.69Q52.18 72.9 53.99 72.9Q55.77 72.9 56.99 71.62Q58.21 70.35 58.21 68.5Q58.21 67.29 57.68 66.26Q57.16 65.24 56.2 64.63Q55.24 64.02 54 64.02Q52.85 64.02 51.94 64.51Q51.03 65 50.41 65.76L46.02 63.81L47.46 50.72H61.23V54.71H51.2L50.29 61.41L50.56 61.48Q51.3 60.85 52.38 60.42Q53.46 59.98 54.92 59.98Q56.98 59.98 58.76 61.08Q60.53 62.17 61.63 64.09Q62.73 66.01 62.73 68.49Q62.73 70.93 61.61 72.88Q60.49 74.84 58.54 75.96Q56.58 77.08 54.03 77.08Z" />
+        </vector>
+    </foreground>
+    <monochrome>
+        <vector android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+            <path android:fillColor="#FFFFFF" android:pathData="M54.03 77.08Q52.22 77.08 50.41 76.32Q48.61 75.57 47.24 74.06Q45.87 72.55 45.33 70.24L49.38 68.66Q49.8 70.48 50.99 71.69Q52.18 72.9 53.99 72.9Q55.77 72.9 56.99 71.62Q58.21 70.35 58.21 68.5Q58.21 67.29 57.68 66.26Q57.16 65.24 56.2 64.63Q55.24 64.02 54 64.02Q52.85 64.02 51.94 64.51Q51.03 65 50.41 65.76L46.02 63.81L47.46 50.72H61.23V54.71H51.2L50.29 61.41L50.56 61.48Q51.3 60.85 52.38 60.42Q53.46 59.98 54.92 59.98Q56.98 59.98 58.76 61.08Q60.53 62.17 61.63 64.09Q62.73 66.01 62.73 68.49Q62.73 70.93 61.61 72.88Q60.49 74.84 58.54 75.96Q56.58 77.08 54.03 77.08Z" />
+        </vector>
+    </monochrome>
+</adaptive-icon>

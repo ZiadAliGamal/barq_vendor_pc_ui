@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What PcClipboard has no Arabic for. -->
+<resources>
+    <string name="app_name">الحافظة</string>
+    <string name="back">رجوع</string>
+    <string name="clear_all">محو الكل</string>
+    <string name="copied">تم النسخ. الصقه باستخدام Ctrl+V.</string>
+    <string name="empty_hint">انسخ نصًا أو صورة وستظهر هنا.</string>
+    <string name="empty_title">لم يتم نسخ شيء بعد</string>
+    <string name="history_size">حجم السجلّ</string>
+    <string name="history_size_hint">تُزال العناصر الأقدم عند امتلاء السجلّ.</string>
+    <string name="history_size_items">عدد العناصر: %1$d</string>
+    <string name="image">صورة</string>
+    <string name="panel_title">الحافظة</string>
+    <string name="remove">إزالة</string>
+    <string name="settings">الإعدادات</string>
+</resources>

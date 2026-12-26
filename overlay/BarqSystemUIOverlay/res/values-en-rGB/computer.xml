@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="controls_settings_trivial_controls_dialog_message">You can control some devices without unlocking your computer. Your device app determines which devices can be controlled in this way.</string>
+    <string name="direct_boot_unaware_dialog_message">Note: After a restart, this app can\'t start until you sign in</string>
+    <string name="media_transfer_this_device_name">This computer</string>
+</resources>

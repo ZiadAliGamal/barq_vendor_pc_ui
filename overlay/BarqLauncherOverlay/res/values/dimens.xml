@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="taskbar_running_app_indicator_width">16dp</dimen>
+    <dimen name="taskbar_running_app_indicator_height">3dp</dimen>
+    <dimen name="taskbar_hover_preview_corner_radius">16dp</dimen>
+</resources>

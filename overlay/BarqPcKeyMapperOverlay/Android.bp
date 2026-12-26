@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcKeyMapperOverlay",
+    product_specific: true,
+}

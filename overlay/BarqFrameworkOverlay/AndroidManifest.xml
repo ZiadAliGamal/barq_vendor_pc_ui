@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barq OS' color and shapes for the whole system. Above PcDesktopFrameworkOverlay (400) and PcLoginFrameworkOverlay (410). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.barqos.overlay.framework">
+
+    <!-- Without this element PackageManager leaves the overlay out, and says nothing. -->
+    <application android:hasCode="false" />
+
+    <overlay
+        android:isStatic="true"
+        android:priority="500"
+        android:targetPackage="android" />
+</manifest>

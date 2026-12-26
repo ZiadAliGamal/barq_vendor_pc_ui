@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="controls_settings_trivial_controls_dialog_message">يمكنك التحكّم في بعض الأجهزة بدون فتح قفل الكمبيوتر. يحدِّد تطبيق التحكّم بجهاز آخر الأجهزة التي يمكن التحكّم فيها على هذا النحو.</string>
+    <string name="direct_boot_unaware_dialog_message">ملاحظة: بعد إعادة التشغيل، لا يمكن بدء هذا التطبيق إلا بعد تسجيل الدخول</string>
+    <string name="media_transfer_this_device_name">هذا الكمبيوتر</string>
+</resources>

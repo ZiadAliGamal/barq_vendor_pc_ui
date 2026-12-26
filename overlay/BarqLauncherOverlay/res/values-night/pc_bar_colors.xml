@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The taskbar's own palette, the same as SystemUI's (PcBarColors.kt); upstream's is purple. Attention: the phone's battery is low. -->
+    <color name="pc_bar_line">#25324A</color>
+    <color name="pc_bar_chip">#1E293B</color>
+    <color name="pc_bar_chip_hover">#2C3A52</color>
+    <color name="pc_bar_text">#F1F5F9</color>
+    <color name="pc_bar_muted">#9FB0C6</color>
+    <color name="pc_bar_accent">#38BDF8</color>
+    <color name="pc_bar_accent_soft">#143A6B</color>
+    <color name="pc_bar_attention">#FBBF24</color>
+</resources>

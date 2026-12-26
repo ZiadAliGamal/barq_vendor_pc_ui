@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "BarqPcWaylandOverlay",
+    product_specific: true,
+}

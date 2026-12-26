@@ -1,0 +1,9 @@
+# What Barq OS sets once, on the first start (barq-defaults.sh). The settings stay the person's to change.
+service barq-defaults /system/bin/sh /product/bin/barq-defaults.sh
+    user root
+    group root system
+    disabled
+    oneshot
+
+on property:sys.boot_completed=1
+    start barq-defaults

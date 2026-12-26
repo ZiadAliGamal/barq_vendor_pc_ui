@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No statistics: they would go to the makers of the base. -->
+<resources>
+    <bool name="def_stats_collection">false</bool>
+</resources>

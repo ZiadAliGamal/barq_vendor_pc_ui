@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Barq OS приложно-програмен интерфейс ниво</string>
+    <string name="lineage_updates">Barq OS актуализации</string>
+    <string name="lineage_version">Версия на Barq OS</string>
+    <string name="lineageos_system_label">Barq OS Система</string>
+    <string name="permdesc_useHardwareFramework">Разрешава на едно приложение да достъпа до framework хардуера на Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Разрешава на приложението да променя системните настройки на сигурността на Barq OS. Това разрешение не се използва от нормални приложения.</string>
+    <string name="permdesc_writeSettings">Позволява на приложението да модифицира Barq OS системни настройки.</string>
+    <string name="permlab_writeSecureSettings">промяна на системните настройки за сигурност на Barq OS</string>
+    <string name="permlab_writeSettings">промяна на системните настройки на Barq OS</string>
+</resources>

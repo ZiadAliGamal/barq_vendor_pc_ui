@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Behind the icons of the first page: green and cyan where upstream has pink and purple. -->
+    <color name="homepage_pink_bg">#BEEFBB</color>
+    <color name="homepage_pink_fg">#00522C</color>
+    <color name="homepage_purple_bg">#ACEDFF</color>
+    <color name="homepage_purple_fg">#004E5D</color>
+</resources>

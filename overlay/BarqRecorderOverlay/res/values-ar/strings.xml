@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What Recorder has no Arabic for. -->
+<resources>
+    <plurals name="recording_selection_count">
+        <item quantity="zero">تم اختيار %d تسجيل</item>
+        <item quantity="one">تم اختيار تسجيل واحد</item>
+        <item quantity="two">تم اختيار تسجيلين</item>
+        <item quantity="few">تم اختيار %d تسجيلات</item>
+        <item quantity="many">تم اختيار %d تسجيلًا</item>
+        <item quantity="other">تم اختيار %d تسجيل</item>
+    </plurals>
+    <string name="dialog_permissions_mic_notifications">يحتاج «المسجّل» إلى إذن الميكروفون لتسجيل الصوت وإذن الإشعارات لعرض عناصر التحكم في التسجيل</string>
+    <string name="dialog_permissions_mic_phone_notifications">يحتاج «المسجّل» إلى إذن الميكروفون لتسجيل الصوت، والوصول إلى حالة الهاتف لمنع التسجيل أثناء المكالمات، وإذن الإشعارات لعرض عناصر التحكم في التسجيل</string>
+    <string name="dialog_permissions_notifications">يحتاج «المسجّل» إلى إذن الإشعارات لعرض عناصر التحكم في التسجيل</string>
+    <string name="dialog_permissions_phone_notifications">يحتاج «المسجّل» إلى الوصول إلى حالة الهاتف لمنع التسجيل أثناء المكالمات، وإذن الإشعارات لعرض عناصر التحكم في التسجيل</string>
+</resources>

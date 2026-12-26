@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="always_on_disconnected_message">تم إعداد شبكة %1$s بحيث تبقى متصلة بالإنترنت دائمًا، ومع ذلك يتعذّر اتصالها بالإنترنت الآن. سيستخدم الكمبيوتر شبكة عامة إلى أن يتمكّن من إعادة الاتصال بشبكة %1$s.</string>
+</resources>

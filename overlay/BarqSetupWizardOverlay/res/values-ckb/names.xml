@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">تایبەتمەندییەکانی Barq OS</string>
+    <string name="update_recovery_description">پاش هەر نوێکردنەوەیەک، لە یەکەم پێکردنەوەدا Barq OS Recovery نوێ دەبێتەوە.</string>
+    <string name="update_recovery_title">نوێکردنەوەی Barq OS Recovery</string>
+</resources>

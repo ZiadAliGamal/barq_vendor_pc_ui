@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Barq OS özellikleri</string>
+    <string name="update_recovery_description">Her güncellemeden sonraki ilk açılışta Barq OS Kurtarma Modunu günceller.</string>
+    <string name="update_recovery_setting">İşletim Sistemi ile birlikte Barq OS Kurtarma Modunu güncelleyin</string>
+    <string name="update_recovery_title">Barq OS Kurtarma Modunu Güncelle</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">תכונות Barq OS</string>
+    <string name="update_recovery_description">עדכן את ה- Recovery של Barq OS באתחול הראשון לאחר כל עדכון.</string>
+    <string name="update_recovery_setting">עדכון Recovery של Barq OS יחד עם מערכת ההפעלה</string>
+    <string name="update_recovery_title">עדכון ה-Recovery של Barq OS</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="update_recovery_setting">Uuenda Barq OS Recoveryt koos OSiga</string>
+    <string name="update_recovery_title">Uuenda Barq OS Recoveryt</string>
+</resources>

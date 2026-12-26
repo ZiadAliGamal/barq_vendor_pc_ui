@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineagelicense_title">Informações legais do Barq OS</string>
+    <string name="pc_bootlog_summary">Mostra o log do sistema enquanto o computador inicia. Desligado, aparece a animação do Barq OS.</string>
+    <string name="pc_version_keywords">Barq OS, versão, compilação, atualização, edição, microG, apps do Google</string>
+    <string name="pc_version_summary">Barq OS %1$s</string>
+    <string name="pc_version_summary_edition">Barq OS %1$s, %2$s</string>
+</resources>

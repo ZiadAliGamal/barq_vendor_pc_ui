@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by make_wallpapers.py. What Wallpaper & style shows. -->
+<wallpapers>
+    <category id="barq_0" title="@string/set_0">
+        <static-wallpaper id="folds_night" src="@drawable/folds_night" thumbnail="@drawable/folds_night_thumb"
+            title="@string/folds_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="folds_day" src="@drawable/folds_day" thumbnail="@drawable/folds_day_thumb"
+            title="@string/folds_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="folds_sea" src="@drawable/folds_sea" thumbnail="@drawable/folds_sea_thumb"
+            title="@string/folds_sea" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="folds_sunrise" src="@drawable/folds_sunrise" thumbnail="@drawable/folds_sunrise_thumb"
+            title="@string/folds_sunrise" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="logo_night" src="@drawable/logo_night" thumbnail="@drawable/logo_night_thumb"
+            title="@string/logo_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="logo_day" src="@drawable/logo_day" thumbnail="@drawable/logo_day_thumb"
+            title="@string/logo_day" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_1" title="@string/set_1">
+        <static-wallpaper id="bolt_night" src="@drawable/bolt_night" thumbnail="@drawable/bolt_night_thumb"
+            title="@string/bolt_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="bolt_day" src="@drawable/bolt_day" thumbnail="@drawable/bolt_day_thumb"
+            title="@string/bolt_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="bolt_sky" src="@drawable/bolt_sky" thumbnail="@drawable/bolt_sky_thumb"
+            title="@string/bolt_sky" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_2" title="@string/set_2">
+        <static-wallpaper id="aurora_night" src="@drawable/aurora_night" thumbnail="@drawable/aurora_night_thumb"
+            title="@string/aurora_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="aurora_ice" src="@drawable/aurora_ice" thumbnail="@drawable/aurora_ice_thumb"
+            title="@string/aurora_ice" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="aurora_sea" src="@drawable/aurora_sea" thumbnail="@drawable/aurora_sea_thumb"
+            title="@string/aurora_sea" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_3" title="@string/set_3">
+        <static-wallpaper id="lines_night" src="@drawable/lines_night" thumbnail="@drawable/lines_night_thumb"
+            title="@string/lines_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="lines_day" src="@drawable/lines_day" thumbnail="@drawable/lines_day_thumb"
+            title="@string/lines_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="lines_sky" src="@drawable/lines_sky" thumbnail="@drawable/lines_sky_thumb"
+            title="@string/lines_sky" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_4" title="@string/set_4">
+        <static-wallpaper id="glass_night" src="@drawable/glass_night" thumbnail="@drawable/glass_night_thumb"
+            title="@string/glass_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="glass_day" src="@drawable/glass_day" thumbnail="@drawable/glass_day_thumb"
+            title="@string/glass_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="glass_sky" src="@drawable/glass_sky" thumbnail="@drawable/glass_sky_thumb"
+            title="@string/glass_sky" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_5" title="@string/set_5">
+        <static-wallpaper id="stone_night" src="@drawable/stone_night" thumbnail="@drawable/stone_night_thumb"
+            title="@string/stone_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="stone_day" src="@drawable/stone_day" thumbnail="@drawable/stone_day_thumb"
+            title="@string/stone_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="stone_sky" src="@drawable/stone_sky" thumbnail="@drawable/stone_sky_thumb"
+            title="@string/stone_sky" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+    <category id="barq_6" title="@string/set_6">
+        <static-wallpaper id="calm_night" src="@drawable/calm_night" thumbnail="@drawable/calm_night_thumb"
+            title="@string/calm_night" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="calm_day" src="@drawable/calm_day" thumbnail="@drawable/calm_day_thumb"
+            title="@string/calm_day" subtitle1="@string/by" actionUrl="@string/link" />
+        <static-wallpaper id="calm_sky" src="@drawable/calm_sky" thumbnail="@drawable/calm_sky_thumb"
+            title="@string/calm_sky" subtitle1="@string/by" actionUrl="@string/link" />
+    </category>
+</wallpapers>

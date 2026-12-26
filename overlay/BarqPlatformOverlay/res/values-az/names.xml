@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Barq OS API səviyyəsi</string>
+    <string name="lineage_updates">Barq OS güncəlləmələri</string>
+    <string name="lineage_version">Barq OS versiyası</string>
+    <string name="lineageos_system_label">Barq OS Sistemi</string>
+    <string name="permdesc_useHardwareFramework">Tətbiqin Barq OS donanım çərçivəsinə erişməsinə icazə verir.</string>
+    <string name="permdesc_writeSecureSettings">Tətbiqin Barq OS güvənli sistem ayarlarını dəyişdirməsinə icazə verir. Normal tətbiqlər tərəfindən istifadə olunmur.</string>
+    <string name="permdesc_writeSettings">Tətbiqin Barq OS sistem ayarlarını dəyişdirməsinə icazə verir.</string>
+    <string name="permlab_writeSecureSettings">Barq OS güvənli sistem ayarlarını dəyişdir</string>
+    <string name="permlab_writeSettings">Barq OS sistem ayarlarını dəyişdir</string>
+</resources>

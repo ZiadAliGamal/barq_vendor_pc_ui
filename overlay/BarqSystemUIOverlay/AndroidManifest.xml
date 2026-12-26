@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barq OS' panels, notifications and window frames (WM Shell's resources live in SystemUI). Above PcDesktopSystemUIOverlay (200). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.barqos.overlay.systemui">
+
+    <!-- Without this element PackageManager leaves the overlay out, and says nothing. -->
+    <application android:hasCode="false" />
+
+    <overlay
+        android:isStatic="true"
+        android:priority="300"
+        android:targetPackage="com.android.systemui" />
+</manifest>

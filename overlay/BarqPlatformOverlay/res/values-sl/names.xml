@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="lineage_api_level">Raven Barq OS API-ja</string>
+    <string name="lineage_updates">Posodobitve Barq OS</string>
+    <string name="lineage_version">Različica Barq OS</string>
+    <string name="lineageos_system_label">Sistem Barq OS</string>
+    <string name="permdesc_useHardwareFramework">Dovoli aplikaciji dostop do strojnega ogrodja Barq OS.</string>
+    <string name="permdesc_writeSecureSettings">Dovoli aplikaciji spreminjanje varnih sistemskih nastavitev Barq OS. Običajne aplikacije tega ne uporabljajo.</string>
+    <string name="permdesc_writeSettings">Dovoli aplikaciji spreminjanje sistemskih nastavitev Barq OS.</string>
+    <string name="permlab_writeSecureSettings">spreminjanje varnih sistemskih nastavitev Barq OS</string>
+    <string name="permlab_writeSettings">spreminjanje sistemskih nastavitev Barq OS</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/names.py: what this system is called. -->
+<resources>
+    <string name="setup_services">Barq OS özəllikləri</string>
+    <string name="update_recovery_description">Hər güncəlləmədən sonrakı ilk açılışda Barq OS Geri qaytarma rejimini güncəlləyir.</string>
+    <string name="update_recovery_setting">ƏS ilə birgə Barq OS Geri qaytarma rejimini də güncəllə</string>
+    <string name="update_recovery_title">Barq OS Geri qaytarma Rejimini Güncəllə</string>
+</resources>

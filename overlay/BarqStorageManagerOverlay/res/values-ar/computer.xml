@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This device is a computer. Android has these texts for phones, tablets and TVs. -->
+<resources>
+    <string name="automatic_storage_manager_notification_summary">السماح لمدير مساحة التخزين بالتفريغ التلقائي للمساحة بإزالة الصور والفيديوهات القديمة عندما توشك مساحة التخزين في الكمبيوتر على الامتلاء مرة أخرى.</string>
+    <string name="automatic_storage_manager_notification_title">مساحة التخزين على هذا الكمبيوتر على وشك النفاد</string>
+</resources>
