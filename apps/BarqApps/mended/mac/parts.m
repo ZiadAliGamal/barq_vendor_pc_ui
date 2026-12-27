@@ -7,6 +7,25 @@ __attribute__((visibility("default"))) void *TISCopyInputMethodKeyboardLayoutOve
 __attribute__((visibility("default"))) unsigned CGDisplayIsOnline(uint32_t display) { return display != 0; }
 __attribute__((visibility("default"))) void *CGFontCreateWithPlatformFont(void *font) { (void)font; return NULL; }
 __attribute__((visibility("default"))) int MusicSequenceFileLoad(void *sequence, const void *file, unsigned kind, unsigned flags) { return -1; }
+// What today's browsers link to.
+#define SHOW __attribute__((visibility("default")))
+SHOW void *CGEventCreateNextEvent(int connection) { return NULL; }
+SHOW int CGSGetEventPort(int connection, uint32_t *port) { if (port) *port = 0; return 1000; }  // kCGErrorFailure
+SHOW void *SLSGetDisplayLink(uint32_t display, void *target, void *step) { return NULL; }
+SHOW int AudioDeviceDuck(uint32_t device, float level, const void *start, float seconds) { return 0; }
+SHOW signed char AXPrefersNonBlinkingTextInsertionIndicator(void) { return 0; }
+SHOW void *MIDIEventListInit(void *list, int protocol) { return NULL; }
+SHOW void *MIDIEventListAdd(void *list, unsigned long size, void *packet, uint64_t time, unsigned long count, const uint32_t *words) { return NULL; }
+SHOW int MIDIInputPortCreateWithProtocol(uint32_t client, CFStringRef name, int protocol, uint32_t *port, void *block) { return -10830; }  // kMIDIInvalidClient
+SHOW int MIDISendEventList(uint32_t port, uint32_t to, const void *list) { return -10830; }
+typedef struct { double x, y, width, height; } Rectangle;
+SHOW signed char CGFontGetGlyphBBoxes(void *font, const uint16_t *glyphs, size_t count, Rectangle *boxes) { return 0; }
+#define NO_STREAM 'typ?'  // kAudioFileStreamError_UnsupportedFileType: the program takes another way to play it
+SHOW int AudioFileStreamOpen(void *data, void *property, void *packets, uint32_t type, void **stream) { return NO_STREAM; }
+SHOW int AudioFileStreamParseBytes(void *stream, uint32_t size, const void *bytes, uint32_t flags) { return NO_STREAM; }
+SHOW int AudioFileStreamGetPropertyInfo(void *stream, uint32_t property, uint32_t *size, void *writable) { return NO_STREAM; }
+SHOW int AudioFileStreamGetProperty(void *stream, uint32_t property, uint32_t *size, void *value) { return NO_STREAM; }
+SHOW int AudioFileStreamClose(void *stream) { return NO_STREAM; }
 #include "names.h"
 
 // In the place of functions that the layer has and that do not do their work yet.

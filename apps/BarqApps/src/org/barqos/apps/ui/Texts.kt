@@ -11,6 +11,7 @@ private val STEPS = mapOf(
     "packages" to R.string.step_packages, "fonts" to R.string.step_fonts, "dotnet" to R.string.step_dotnet, "windows_folder" to R.string.step_windows_folder,
     "mac_layer" to R.string.step_mac_layer, "mac_parts" to R.string.step_mac_parts, "mac_folder" to R.string.step_mac_folder, "libraries" to R.string.step_libraries, "graphics" to R.string.step_graphics, "google_download" to R.string.step_google_download,
     "google_make" to R.string.step_google_make, "google_add" to R.string.step_google_add,
+    "arm_download" to R.string.step_arm_download, "arm_make" to R.string.step_arm_make, "arm_add" to R.string.step_arm_add,
 )
 
 private val FAILURES = mapOf(

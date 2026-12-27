@@ -29,6 +29,7 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Laptop
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Shop
+import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.Speed
 import androidx.compose.material.icons.rounded.Terminal
 import androidx.compose.material.icons.rounded.TextFields
@@ -82,6 +83,7 @@ fun Home(model: HomeModel) {
                 Text(stringResource(R.string.app_name), Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
                 Text(stringResource(R.string.intro), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 PartCard(Part.GOOGLE, Icons.Rounded.Shop, R.string.google_title, R.string.google_about, R.string.google_size, states, model) { Google(model) }
+                PartCard(Part.ARM, Icons.Rounded.SportsEsports, R.string.arm_title, R.string.arm_about, R.string.arm_size, states, model) { Arm(model) }
                 PartCard(Part.UBUNTU, Icons.Rounded.Terminal, R.string.ubuntu_title, R.string.ubuntu_about, R.string.ubuntu_size, states, model) { Ubuntu(model) }
                 PartCard(Part.WINDOWS, Icons.Rounded.Window, R.string.windows_title, R.string.windows_about, R.string.windows_size, states, model) { Windows(model) }
                 PartCard(Part.MAC, Icons.Rounded.Laptop, R.string.mac_title, R.string.mac_about, R.string.mac_size, states, model) { Mac(model) }
@@ -117,11 +119,11 @@ private fun PartCard(part: Part, icon: ImageVector, title: Int, about: Int, size
                 State.Looking -> LinearProgressIndicator(Modifier.fillMaxWidth())
                 State.Off -> {
                     TurnOn(stringResource(size), R.string.turn_on, !isOtherBusy) { model.turnOn(part) }
-                    if (part == Part.GOOGLE) TextButton({ model.openTerms() }) { Text(stringResource(R.string.google_terms)) }
+                    if (part == Part.GOOGLE || part == Part.ARM) TextButton({ model.openTerms() }) { Text(stringResource(R.string.google_terms)) }
                 }
                 is State.Working -> Working(state) { model.stop() }
                 is State.Failed -> TurnOn(LocalContext.current.failureText(state.reason), R.string.try_again, !isOtherBusy, isError = true) { model.turnOn(part) }
-                is State.Restart -> TurnOn(stringResource(if (state.isOn) R.string.google_restart_on else R.string.google_restart_off), R.string.restart, !isOtherBusy) { model.restart() }
+                is State.Restart -> TurnOn(stringResource(restartText(part, state.isOn)), R.string.restart, !isOtherBusy) { model.restart() }
                 State.Old -> {
                     TurnOn(stringResource(if (part == Part.MAC) R.string.mac_old else R.string.windows_old), R.string.update, !isOtherBusy) { model.turnOn(part) }
                     content()
@@ -130,6 +132,11 @@ private fun PartCard(part: Part, icon: ImageVector, title: Int, about: Int, size
             }
         }
     }
+}
+
+private fun restartText(part: Part, isOn: Boolean) = when (part) {
+    Part.ARM -> if (isOn) R.string.arm_restart_on else R.string.arm_restart_off
+    else -> if (isOn) R.string.google_restart_on else R.string.google_restart_off
 }
 
 /** A page of its own. */
@@ -197,7 +204,7 @@ private fun Google(model: HomeModel) {
     if (isAsking) {
         Question(stringResource(R.string.google_remove_title), stringResource(R.string.google_remove_text), stringResource(R.string.remove), { isAsking = false }) {
             isAsking = false
-            model.removeGoogle()
+            model.removeAddOn(Part.GOOGLE)
         }
     }
     if (isRegistering) Register(model) { isRegistering = false }
@@ -222,6 +229,20 @@ private fun Register(model: HomeModel, onClose: () -> Unit) {
         },
         dismissButton = { TextButton(onClose) { Text(stringResource(R.string.cancel)) } },
     )
+}
+
+// ---- ARM ----
+
+@Composable
+private fun Arm(model: HomeModel) {
+    var isAsking by remember { mutableStateOf(false) }
+    Actions { TextButton({ isAsking = true }) { Text(stringResource(R.string.remove)) } }
+    if (isAsking) {
+        Question(stringResource(R.string.arm_remove_title), stringResource(R.string.arm_restart_off), stringResource(R.string.remove), { isAsking = false }) {
+            isAsking = false
+            model.removeAddOn(Part.ARM)
+        }
+    }
 }
 
 // ---- Ubuntu ----

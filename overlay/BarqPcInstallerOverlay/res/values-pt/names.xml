@@ -35,4 +35,20 @@
     <string name="updates_welcome_body">Instale atualizações e correções do Barq OS.</string>
     <string name="welcome_body">O Barq OS fica numa pasta de uma partição que você já tem. Seus arquivos continuam onde estão.</string>
     <string name="welcome_title">Instalar o Barq OS neste computador</string>
+    <string name="auto_update_body">O Barq OS %1$s está pronto para baixar.</string>
+    <string name="error_esp_full">A partição de início não tem espaço para o Barq OS. Libere espaço nela, ou reinicie pelo pendrive no modo Legacy (BIOS) e instale de novo.</string>
+    <string name="shrink_body">O espaço que esta partição libera vira espaço livre em %1$s para o Barq OS. Os arquivos dela continuam.</string>
+    <string name="shrink_freed">Espaço livre para o Barq OS: %1$s</string>
+    <string name="tour_welcome_title">Bem-vindo ao Barq OS</string>
+    <string name="tour_where_lead">Seus arquivos continuam onde estão. Um menu ao ligar o PC deixa você escolher entre o Barq OS e o Windows.</string>
+    <string name="tour_where_partition_body">Um espaço livre ou um disco vazio vira uma partição para o Barq OS. Seus dados crescem conforme o uso.</string>
+    <string name="tour_google_installer">Depois de instalar, abra o <b>App center</b> e ative o Google Play.</string>
+    <string name="tour_google_later">O computador o baixa diretamente do Google, cerca de 200 MB, e reinicia uma vez.</string>
+    <string name="tour_google_register">Depois registre este computador no Google: no <b>App center</b>, em Google Play.</string>
+    <string name="tour_linux_eyebrow">Outros sistemas</string>
+    <string name="tour_linux_title">Programas de outros sistemas</string>
+    <string name="tour_linux_lead">Abra o <b>App center</b> e ative programas para Ubuntu, Windows ou Mac com um clique.</string>
+    <string name="tour_linux_pick">Os instaladores abrem com um clique duplo. É preciso ter conexão com a internet.</string>
+    <string name="tour_linux_windows">Eles abrem em janelas próprias e aparecem na lista de apps.</string>
+    <string name="tour_linux_files">Seus arquivos também estão lá.</string>
 </resources>

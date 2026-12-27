@@ -135,4 +135,5 @@
     <string name="tap_home_to_go_home">اضغط على الأيقونة الوسطى للانتقال إلى الشاشة الرئيسية</string>
     <string name="theme_preview">معاينة المظهر</string>
     <string name="theme_summary">يستخدم المظهر الداكن خلفية سوداء لإطالة عمر البطارية على بعض الشاشات</string>
+    <string name="pc_google_certification">اعتماد Google يعود إلى Google وحدها. لاستخدام تطبيقات Google، سجِّل رقم هذا الكمبيوتر لديها: افتح مركز التطبيقات، ثم Google Play، ثم «تسجيل هذا الكمبيوتر».</string>
 </resources>

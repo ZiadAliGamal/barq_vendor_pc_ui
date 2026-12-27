@@ -85,8 +85,14 @@
     <string name="google_register">רישום המחשב הזה</string>
     <string name="google_register_text">האם חנות Play אומרת שהמכשיר הזה לא מאושר? אז תגיד לגוגל את המספר הזה, פעם אחת בחינם. הכפתור מעתיק אותו ופותח את הדף של Google: להיכנס לשם, להדביק את המספר ולרשום אותו. לאחר מספר דקות, יש להפעיל מחדש את המחשב.</string>
     <string name="google_remove_text">ה-Play Store והשירותים של Google עוברים עם ההפעלה מחדש הבאה. אפליקציות מותקנות נשארות, אבל חלקן לא פועלות ללא השירותים האלה.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">למשחקים ולאפליקציות שנוצרו רק למעבדי ARM</string>
+    <string name="arm_size">מאפשר ליותר מהם לפעול, בעיקר משחקים. המחשב מוריד אותו מהאינטרנט: כ-55 MB. בסוף הוא מופעל מחדש פעם אחת.</string>
+    <string name="arm_restart_on">ARM Translator מותקן. הפעל מחדש את המחשב כדי להשתמש בו.</string>
+    <string name="arm_restart_off">ARM Translator יוסר בהפעלה מחדש הבאה.</string>
+    <string name="arm_remove_title">להסיר את ARM Translator?</string>
     <string name="google_remove_title">להסיר את Google Play?</string>
-    <string name="google_restart_off">Google Play עובר את ההפעלה מחדש הבאה.</string>
+    <string name="google_restart_off">Google Play יוסר בהפעלה מחדש הבאה.</string>
     <string name="google_restart_on">Google Play מותקן. הפעל מחדש את המחשב כדי להשתמש בו.</string>
     <string name="google_size">Google לא מאפשרת למערכת לשאת את האפליקציות שלה, כך שהמחשב יקבל אותן מ-Google עצמה: כ-200 מגה-בייט. זה מתחיל מחדש פעם אחת בסוף.</string>
     <string name="google_terms">התנאים של Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">הורדה של Ubuntu…</string>
     <string name="step_fonts">התקנת גופנים…</string>
     <string name="step_google_add">התקנת Google Play…</string>
+    <string name="step_arm_download">הורדת ARM Translator…</string>
+    <string name="step_arm_make">הכנת ARM Translator…</string>
+    <string name="step_arm_add">התקנת ARM Translator…</string>
     <string name="step_google_download">הורדת Google Play…</string>
     <string name="step_google_make">הכנת Google Play…</string>
     <string name="step_graphics">התקנת Direct3D למשחקים…</string>

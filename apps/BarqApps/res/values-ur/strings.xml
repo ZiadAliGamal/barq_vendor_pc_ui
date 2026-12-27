@@ -85,8 +85,14 @@
     <string name="google_register">یہ کمپیوٹر رجسٹر کریں</string>
     <string name="google_register_text">کیا پلے اسٹور کہتا ہے کہ یہ آلہ مصدقہ نہیں ہے؟ پھر اس نمبر کو ایک بار اور مفت میں Google کو بتائیں۔ بٹن اسے کاپی کرتا ہے اور Google کا صفحہ کھولتا ہے: وہاں سائن ان کریں، نمبر چسپاں کریں اور اسے رجسٹر کریں۔ کچھ منٹ بعد، کمپیوٹر کو دوبارہ شروع کریں۔</string>
     <string name="google_remove_text">Play Store اور Google کی سروسز اگلے ری سٹارٹ کے ساتھ جاتی ہیں۔ انسٹال کردہ ایپس رہتی ہیں، لیکن ان میں سے کچھ ان سروسز کے بغیر نہیں چلتی ہیں۔</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">صرف ARM پروسیسرز کے لیے بنی گیمز اور ایپس کے لیے</string>
+    <string name="arm_size">اس سے ان میں سے زیادہ ایپس چلتی ہیں، خاص طور پر گیمز۔ آپ کا کمپیوٹر اسے انٹرنیٹ سے ڈاؤن لوڈ کرتا ہے: تقریباً 55 MB۔ آخر میں یہ ایک بار ری اسٹارٹ ہوتا ہے۔</string>
+    <string name="arm_restart_on">ARM Translator انسٹال ہے۔ اسے استعمال کرنے کے لیے کمپیوٹر کو ری اسٹارٹ کریں۔</string>
+    <string name="arm_restart_off">اگلی بار ری اسٹارٹ ہونے پر ARM Translator ہٹا دیا جائے گا۔</string>
+    <string name="arm_remove_title">ARM Translator ہٹائیں؟</string>
     <string name="google_remove_title">Google Play ہٹائیں؟</string>
-    <string name="google_restart_off">Google Play اگلے ری سٹارٹ کے ساتھ جاتا ہے۔</string>
+    <string name="google_restart_off">اگلی بار ری اسٹارٹ ہونے پر Google Play ہٹا دیا جائے گا۔</string>
     <string name="google_restart_on">Google Play انسٹال ہے۔ اسے استعمال کرنے کے لیے کمپیوٹر کو ری اسٹارٹ کریں۔</string>
     <string name="google_size">گوگل کسی سسٹم کو اپنی ایپس لے جانے کی اجازت نہیں دیتا ہے، لہذا آپ کا کمپیوٹر انہیں Google سے ہی حاصل کرتا ہے: تقریباً 200 MB۔ یہ آخر میں ایک بار دوبارہ شروع ہوتا ہے۔</string>
     <string name="google_terms">گوگل کی شرائط</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu ڈاؤن لوڈ ہو رہا ہے…</string>
     <string name="step_fonts">فونٹس کو سکیڑیں…</string>
     <string name="step_google_add">Google Play کو دوبارہ شروع کریں…</string>
+    <string name="step_arm_download">ARM Translator ڈاؤن لوڈ ہو رہا ہے…</string>
+    <string name="step_arm_make">ARM Translator تیار کیا جا رہا ہے…</string>
+    <string name="step_arm_add">ARM Translator کو دوبارہ شروع کریں…</string>
     <string name="step_google_download">Google Play ڈاؤن لوڈ ہو رہا ہے…</string>
     <string name="step_google_make">Google Play تیار کیا جا رہا ہے…</string>
     <string name="step_graphics">گیمز کے لیے Direct3D کو ری اسٹارٹ کریں…</string>

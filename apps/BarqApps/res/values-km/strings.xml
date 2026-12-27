@@ -85,8 +85,14 @@
     <string name="google_register">ចុះឈ្មោះ កុំព្យូទ័រនេះ</string>
     <string name="google_register_text">តើ រក្សាទុកការចាក់ដែលបានហៅថា ឧបករណ៍នេះ មិនត្រូវបាន បញ្ជាក់ទេឬ?បន្ទាប់ មក ប្រាប់ Google លេខនេះ ម្ដង ហើយ សេរី។ប៊ូតុង ចម្លង វា និង បើក ទំព័រ របស់ Google៖ សញ្ញា នៅ ក្នុង ទីនោះ បិទ ភ្ជាប់ លេខ និង ចុះឈ្មោះ វា។បន្ទាប់ ពី ចាប់ផ្ដើម កុំព្យូទ័រ ឡើង វិញ។</string>
     <string name="google_remove_text">ការ ទុក ចាក់ និង សេវាកម្មរបស់ Google ដំណើរការឡើងវិញ នៅពេល ចាប់ផ្ដើម លើក ក្រោយ។បាន ដំឡើង កម្មវិធី ប៉ុន្តែ កម្មវិធី មួយចំនួន មិនបានរត់ទេ គ្មាន សេវាកម្ម ទាំងនេះ។</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">សម្រាប់ហ្គេម និងកម្មវិធីដែលបង្កើតសម្រាប់តែដំណើរការ ARM</string>
+    <string name="arm_size">ធ្វើឱ្យកម្មវិធីកាន់តែច្រើនដំណើរការ ជាពិសេសហ្គេម។ កុំព្យូទ័ររបស់អ្នកទាញយកវាពីអ៊ីនធឺណិត៖ ប្រហែល 55 MB។ វាចាប់ផ្ដើមឡើងវិញម្ដងនៅចុងបញ្ចប់។</string>
+    <string name="arm_restart_on">បាន ដំឡើង ARM Translator ។ ចាប់ផ្ដើម កុំព្យូទ័រ ឡើង វិញ ដើម្បីប្រើ វា។</string>
+    <string name="arm_restart_off">ARM Translator នឹងត្រូវបានលុបចេញនៅពេលចាប់ផ្ដើមឡើងវិញលើកក្រោយ។</string>
+    <string name="arm_remove_title">យក ARM Translator ចេញ ឬ?</string>
     <string name="google_remove_title">យក Google Play ចេញ ឬ?</string>
-    <string name="google_restart_off">Google Play ដំណើរការឡើងវិញបន្ទាប់។</string>
+    <string name="google_restart_off">Google Play នឹងត្រូវបានលុបចេញនៅពេលចាប់ផ្ដើមឡើងវិញលើកក្រោយ។</string>
     <string name="google_restart_on">បាន ដំឡើង Google Play ។ ចាប់ផ្ដើម កុំព្យូទ័រ ឡើង វិញ ដើម្បីប្រើ វា។</string>
     <string name="google_size">Google មិន អនុញ្ញាត ឲ្យ ប្រព័ន្ធ នាំកម្មវិធី របស់វាទេ ដូច្នេះ កុំព្យូទ័ររបស់អ្នក ទទួលបាន ពួកវា ពី Google ខ្លួនវា៖ ប្រហែល ២០០ មេកាបៃ។វា ចាប់ផ្ដើម ឡើងវិញ នៅពេលបញ្ចប់។</string>
     <string name="google_terms">ពាក្យ របស់ Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">កំពុង ទាញ យក អ៊ូប៊ុនទូ…</string>
     <string name="step_fonts">កំពុងដំឡើង ពុម្ពអក្សរ…</string>
     <string name="step_google_add">កំពុងដំឡើង Google Play…</string>
+    <string name="step_arm_download">កំពុងទាញយក ARM Translator…</string>
+    <string name="step_arm_make">កំពុង រៀបចំ ARM Translator…</string>
+    <string name="step_arm_add">កំពុងដំឡើង ARM Translator…</string>
     <string name="step_google_download">កំពុងទាញយក Google Play…</string>
     <string name="step_google_make">កំពុង រៀបចំ Google Play…</string>
     <string name="step_graphics">កំពុងដំឡើង Direct3D សម្រាប់ ល្បែង…</string>

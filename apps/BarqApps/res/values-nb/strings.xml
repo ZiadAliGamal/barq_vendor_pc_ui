@@ -85,8 +85,14 @@
     <string name="google_register">Registrer denne datamaskinen</string>
     <string name="google_register_text">Sier Play-butikken at denne enheten ikke er sertifisert? Fortell deretter Google dette tallet, en gang gratis. Knappen kopierer den og åpner Googles side: logg på der, lim inn nummeret og registrer det. Etter noen minutter, start datamaskinen på nytt.</string>
     <string name="google_remove_text">Play-butikken og Googles tjenester går med neste omstart. Installerte apper blir værende, men noen av dem kjører ikke uten disse tjenestene.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">For spill og apper som bare er laget for ARM-prosessorer</string>
+    <string name="arm_size">Får flere av dem til å virke, særlig spill. Datamaskinen laster den ned fra internett: omtrent 55 MB. Den starter på nytt én gang til slutt.</string>
+    <string name="arm_restart_on">ARM Translator er installert. Slå av datamaskinen for å bruke den.</string>
+    <string name="arm_restart_off">ARM Translator fjernes ved neste omstart.</string>
+    <string name="arm_remove_title">Vil du fjerne ARM Translator?</string>
     <string name="google_remove_title">Vil du fjerne Google Play?</string>
-    <string name="google_restart_off">Google Play går med neste omstart.</string>
+    <string name="google_restart_off">Google Play fjernes ved neste omstart.</string>
     <string name="google_restart_on">Google Play er installert. Slå av datamaskinen for å bruke den.</string>
     <string name="google_size">Google tillater ikke et system å bære appene sine, så datamaskinen din får dem fra Google selv: omtrent 200 MB. Den starter på nytt en gang på slutten.</string>
     <string name="google_terms">Googles vilkår</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Nedlasting av Ubuntu…</string>
     <string name="step_fonts">Sette inn skrifter…</string>
     <string name="step_google_add">Slå av Google Play…</string>
+    <string name="step_arm_download">Laster ned ARM Translator…</string>
+    <string name="step_arm_make">Forbereder ARM Translator…</string>
+    <string name="step_arm_add">Slå av ARM Translator…</string>
     <string name="step_google_download">Laster ned Google Play…</string>
     <string name="step_google_make">Forbereder Google Play…</string>
     <string name="step_graphics">Installere Direct3D for spill…</string>

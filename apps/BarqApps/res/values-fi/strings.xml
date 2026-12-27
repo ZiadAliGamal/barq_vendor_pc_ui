@@ -85,8 +85,14 @@
     <string name="google_register">Rekisteröi tämä tietokone</string>
     <string name="google_register_text">Sanooko Play Store, että tätä laitetta ei ole sertifioitu? Kerro sitten Googlelle tämä numero kerran ja ilmaiseksi. Painike kopioi ja avaa Googlen sivun: kirjaudu sisään, liitä numero ja rekisteröi se. Muutaman minuutin kuluttua käynnistä tietokone uudelleen.</string>
     <string name="google_remove_text">Play Storen ja Googlen palvelut käynnistyvät seuraavan kerran. Asennetut sovellukset pysyvät, mutta jotkin niistä eivät toimi ilman näitä palveluja.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Peleille ja sovelluksille, jotka on tehty vain ARM-suorittimille</string>
+    <string name="arm_size">Saa useammat niistä toimimaan, varsinkin pelit. Tietokone lataa sen internetistä: noin 55 Mt. Lopuksi se käynnistyy kerran uudelleen.</string>
+    <string name="arm_restart_on">ARM Translator on asennettu. Käynnistä tietokone uudelleen.</string>
+    <string name="arm_restart_off">ARM Translator poistetaan seuraavassa uudelleenkäynnistyksessä.</string>
+    <string name="arm_remove_title">Poistetaanko ARM Translator?</string>
     <string name="google_remove_title">Poistetaanko Google Play?</string>
-    <string name="google_restart_off">Google Play käynnistyy seuraavan kerran.</string>
+    <string name="google_restart_off">Google Play poistetaan seuraavassa uudelleenkäynnistyksessä.</string>
     <string name="google_restart_on">Google Play on asennettu. Käynnistä tietokone uudelleen.</string>
     <string name="google_size">Google ei salli järjestelmän kantavan sovelluksiaan, joten tietokoneesi saa ne itse Googlelta: noin 200 Mt. Se käynnistyy kerran lopussa.</string>
     <string name="google_terms">Googlen ehdot</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Lataa Ubuntu…</string>
     <string name="step_fonts">Asennetaan fontteja…</string>
     <string name="step_google_add">Google Playn asentaminen…</string>
+    <string name="step_arm_download">Lataa ARM Translator…</string>
+    <string name="step_arm_make">Muokkaa ARM Translatorta…</string>
+    <string name="step_arm_add">ARM Translatorn asentaminen…</string>
     <string name="step_google_download">Lataa Google Play…</string>
     <string name="step_google_make">Muokkaa Google Playta…</string>
     <string name="step_graphics">Asenna Direct3D pelejä varten…</string>

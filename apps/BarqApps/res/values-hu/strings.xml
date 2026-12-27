@@ -85,8 +85,14 @@
     <string name="google_register">Regisztrálja a számítógépet</string>
     <string name="google_register_text">A Play Store azt mondja, hogy ez az eszköz nincs hitelesítve? Ezután mondja el a Google-nak ezt a számot, egyszer és mindenkorra. A gomb lemásolja és megnyitja a Google oldalát: jelentkezzen be, illessze be a számot, és regisztrálja. Néhány perc múlva indítsa újra a számítógépet.</string>
     <string name="google_remove_text">A Play Store és a Google szolgáltatásai a következő újraindítással mennek. Telepített alkalmazások maradnak, de egyesek nem futnak e szolgáltatások nélkül.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Csak ARM processzorokra készült játékokhoz és alkalmazásokhoz</string>
+    <string name="arm_size">Több ilyen működik vele, főleg játékok. A számítógép az internetről tölti le: kb. 55 MB. A végén egyszer újraindul.</string>
+    <string name="arm_restart_on">A ARM Translator telepítve van. Indítsa újra a számítógépet a használatához.</string>
+    <string name="arm_restart_off">A(z) ARM Translator a következő újraindításkor eltávolításra kerül.</string>
+    <string name="arm_remove_title">Eltávolítja a ARM Translatort?</string>
     <string name="google_remove_title">Eltávolítja a Google Playt?</string>
-    <string name="google_restart_off">A Google Play a következő újraindítással működik.</string>
+    <string name="google_restart_off">A(z) Google Play a következő újraindításkor eltávolításra kerül.</string>
     <string name="google_restart_on">A Google Play telepítve van. Indítsa újra a számítógépet a használatához.</string>
     <string name="google_size">A Google nem engedélyezi a rendszer számára az alkalmazásokat, így számítógépe a Google-tól kapja őket: körülbelül 200 MB. A végén újraindul.</string>
     <string name="google_terms">Google feltételei</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu letöltése…</string>
     <string name="step_fonts">Betűk telepítése…</string>
     <string name="step_google_add">A Google Play telepítése…</string>
+    <string name="step_arm_download">A ARM Translator letöltése…</string>
+    <string name="step_arm_make">A ARM Translator előkészítése…</string>
+    <string name="step_arm_add">A ARM Translator telepítése…</string>
     <string name="step_google_download">A Google Play letöltése…</string>
     <string name="step_google_make">A Google Play előkészítése…</string>
     <string name="step_graphics">Direct3D telepítése a játékokhoz…</string>

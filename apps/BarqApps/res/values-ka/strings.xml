@@ -85,8 +85,14 @@
     <string name="google_register">რეგისტრაცია ამ კომპიუტერს</string>
     <string name="google_register_text">გსურთ Play Store ამბობს, რომ ეს მოწყობილობა არ არის სერტიფიკატირებული? ამ ნომრის შესახებ შეიტყვეთ Google-ს, ერთხელ და თავისუფთავად. ღილაკი კოპირებს და გაიხსნა Google-ის გვერდის: შესვლა აქ, დააყენეთ ნომერი და რეგისტრირეთ. რამდენიმე წუთის შემდეგ გადატვირთეთ კომპიუტერს.</string>
     <string name="google_remove_text">Play Store და Google-ის სერვისები მომდევნო გადატვირთვასთან დაკავშირებულია. დაინსტალირებული აპები დარჩენილია, მაგრამ ზოგიერთი არ გაშვება ამ სერვისების გარეშე.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">მხოლოდ ARM პროცესორებისთვის შექმნილი თამაშებისა და აპებისთვის</string>
+    <string name="arm_size">მისი დახმარებით მეტი მათგანი მუშაობს, განსაკუთრებით თამაშები. კომპიუტერი მას ინტერნეტიდან ჩამოტვირთავს: დაახლოებით 55 მბაიტი. ბოლოს ერთხელ გადაიტვირთება.</string>
+    <string name="arm_restart_on">ARM Translator დაინსტალირებულია. გადატვირთეთ კომპიუტერს გამოსაყენებლად.</string>
+    <string name="arm_restart_off">ARM Translator წაიშლება შემდეგი გადატვირთვისას.</string>
+    <string name="arm_remove_title">გსურთ ARM Translator-ის ამოშლა?</string>
     <string name="google_remove_title">გსურთ Google Play-ის ამოშლა?</string>
-    <string name="google_restart_off">Google Play იქნება შემდეგი გადატვირთვა.</string>
+    <string name="google_restart_off">Google Play წაიშლება შემდეგი გადატვირთვისას.</string>
     <string name="google_restart_on">Google Play დაინსტალირებულია. გადატვირთეთ კომპიუტერს გამოსაყენებლად.</string>
     <string name="google_size">Google არ აძლევს სისტემას თავისი აპების გადატანა, რადგან თქვენს კომპიუტერს მიიღებს Google-დან: დაახლოებით 200 მბ. ის ხელახლა გადატვირთავს ბოლოზე.</string>
     <string name="google_terms">Google-ის შემთხვევები</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu-ის ჩამოტვირთვა…</string>
     <string name="step_fonts">შრიფტების ინსტალაცია…</string>
     <string name="step_google_add">Google Play-ის ინსტალაცია…</string>
+    <string name="step_arm_download">ARM Translator-ის ჩამოტვირთვა…</string>
+    <string name="step_arm_make">მიმდინარეობს ARM Translator…</string>
+    <string name="step_arm_add">ARM Translator-ის ინსტალაცია…</string>
     <string name="step_google_download">Google Play-ის ჩამოტვირთვა…</string>
     <string name="step_google_make">მიმდინარეობს Google Play…</string>
     <string name="step_graphics">Direct3D-ის ინსტალაცია თამაში…</string>

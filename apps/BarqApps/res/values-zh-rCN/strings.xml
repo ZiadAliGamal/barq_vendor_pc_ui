@@ -85,8 +85,14 @@
     <string name="google_register">注册此电脑</string>
     <string name="google_register_text">此 Play 商店是否表示此设备未经认证？然后免费告诉 Google 此号码。按钮会复制并打开 Google 的页面：在上面签名，贴上号码并进行登记。几分钟后，重启电脑。</string>
     <string name="google_remove_text">播放商店和 Google 的服务会随着下次的重启而运行。已安装应用程序，但其中一些应用程序没有这些服务则无法运作。</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">用于仅为 ARM 处理器制作的游戏和应用</string>
+    <string name="arm_size">可让更多此类应用运行，尤其是游戏。电脑会从互联网下载，约 55 MB，最后重启一次。</string>
+    <string name="arm_restart_on">ARM Translator 已安装。请重启计算机即可使用。</string>
+    <string name="arm_restart_off">ARM Translator 将在下次重启时移除。</string>
+    <string name="arm_remove_title">要移除 ARM Translator 吗？</string>
     <string name="google_remove_title">要移除 Google Play 吗？</string>
-    <string name="google_restart_off">Google Play 会随着下一次重启进行。</string>
+    <string name="google_restart_off">Google Play 将在下次重启时移除。</string>
     <string name="google_restart_on">Google Play 已安装。请重启计算机即可使用。</string>
     <string name="google_size">Google 不允许系统携带其应用程序，因此您的电脑只能从 Google 本身获取：大约200 MB。它会在结尾处重启一次。</string>
     <string name="google_terms">Google 的术语</string>
@@ -146,6 +152,9 @@
     <string name="step_download">正在下载 Ubuntu…</string>
     <string name="step_fonts">正在安装字体…</string>
     <string name="step_google_add">正在安装 Google Play…</string>
+    <string name="step_arm_download">正在下载 ARM Translator…</string>
+    <string name="step_arm_make">正在准备 ARM Translator…</string>
+    <string name="step_arm_add">正在安装 ARM Translator…</string>
     <string name="step_google_download">正在下载 Google Play…</string>
     <string name="step_google_make">正在准备 Google Play…</string>
     <string name="step_graphics">正在安装 Direct 3D 游戏…</string>

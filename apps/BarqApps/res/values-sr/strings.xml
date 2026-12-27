@@ -85,8 +85,14 @@
     <string name="google_register">Региструјте овај рачунар</string>
     <string name="google_register_text">Да ли Play продавница каже да овај уређај није сертификован? Затим реците Google-у овај број, једном и бесплатно. Дугме га копира и отвара Google-ову страницу: пријавите се тамо, налепите број и региструјте га. После неколико минута рестартујте рачунар.</string>
     <string name="google_remove_text">Услуге Play продавнице и Google-а иду са следећим поновним покретањем. Инсталиране апликације остају, али неке од њих се не покрећу без ових услуга.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">За игре и апликације направљене само за ARM процесоре</string>
+    <string name="arm_size">Омогућава да их ради више, пре свега игара. Рачунар га преузима са интернета: око 55 MB. На крају се једном рестартује.</string>
+    <string name="arm_restart_on">ARM Translator је инсталиран. Поново покрените рачунар да бисте га користили.</string>
+    <string name="arm_restart_off">ARM Translator ће бити уклоњен при следећем рестартовању.</string>
+    <string name="arm_remove_title">Уклоните ARM Translator?</string>
     <string name="google_remove_title">Уклоните Google Play?</string>
-    <string name="google_restart_off">Гоогле Плаи иде са следећим поновним покретањем.</string>
+    <string name="google_restart_off">Google Play ће бити уклоњен при следећем рестартовању.</string>
     <string name="google_restart_on">Google Play је инсталиран. Поново покрените рачунар да бисте га користили.</string>
     <string name="google_size">Google не дозвољава систему да носи апликације, па их рачунар добија од самог Google-а: око 200 MB. Поново се покреће једном на крају.</string>
     <string name="google_terms">Google-ови термини</string>
@@ -147,7 +153,10 @@
     <string name="step_download">Преузимање Убунту…</string>
     <string name="step_fonts">Инсталирање фонтова…</string>
     <string name="step_google_add">Инсталирање Google Play-а…</string>
-    <string name="step_google_download">Преузимање Гоогле Плаи…</string>
+    <string name="step_arm_download">Преузима се ARM Translator…</string>
+    <string name="step_arm_make">Припрема ARM Translator-а…</string>
+    <string name="step_arm_add">Инсталирање ARM Translator-а…</string>
+    <string name="step_google_download">Преузима се Google Play…</string>
     <string name="step_google_make">Припрема Google Play-а…</string>
     <string name="step_graphics">Инсталирање Дирецт3Д-а за игре…</string>
     <string name="step_libraries">Инсталирање библиотеке које програми треба…</string>

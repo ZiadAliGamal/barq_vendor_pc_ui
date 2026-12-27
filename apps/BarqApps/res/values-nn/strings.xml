@@ -85,8 +85,14 @@
     <string name="google_register">Registrer denne datamaskinen</string>
     <string name="google_register_text">Vil spelaren seia at denne eininga ikkje er sertifisert? Så fortel fortel Google dette talet, ein gong for gratis. Knappen kopierer han og opnar Google --sida: Logg på der, lim inn nummeret og registrer han. Etter nokre minutt kjører du datamaskinen.</string>
     <string name="google_remove_text">Leike- og Google-tenester går med dei neste oppdateringane. Installerte appar blir verande, men nokre av dei køyrer ikkje utan desse tenestene.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">For spel og appar som berre er laga for ARM-prosessorar</string>
+    <string name="arm_size">Får fleire av dei til å verke, særleg spel. Datamaskina lastar han ned frå internett: om lag 55 MB. Ho startar på nytt éin gong til slutt.</string>
+    <string name="arm_restart_on">ARM Translator er installert. Start datamaskinen på nytt</string>
+    <string name="arm_restart_off">ARM Translator blir fjerna ved neste omstart.</string>
+    <string name="arm_remove_title">Fjern ARM Translator?</string>
     <string name="google_remove_title">Fjern Google Play?</string>
-    <string name="google_restart_off">Google Play går med den neste oppdateringa.</string>
+    <string name="google_restart_off">Google Play blir fjerna ved neste omstart.</string>
     <string name="google_restart_on">Google Play er installert. Start datamaskinen på nytt</string>
     <string name="google_size">Google tillèt ikkje eit system å bere appane sine, slik at datamaskina di får dei frå Google sjølv: Den byrjar ein gong i slutten.</string>
     <string name="google_terms">Google-vilkår</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Last ned Ubuntu…</string>
     <string name="step_fonts">Installere skrifttypar…</string>
     <string name="step_google_add">Installere Google Play…</string>
+    <string name="step_arm_download">Last ned ARM Translator…</string>
+    <string name="step_arm_make">Slik førebur du ARM Translator…</string>
+    <string name="step_arm_add">Installere ARM Translator…</string>
     <string name="step_google_download">Last ned Google Play…</string>
     <string name="step_google_make">Slik førebur du Google Play…</string>
     <string name="step_graphics">Installere DirectX 3D for spel…</string>

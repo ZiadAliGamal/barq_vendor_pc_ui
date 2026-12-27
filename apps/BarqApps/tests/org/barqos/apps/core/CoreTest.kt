@@ -196,6 +196,37 @@ class CoreTest {
     }
 
     @Test
+    fun `a tar is read file by file, long names too, and no further than wanted`() {
+        val long = "system/lib64/arm64/" + "a".repeat(120) + ".so"
+        val out = ByteArrayOutputStream()
+        Tar(out).run {
+            file("system/bin/short", "one".toByteArray())
+            file(long, ByteArray(1000) { it.toByte() })
+            file("system/last", byteArrayOf())
+            finish()
+        }
+        val seen = mutableListOf<Pair<String, Int>>()
+        Untar(out.toByteArray().inputStream()).each { path, size, content ->
+            // What one does not read is passed over.
+            if (path != "system/bin/short") assertEquals(size, content.readBytes().size.toLong())
+            seen += path to size.toInt()
+            true
+        }
+        assertEquals(listOf("system/bin/short" to 3, long to 1000, "system/last" to 0), seen)
+
+        var first = ""
+        Untar(out.toByteArray().inputStream()).each { path, _, _ ->
+            first += path
+            false
+        }
+        assertEquals("system/bin/short", first)
+        // A download that ends in the middle is no whole file.
+        assertThrows(EOFException::class.java) {
+            Untar(out.toByteArray().copyOf(4 * 512 + 1).inputStream()).each { _, _, content -> content.readBytes().isNotEmpty() }
+        }
+    }
+
+    @Test
     fun `a piece of a packed file unpacks without what is before it`() {
         val plain = ByteArray(3_000_000).also(Random(1)::nextBytes)
         val packed = ByteArrayOutputStream()

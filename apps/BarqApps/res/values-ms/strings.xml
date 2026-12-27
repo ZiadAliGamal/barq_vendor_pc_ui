@@ -84,8 +84,14 @@
     <string name="google_register">Daftarkan komputer ini</string>
     <string name="google_register_text">Apakah Play Store mengatakan bahwa perangkat ini tidak disertifikasi? Kemudian beritahu Google nombor ini, sekali dan secara percuma. Butang menyalinnya dan membuka halaman Google: log masuk ke sana, tampal nombor dan daftarkannya. Selepas beberapa minit, mulakan semula komputer.</string>
     <string name="google_remove_text">Layanan Play Store dan Google pergi dengan restart berikutnya. Apl yang dipasang kekal, tetapi sesetengah daripada mereka tidak berjalan tanpa perkhidmatan ini.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Untuk permainan dan apl yang dibuat hanya untuk pemproses ARM</string>
+    <string name="arm_size">Menjadikan lebih banyak daripadanya berfungsi, terutamanya permainan. Komputer anda memuat turunnya dari internet: kira-kira 55 MB. Komputer dimulakan semula sekali pada akhirnya.</string>
+    <string name="arm_restart_on">ARM Translator dipasang. Mulakan semula komputer untuk menggunakannya.</string>
+    <string name="arm_restart_off">ARM Translator akan dialih keluar pada permulaan semula yang seterusnya.</string>
+    <string name="arm_remove_title">Alih keluar ARM Translator?</string>
     <string name="google_remove_title">Alih keluar Google Play?</string>
-    <string name="google_restart_off">Google Play berjalan dengan restart berikutnya.</string>
+    <string name="google_restart_off">Google Play akan dialih keluar pada permulaan semula yang seterusnya.</string>
     <string name="google_restart_on">Google Play dipasang. Mulakan semula komputer untuk menggunakannya.</string>
     <string name="google_size">Google tidak membenarkan sistem untuk membawa aplnya, jadi komputer anda mendapatkannya dari Google sendiri: kira-kira 200 MB. Ia bermula sekali pada akhir.</string>
     <string name="google_terms">Syarat Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Memuat turun Ubuntu…</string>
     <string name="step_fonts">Memasang fon…</string>
     <string name="step_google_add">Memasang Google Play…</string>
+    <string name="step_arm_download">Memuat turun ARM Translator…</string>
+    <string name="step_arm_make">Menyediakan ARM Translator…</string>
+    <string name="step_arm_add">Memasang ARM Translator…</string>
     <string name="step_google_download">Memuat turun Google Play…</string>
     <string name="step_google_make">Menyediakan Google Play…</string>
     <string name="step_graphics">Memasang Direct3D untuk permainan…</string>

@@ -85,8 +85,14 @@
     <string name="google_register">Reģistrējiet šo datoru</string>
     <string name="google_register_text">Vai Play veikalā ir teikts, ka šī ierīce nav sertificēta? Pēc tam paziņojiet uzņēmumam Google šo numuru vienu reizi un bez maksas. Poga to nokopē un atver Google lapu: pierakstieties tur, ielīmējiet numuru un reģistrējiet to. Pēc dažām minūtēm restartējiet datoru.</string>
     <string name="google_remove_text">Atskaņošanas veikalā un Google pakalpojumos tiek veikts nākamais restarts. Instalētās lietotnes paliek, taču dažas no tām nedarbojas bez šiem pakalpojumiem.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Spēlēm un lietotnēm, kas izveidotas tikai ARM procesoriem</string>
+    <string name="arm_size">Ar to darbojas vairāk no tām, īpaši spēles. Dators to lejupielādē no interneta: aptuveni 55 MB. Beigās tas vienreiz tiek restartēts.</string>
+    <string name="arm_restart_on">ARM Translator ir instalēts. Restartējiet datoru, lai to izmantotu.</string>
+    <string name="arm_restart_off">ARM Translator tiks noņemts nākamajā restartēšanas reizē.</string>
+    <string name="arm_remove_title">Vai noņemt ARM Translator?</string>
     <string name="google_remove_title">Vai noņemt Google Play?</string>
-    <string name="google_restart_off">Google Play iet ar nākamo restartēšanu.</string>
+    <string name="google_restart_off">Google Play tiks noņemts nākamajā restartēšanas reizē.</string>
     <string name="google_restart_on">Google Play ir instalēts. Restartējiet datoru, lai to izmantotu.</string>
     <string name="google_size">Google neļauj sistēmai veikt lietotnes, tāpēc jūsu dators tos iegūst no paša Google: aptuveni 200 MB. Tas tiek restartēts vienu reizi beigās.</string>
     <string name="google_terms">Google noteikumi</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Lejupielādēt Ubuntu…</string>
     <string name="step_fonts">Fontu instalēšana…</string>
     <string name="step_google_add">Google Play instalēšana…</string>
+    <string name="step_arm_download">Lejupielādēt ARM Translator…</string>
+    <string name="step_arm_make">ARM Translator izveide…</string>
+    <string name="step_arm_add">ARM Translator instalēšana…</string>
     <string name="step_google_download">Lejupielādēt Google Play…</string>
     <string name="step_google_make">Google Play izveide…</string>
     <string name="step_graphics">Instalēt Direct3D spēlēm…</string>

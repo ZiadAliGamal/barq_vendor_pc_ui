@@ -85,8 +85,14 @@
     <string name="google_register">Bu kompyuterni yozib olish</string>
     <string name="google_register_text">Play Store bu qurilma tasdiqlanmaganini aytmoqdami? Keyin Googlega bu raqamni bir marta va bepul ayting. Tugma uni nusxalaydi va Google sahifasini ochadi: u yerga kiring, raqamni joylashtiring va uni ro‘yxatdan o‘tkazing. Bir necha daqiqadan so\'ng kompyuterni qayta ishga tushiring.</string>
     <string name="google_remove_text">Play Store va Google xizmatlari keyingi yangilanish bilan ketadi. Oʻrnatilgan ilovalar saqlanib qoladi, ammo ularning baʼzilari bu xizmatlarsiz ishlamaydi.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Faqat ARM protsessorlari uchun yaratilgan o‘yin va ilovalar uchun</string>
+    <string name="arm_size">U bilan ularning ko‘prog‘i, ayniqsa o‘yinlar ishlaydi. Kompyuter uni internetdan yuklab oladi: taxminan 55 MB. Oxirida bir marta qayta ishga tushadi.</string>
+    <string name="arm_restart_on">ARM Translator o‘rnatildi. Uni ishlatish uchun kompyuterni qayta ishga tushiring.</string>
+    <string name="arm_restart_off">ARM Translator keyingi qayta ishga tushirishda olib tashlanadi.</string>
+    <string name="arm_remove_title">ARM Translator oʻchirib tashlanadimi?</string>
     <string name="google_remove_title">Google Play oʻchirib tashlanadimi?</string>
-    <string name="google_restart_off">Google Play keyingi yangilanish bilan birga keladi.</string>
+    <string name="google_restart_off">Google Play keyingi qayta ishga tushirishda olib tashlanadi.</string>
     <string name="google_restart_on">Google Play o‘rnatildi. Uni ishlatish uchun kompyuterni qayta ishga tushiring.</string>
     <string name="google_size">Google tizimga oʻz ilovalarini olib yurishga ruxsat bermaydi, shuning uchun kompyuteringiz ularni Google\'dan oladi: taxminan 200 MB. oxirida qayta ishlanadi.</string>
     <string name="google_terms">Google shartlari</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu yuklab olinmoqda…</string>
     <string name="step_fonts">Shriftlarni oʻrnatish…</string>
     <string name="step_google_add">Google Play ilovasini o‘rnatish…</string>
+    <string name="step_arm_download">ARM Translator ilovasini yuklab olish…</string>
+    <string name="step_arm_make">ARM Translatorni ishga tushirish…</string>
+    <string name="step_arm_add">ARM Translator ilovasini o‘rnatish…</string>
     <string name="step_google_download">Google Play ilovasini yuklab olish…</string>
     <string name="step_google_make">Google Playni ishga tushirish…</string>
     <string name="step_graphics">O\'yinlar uchun Direct3D o\'rnatish</string>

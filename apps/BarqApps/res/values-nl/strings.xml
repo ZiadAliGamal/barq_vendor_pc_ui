@@ -84,8 +84,14 @@
     <string name="google_register">Deze computer registreren</string>
     <string name="google_register_text">Staat in de Play Store dat dit apparaat niet is gecertificeerd? Geef Google dit nummer één keer en kosteloos door. De knop kopieert deze en opent de pagina van Google: log in, plak het nummer en registreer het. Start na een paar minuten de computer opnieuw op.</string>
     <string name="google_remove_text">De Play Store- en Google-services worden opnieuw opgestart. Geïnstalleerde apps blijven, maar sommige worden niet uitgevoerd zonder deze services.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Voor games en apps die alleen voor ARM-processors zijn gemaakt</string>
+    <string name="arm_size">Hiermee werken er meer van, vooral games. Je computer downloadt het van internet: ongeveer 55 MB. Aan het eind start hij één keer opnieuw op.</string>
+    <string name="arm_restart_on">ARM Translator is geïnstalleerd. Start de computer opnieuw op om deze te gebruiken.</string>
+    <string name="arm_restart_off">ARM Translator wordt bij de volgende herstart verwijderd.</string>
+    <string name="arm_remove_title">ARM Translator verwijderen?</string>
     <string name="google_remove_title">Google Play verwijderen?</string>
-    <string name="google_restart_off">Google Play wordt opnieuw gestart.</string>
+    <string name="google_restart_off">Google Play wordt bij de volgende herstart verwijderd.</string>
     <string name="google_restart_on">Google Play is geïnstalleerd. Start de computer opnieuw op om deze te gebruiken.</string>
     <string name="google_size">Google staat niet toe dat een systeem de apps draagt, dus je computer krijgt ze van Google zelf: ongeveer 200 MB. Het start eenmaal op het einde op.</string>
     <string name="google_terms">Voorwaarden van Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Ubuntu downloaden…</string>
     <string name="step_fonts">Lettertypen installeren…</string>
     <string name="step_google_add">Google Play installeren…</string>
+    <string name="step_arm_download">ARM Translator downloaden…</string>
+    <string name="step_arm_make">ARM Translator voorbereiden…</string>
+    <string name="step_arm_add">ARM Translator installeren…</string>
     <string name="step_google_download">Google Play downloaden…</string>
     <string name="step_google_make">Google Play voorbereiden…</string>
     <string name="step_graphics">Direct3D installeren voor games…</string>

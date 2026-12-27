@@ -85,8 +85,14 @@
     <string name="google_register">ഈ കമ്പ്യൂട്ടർ രജിസ്റ്റർ ചെയ്യുക</string>
     <string name="google_register_text">ഈ ഉപകരണം സർട്ടിഫൈഡ് അല്ലെന്ന് പ്ലേ സ്റ്റോർ പറയുമോ? അപ്പോൾ ഈ നമ്പർ, ഒരിക്കൽ, സൌജന്യമായി Google-നോട് പറയുക. ബട്ടൺ അത് പകർത്തി Google-ന്റെ പേജ് തുറക്കുന്നു: അവിടെ സൈൻ ഇൻ ചെയ്യുക, നമ്പർ ഒട്ടിക്കുക, അത് രജിസ്റ്റർ ചെയ്യുക. കുറച്ച് സമയത്തിന് ശേഷം, കമ്പ്യൂട്ടർ പുനരാരംഭിക്കുക.</string>
     <string name="google_remove_text">പ്ലേസ്റ്റോറും ഗൂഗിളിന്റെ സേവനങ്ങളും അടുത്ത റീസ്റ്റാർട്ടിനൊപ്പം പോകുന്നു. ഇൻസ്റ്റാൾ ചെയ് ത ആപ്പുകൾ നിലനിൽക്കും, എന്നാൽ അവയിൽ ചിലത് ഈ സേവനങ്ങൾ ഇല്ലാതെ പ്രവർത്തിക്കില്ല.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM പ്രോസസറുകൾക്കായി മാത്രം നിർമ്മിച്ച ഗെയിമുകൾക്കും ആപ്പുകൾക്കും</string>
+    <string name="arm_size">ഇതുപയോഗിച്ച് കൂടുതൽ ആപ്പുകൾ പ്രവർത്തിക്കും, പ്രത്യേകിച്ച് ഗെയിമുകൾ. കമ്പ്യൂട്ടർ ഇത് ഇന്റർനെറ്റിൽ നിന്ന് ഡൗൺലോഡ് ചെയ്യുന്നു: ഏകദേശം 55 MB. അവസാനം ഒരു തവണ റീസ്റ്റാർട്ട് ചെയ്യും.</string>
+    <string name="arm_restart_on">ARM Translator ഇൻസ്റ്റാൾ ചെയ് തിരിക്കുന്നു. അത് ഉപയോഗിക്കാൻ കമ്പ്യൂട്ടർ വീണ്ടും ആരംഭിക്കുക.</string>
+    <string name="arm_restart_off">അടുത്ത റീസ്റ്റാർട്ടിൽ ARM Translator നീക്കം ചെയ്യപ്പെടും.</string>
+    <string name="arm_remove_title">ARM Translator നീക്കംചെയ്യണോ?</string>
     <string name="google_remove_title">Google Play നീക്കംചെയ്യണോ?</string>
-    <string name="google_restart_off">ഗൂഗിൾ പ്ലേ അടുത്ത റീസ്റ്റാർട്ടിനൊപ്പം പോകുന്നു.</string>
+    <string name="google_restart_off">അടുത്ത റീസ്റ്റാർട്ടിൽ Google Play നീക്കം ചെയ്യപ്പെടും.</string>
     <string name="google_restart_on">Google Play ഇൻസ്റ്റാൾ ചെയ് തിരിക്കുന്നു. അത് ഉപയോഗിക്കാൻ കമ്പ്യൂട്ടർ വീണ്ടും ആരംഭിക്കുക.</string>
     <string name="google_size">ഒരു സിസ്റ്റത്തെ അതിന്റെ ആപ്പുകൾ വഹിക്കാൻ Google അനുവദിക്കുന്നില്ല, അതിനാൽ നിങ്ങളുടെ കമ്പ്യൂട്ടറിന് അവ Google-ൽ നിന്ന് തന്നെ ലഭിക്കുന്നു: ഏകദേശം 200 MB. ഇത് അവസാനം ഒരിക്കൽ പുനരാരംഭിക്കുന്നു.</string>
     <string name="google_terms">Google-ന്റെ നിബന്ധനകൾ</string>
@@ -146,7 +152,10 @@
     <string name="step_dotnet">NET-നുള്ള പിന്തുണ ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>
     <string name="step_download">ഉബുണ്ടു ഡൗൺലോഡ് ചെയ്യുന്നു…</string>
     <string name="step_fonts">ഫോണ്ടുകൾ ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>
-    <string name="step_google_add">ഗൂഗിള് പ്ലേ ഇന് സ്റ്റോള് ചെയ്യുന്നു…</string>
+    <string name="step_google_add">Google Play ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>
+    <string name="step_arm_download">ARM Translator ഡൗൺലോഡ് ചെയ്യുന്നു…</string>
+    <string name="step_arm_make">ARM Translator തയ്യാറാക്കുന്നു…</string>
+    <string name="step_arm_add">ARM Translator ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>
     <string name="step_google_download">Google Play ഡൗൺലോഡ് ചെയ്യുന്നു…</string>
     <string name="step_google_make">Google Play തയ്യാറാക്കുന്നു…</string>
     <string name="step_graphics">ഗെയിമുകൾക്കായി Direct3D ഇൻസ്റ്റാൾ ചെയ്യുന്നു…</string>

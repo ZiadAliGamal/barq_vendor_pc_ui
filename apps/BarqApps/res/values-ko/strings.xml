@@ -85,8 +85,14 @@
     <string name="google_register">이 컴퓨터 등록</string>
     <string name="google_register_text">Play 스토어에서 이 기기가 인증되지 않았다고 말하나요? 그런 다음 Google에 이 번호를 한 번 무료로 알려주십시오. 버튼을 복사하여 Google의 페이지를 엽니다. 로그인하고 번호를 붙여넣고 등록하세요. 몇 분 후에 컴퓨터를 다시 시작하십시오.</string>
     <string name="google_remove_text">Play 스토어 및 Google의 서비스는 다음 다시 시작됩니다. 설치된 앱은 남아있지만 이들 중 일부는 이러한 서비스 없이 실행되지 않습니다.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM 프로세서용으로만 만들어진 게임과 앱을 위한 구성요소</string>
+    <string name="arm_size">더 많은 앱, 특히 게임이 실행됩니다. 컴퓨터가 인터넷에서 약 55MB를 다운로드하고 마지막에 한 번 다시 시작합니다.</string>
+    <string name="arm_restart_on">ARM Translator가 설치되었습니다. 사용하려면 컴퓨터를 다시 시작하십시오.</string>
+    <string name="arm_restart_off">다음에 다시 시작하면 ARM Translator이(가) 삭제됩니다.</string>
+    <string name="arm_remove_title">ARM Translator를 삭제하시겠습니까?</string>
     <string name="google_remove_title">Google Play를 삭제하시겠습니까?</string>
-    <string name="google_restart_off">Google Play는 다음 다시 시작됩니다.</string>
+    <string name="google_restart_off">다음에 다시 시작하면 Google Play이(가) 삭제됩니다.</string>
     <string name="google_restart_on">Google Play가 설치되었습니다. 사용하려면 컴퓨터를 다시 시작하십시오.</string>
     <string name="google_size">Google은 시스템이 앱을 휴대하도록 허용하지 않으므로 컴퓨터가 Google에서 직접 가져옵니다. 약 200MB. 끝에서 한 번 다시 시작합니다.</string>
     <string name="google_terms">Google의 약관</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu 다운로드 중…</string>
     <string name="step_fonts">글꼴 설치 중…</string>
     <string name="step_google_add">Google Play 설치 중…</string>
+    <string name="step_arm_download">ARM Translator 다운로드 중…</string>
+    <string name="step_arm_make">ARM Translator 준비 중…</string>
+    <string name="step_arm_add">ARM Translator 설치 중…</string>
     <string name="step_google_download">Google Play 다운로드 중…</string>
     <string name="step_google_make">Google Play 준비 중…</string>
     <string name="step_graphics">게임용 Direct3D 설치 중…</string>

@@ -83,7 +83,7 @@
     <string name="google_open_page">Kopirajte in odprite stran</string>
     <string name="google_register">Registracija tega računalnika</string>
     <string name="google_remove_title">Želite odstraniti Google Play?</string>
-    <string name="google_restart_off">Google Play gre z naslednjim ponovnim zagonom.</string>
+    <string name="google_restart_off">Google Play bo odstranjen ob naslednjem vnovičnem zagonu.</string>
     <string name="google_restart_on">Google Play je nameščen. Znova zaženite računalnik, če ga želite uporabljati.</string>
     <string name="google_size">Google ne dovoljuje, da bi sistem nosil svoje aplikacije, zato jih vaš računalnik dobi od Googla samega: približno 200 MB. Na koncu se znova zažene.</string>
     <string name="install">Namesti</string>
@@ -143,6 +143,9 @@
     <string name="step_download">Prenos Ubuntuja…</string>
     <string name="step_fonts">Nameščanje pisav…</string>
     <string name="step_google_add">Namestitev storitve Google Play…</string>
+    <string name="step_arm_download">Prenos storitve ARM Translator…</string>
+    <string name="step_arm_make">Priprava storitve ARM Translator…</string>
+    <string name="step_arm_add">Namestitev storitve ARM Translator…</string>
     <string name="step_google_download">Prenos storitve Google Play…</string>
     <string name="step_google_make">Priprava storitve Google Play…</string>
     <string name="step_graphics">Namestitev Direct3D za igre…</string>
@@ -246,4 +249,10 @@
     <string name="works_sound">Zvok</string>
     <string name="works_title">Kaj deluje</string>
     <string name="works_yes">Deluje</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Za igre in aplikacije, narejene samo za procesorje ARM</string>
+    <string name="arm_size">Z njim jih deluje več, predvsem iger. Računalnik ga prenese iz interneta: približno 55 MB. Na koncu se enkrat znova zažene.</string>
+    <string name="arm_restart_on">ARM Translator je nameščen. Znova zaženite računalnik, če ga želite uporabljati.</string>
+    <string name="arm_restart_off">ARM Translator bo odstranjen ob naslednjem vnovičnem zagonu.</string>
+    <string name="arm_remove_title">Želite odstraniti ARM Translator?</string>
 </resources>

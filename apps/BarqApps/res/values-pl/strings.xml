@@ -85,8 +85,14 @@
     <string name="google_register">Zarejestruj ten komputer</string>
     <string name="google_register_text">Czy Sklep Play mówi, że to urządzenie nie jest certyfikowane? Następnie przekaż ten numer Google, raz i za darmo. Przycisk kopiuje go i otwiera stronę Google: zaloguj się, wklej numer i zarejestruj. Po kilku minutach ponownie uruchom komputer.</string>
     <string name="google_remove_text">Sklep Play i usługi Google zostaną ponownie uruchomione. Zainstalowane aplikacje pozostają, ale niektóre z nich nie działają bez tych usług.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Do gier i aplikacji stworzonych tylko dla procesorów ARM</string>
+    <string name="arm_size">Dzięki niemu działa ich więcej, zwłaszcza gier. Komputer pobierze go z internetu: około 55 MB. Na końcu raz uruchomi się ponownie.</string>
+    <string name="arm_restart_on">ARM Translator jest zainstalowany. Uruchom komputer, aby go używać.</string>
+    <string name="arm_restart_off">ARM Translator zostanie usunięty przy następnym ponownym uruchomieniu.</string>
+    <string name="arm_remove_title">Usunąć ARM Translator?</string>
     <string name="google_remove_title">Usunąć Google Play?</string>
-    <string name="google_restart_off">Google Play idzie z następnym ponownym uruchomieniem.</string>
+    <string name="google_restart_off">Google Play zostanie usunięty przy następnym ponownym uruchomieniu.</string>
     <string name="google_restart_on">Google Play jest zainstalowany. Uruchom komputer, aby go używać.</string>
     <string name="google_size">Google nie zezwala systemowi na prowadzenie swoich aplikacji, dlatego komputer dostaje je od samego Google: około 200 MB. Uruchom ponownie raz na końcu.</string>
     <string name="google_terms">Warunki Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Pobieram Ubuntu…</string>
     <string name="step_fonts">Instalowanie czcionek…</string>
     <string name="step_google_add">Instaluję Google Play…</string>
+    <string name="step_arm_download">Pobieranie ARM Translator…</string>
+    <string name="step_arm_make">Przygotowuję ARM Translator…</string>
+    <string name="step_arm_add">Instaluję ARM Translator…</string>
     <string name="step_google_download">Pobieranie Google Play…</string>
     <string name="step_google_make">Przygotowuję Google Play…</string>
     <string name="step_graphics">Instaluję Direct3D do gier…</string>

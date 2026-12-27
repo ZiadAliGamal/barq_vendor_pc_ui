@@ -35,4 +35,21 @@
     <string name="updates_welcome_body">Install updates and patches for Barq OS.</string>
     <string name="welcome_body">Barq OS goes into a folder on a partition you already have. Your files stay where they are.</string>
     <string name="welcome_title">Install Barq OS on this computer</string>
+    <string name="auto_update_body">Barq OS %1$s is ready to download.</string>
+    <string name="error_esp_full">The boot partition has no room for Barq OS. Free some space on it, or restart from the USB drive in Legacy (BIOS) mode and install again.</string>
+    <string name="shrink_body">The space this partition gives up becomes free space on %1$s for Barq OS. The files on it stay.</string>
+    <string name="shrink_freed">Free space for Barq OS: %1$s</string>
+    <string name="tour_welcome_title">Welcome to Barq OS</string>
+    <string name="tour_where_lead">Your files stay where they are. A menu at startup lets you pick Barq OS or Windows.</string>
+    <string name="tour_where_partition_body">Free space or an empty disk becomes a partition for Barq OS. Your data grows as you use it.</string>
+    <string name="tour_google_installer">After installing, open <b>App center</b> and turn on Google Play.</string>
+    <string name="tour_google_later">Your computer gets it from Google itself, about 200 MB, and restarts once.</string>
+    <string name="tour_google_register">Then register this computer with Google: in <b>App center</b>, under Google Play, click <b>Register this computer</b>.</string>
+    <string name="tour_linux_eyebrow">Other systems</string>
+    <string name="tour_linux_title">Programs of other systems</string>
+    <string name="tour_linux_lead">Open <b>App center</b> and turn on programs for Ubuntu, Windows or Mac with one click.</string>
+    <string name="tour_linux_pick">Their installers open with a double click. You need an internet connection.</string>
+    <string name="tour_linux_windows">They open in their own windows and show up in the app list.</string>
+    <string name="tour_linux_files">Your files are there too.</string>
+    <string name="tour_updates_lead"><b>System updates</b> brings new versions and quick fixes.</string>
 </resources>

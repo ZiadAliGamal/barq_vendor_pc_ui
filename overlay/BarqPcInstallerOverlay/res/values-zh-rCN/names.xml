@@ -35,4 +35,20 @@
     <string name="updates_welcome_body">安装 Barq OS 的系统更新和补丁。</string>
     <string name="welcome_body">Barq OS 将安装到现有分区的一个文件夹中，你原有的文件会保持不变。</string>
     <string name="welcome_title">在这台电脑上安装 Barq OS</string>
+    <string name="auto_update_body">Barq OS %1$s 可供下载。</string>
+    <string name="error_esp_full">引导分区空间不足，无法放入 Barq OS。请在其中释放部分空间，或从 U 盘以传统 BIOS (Legacy) 模式重启后重新安装。</string>
+    <string name="shrink_body">此分区让出的空间将成为 %1$s 上供 Barq OS 使用的可用空间。分区上的文件会保留。</string>
+    <string name="shrink_freed">Barq OS 可用空间：%1$s</string>
+    <string name="tour_welcome_title">欢迎使用 Barq OS</string>
+    <string name="tour_where_lead">你的文件保持原位。开机时的菜单可让你选择 Barq OS 或 Windows。</string>
+    <string name="tour_where_partition_body">空闲空间或空磁盘会成为 Barq OS 的分区。数据随使用增长。</string>
+    <string name="tour_google_installer">安装后，打开 <b>App center</b> 并开启 Google Play。</string>
+    <string name="tour_google_later">电脑会直接从 Google 下载，约 200 MB，并重启一次。</string>
+    <string name="tour_google_register">然后向 Google 注册这台电脑：在 <b>App center</b> 的 Google Play 部分操作。</string>
+    <string name="tour_linux_eyebrow">其他系统</string>
+    <string name="tour_linux_title">其他系统的程序</string>
+    <string name="tour_linux_lead">打开 <b>App center</b>，一键开启 Ubuntu、Windows 或 Mac 程序。</string>
+    <string name="tour_linux_pick">双击即可打开它们的安装程序。需要连接互联网。</string>
+    <string name="tour_linux_windows">它们在自己的窗口中打开，并显示在应用列表中。</string>
+    <string name="tour_linux_files">其中也能使用您的文件。</string>
 </resources>

@@ -84,8 +84,14 @@
     <string name="google_register">Registreeri see arvuti</string>
     <string name="google_register_text">Kas Play Store ütleb, et see seade ei ole sertifitseeritud? Seejärel öelge Google\'ile see number üks kord ja tasuta. Nupp kopeerib selle ja avab Google\'i lehe: logige sinna sisse, kleepige number ja registreerige see. Mõne minuti pärast taaskäivitage arvuti.</string>
     <string name="google_remove_text">Play Store ja Google\'i teenused lähevad järgmise taaskäivitamisega. Installitud rakendused jäävad, kuid mõned neist ei tööta ilma nende teenusteta.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Mängudele ja rakendustele, mis on tehtud ainult ARM-protsessoritele</string>
+    <string name="arm_size">Selle abil töötab neist rohkem, eelkõige mängud. Arvuti laadib selle internetist alla: umbes 55 MB. Lõpus taaskäivitub see üks kord.</string>
+    <string name="arm_restart_on">ARM Translator on installitud. Taaskäivitage arvuti selle kasutamiseks.</string>
+    <string name="arm_restart_off">ARM Translator eemaldatakse järgmisel taaskäivitamisel.</string>
+    <string name="arm_remove_title">Kas eemaldada ARM Translator?</string>
     <string name="google_remove_title">Kas eemaldada Google Play?</string>
-    <string name="google_restart_off">Google Play läheb järgmise taaskäivitamisega.</string>
+    <string name="google_restart_off">Google Play eemaldatakse järgmisel taaskäivitamisel.</string>
     <string name="google_restart_on">Google Play on installitud. Taaskäivitage arvuti selle kasutamiseks.</string>
     <string name="google_size">Google ei luba süsteemil oma rakendusi kaasas kanda, nii et teie arvuti saab need Google\'ilt endalt: umbes 200 MB. See taastub üks kord lõpus.</string>
     <string name="google_terms">Google\'i terminid</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Ubuntu allalaadimine…</string>
     <string name="step_fonts">Fondide installimine…</string>
     <string name="step_google_add">Google Play installimine…</string>
+    <string name="step_arm_download">ARM Translator allalaadimine…</string>
+    <string name="step_arm_make">ARM Translator seadistamine…</string>
+    <string name="step_arm_add">ARM Translator installimine…</string>
     <string name="step_google_download">Google Play allalaadimine…</string>
     <string name="step_google_make">Google Play seadistamine…</string>
     <string name="step_graphics">Direct3D installimine mängudele…</string>

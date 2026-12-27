@@ -84,8 +84,14 @@
     <string name="google_register">यो कम्प्युटर दर्ता गर्नुहोस्</string>
     <string name="google_register_text">Play Store ले भन्छ कि यो डिभाइस प्रमाणित छैन? Google लाई यो नम्बर एक पटक र निः शुल्क बताउनुहोस्। बटनले यसलाई कपी गर्छ र गुगलको पेज खोल्छ: त्यहाँ साइन इन गर्नुहोस्, नम्बर टाँस्नुहोस् र रजिस्टर गर्नुहोस्। केही मिनेट पछि, आफ्नो कम्प्युटर पुनःस्टार्ट गर्नुहोस्।</string>
     <string name="google_remove_text">Play Store र Google का सेवाहरू अर्को रिस्टार्टको साथ जान्छन्। स्थापना गरिएका एपहरू रहिरहन्छन् तर ती मध्ये केही सेवाहरू बिना चल्दैनन्।</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM प्रोसेसरका लागि मात्र बनाइएका गेम र एपहरूका लागि</string>
+    <string name="arm_size">यसले तीमध्ये धेरै एपहरू चलाउँछ, विशेष गरी गेमहरू। तपाईंको कम्प्युटरले यो इन्टरनेटबाट डाउनलोड गर्छ: लगभग ५५ एमबी। अन्त्यमा एक पटक रिस्टार्ट हुन्छ।</string>
+    <string name="arm_restart_on">ARM Translator इन्स्टल गरिएको छ। यसलाई प्रयोग गर्न कम्प्युटर रिस्टार्ट गर्नुहोस्।</string>
+    <string name="arm_restart_off">अर्को पटक रिस्टार्ट हुँदा ARM Translator हटाइने छ।</string>
+    <string name="arm_remove_title">ARM Translator हटाउनुहुन्छ?</string>
     <string name="google_remove_title">Google Play हटाउनुहुन्छ?</string>
-    <string name="google_restart_off">गुगल प्ले अर्को पटक फेरि सुरु हुँदैछ।</string>
+    <string name="google_restart_off">अर्को पटक रिस्टार्ट हुँदा Google Play हटाइने छ।</string>
     <string name="google_restart_on">Google Play इन्स्टल गरिएको छ। यसलाई प्रयोग गर्न कम्प्युटर रिस्टार्ट गर्नुहोस्।</string>
     <string name="google_size">Google ले यसको एपहरू बोक्न अनुमति दिँदैन, त्यसैले तपाईंको कम्प्युटरले तिनीहरूलाई Google आफैंबाट प्राप्त गर्दछः लगभग २०० एमबी। र, एकपटक फाइनलमा पुगेको छ।</string>
     <string name="google_terms">गुगलको सर्तहरू</string>
@@ -145,7 +151,10 @@
     <string name="step_dotnet">.NET को लागि समर्थन स्थापना गर्दै…</string>
     <string name="step_download">उबुन्टु डाउनलोड गर्दै…</string>
     <string name="step_fonts">फन्टहरू स्थापना गर्दै…</string>
-    <string name="step_google_add">गुगल प्ले स्थापना गर्दै…</string>
+    <string name="step_google_add">Google Play इन्स्टल गरिँदै छ…</string>
+    <string name="step_arm_download">ARM Translator डाउनलोड गर्दै</string>
+    <string name="step_arm_make">ARM Translator मा जानुहोस्…</string>
+    <string name="step_arm_add">ARM Translator इन्स्टल गरिँदै छ…</string>
     <string name="step_google_download">Google Play डाउनलोड गर्दै</string>
     <string name="step_google_make">Google Play मा जानुहोस्…</string>
     <string name="step_graphics">खेलको प्रत्यक्ष 3D स्थापना गर्दै…</string>

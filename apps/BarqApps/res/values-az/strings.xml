@@ -85,8 +85,14 @@
     <string name="google_register">Bu kompüteri qeydiyyatdan keçirin</string>
     <string name="google_register_text">Play Store bu cihazın təsdiqlənmədiyini söyləyir? Sonra bu nömrəni Google-a bir dəfə və pulsuz deyin. Düymə onu kopyalayır və Google səhifəsini açır: oraya daxil olun, nömrəni yapışdırın və qeyd edin. Bir neçə dəqiqədən sonra kompüteri yenidən aktiv edin.</string>
     <string name="google_remove_text">Play Store və Google xidmətləri növbəti yeniləmə ilə gedir. Quraşdırılmış tətbiqlər qalır, lakin bəziləri bu xidmətlər olmadan işləmir.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Yalnız ARM prosessorları üçün hazırlanmış oyunlar və tətbiqlər üçün</string>
+    <string name="arm_size">Onların daha çoxunu, xüsusən oyunları işlədir. Kompüteriniz onu internetdən endirir: təxminən 55 MB. Sonda bir dəfə yenidən başlayır.</string>
+    <string name="arm_restart_on">ARM Translator quraşdırılmışdır. Onu istifadə etmək üçün kompüteri yenidən başladın.</string>
+    <string name="arm_restart_off">ARM Translator növbəti yenidən başlatmada silinəcək.</string>
+    <string name="arm_remove_title">ARM Translator\'i silin?</string>
     <string name="google_remove_title">Google Play\'i silin?</string>
-    <string name="google_restart_off">Google Play növbəti yeniləmə ilə gedir.</string>
+    <string name="google_restart_off">Google Play növbəti yenidən başlatmada silinəcək.</string>
     <string name="google_restart_on">Google Play quraşdırılmışdır. Onu istifadə etmək üçün kompüteri yenidən başladın.</string>
     <string name="google_size">Google bir sistemin tətbiqlərini aparmasına icazə vermir, buna görə kompüteriniz onları Google-dan alır: təxminən 200 MB. Sonda bir dəfə təkrarlanır.</string>
     <string name="google_terms">Google\'un şərtləri</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu yükləyin…</string>
     <string name="step_fonts">Şriftlərin quraşdırılması…</string>
     <string name="step_google_add">Google Play\'i quraşdırın…</string>
+    <string name="step_arm_download">ARM Translator yükləyin…</string>
+    <string name="step_arm_make">ARM Translator-i hazırlamaq…</string>
+    <string name="step_arm_add">ARM Translator\'i quraşdırın…</string>
     <string name="step_google_download">Google Play yükləyin…</string>
     <string name="step_google_make">Google Play-i hazırlamaq…</string>
     <string name="step_graphics">Oyunlar üçün Direct3D quraşdırılması…</string>

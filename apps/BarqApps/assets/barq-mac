@@ -147,8 +147,9 @@ def open_file(file):
         install_package(file)
     else:
         with tempfile.TemporaryDirectory(dir=PLACE) as work:
-            # Links inside of it stay links; Apple's extra streams of a file are not files of their own.
-            subprocess.run(['7z', 'x', '-y', '-snld', '-sns-', '-xr!__MACOSX', '-xr![HFS+ Private Data]', f'-o{work}', str(file)], stdout=subprocess.DEVNULL)
+            # Links inside of it stay links, also those that lead over another one, as every framework has them. Apple's extra streams of
+            # a file are not files of their own.
+            subprocess.run(['7z', 'x', '-y', '-snld20', '-sns-', '-xr!__MACOSX', '-xr![HFS+ Private Data]', f'-o{work}', str(file)], stdout=subprocess.DEVNULL)
             apps, packages = look_through(work)
             new = [n for n in map(install_app, apps) if n]
             for package in packages if not apps else []:
@@ -190,10 +191,36 @@ def follow(told):
         kept.write_text(repr(wanted))
 
 
+def stays_open(folder):
+    """Whether a program that was just opened is there, and still is after some seconds."""
+    seen = 0
+    for _ in range(60):
+        open_ones = [p for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(folder.encode())]
+        if seen and (not open_ones or seen > 10):
+            return bool(open_ones)
+        seen += bool(open_ones)
+        time.sleep(0.5)
+    return False
+
+
+def read(path):
+    try:
+        return path.read_bytes()
+    except OSError:
+        return b''
+
+
 def run(app):
     wait_for_screen()
     follow(os.environ.get('BARQ_LOOK', '').split())
-    return darling('open', '-a', f'/Applications/{app}').returncode if app else 1
+    if not app:
+        return 1
+    # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
+    browser = shell('ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}', capture_output=True).returncode == 0
+    result = darling('open', '-a', f'/Applications/{app}', *(['--args', '--no-first-run'] if browser else [])).returncode
+    if not stays_open(f'/Applications/{app}/'):
+        tell(app.removesuffix('.app'), 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
+    return result
 
 
 def main():

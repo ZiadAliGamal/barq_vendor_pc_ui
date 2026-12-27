@@ -429,4 +429,7 @@
     <string name="status_selected_one">تم اختيار «%1$s» (%2$s)</string>
     <string name="trash_hint">اختر عناصر لاستعادتها أو حذفها.</string>
     <string name="volume_unnamed">وحدة تخزين بحجم %1$s</string>
+    <string name="action_select">تحديد</string>
+    <string name="action_unselect">إلغاء التحديد</string>
+    <string name="message_share_local_network">لا يُسمح لتطبيق «الملفات» بالوصول إلى «%1$s» على الشبكة المحلية. فعِّل «الأجهزة المجاورة» لتطبيق «الملفات» في الإعدادات، ثم أعد المحاولة.</string>
 </resources>

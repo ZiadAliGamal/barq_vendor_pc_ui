@@ -1,3 +1,58 @@
+--- a/dlls/advapi32/security.c
++++ b/dlls/advapi32/security.c
+@@ -3081,8 +3081,26 @@
+     case SE_FILE_OBJECT:
+     case SE_KERNEL_OBJECT:
+     case SE_WMIGUID_OBJECT:
++        status = NtSetSecurityObject(handle, SecurityInfo, &sd);
++        break;
++
+     case SE_REGISTRY_KEY:
+         status = NtSetSecurityObject(handle, SecurityInfo, &sd);
++        if (status == STATUS_ACCESS_DENIED)
++        {
++            /* a key that was opened without the right to change its permissions is opened again with it */
++            REGSAM access = 0;
++            HKEY key;
++
++            if (SecurityInfo & DACL_SECURITY_INFORMATION) access |= WRITE_DAC;
++            if (SecurityInfo & (OWNER_SECURITY_INFORMATION | GROUP_SECURITY_INFORMATION)) access |= WRITE_OWNER;
++            if (SecurityInfo & SACL_SECURITY_INFORMATION) access |= ACCESS_SYSTEM_SECURITY;
++            if (!RegOpenKeyExW(handle, NULL, 0, access, &key))
++            {
++                status = NtSetSecurityObject(key, SecurityInfo, &sd);
++                RegCloseKey(key);
++            }
++        }
+         break;
+ 
+     default:
+--- a/dlls/combase/rpc.c
++++ b/dlls/combase/rpc.c
+@@ -424,7 +424,7 @@
+ static HRESULT create_local_service(REFCLSID rclsid)
+ {
+     HRESULT hr;
+-    WCHAR buf[CHARS_IN_GUID];
++    WCHAR buf[257]; /* a service has up to 256 characters in its name */
+     HKEY hkey;
+     LONG r;
+     DWORD type, sz;
+@@ -451,12 +451,12 @@
+          *        REG_MULTI_SZ here, but it's a REG_SZ for the services
+          *        that I'm interested in for the moment.
+          */
+-        r = RegQueryValueExW(hkey, L"ServiceParams", NULL, &type, NULL, &sz);
++        r = RegQueryValueExW(hkey, L"ServiceParameters", NULL, &type, NULL, &sz);
+         if (r == ERROR_SUCCESS && type == REG_SZ && sz)
+         {
+             args[0] = calloc(1, sz);
+             num_args++;
+-            RegQueryValueExW(hkey, L"ServiceParams", NULL, &type, (LPBYTE)args[0], &sz);
++            RegQueryValueExW(hkey, L"ServiceParameters", NULL, &type, (LPBYTE)args[0], &sz);
+         }
+         r = start_local_service(buf, num_args, (LPCWSTR *)args);
+         if (r != ERROR_SUCCESS)
 --- a/dlls/comctl32/listview.c
 +++ b/dlls/comctl32/listview.c
 @@ -293,6 +293,7 @@
@@ -238,6 +293,53 @@
   * WcsGetUsePerUserProfiles               [MSCMS.@]
   */
  BOOL WINAPI WcsGetUsePerUserProfiles( const WCHAR* name, DWORD class, BOOL* use_per_user_profile )
+--- a/dlls/rpcrt4/ndr_typelib.c
++++ b/dlls/rpcrt4/ndr_typelib.c
+@@ -178,6 +178,8 @@
+         break;
+     case VT_BSTR:
+     case VT_SAFEARRAY:
++    case VT_LPSTR:
++    case VT_LPWSTR:
+     case VT_PTR:
+     case VT_UNKNOWN:
+     case VT_DISPATCH:
+@@ -839,6 +841,14 @@
+         ITypeInfo_ReleaseTypeAttr(refinfo, attr);
+         ITypeInfo_Release(refinfo);
+         break;
++    case VT_LPSTR:
++    case VT_LPWSTR:
++        off = *len;
++        WRITE_CHAR (str, *len, FC_UP);
++        WRITE_CHAR (str, *len, FC_SIMPLE_POINTER);
++        WRITE_CHAR (str, *len, desc->vt == VT_LPWSTR ? FC_C_WSTRING : FC_C_CSTRING);
++        WRITE_CHAR (str, *len, FC_PAD);
++        break;
+     default:
+         /* base types are always embedded directly */
+         assert(!get_basetype(typeinfo, desc));
+@@ -1016,6 +1026,8 @@
+     case VT_UNKNOWN:
+     case VT_DISPATCH:
+     case VT_CARRAY:
++    case VT_LPSTR:
++    case VT_LPWSTR:
+         *flags |= MustFree;
+         break;
+     case VT_PTR:
+--- a/dlls/shcore/main.c
++++ b/dlls/shcore/main.c
+@@ -2467,8 +2467,7 @@
+         FIXME("(OS_WELCOMELOGONUI) What should we return here?\n");
+         return FALSE;
+     case OS_DOMAINMEMBER:
+-        FIXME("(OS_DOMAINMEMBER) What should we return here?\n");
+-        return TRUE;
++        return FALSE; /* NetGetJoinInformation() tells of a workgroup as well */
+     case OS_ANYSERVER:
+         ISOS_RETURN(platform == VER_PLATFORM_WIN32_NT);
+     case OS_WOW6432:
 --- a/dlls/uxtheme/buffer.c
 +++ b/dlls/uxtheme/buffer.c
 @@ -98,6 +98,7 @@
@@ -344,7 +446,18 @@
  extern UINT get_system_dpi(void);
 --- a/dlls/win32u/window.c
 +++ b/dlls/win32u/window.c
-@@ -3636,6 +3636,8 @@
+@@ -2006,6 +2006,10 @@
+     if (!user_driver->pGetWindowStyleMasks( hwnd, style, ex_style, &style_mask, &ex_style_mask )) return rects->window;
+     if (!NtUserAdjustWindowRect( &rect, style & style_mask, FALSE, ex_style & ex_style_mask, dpi )) return rects->window;
+ 
++    /* a window that draws into the place of its title bar, as browsers do for their tabs, has its own */
++    if ((style & style_mask & WS_CAPTION) == WS_CAPTION && !IsRectEmpty( &rects->client ) &&
++        rects->client.top - rects->window.top < -rect.top / 2) return rects->window;
++
+     visible_rect = rects->window;
+     visible_rect.left   -= rect.left;
+     visible_rect.right  -= rect.right;
+@@ -3636,6 +3640,8 @@
          class_style = get_class_long( winpos->hwnd, GCL_STYLE, FALSE );
          if (class_style & CS_VREDRAW) wvr_flags |= WVR_VREDRAW;
          if (class_style & CS_HREDRAW) wvr_flags |= WVR_HREDRAW;
@@ -352,4 +465,99 @@
 +        if (get_window_long( winpos->hwnd, GWL_EXSTYLE ) & WS_EX_LAYOUTRTL) wvr_flags |= WVR_HREDRAW;
  
          wvr_flags |= send_message( winpos->hwnd, WM_NCCALCSIZE, TRUE, (LPARAM)&params );
+ 
+--- a/dlls/winex11.drv/init.c
++++ b/dlls/winex11.drv/init.c
+@@ -228,6 +228,10 @@
+ 
+ BOOL needs_offscreen_rendering( HWND hwnd )
+ {
++    DWORD pid;
++
++    /* the window of another process has no window data here, so nothing can be attached to it */
++    if (NtUserGetWindowThread( hwnd, &pid ) && pid != GetCurrentProcessId()) return TRUE;
+     if (NtUserGetDpiForWindow( hwnd ) != NtUserGetWinMonitorDpi( hwnd, MDT_RAW_DPI )) return TRUE; /* needs DPI scaling */
+     if (NtUserGetAncestor( hwnd, GA_PARENT ) != NtUserGetDesktopWindow()) return TRUE; /* child window, needs compositing */
+     if (NtUserGetWindowRelative( hwnd, GW_CHILD )) return needs_client_window_clipping( hwnd ); /* window has children, needs compositing */
+@@ -484,6 +488,7 @@
+     Colormap colormap;
+ 
+     if (format && !visual_from_pixel_format( format, &visual )) return None;
++    if (!format) get_glass_visual( hwnd, &visual );
+ 
+     if (visual.visualid == default_visual.visualid) colormap = default_colormap;
+     else colormap = XCreateColormap( gdi_display, get_dummy_parent(), visual.visual, visual_class_alloc( visual.class ) );
+--- a/dlls/winex11.drv/window.c
++++ b/dlls/winex11.drv/window.c
+@@ -2350,6 +2350,22 @@
+ 
+ 
+ /**********************************************************************
++ *		get_glass_visual
++ *
++ * Browsers mark their menus and bubbles, which are see-through around the corners and in the shadow.
++ */
++BOOL get_glass_visual( HWND hwnd, XVisualInfo *visual )
++{
++    static const WCHAR translucentW[] =
++        {'C','h','r','o','m','e','.','W','i','n','d','o',
++         'w','T','r','a','n','s','l','u','c','e','n','t',0};
++
++    if (!NtUserGetProp( hwnd, translucentW )) return FALSE;
++    return XMatchVisualInfo( gdi_display, DefaultScreen( gdi_display ), 32, TrueColor, visual ) != 0;
++}
++
++
++/**********************************************************************
+  *		create_client_window
+  */
+ Window create_client_window( HWND hwnd, RECT client_rect, const XVisualInfo *visual, Colormap colormap )
+@@ -3169,12 +3185,16 @@
+ BOOL X11DRV_WindowPosChanging( HWND hwnd, UINT swp_flags, BOOL shaped, const struct window_rects *rects )
+ {
+     struct x11drv_win_data *data = get_win_data( hwnd );
++    XVisualInfo visual;
+     BOOL ret = FALSE;
+ 
+     TRACE( "hwnd %p, swp_flags %#x, shaped %u, rects %s\n", hwnd, swp_flags, shaped, debugstr_window_rects( rects ) );
+ 
+     if (!data && !(data = X11DRV_create_win_data( hwnd, rects ))) return FALSE; /* use default surface */
+     data->shaped = shaped;
++    if (data->whole_window && !data->embedded && data->vis.visualid == default_visual.visualid &&
++        get_glass_visual( hwnd, &visual ))
++        set_window_visual( data, &visual, TRUE );
+ 
+     ret = !!data->whole_window; /* use default surface if we don't have a window */
+     release_win_data( data );
+--- a/dlls/winex11.drv/x11drv.h
++++ b/dlls/winex11.drv/x11drv.h
+@@ -723,6 +723,7 @@
+ extern void window_set_user_time( struct x11drv_win_data *data, Time time, BOOL init );
+ extern UINT get_window_net_wm_state( Display *display, Window window );
+ extern void make_window_embedded( struct x11drv_win_data *data );
++extern BOOL get_glass_visual( HWND hwnd, XVisualInfo *visual );
+ extern Window create_client_window( HWND hwnd, RECT client_rect, const XVisualInfo *visual, Colormap colormap );
+ extern void detach_client_window( struct x11drv_win_data *data, Window client_window );
+ extern void attach_client_window( struct x11drv_win_data *data, Window client_window );
+--- a/dlls/winhttp/request.c
++++ b/dlls/winhttp/request.c
+@@ -2619,7 +2619,7 @@
+     return ERROR_SUCCESS;
+ }
+ 
+-#define MAX_REPLY_LEN   1460
++#define MAX_REPLY_LEN   16384
+ #define INITIAL_HEADER_BUFFER_LEN  512
+ 
+ static DWORD read_reply( struct request *request )
+--- a/dlls/winhttp/session.c
++++ b/dlls/winhttp/session.c
+@@ -323,7 +323,7 @@
+     session->cs.DebugInfo->Spare[0] = (DWORD_PTR)(__FILE__ ": session.cs");
+ 
+     if (agent && !(session->agent = wcsdup( agent ))) goto end;
+-    if (access == WINHTTP_ACCESS_TYPE_DEFAULT_PROXY)
++    if (access == WINHTTP_ACCESS_TYPE_DEFAULT_PROXY || access == WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY)
+     {
+         WINHTTP_PROXY_INFO info;
  

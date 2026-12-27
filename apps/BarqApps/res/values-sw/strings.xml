@@ -85,8 +85,14 @@
     <string name="google_register">Ingia kwenye kompyuta hii</string>
     <string name="google_register_text">Je, Duka la Play linasema kwamba kifaa hiki hakijathibitishwa? Kisha uambie Google nambari hii, mara moja na kwa bure. Kichupo kinakinakili na kufungua ukurasa wa Google: Ingia humo, weka namba na uisajili. Baada ya dakika chache, fungua kompyuta yako.</string>
     <string name="google_remove_text">Duka la Play na huduma za Google huenda na upya unaofuata. Programu zilizosanidiwa zinabaki, lakini zingine haziendesha bila huduma hizi.</string>
-    <string name="google_remove_title">Ondoa kucheza kwa Google?</string>
-    <string name="google_restart_off">Google Play inakwenda na upya unaofuata.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Kwa michezo na programu zilizoundwa kwa ajili ya vichakataji vya ARM pekee</string>
+    <string name="arm_size">Huwezesha nyingi zaidi kufanya kazi, hasa michezo. Kompyuta yako huipakua kutoka intaneti: takriban MB 55. Huwaka upya mara moja mwishoni.</string>
+    <string name="arm_restart_on">ARM Translator imewekwa. Anzisha upya kompyuta ili utumie.</string>
+    <string name="arm_restart_off">ARM Translator itaondolewa kompyuta itakapowaka upya.</string>
+    <string name="arm_remove_title">Ungependa kuondoa ARM Translator?</string>
+    <string name="google_remove_title">Ungependa kuondoa Google Play?</string>
+    <string name="google_restart_off">Google Play itaondolewa kompyuta itakapowaka upya.</string>
     <string name="google_restart_on">Google Play imewekwa. Anzisha upya kompyuta ili utumie.</string>
     <string name="google_size">Google hairuhusu mfumo kubeba programu zake, kwa hivyo kompyuta yako inapata kutoka kwa Google yenyewe: kuhusu 200 MB. Inajirudia mara moja mwishoni.</string>
     <string name="google_terms">Masharti ya Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Inapakua Ubuntu…</string>
     <string name="step_fonts">Inasakinisha fonti…</string>
     <string name="step_google_add">Inasakinisha Google Play…</string>
+    <string name="step_arm_download">Inapakua ARM Translator…</string>
+    <string name="step_arm_make">Kutayarisha ARM Translator…</string>
+    <string name="step_arm_add">Inasakinisha ARM Translator…</string>
     <string name="step_google_download">Inapakua Google Play…</string>
     <string name="step_google_make">Kutayarisha Google Play…</string>
     <string name="step_graphics">Inasakinisha Direct3D kwa ajili ya michezo…</string>

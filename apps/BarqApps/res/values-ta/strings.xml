@@ -85,8 +85,14 @@
     <string name="google_register">இந்த கணினியைப் பதிவுசெய்</string>
     <string name="google_register_text">இந்த சாதனம் சான்றளிக்கப்படவில்லை என்று பிளே ஸ்டோர் சொல்கிறதா? பின்னர், இந்த எண்ணை, ஒரு முறை மற்றும் இலவசமாகச் சொல்லுங்கள். பட்டன் அதை நகலெடுத்து கூகிளின் பக்கத்தைத் திறக்கிறது: அதில் உள்நுழையவும், எண்ணை ஒட்டவும், அதைப் பதிவுசெய்யவும். சில நிமிடங்களுக்குப் பிறகு கணினியை மறுதொடக்கம் செய்யுங்கள்.</string>
     <string name="google_remove_text">Play Store மற்றும் Google சேவைகள் அடுத்த ரீப்ளேவுடன் செல்கின்றன. நிறுவப்பட்ட பயன்பாடுகள் உள்ளன, ஆனால் அவற்றில் சில இந்த சேவைகள் இல்லாமல் இயங்காது.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM செயலிகளுக்காக மட்டுமே உருவாக்கப்பட்ட கேம்கள் மற்றும் ஆப்ஸுக்கு</string>
+    <string name="arm_size">இதனால் அதிகமான ஆப்ஸ் இயங்கும், குறிப்பாக கேம்கள். உங்கள் கணினி இதை இணையத்திலிருந்து பதிவிறக்கும்: சுமார் 55 மெ.பை. முடிவில் ஒருமுறை மறுதொடக்கம் ஆகும்.</string>
+    <string name="arm_restart_on">ARM Translator நிறுவப்பட்டுள்ளது. அதைப் பயன்படுத்த கணினியை மறுதொடக்கம் செய்யுங்கள்.</string>
+    <string name="arm_restart_off">அடுத்த மறுதொடக்கத்தில் ARM Translator அகற்றப்படும்.</string>
+    <string name="arm_remove_title">ARM Translator ஐ அகற்றவா?</string>
     <string name="google_remove_title">Google Play ஐ அகற்றவா?</string>
-    <string name="google_restart_off">Google Play அடுத்த புதுப்பிப்புடன் செல்கிறது.</string>
+    <string name="google_restart_off">அடுத்த மறுதொடக்கத்தில் Google Play அகற்றப்படும்.</string>
     <string name="google_restart_on">Google Play நிறுவப்பட்டுள்ளது. அதைப் பயன்படுத்த கணினியை மறுதொடக்கம் செய்யுங்கள்.</string>
     <string name="google_size">Google தனது ஆப்ஸை எடுத்துச் செல்ல ஒரு அமைப்பை அனுமதிக்காது, எனவே உங்கள் கணினி அவற்றை Google இலிருந்து பெறுகிறது: சுமார் 200 எம்பி. அது இறுதியில் ஒரு முறை மீண்டும் நிகழ்கிறது.</string>
     <string name="google_terms">Google இன் விதிமுறைகள்</string>
@@ -147,6 +153,9 @@
     <string name="step_download">உபுண்டுவைப் பதிவிறக்குகிறது…</string>
     <string name="step_fonts">எழுத்துருக்களை நிறுவுகிறது…</string>
     <string name="step_google_add">Google Play நிறுவுகிறது…</string>
+    <string name="step_arm_download">ARM Translator பதிவிறக்குகிறது…</string>
+    <string name="step_arm_make">ARM Translator ஐ இயக்கு…</string>
+    <string name="step_arm_add">ARM Translator நிறுவுகிறது…</string>
     <string name="step_google_download">Google Play பதிவிறக்குகிறது…</string>
     <string name="step_google_make">Google Play ஐ இயக்கு…</string>
     <string name="step_graphics">விளையாட்டுகளுக்கான Direct3D நிறுவுகிறது…</string>

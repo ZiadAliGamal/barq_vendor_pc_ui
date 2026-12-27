@@ -6,4 +6,5 @@
     <string name="update_recovery_description">Updates Barq OS Recovery on first boot subsequent to every update.</string>
     <string name="update_recovery_setting">Update Barq OS Recovery alongside the OS</string>
     <string name="update_recovery_title">Update Barq OS Recovery</string>
+    <string name="pc_google_certification">Google certification depends on Google alone. To use Google apps, register this computer with Google: in App center, under Google Play, click Register this computer.</string>
 </resources>

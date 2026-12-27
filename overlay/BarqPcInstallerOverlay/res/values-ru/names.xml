@@ -35,4 +35,20 @@
     <string name="updates_welcome_body">Установка обновлений и патчей для Barq OS.</string>
     <string name="welcome_body">Barq OS установится в папку на уже существующем разделе. Ваши файлы останутся на месте.</string>
     <string name="welcome_title">Установить Barq OS на этот компьютер</string>
+    <string name="auto_update_body">Barq OS %1$s готов к загрузке.</string>
+    <string name="error_esp_full">На загрузочном разделе не хватает места для Barq OS. Освободите на нём место или загрузитесь с USB-накопителя в режиме Legacy (BIOS) и повторите установку.</string>
+    <string name="shrink_body">Место, которое освободит этот раздел, станет свободным местом на %1$s для Barq OS. Файлы на нём сохранятся.</string>
+    <string name="shrink_freed">Свободное место для Barq OS: %1$s</string>
+    <string name="tour_welcome_title">Добро пожаловать в Barq OS</string>
+    <string name="tour_where_lead">Ваши файлы остаются на месте. Меню при запуске позволяет выбрать Barq OS или Windows.</string>
+    <string name="tour_where_partition_body">Свободное место или пустой диск становится разделом для Barq OS. Данные растут по мере использования.</string>
+    <string name="tour_google_installer">После установки откройте <b>App center</b> и включите Google Play.</string>
+    <string name="tour_google_later">Компьютер скачивает его прямо у Google, около 200 МБ, и один раз перезагружается.</string>
+    <string name="tour_google_register">Затем зарегистрируйте этот компьютер в Google: в <b>App center</b>, раздел Google Play.</string>
+    <string name="tour_linux_eyebrow">Другие системы</string>
+    <string name="tour_linux_title">Программы других систем</string>
+    <string name="tour_linux_lead">Откройте <b>App center</b> и одним щелчком включите программы для Ubuntu, Windows или Mac.</string>
+    <string name="tour_linux_pick">Их установщики открываются двойным щелчком. Нужно подключение к интернету.</string>
+    <string name="tour_linux_windows">Они открываются в своих окнах и видны в списке приложений.</string>
+    <string name="tour_linux_files">Ваши файлы доступны и там.</string>
 </resources>

@@ -85,8 +85,14 @@
     <string name="google_register">Đăng ký máy tính này</string>
     <string name="google_register_text">Cửa hàng Play có nói rằng thiết bị này không được chứng nhận không? Sau đó, hãy cho Google biết số này, một lần và miễn phí. Nút sao chép và mở trang của Google: đăng nhập vào đó, dán số và đăng ký. Sau vài phút, hãy khởi động lại máy tính.</string>
     <string name="google_remove_text">Cửa hàng Play và các dịch vụ của Google sẽ khởi động lại tiếp theo. Các ứng dụng đã cài đặt vẫn hoạt động, nhưng một số ứng dụng này không chạy mà không có các dịch vụ này.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Dành cho trò chơi và ứng dụng chỉ được tạo cho bộ xử lý ARM</string>
+    <string name="arm_size">Giúp nhiều ứng dụng hơn chạy được, nhất là trò chơi. Máy tính sẽ tải xuống từ Internet: khoảng 55 MB và khởi động lại một lần khi xong.</string>
+    <string name="arm_restart_on">ARM Translator đã được cài đặt. Hãy khởi động lại máy tính để sử dụng.</string>
+    <string name="arm_restart_off">ARM Translator sẽ bị gỡ bỏ trong lần khởi động lại tiếp theo.</string>
+    <string name="arm_remove_title">Xóa ARM Translator?</string>
     <string name="google_remove_title">Xóa Google Play?</string>
-    <string name="google_restart_off">Google Play sẽ khởi động lại tiếp theo.</string>
+    <string name="google_restart_off">Google Play sẽ bị gỡ bỏ trong lần khởi động lại tiếp theo.</string>
     <string name="google_restart_on">Google Play đã được cài đặt. Hãy khởi động lại máy tính để sử dụng.</string>
     <string name="google_size">Google không cho phép một hệ thống mang các ứng dụng của mình, do đó, máy tính của bạn có được chúng từ chính Google: khoảng 200 MB. Nó khởi động lại một lần vào cuối.</string>
     <string name="google_terms">Điều khoản của Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Đang tải xuống Ubuntu…</string>
     <string name="step_fonts">Cài đặt phông chữ…</string>
     <string name="step_google_add">Đang cài đặt Google Play…</string>
+    <string name="step_arm_download">Đang tải xuống ARM Translator…</string>
+    <string name="step_arm_make">Đang cài đặt ARM Translator…</string>
+    <string name="step_arm_add">Đang cài đặt ARM Translator…</string>
     <string name="step_google_download">Đang tải xuống Google Play…</string>
     <string name="step_google_make">Đang cài đặt Google Play…</string>
     <string name="step_graphics">Cài đặt Direct3D cho trò chơi…</string>

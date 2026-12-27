@@ -31,7 +31,7 @@ class SetupService : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_RESTART) Google.restart(this)
+        if (intent?.action == ACTION_RESTART) AddOn.restart(this)
         val part = intent?.getStringExtra(EXTRA_PART)?.let(Part::valueOf) ?: return START_NOT_STICKY.also { if (job?.isActive != true) stopSelf() }
         val manager = getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW))
@@ -92,6 +92,7 @@ class SetupService : Service() {
 
         fun titleOf(part: Part) = when (part) {
             Part.GOOGLE -> R.string.google_title
+            Part.ARM -> R.string.arm_title
             Part.UBUNTU -> R.string.ubuntu_title
             Part.WINDOWS -> R.string.windows_title
             Part.MAC -> R.string.mac_title

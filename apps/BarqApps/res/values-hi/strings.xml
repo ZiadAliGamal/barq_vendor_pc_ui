@@ -85,8 +85,14 @@
     <string name="google_register">इस कंप्यूटर को रजिस्टर करें</string>
     <string name="google_register_text">क्या Play Store का कहना है कि यह डिवाइस प्रमाणित नहीं है? इसके बाद, Google को यह नंबर, एक बार और मुफ्त में बताएं. बटन इसे कॉपी करता है और Google का पेज खोलता है: वहां साइन इन करें, नंबर पेस्ट करें और इसे रजिस्टर करें. कुछ मिनट बाद, कंप्यूटर को फिर से चालू करें.</string>
     <string name="google_remove_text">Play Store और Google की सेवाएं अगले रीस्टार्ट के साथ जाती हैं. इंस्टॉल किए गए ऐप्लिकेशन रहते हैं, लेकिन उनमें से कुछ इन सेवाओं के बिना नहीं चलते हैं.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">सिर्फ़ ARM प्रोसेसर के लिए बने गेम और ऐप्लिकेशन के लिए</string>
+    <string name="arm_size">इससे इनमें से ज़्यादा ऐप्लिकेशन चलते हैं, खासकर गेम. आपका कंप्यूटर इसे इंटरनेट से डाउनलोड करता है: करीब 55 एमबी. आखिर में वह एक बार रीस्टार्ट होता है.</string>
+    <string name="arm_restart_on">ARM Translator इंस्टॉल किया गया है. इसका इस्तेमाल करने के लिए, कंप्यूटर को फिर से चालू करें.</string>
+    <string name="arm_restart_off">अगली बार रीस्टार्ट होने पर ARM Translator हटा दिया जाएगा.</string>
+    <string name="arm_remove_title">ARM Translator को हटाएं?</string>
     <string name="google_remove_title">Google Play को हटाएं?</string>
-    <string name="google_restart_off">Google Play अगले रीस्टार्ट के साथ चलता है.</string>
+    <string name="google_restart_off">अगली बार रीस्टार्ट होने पर Google Play हटा दिया जाएगा.</string>
     <string name="google_restart_on">Google Play इंस्टॉल किया गया है. इसका इस्तेमाल करने के लिए, कंप्यूटर को फिर से चालू करें.</string>
     <string name="google_size">Google किसी सिस्टम को अपने ऐप्लिकेशन ले जाने की अनुमति नहीं देता है, इसलिए आपका कंप्यूटर उन्हें Google से ही प्राप्त करता है: लगभग 200 एमबी. यह अंत में एक बार फिर से शुरू होता है.</string>
     <string name="google_terms">Google की शर्तें</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu डाउनलोड हो रहा है…</string>
     <string name="step_fonts">फ़ॉन्ट इंस्टॉल किए जा रहे हैं…</string>
     <string name="step_google_add">Google Play इंस्टॉल किया जा रहा है…</string>
+    <string name="step_arm_download">ARM Translator को डाउनलोड किया जा रहा है…</string>
+    <string name="step_arm_make">ARM Translator की तैयारी की जा रही है…</string>
+    <string name="step_arm_add">ARM Translator इंस्टॉल किया जा रहा है…</string>
     <string name="step_google_download">Google Play को डाउनलोड किया जा रहा है…</string>
     <string name="step_google_make">Google Play की तैयारी की जा रही है…</string>
     <string name="step_graphics">गेम के लिए Direct3D इंस्टॉल किया जा रहा है…</string>

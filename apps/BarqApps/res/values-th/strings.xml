@@ -85,8 +85,14 @@
     <string name="google_register">ลงทะเบียนคอมพิวเตอร์เครื่องนี้</string>
     <string name="google_register_text">Play Store กล่าวว่าอุปกรณ์นี้ไม่ได้รับการรับรองหรือไม่แล้วบอกหมายเลขนี้ของ Google ทันทีและฟรีปุ่มคัดลอกและเปิดหน้าของ Google: ลงชื่อเข้าใช้แล้ววางหมายเลขแล้วลงทะเบียนหลังจากนั้นสักครู่ ให้รีสตาร์ทคอมพิวเตอร์</string>
     <string name="google_remove_text">Play Store และบริการของ Google จะรีสตาร์ทครั้งถัดไปแอปที่ติดตั้งอยู่ แต่บางแอปไม่ทํางานโดยไม่มีบริการเหล่านี้</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">สำหรับเกมและแอปที่สร้างมาเฉพาะโปรเซสเซอร์ ARM</string>
+    <string name="arm_size">ทำให้แอปเหล่านี้ใช้งานได้มากขึ้น โดยเฉพาะเกม คอมพิวเตอร์จะดาวน์โหลดจากอินเทอร์เน็ต ประมาณ 55 MB และรีสตาร์ทหนึ่งครั้งในตอนท้าย</string>
+    <string name="arm_restart_on">ติดตั้ง ARM Translator แล้ว รีสตาร์ทคอมพิวเตอร์เพื่อใช้</string>
+    <string name="arm_restart_off">ระบบจะนำ ARM Translator ออกเมื่อรีสตาร์ทครั้งถัดไป</string>
+    <string name="arm_remove_title">นํา ARM Translator ออกไหม</string>
     <string name="google_remove_title">นํา Google Play ออกไหม</string>
-    <string name="google_restart_off">Google Play ใช้การรีสตาร์ทครั้งถัดไป</string>
+    <string name="google_restart_off">ระบบจะนำ Google Play ออกเมื่อรีสตาร์ทครั้งถัดไป</string>
     <string name="google_restart_on">ติดตั้ง Google Play แล้ว รีสตาร์ทคอมพิวเตอร์เพื่อใช้</string>
     <string name="google_size">Google ไม่อนุญาตให้ระบบดําเนินการแอปดังนั้นคอมพิวเตอร์ของคุณจึงได้มาจาก Google เอง: ประมาณ 200 MBมันจะรีสตาร์ทอีกครั้งในตอนท้าย</string>
     <string name="google_terms">ข้อกําหนดของ Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">กําลังดาวน์โหลด Ubuntu…</string>
     <string name="step_fonts">กําลังติดตั้งแบบอักษร…</string>
     <string name="step_google_add">กําลังติดตั้ง Google Play…</string>
+    <string name="step_arm_download">กําลังดาวน์โหลด ARM Translator…</string>
+    <string name="step_arm_make">กําลังเขียน ARM Translator…</string>
+    <string name="step_arm_add">กําลังติดตั้ง ARM Translator…</string>
     <string name="step_google_download">กําลังดาวน์โหลด Google Play…</string>
     <string name="step_google_make">กําลังเขียน Google Play…</string>
     <string name="step_graphics">กําลังติดตั้ง Direct3D สําหรับเกม…</string>

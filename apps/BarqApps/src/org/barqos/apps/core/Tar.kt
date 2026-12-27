@@ -15,15 +15,16 @@ class Tar(private val out: OutputStream) {
         entry(".", '5', 0, 0b111_101_101, "u:object_r:rootfs:s0")
     }
 
-    fun file(path: String, size: Long, content: InputStream) {
+    fun file(path: String, size: Long, content: InputStream, isProgram: Boolean = false, label: String = LABEL) {
         parents(path)
-        entry(path, '0', size, 0b110_100_100)
+        entry(path, '0', size, if (isProgram) 0b111_101_101 else 0b110_100_100, label)
         val copied = content.copyTo(out)
         check(copied == size) { "$path: $copied of $size bytes" }
         out.write(ByteArray(((BLOCK - size % BLOCK) % BLOCK).toInt()))
     }
 
-    fun file(path: String, content: ByteArray) = file(path, content.size.toLong(), content.inputStream())
+    fun file(path: String, content: ByteArray, isProgram: Boolean = false, label: String = LABEL) =
+        file(path, content.size.toLong(), content.inputStream(), isProgram, label)
 
     fun hide(path: String) {
         parents(path)
@@ -80,12 +81,12 @@ class Tar(private val out: OutputStream) {
         return ByteArrayOutputStream().apply { write(length.toString().toByteArray()); write(rest) }.toByteArray()
     }
 
-    private companion object {
-        const val BLOCK = 512
-        const val NAME = 100
+    companion object {
         const val LABEL = "u:object_r:system_file:s0"
+        private const val BLOCK = 512
+        private const val NAME = 100
 
         /** 2009, as the system's own files. */
-        const val TIME = 1_230_768_000L
+        private const val TIME = 1_230_768_000L
     }
 }

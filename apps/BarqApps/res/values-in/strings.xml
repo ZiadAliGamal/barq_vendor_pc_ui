@@ -85,8 +85,14 @@
     <string name="google_register">Daftarkan komputer ini</string>
     <string name="google_register_text">Apakah Play Store mengatakan bahwa perangkat ini tidak bersertifikat? Lalu beritahu Google nomor ini, sekali dan gratis. Tombol menyalin dan membuka halaman Google: login di sana, tempelkan nomornya dan mendaftarkannya. Setelah beberapa menit, mulai ulang komputer.</string>
     <string name="google_remove_text">Play Store dan layanan Google akan dimulai ulang lagi. Aplikasi yang diinstal tetap, tetapi beberapa di antaranya tidak berjalan tanpa layanan ini.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Untuk game dan aplikasi yang hanya dibuat untuk prosesor ARM</string>
+    <string name="arm_size">Membuat lebih banyak yang berjalan, terutama game. Komputer Anda mengunduhnya dari internet: sekitar 55 MB. Di akhir, komputer dimulai ulang satu kali.</string>
+    <string name="arm_restart_on">ARM Translator diinstal. Mulai ulang komputer untuk menggunakannya.</string>
+    <string name="arm_restart_off">ARM Translator akan dihapus saat komputer dimulai ulang berikutnya.</string>
+    <string name="arm_remove_title">Hapus ARM Translator?</string>
     <string name="google_remove_title">Hapus Google Play?</string>
-    <string name="google_restart_off">Google Play dimulai ulang.</string>
+    <string name="google_restart_off">Google Play akan dihapus saat komputer dimulai ulang berikutnya.</string>
     <string name="google_restart_on">Google Play diinstal. Mulai ulang komputer untuk menggunakannya.</string>
     <string name="google_size">Google tidak mengizinkan sistem membawa aplikasinya, sehingga komputer Anda mendapatkannya dari Google sendiri: sekitar 200 MB. Ia memulai ulang sekaligus di akhir.</string>
     <string name="google_terms">Istilah Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Mendownload Ubuntu…</string>
     <string name="step_fonts">Menginstal font…</string>
     <string name="step_google_add">Menginstal Google Play…</string>
+    <string name="step_arm_download">Mendownload ARM Translator…</string>
+    <string name="step_arm_make">Menyiapkan ARM Translator…</string>
+    <string name="step_arm_add">Menginstal ARM Translator…</string>
     <string name="step_google_download">Mendownload Google Play…</string>
     <string name="step_google_make">Menyiapkan Google Play…</string>
     <string name="step_graphics">Menginstal Direct3D untuk game…</string>

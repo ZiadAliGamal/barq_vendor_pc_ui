@@ -85,8 +85,14 @@
     <string name="google_register">ਇਸ ਕੰਪਿਊਟਰ ਨੂੰ ਰਜਿਸਟਰ ਕਰੋ</string>
     <string name="google_register_text">ਕੀ Play Store ਕਹਿੰਦੇ ਹਨ ਕਿ ਇਹ ਡੀਵਾਈਸ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਨਹੀਂ ਹੈ? ਫਿਰ ਇਹ ਨੰਬਰ, ਇੱਕ ਵਾਰ ਅਤੇ ਮੁਫ਼ਤ ਲਈ Google ਨੂੰ ਦੱਸੋ। ਬਟਨ ਦੀਆਂ ਕਾਪੀਆਂ ਅਤੇ Google ਦੇ ਪੰਨੇ ਨੂੰ ਖੋਲ੍ਹਦੇ ਹਨ: ਉੱਥੇ ਸਾਈਨ-ਇਨ ਕਰੋ, ਨੰਬਰ ਨੂੰ ਪੁੱਟ ਕੇ ਰਜਿਸਟਰ ਕਰੋ। ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ, ਕੰਪਿਊਟਰ ਨੂੰ ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ।</string>
     <string name="google_remove_text">Play Store ਅਤੇ Google ਦੀਆਂ ਸੇਵਾਵਾਂ ਅਗਲੀ ਵਾਰ ਮੁੜ-ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਜਾਂਦੀਆਂ ਹਨ। ਸਥਾਪਤ ਕੀਤੀਆਂ ਐਪਾਂ ਬਾਕੀ ਰਹਿੰਦੀਆਂ ਹਨ, ਪਰ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੁਝ ਇਨ੍ਹਾਂ ਸੇਵਾਵਾਂ ਤੋਂ ਬਿਨਾਂ ਨਹੀਂ ਚੱਲਦੀਆਂ।</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ਸਿਰਫ਼ ARM ਪ੍ਰੋਸੈਸਰਾਂ ਲਈ ਬਣੀਆਂ ਗੇਮਾਂ ਅਤੇ ਐਪਾਂ ਲਈ</string>
+    <string name="arm_size">ਇਸ ਨਾਲ ਇਹਨਾਂ ਵਿੱਚੋਂ ਵੱਧ ਐਪਾਂ ਚੱਲਦੀਆਂ ਹਨ, ਖਾਸ ਕਰਕੇ ਗੇਮਾਂ। ਤੁਹਾਡਾ ਕੰਪਿਊਟਰ ਇਸਨੂੰ ਇੰਟਰਨੈੱਟ ਤੋਂ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ: ਲਗਭਗ 55 MB। ਅੰਤ ਵਿੱਚ ਇੱਕ ਵਾਰ ਮੁੜ-ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="arm_restart_on">ARM Translator ਨੂੰ ਸਥਾਪਤ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਸਨੂੰ ਵਰਤਣ ਲਈ ਕੰਪਿਊਟਰ ਨੂੰ ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ।</string>
+    <string name="arm_restart_off">ਅਗਲੀ ਵਾਰ ਮੁੜ-ਸ਼ੁਰੂ ਹੋਣ ’ਤੇ ARM Translator ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</string>
+    <string name="arm_remove_title">ਕੀ ARM Translator ਨੂੰ ਹਟਾਉਣਾ ਹੈ?</string>
     <string name="google_remove_title">ਕੀ Google Play ਨੂੰ ਹਟਾਉਣਾ ਹੈ?</string>
-    <string name="google_restart_off">Google Play ਅਗਲੇ ਮੁੜ-ਸ਼ੁਰੂ ਨਾਲ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="google_restart_off">ਅਗਲੀ ਵਾਰ ਮੁੜ-ਸ਼ੁਰੂ ਹੋਣ ’ਤੇ Google Play ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ।</string>
     <string name="google_restart_on">Google Play ਨੂੰ ਸਥਾਪਤ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਸਨੂੰ ਵਰਤਣ ਲਈ ਕੰਪਿਊਟਰ ਨੂੰ ਮੁੜ-ਸ਼ੁਰੂ ਕਰੋ।</string>
     <string name="google_size">Google ਕਿਸੇ ਸਿਸਟਮ ਨੂੰ ਇਸ ਦੀਆਂ ਐਪਾਂ ਲੈਣ ਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦਾ, ਇਸ ਲਈ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਨੂੰ ਖ਼ੁਦ Google ਤੋਂ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਦੀ ਹੈ: ਲਗਭਗ 200 MB। ਇਹ ਅੰਤ \'ਤੇ ਇੱਕ ਵਾਰ ਮੁੜ-ਸ਼ੁਰੂ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
     <string name="google_terms">Google ਦੀਆਂ ਸ਼ਰਤਾਂ</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="step_fonts">ਫੋਂਟ ਸਥਾਪਤ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ…</string>
     <string name="step_google_add">Google Play ਨੂੰ ਸਥਾਪਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="step_arm_download">ARM Translator ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="step_arm_make">ARM Translator ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="step_arm_add">ARM Translator ਨੂੰ ਸਥਾਪਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="step_google_download">Google Play ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="step_google_make">Google Play ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="step_graphics">ਗੇਮਾਂ ਲਈ ਡਾਇਰੈਕਟ3D ਸਥਾਪਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>

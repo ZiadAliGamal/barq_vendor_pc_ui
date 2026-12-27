@@ -85,8 +85,14 @@
     <string name="google_register">Бул компьютерди жазыңыз</string>
     <string name="google_register_text">Ойноткуч бул түзмөккө шайкештирилген эмес деп ойлойсузбу? Бул номерге бир жолу жана бир жолу боштондукка айтыңыз. Бул баскычты басып, Google\'дун барагын ачасыз: аккаунтуңузга кирип, аккаунтуңузга салыңыз. Бир нече мүнөттөн кийин компьютерди өчүрүп күйгүзүңүз.</string>
     <string name="google_remove_text">Play ve Google кызматтары кийинки жолу күйгүзүлөт. Орнотулган колдонмолор калды, бирок алардын айрымдары бул кызматтарсыз иштебейт.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM процессорлору үчүн гана жасалган оюндар жана колдонмолор үчүн</string>
+    <string name="arm_size">Алардын көбүрөөгүн, өзгөчө оюндарды иштетет. Компьютер аны интернеттен жүктөп алат: болжол менен 55 МБ. Аягында бир жолу өчүп күйөт.</string>
+    <string name="arm_restart_on">ARM Translator орнотулган. Аны колдонуу үчүн компьютерди өчүрүп күйгүзүңүз.</string>
+    <string name="arm_restart_off">ARM Translator кийинки жолу өчүп күйгөндө өчүрүлөт.</string>
+    <string name="arm_remove_title">ARM Translator өчүрүлсүнбү?</string>
     <string name="google_remove_title">Google Play өчүрүлсүнбү?</string>
-    <string name="google_restart_off">Google Play кийинки күйгүзүлүүдө.</string>
+    <string name="google_restart_off">Google Play кийинки жолу өчүп күйгөндө өчүрүлөт.</string>
     <string name="google_restart_on">Google Play орнотулган. Аны колдонуу үчүн компьютерди өчүрүп күйгүзүңүз.</string>
     <string name="google_size">Google тутумунун колдонмолорун тескөөгө тыюу салынбайт, ошондуктан компьютериңиз аларды Google\'дан: 200 Мб Аккаунтта бир жолу күйгүзүлөт.</string>
     <string name="google_terms">Google түзмөктөрү</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu жүктөлүп алынууда…</string>
     <string name="step_fonts">Ариптер орнотулууда…</string>
     <string name="step_google_add">Google Play орнотулууда…</string>
+    <string name="step_arm_download">ARM Translator жүктөлүп алынууда…</string>
+    <string name="step_arm_make">ARM Translator даярдалууда…</string>
+    <string name="step_arm_add">ARM Translator орнотулууда…</string>
     <string name="step_google_download">Google Play жүктөлүп алынууда…</string>
     <string name="step_google_make">Google Play даярдалууда…</string>
     <string name="step_graphics">Оюндар үчүн Direct3D орнотулууда…</string>

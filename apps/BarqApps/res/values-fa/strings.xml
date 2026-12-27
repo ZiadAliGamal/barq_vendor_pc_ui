@@ -85,8 +85,14 @@
     <string name="google_register">ثبت این رایانه</string>
     <string name="google_register_text">آیا فروشگاه Play می گوید که این دستگاه گواهی نشده است؟ سپس این شماره را یکبار و به صورت رایگان به Google بگویید. دکمه آن را کپی کرده و صفحه Google را باز می کند: به سیستم وارد شوید، شماره را جای گذاری کنید و آن را ثبت کنید. پس از چند دقیقه، کامپیوتر را بازراه اندازی کنید.</string>
     <string name="google_remove_text">سرویس های Play Store و Google با راه اندازی بعدی همراه هستند. برنامه های نصب شده باقی می ماند، اما برخی از آن ها بدون این سرویس ها اجرا نمی شوند.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">برای بازی‌ها و برنامه‌هایی که فقط برای پردازنده‌های ARM ساخته شده‌اند</string>
+    <string name="arm_size">باعث می‌شود تعداد بیشتری از آن‌ها اجرا شوند، به‌ویژه بازی‌ها. رایانه‌تان آن را از اینترنت بارگیری می‌کند: حدود ۵۵ مگابایت. در پایان یک بار بازراه‌اندازی می‌شود.</string>
+    <string name="arm_restart_on">ARM Translator نصب شده است. برای استفاده از آن، رایانه را بازراه اندازی کنید.</string>
+    <string name="arm_restart_off">ARM Translator در بازراه‌اندازی بعدی برداشته می‌شود.</string>
+    <string name="arm_remove_title">ARM Translator برداشته شود؟</string>
     <string name="google_remove_title">Google Play برداشته شود؟</string>
-    <string name="google_restart_off">Google Play با راه اندازی بعدی همراه است.</string>
+    <string name="google_restart_off">Google Play در بازراه‌اندازی بعدی برداشته می‌شود.</string>
     <string name="google_restart_on">Google Play نصب شده است. برای استفاده از آن، رایانه را بازراه اندازی کنید.</string>
     <string name="google_size">گوگل به سیستم اجازه نمی دهد برنامه های خود را حمل کند، بنابراین رایانه شما آن ها را از خود گوگل دریافت می کند: حدود 200 مگابایت. یک بار در پایان بازراه اندازی می شود.</string>
     <string name="google_terms">شرایط Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">درحال بارگیری اوبونتو…</string>
     <string name="step_fonts">روشن کردن قلم ها…</string>
     <string name="step_google_add">درحال آماده سازی Google Play…</string>
+    <string name="step_arm_download">درحال بارگیری ARM Translator…</string>
+    <string name="step_arm_make">درحال آماده سازی ARM Translator…</string>
+    <string name="step_arm_add">درحال آماده سازی ARM Translator…</string>
     <string name="step_google_download">درحال بارگیری Google Play…</string>
     <string name="step_google_make">درحال آماده سازی Google Play…</string>
     <string name="step_graphics">درحال نصب Direct3D برای بازی ها…</string>

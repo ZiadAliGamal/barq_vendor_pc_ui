@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.barqos.apps.AddOn
 import org.barqos.apps.Container
 import org.barqos.apps.Containers
 import org.barqos.apps.FontsActivity
@@ -160,15 +161,15 @@ class HomeModel(private val app: Application) : AndroidViewModel(app) {
         open(Intent(Intent.ACTION_VIEW, Uri.parse("https://www.google.com/android/uncertified")))
     }
 
-    fun removeGoogle() {
+    fun removeAddOn(part: Part) {
         viewModelScope.launch {
-            val failure = withContext(Dispatchers.IO) { runCatching { Google.remove(); Setup.look(app) }.exceptionOrNull() } ?: return@launch
-            Log.w("BarqApps", "removing Google's: $failure")
+            val failure = withContext(Dispatchers.IO) { runCatching { AddOn.of(part)?.remove(); Setup.look(app) }.exceptionOrNull() } ?: return@launch
+            Log.w("BarqApps", "removing $part: $failure")
             messages.showSnackbar(app.failureText("service"))
         }
     }
 
-    fun restart() = Google.restart(app)
+    fun restart() = AddOn.restart(app)
 
     private fun open(intent: Intent) {
         runCatching { app.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }

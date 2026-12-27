@@ -85,4 +85,5 @@
     <string name="status_bar_firewall">جدار الحماية</string>
     <string name="status_bar_icons_title">أيقونات شريط الحالة</string>
     <string name="system_desktop_mode_toggle_always_on_top_window">إبقاء النافذة فوق النوافذ دائمًا</string>
+    <string name="group_system_save_logs">حفظ السجلّات</string>
 </resources>

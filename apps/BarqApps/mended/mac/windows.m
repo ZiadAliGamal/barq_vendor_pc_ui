@@ -1,5 +1,6 @@
 // What windows of programs for Mac expect from AppKit and the layer does in another way.
 #include <stddef.h>
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <objc/runtime.h>
@@ -58,6 +59,15 @@ static id characters_with(id self, SEL selector, unsigned long modifiers) {
     return modifiers & (1UL << 16 | 1UL << 17) ? SEND(id, text, "uppercaseString") : SEND(id, text, "lowercaseString");
 }
 
+// The kinds of color that a screen can show: eight bits each for red, green and blue.
+static const int *depths(id self, SEL selector) {
+    static const int ours[] = {0x208, 0};
+    return ours;
+}
+
+// Downloads that go on without their program: here they go on while it is open.
+static id background_session(id self, SEL selector, id name) { return SEND(id, self, "defaultSessionConfiguration"); }
+
 static void add_methods(void) {
     Method init = class_getInstanceMethod(objc_getClass("NSOpenGLContext"), sel_registerName("initWithFormat:shareContext:"));
     if (init && !class_getInstanceMethod(objc_getClass("NSOpenGLContext"), sel_registerName("pixelFormat"))) {
@@ -66,6 +76,8 @@ static void add_methods(void) {
     }
     add("NSEvent", sel_registerName("charactersByApplyingModifiers:"), (IMP)characters_with, "@@:Q");
     add("NSEvent", sel_registerName("copyWithZone:"), (IMP)same, "@@:^v");
+    add("NSScreen", sel_registerName("supportedWindowDepths"), (IMP)depths, "^i@:");
+    add_to_class("NSURLSessionConfiguration", sel_registerName("backgroundSessionConfigurationWithIdentifier:"), (IMP)background_session, "@@:@");
     add_to_class("NSScreen", sel_registerName("screensHaveSeparateSpaces"), (IMP)yes, "c@:");
 }
 
@@ -79,6 +91,8 @@ static void ask_layer(id view) {
 }
 static void (*needs_before)(id, SEL, BOOL);
 static void view_needs(id self, SEL selector, BOOL needs) {
+    // One that is still being made is in no window yet, and has nothing to say about how it looks.
+    if (needs && !SEND(id, self, "superview") && !SEND(id, self, "window")) return;
     needs_before(self, selector, needs);
     if (needs) ask_layer(self);
 }
@@ -191,12 +205,40 @@ static void invalidate_rects(id self, SEL selector, id view) {
     *views = kept;
 }
 
+// A method that the layer does not have ended the program. Now it does nothing, says that nothing is the answer, and the program goes on.
+static struct { void *object; double number; } nothing(void) { return (typeof(nothing())){NULL, 0}; }
+static void (*unknown_before[2])(id, SEL, SEL);
+static void unknown(id self, SEL selector, SEL asked) {
+    Class class = object_getClass(self);
+    BOOL of_class = class_isMetaClass(class);
+    // One that it does have calls this to say that only its heirs have it.
+    if (class_getInstanceMethod(class, asked)) return unknown_before[of_class](self, selector, asked);
+    fprintf(stderr, "%c[%s %s] is not there yet\n", of_class ? '+' : '-', class_getName(class), sel_getName(asked));
+    class_addMethod(class, asked, (IMP)nothing, "@@:");
+}
+
+// Browsers change the menu of services that other programs offer, of which there are none here.
+@interface NSObject @end
+@interface _NSServiceEntry : NSObject @end
+@implementation _NSServiceEntry
+- (id)bundleIdentifier { return nil; }
+@end
+@interface _NSServicesMenuUpdater : NSObject @end
+@implementation _NSServicesMenuUpdater
+- (void)populateMenu:(id)menu withServiceEntries:(id)entries forDisplay:(BOOL)display {}
+- (void)plugMenu:(id)menu intoMenu:(id)parent {}
+@end
+
 __attribute__((objc_root_class)) @interface BarqKit @end
 @implementation BarqKit
 + (void)load {
     keep_colors();
     add_methods();
     keep_contexts();
+    SEL name = sel_registerName("doesNotRecognizeSelector:");
+    Method methods[] = {class_getInstanceMethod(objc_getClass("NSObject"), name), class_getClassMethod(objc_getClass("NSObject"), name)};
+    for (int i = 0; i < 2; i++)
+        if (methods[i]) unknown_before[i] = (void (*)(id, SEL, SEL))method_setImplementation(methods[i], (IMP)unknown);
     Ivar list = class_getInstanceVariable(objc_getClass("NSWindow"), "_cursorRectRoots");
     if (list) {
         noted = ivar_getOffset(list);

@@ -85,8 +85,14 @@
     <string name="google_register">ဤကွန်ပျူတာကို မှတ်ရန်</string>
     <string name="google_register_text">Play Store က ဤစက်ကို အသိအမှတ်ပြုမထားကြောင်း ပြောပါသလား။ဤနံပါတ်ကို တစ်ကြိမ်နှင့် အခမဲ့ ပြောပါ။သင်္ကေတကို မိတ္တူကူးပြီး Google စာမျက်နှာကို ဖွင့်ပါ။ လက်မှတ်ထိုးဝင်ပါ၊ နံပါတ်ကို နှိပ်ပြီး မှတ်ပုံတင်ပါ။မိနစ်ကြာလျှင် ကွန်ပျူတာကို ပြန်စပါ။</string>
     <string name="google_remove_text">Play Store နှင့် Google ဝန်ဆောင်မှုများကို နောက်ပြန်စတင်ခြင်းဖြင့် သွားသည်။ထည့်သွင်းထားသော အက်ပ်များ တည်နေသော်လည်း အချို့သည် ဤဝန်ဆောင်မှုများမပါဘဲ အလုပ်မလုပ်ပါ။</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM ပရိုဆက်ဆာများအတွက်သာ ပြုလုပ်ထားသော ဂိမ်းနှင့် အက်ပ်များအတွက်</string>
+    <string name="arm_size">၎င်းတို့ထဲမှ ပိုများသော အက်ပ်များ၊ အထူးသဖြင့် ဂိမ်းများကို အလုပ်လုပ်စေသည်။ ကွန်ပျူတာက အင်တာနက်မှ ဒေါင်းလုဒ်လုပ်သည်- 55 MB ခန့်။ အဆုံးတွင် တစ်ကြိမ် ပြန်စတင်သည်။</string>
+    <string name="arm_restart_on">ARM Translator ကို ထည့်သွင်းထားသည်။ ကွန်ပျူတာကို သုံးရန် ပြန်လည်စတင်ပါ။</string>
+    <string name="arm_restart_off">ARM Translator ကို နောက်တစ်ကြိမ် ပြန်စတင်ချိန်တွင် ဖယ်ရှားပါမည်။</string>
+    <string name="arm_remove_title">ARM Translator ကို ဖယ်ရှားမလား။</string>
     <string name="google_remove_title">Google Play ကို ဖယ်ရှားမလား။</string>
-    <string name="google_restart_off">Google Play သည် နောက်ပြန်စတင်ခြင်းဖြင့် သွားသည်။</string>
+    <string name="google_restart_off">Google Play ကို နောက်တစ်ကြိမ် ပြန်စတင်ချိန်တွင် ဖယ်ရှားပါမည်။</string>
     <string name="google_restart_on">Google Play ကို ထည့်သွင်းထားသည်။ ကွန်ပျူတာကို သုံးရန် ပြန်လည်စတင်ပါ။</string>
     <string name="google_size">Google က အက်ပ်များကို သယ်ယူခွင့်မပြုပါနှင့် သင့်ကွန်ပျူတာသည် Google本身မှ ရယူနိုင်သည်-200 MB လောက်ပါ။၎င်းသည် အဆုံးတွင် တစ်ကြိမ် ပြန်စသည်။</string>
     <string name="google_terms">Google ၏ စည်းမျဉ်းများ</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu ဒေါင်းလုဒ်လုပ်နေသည်…</string>
     <string name="step_fonts">ဖောင့်များ ထည့်သွင်းနေသည်…</string>
     <string name="step_google_add">Google Play ကို ထည့်သွင်းနေသည်…</string>
+    <string name="step_arm_download">ARM Translator ဒေါင်းလုဒ်လုပ်နေသည်…</string>
+    <string name="step_arm_make">ARM Translator ကို ပြင်ဆင်နေသည်…</string>
+    <string name="step_arm_add">ARM Translator ကို ထည့်သွင်းနေသည်…</string>
     <string name="step_google_download">Google Play ဒေါင်းလုဒ်လုပ်နေသည်…</string>
     <string name="step_google_make">Google Play ကို ပြင်ဆင်နေသည်…</string>
     <string name="step_graphics">ဂိမ်းများအတွက် Direct3D ကို ထည့်သွင်းနေသည်…</string>

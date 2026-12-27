@@ -85,8 +85,14 @@
     <string name="google_register">මෙම පරිගණකය ලියාපදිංචි කරන්න</string>
     <string name="google_register_text">Play Store මෙම උපාංගය සහතික කර නොමැති බව පවසන්නේද? ඉන්පසු මෙම අංකය එක් වරක් හෝ නොමිලේ ගූගල්ට කියන්න. බොත්තම එය පිටපත් කර ගූගල් පිටුව විවෘත කරයි: එහි පුරනය වන්න, අංකය අලවන්න සහ එය ලියාපදිංචි කරන්න. මිනිත්තු කිහිපයකට පසු, පරිගණකය නැවත ආරම්භ කරන්න.</string>
     <string name="google_remove_text">Play Store සහ Google සේවා ඊළඟ නැවත ආරම්භ කිරීම සමඟ යයි. ස්ථාපනය කරන ලද යෙදුම් පවතින නමුත් ඒවායින් සමහරක් මෙම සේවාවන් නොමැතිව ක් රියාත්මක නොවේ.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM ප්‍රොසෙසර සඳහා පමණක් සෑදූ ක්‍රීඩා සහ යෙදුම් සඳහා</string>
+    <string name="arm_size">මෙයින් ඒවායින් වැඩි ගණනක්, විශේෂයෙන් ක්‍රීඩා ක්‍රියා කරයි. ඔබේ පරිගණකය එය අන්තර්ජාලයෙන් බාගනියි: 55 MB පමණ. අවසානයේ එක් වරක් යළි අරඹයි.</string>
+    <string name="arm_restart_on">ARM Translator ස්ථාපනය කර ඇත. එය භාවිතා කිරීමට පරිගණකය නැවත ආරම්භ කරන්න.</string>
+    <string name="arm_restart_off">ඊළඟ යළි ඇරඹීමේදී ARM Translator ඉවත් කෙරේ.</string>
+    <string name="arm_remove_title">ARM Translator මකන්නද?</string>
     <string name="google_remove_title">Google Play මකන්නද?</string>
-    <string name="google_restart_off">ගූගල් ප්ලේ ඊළඟ නැවත ආරම්භ කිරීම සමඟ යයි.</string>
+    <string name="google_restart_off">ඊළඟ යළි ඇරඹීමේදී Google Play ඉවත් කෙරේ.</string>
     <string name="google_restart_on">Google Play ස්ථාපනය කර ඇත. එය භාවිතා කිරීමට පරිගණකය නැවත ආරම්භ කරන්න.</string>
     <string name="google_size">ගූගල් එහි යෙදුම් ගෙන යාමට පද්ධතියකට ඉඩ නොදේ, එබැවින් ඔබේ පරිගණකය ඔවුන්ව ගූගල් වෙතින්ම ලබා ගනී: 200 MB පමණ. එය අවසානයේ එක් වරක් නැවත ආරම්භ වේ.</string>
     <string name="google_terms">ගූගල් නියමයන්</string>
@@ -147,6 +153,9 @@
     <string name="step_download">උබුන්ටු බාගත කිරීම…</string>
     <string name="step_fonts">අකුරු ස්ථාපනය කිරීම…</string>
     <string name="step_google_add">Google Play ස්ථාපනය කිරීම…</string>
+    <string name="step_arm_download">ARM Translator බාගත කිරීම…</string>
+    <string name="step_arm_make">ARM Translator සූදානම් කරන්න…</string>
+    <string name="step_arm_add">ARM Translator ස්ථාපනය කිරීම…</string>
     <string name="step_google_download">Google Play බාගත කිරීම…</string>
     <string name="step_google_make">Google Play සූදානම් කරන්න…</string>
     <string name="step_graphics">ක්රීඩා සඳහා Direct3D ස්ථාපනය කිරීම…</string>

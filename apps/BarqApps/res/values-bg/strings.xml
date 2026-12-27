@@ -85,8 +85,14 @@
     <string name="google_register">Регистриране на този компютър</string>
     <string name="google_register_text">Дали Play Магазинът казва, че това устройство не е сертифицирано? След това кажете на Google този номер веднъж и безплатно. Бутонът го копира и отваря страницата на Google: влезте там, поставете номера и го регистрирайте. След няколко минути рестартирайте компютъра.</string>
     <string name="google_remove_text">Услугите на Play Store и Google вървят със следващото рестартиране. Инсталираните приложения остават, но някои от тях не работят без тези услуги.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">За игри и приложения, направени само за процесори ARM</string>
+    <string name="arm_size">Прави така, че повече от тях да работят, най-вече игри. Компютърът го изтегля от интернет: около 55 МБ. Накрая се рестартира веднъж.</string>
+    <string name="arm_restart_on">ARM Translator е инсталиран. Рестартирайте компютъра, за да го използвате.</string>
+    <string name="arm_restart_off">ARM Translator ще бъде премахнат при следващото рестартиране.</string>
+    <string name="arm_remove_title">Премахване на ARM Translator?</string>
     <string name="google_remove_title">Премахване на Google Play?</string>
-    <string name="google_restart_off">Google Play върви със следващото рестартиране.</string>
+    <string name="google_restart_off">Google Play ще бъде премахнат при следващото рестартиране.</string>
     <string name="google_restart_on">Google Play е инсталиран. Рестартирайте компютъра, за да го използвате.</string>
     <string name="google_size">Google не позволява на системата да носи приложенията си, така че компютърът ви да ги получава от самия Google: около 200 MB. Тя се рестартира веднъж в края.</string>
     <string name="google_terms">Условия на Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Изтегляне на Ubuntu…</string>
     <string name="step_fonts">Инсталиране на шрифтове…</string>
     <string name="step_google_add">Инсталиране на Google Play…</string>
+    <string name="step_arm_download">Изтегляне на ARM Translator…</string>
+    <string name="step_arm_make">Подготовка на ARM Translator…</string>
+    <string name="step_arm_add">Инсталиране на ARM Translator…</string>
     <string name="step_google_download">Изтегляне на Google Play…</string>
     <string name="step_google_make">Подготовка на Google Play…</string>
     <string name="step_graphics">Инсталиране на Direct3D за игри…</string>

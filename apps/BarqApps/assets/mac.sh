@@ -10,9 +10,9 @@ shares '
 TOOLS=/usr/local/lib/barq PLACE=/var/lib/barq/mac
 STORE=https://objectstorage.eu-frankfurt-1.oraclecloud.com/n/frkl6trjljgg/b/darlinghq/o
 # The build that this version was tried with.
-BUILD=nightly/20261221/darling-20261221-a187a99405
-HOSTSUM=fabf08eabea6bb88a5efe7179ea322e659030bcc7e36de1ff3158b7d795a185e
-MACHOSUM=161a0e9abbff85db2687f0ff735be29be033ccfc26876ee3e87f875be1cbc1b3
+BUILD=nightly/20261227/darling-20261227-adb2b703fd
+HOSTSUM=4037b74e93b3d9375d122aba8a498055e508bb8e9a54bff78fb8806e2db89746
+MACHOSUM=42d3a2602d315a938bdb62632bbd89b22d53de7bc46f04cb115eef7e5b69989d
 
 step packages
 install -m 755 "$TOOLS/barq-mac" /usr/local/bin/barq-mac && install -d -o 1000 -g 1000 /var/lib/barq "$PLACE" || fail mac
@@ -44,10 +44,11 @@ if [ "$(cat /opt/darling/.barq)" != "$BUILD" ]; then
     rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 fi
 
-# Parts of macOS that the layer lacks, and that programs made with Qt need among others (mended/mac/README.md).
+# Parts of macOS that the layer lacks, and that browsers and programs made with Qt need among others (mended/mac/README.md).
 step mac_parts
 if [ -e "$TOOLS/mac-parts.tar.xz" ]; then
-    install -d /opt/darling/libexec/darling/usr/lib/barq && tar -C /opt/darling/libexec/darling/usr/lib/barq -xJf "$TOOLS/mac-parts.tar.xz" &&
+    # As new files (-m), or the folder that programs see as their Mac would keep the old ones.
+    install -d /opt/darling/libexec/darling/usr/lib/barq && tar -C /opt/darling/libexec/darling/usr/lib/barq -xmJf "$TOOLS/mac-parts.tar.xz" &&
         python3 "$TOOLS/mend.py" /opt/darling/libexec/darling
 fi
 

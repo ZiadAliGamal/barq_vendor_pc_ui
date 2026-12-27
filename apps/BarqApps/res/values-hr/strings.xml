@@ -84,8 +84,14 @@
     <string name="google_register">Registrirajte ovo računalo</string>
     <string name="google_register_text">Kaže li Play Store da ovaj uređaj nije certificiran? Zatim recite Googleu ovaj broj, jednom i besplatno. Gumb ga kopira i otvara Googleovu stranicu: prijavite se tamo, zalijepite broj i registrirajte ga. Nakon nekoliko minuta ponovo pokrenite računalo.</string>
     <string name="google_remove_text">Play Store i Googleove usluge idu uz sljedeće ponovno pokretanje. Instalirane aplikacije ostaju, ali neke od njih ne funkcioniraju bez tih usluga.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Za igre i aplikacije napravljene samo za ARM procesore</string>
+    <string name="arm_size">Omogućuje da ih radi više, prije svega igara. Računalo ga preuzima s interneta: oko 55 MB. Na kraju se jednom ponovno pokreće.</string>
+    <string name="arm_restart_on">ARM Translator je instaliran. Ponovo pokrenite računalo da biste ga koristili.</string>
+    <string name="arm_restart_off">ARM Translator će biti uklonjen pri sljedećem ponovnom pokretanju.</string>
+    <string name="arm_remove_title">Ukloni ARM Translator?</string>
     <string name="google_remove_title">Ukloni Google Play?</string>
-    <string name="google_restart_off">Google Play ide s sljedećim ponovnim pokretanjem.</string>
+    <string name="google_restart_off">Google Play će biti uklonjen pri sljedećem ponovnom pokretanju.</string>
     <string name="google_restart_on">Google Play je instaliran. Ponovo pokrenite računalo da biste ga koristili.</string>
     <string name="google_size">Google ne dopušta sustavu da nosi svoje aplikacije, pa ih vaše računalo dobiva od samog Googlea: oko 200 MB. Pokreće se jednom na kraju.</string>
     <string name="google_terms">Googleovi uvjeti</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Preuzimanje Ubuntua…</string>
     <string name="step_fonts">Konfiguriranje fontova…</string>
     <string name="step_google_add">Pokretanje Google Playa…</string>
+    <string name="step_arm_download">Preuzimanje ARM Translatora…</string>
+    <string name="step_arm_make">Izrada ARM Translatora…</string>
+    <string name="step_arm_add">Pokretanje ARM Translatora…</string>
     <string name="step_google_download">Preuzimanje Google Playa…</string>
     <string name="step_google_make">Izrada Google Playa…</string>
     <string name="step_graphics">Pretvaranje Direct3D-a za igre…</string>

@@ -85,8 +85,14 @@
     <string name="google_register">Registruoti šį kompiuterį</string>
     <string name="google_register_text">Ar „Play Store“ teigia, kad šis įrenginys nėra sertifikuotas? Tada pasakykite „Google“ šį numerį vieną kartą ir nemokamai. Mygtukas nukopijuoja ir atidaro „Google“ puslapį: prisijunkite ten, įklijuokite numerį ir užregistruokite. Po kelių minučių iš naujo paleiskite kompiuterį.</string>
     <string name="google_remove_text">„Play Store“ ir „Google“ paslaugos teikiamos kitą kartą. Įdiegtos programos išlieka, tačiau kai kurios iš jų neveikia be šių paslaugų.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Žaidimams ir programoms, sukurtiems tik ARM procesoriams</string>
+    <string name="arm_size">Su juo veikia daugiau jų, ypač žaidimų. Kompiuteris jį atsisiunčia iš interneto: apie 55 MB. Pabaigoje vieną kartą paleidžiamas iš naujo.</string>
+    <string name="arm_restart_on">„ARM Translator“ įdiegta. Iš naujo paleiskite kompiuterį, kad galėtumėte jį naudoti.</string>
+    <string name="arm_restart_off">ARM Translator bus pašalintas kitą kartą paleidus iš naujo.</string>
+    <string name="arm_remove_title">Pašalinti „ARM Translator“?</string>
     <string name="google_remove_title">Pašalinti „Google Play“?</string>
-    <string name="google_restart_off">„Google Play“ eina su kitu paleidimu.</string>
+    <string name="google_restart_off">Google Play bus pašalintas kitą kartą paleidus iš naujo.</string>
     <string name="google_restart_on">„Google Play“ įdiegta. Iš naujo paleiskite kompiuterį, kad galėtumėte jį naudoti.</string>
     <string name="google_size">„Google“ neleidžia sistemai vykdyti programų, todėl jūsų kompiuteris jas gauna iš pačios „Google“: apie 200 MB. Jis kartojamas vieną kartą pabaigoje.</string>
     <string name="google_terms">„Google“ sąlygos</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Atsisiųskite Ubuntu…</string>
     <string name="step_fonts">Įdiegti šriftus…</string>
     <string name="step_google_add">Įdiegti „Google Play“…</string>
+    <string name="step_arm_download">Atsisiųsti „ARM Translator“…</string>
+    <string name="step_arm_make">„ARM Translator“ kūrimas…</string>
+    <string name="step_arm_add">Įdiegti „ARM Translator“…</string>
     <string name="step_google_download">Atsisiųsti „Google Play“…</string>
     <string name="step_google_make">„Google Play“ kūrimas…</string>
     <string name="step_graphics">Įdiegti Direct3D žaidimams…</string>

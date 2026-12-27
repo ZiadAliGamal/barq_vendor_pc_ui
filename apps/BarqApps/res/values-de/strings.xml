@@ -84,8 +84,14 @@
     <string name="google_register">Diesen Computer registrieren</string>
     <string name="google_register_text">Sagt der Play Store, dass dieses Gerät nicht zertifiziert ist? Dann sage Google diese Nummer einmal und kostenlos. Der Button kopiert ihn und öffnet die Google-Seite: Melde dich dort an, füge die Nummer ein und registriere sie. Nach einigen Minuten den Computer neu starten.</string>
     <string name="google_remove_text">Der Play Store und die Google-Dienste werden beim nächsten Neustart ausgeführt. Installierte Apps bleiben, aber einige von ihnen werden nicht ohne diese Dienste ausgeführt.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Für Spiele und Apps, die nur für ARM-Prozessoren gemacht sind</string>
+    <string name="arm_size">Damit laufen mehr davon, vor allem Spiele. Dein Computer lädt ihn aus dem Internet: etwa 55 MB. Am Ende startet er einmal neu.</string>
+    <string name="arm_restart_on">ARM Translator ist installiert. Starte den Computer neu, um ihn zu verwenden.</string>
+    <string name="arm_restart_off">ARM Translator wird beim nächsten Neustart entfernt.</string>
+    <string name="arm_remove_title">ARM Translator entfernen?</string>
     <string name="google_remove_title">Google Play entfernen?</string>
-    <string name="google_restart_off">Google Play wird beim nächsten Neustart ausgeführt.</string>
+    <string name="google_restart_off">Google Play wird beim nächsten Neustart entfernt.</string>
     <string name="google_restart_on">Google Play ist installiert. Starte den Computer neu, um ihn zu verwenden.</string>
     <string name="google_size">Google lässt nicht zu, dass ein System seine Apps trägt, sodass dein Computer sie von Google selbst erhält: etwa 200 MB. Es wird am Ende einmal neu gestartet.</string>
     <string name="google_terms">Google-Bedingungen</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Ubuntu wird heruntergeladen…</string>
     <string name="step_fonts">Schriftarten werden installiert…</string>
     <string name="step_google_add">Google Play wird installiert…</string>
+    <string name="step_arm_download">ARM Translator wird heruntergeladen…</string>
+    <string name="step_arm_make">ARM Translator wird vorbereitet…</string>
+    <string name="step_arm_add">ARM Translator wird installiert…</string>
     <string name="step_google_download">Google Play wird heruntergeladen…</string>
     <string name="step_google_make">Google Play wird vorbereitet…</string>
     <string name="step_graphics">Direct3D für Spiele wird installiert…</string>

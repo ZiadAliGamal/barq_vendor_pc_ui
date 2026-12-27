@@ -84,8 +84,14 @@
     <string name="google_register">Enregistrer cet ordinateur</string>
     <string name="google_register_text">Le Play Store affirme-t-il que cet appareil n\'est pas certifié ? Alors dites ce numéro à Google, une fois et gratuitement. Le bouton le copie et ouvre la page de Google : connectez-vous, collez le numéro et enregistrez-le. Après quelques minutes, redémarrez l\'ordinateur.</string>
     <string name="google_remove_text">Les services Play Store et Google vont avec le prochain redémarrage. Les applications installées demeurent, mais certaines ne s\'exécutent pas sans ces services.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Pour les jeux et applications conçus uniquement pour les processeurs ARM</string>
+    <string name="arm_size">Permet d’en faire fonctionner davantage, surtout des jeux. Votre ordinateur le télécharge sur Internet : environ 55 Mo. Il redémarre une fois à la fin.</string>
+    <string name="arm_restart_on">ARM Translator est installé. Redémarrez l\'ordinateur pour l\'utiliser.</string>
+    <string name="arm_restart_off">ARM Translator sera supprimé au prochain redémarrage.</string>
+    <string name="arm_remove_title">Supprimer ARM Translator ?</string>
     <string name="google_remove_title">Supprimer Google Play ?</string>
-    <string name="google_restart_off">Google Play va avec le prochain redémarrage.</string>
+    <string name="google_restart_off">Google Play sera supprimé au prochain redémarrage.</string>
     <string name="google_restart_on">Google Play est installé. Redémarrez l\'ordinateur pour l\'utiliser.</string>
     <string name="google_size">Google n\'autorise pas un système à transporter ses applis, de sorte que votre ordinateur les obtient de Google lui-même : environ 200 Mo. Il redémarre une fois à la fin.</string>
     <string name="google_terms">Conditions de Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Téléchargement d\'Ubuntu…</string>
     <string name="step_fonts">Installation des polices…</string>
     <string name="step_google_add">Installation de Google Play…</string>
+    <string name="step_arm_download">Téléchargement de ARM Translator…</string>
+    <string name="step_arm_make">Préparation de ARM Translator…</string>
+    <string name="step_arm_add">Installation de ARM Translator…</string>
     <string name="step_google_download">Téléchargement de Google Play…</string>
     <string name="step_google_make">Préparation de Google Play…</string>
     <string name="step_graphics">Installation de Direct3D pour les jeux…</string>

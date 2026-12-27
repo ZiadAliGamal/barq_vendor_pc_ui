@@ -40,6 +40,19 @@ object Network {
     fun part(url: String, from: Long, to: Long, stopper: Containers.Stopper, onBytes: (Long) -> Unit, use: (InputStream) -> Unit) =
         Remote(url, from, to, stopper) { onBytes(it - from) }.use(use)
 
+    /** All bytes of a file whose server may not go on where it broke off: then it begins again. [use] may stop before the end. */
+    fun whole(url: String, stopper: Containers.Stopper, onBytes: (Long) -> Unit, use: (InputStream) -> Unit) {
+        repeat(TRIES) { again ->
+            try {
+                return Remote(url, 0, null, stopper, onBytes).use(use)
+            } catch (e: IOException) {
+                if (stopper.isStopped || again == TRIES - 1 || (e is SetupFailure && e.reason != "offline")) throw e
+                Log.w(TAG, "$url: $e, again")
+                Thread.sleep(2000L * (again + 1))
+            }
+        }
+    }
+
     /** [at] is the next byte, [end] the one after the last, as soon as it is known. */
     private class Remote(val url: String, @Volatile var at: Long, var end: Long?, val stopper: Containers.Stopper, val onMove: (Long) -> Unit = {}) : InputStream() {
         private val isPart = at > 0 || end != null

@@ -85,8 +85,14 @@
     <string name="google_register">ບັນທຶກຄອມພິວເຕີນີ້</string>
     <string name="google_register_text">Play Store ກ່າວ ວ່າອຸປະກອນນີ້ບໍ່ຖືກຢືນຢັນບໍ?ຈາກນີ້บอก Google ເລກນີ້, ຄັ້ງ ແລະ ສໍາລັບຂໍ້ມູນີ້.ປຸ່ມນີ້ສໍາເນົາໄດ້ ແລະ ເປີດຫນ້າຂອງ Google: ເຂົ້າສູ່ລະບົບຢູ່ໃນຫນ້າ, ກະແຈເລກ ແລະ ບັນທຶກ.ຫຼັງຫຼັງສຸດນາທີ, ໃຫ້ເລີ່ມລະອຽດຄອມພິວເຕີ.</string>
     <string name="google_remove_text">ບໍລິການ Play Store ແລະ Google ໄປດ້ວຍການເລີ່ມຕົ້ນຕໍ່ໄປ.ແອັບທີ່ຕິດຕັ້ງແລ້ວຢູ່ແລ້ວແລ້ວ, ແຕ່ ບາງບໍ່ໄດ້ເຮັດວຽກບໍ່ມີບໍ່ມີບໍລິການນີ້.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ສຳລັບເກມ ແລະ ແອັບທີ່ສ້າງມາສຳລັບໂປຣເຊສເຊີ ARM ເທົ່ານັ້ນ</string>
+    <string name="arm_size">ເຮັດໃຫ້ໃຊ້ງານໄດ້ຫຼາຍຂຶ້ນ, ໂດຍສະເພາະເກມ. ຄອມພິວເຕີຈະດາວໂຫຼດຈາກອິນເຕີເນັດ: ປະມານ 55 MB. ຈະຣີສະຕາດໜຶ່ງເທື່ອໃນຕອນທ້າຍ.</string>
+    <string name="arm_restart_on">ARM Translator ຕິດຕັ້ງແລ້ວ. ເລີ່ມລະອຽດຄອມພິວເຕີເພື່ອໃຊ້ມັນ.</string>
+    <string name="arm_restart_off">ARM Translator ຈະຖືກລຶບອອກເມື່ອຣີສະຕາດຄັ້ງຕໍ່ໄປ.</string>
+    <string name="arm_remove_title">ລຶບ ARM Translatorອອກບໍ?</string>
     <string name="google_remove_title">ລຶບ Google Playອອກບໍ?</string>
-    <string name="google_restart_off">Google Play ໄປດ້ວຍການເລີ່ມຕົ້ນຕໍ່ໄປ.</string>
+    <string name="google_restart_off">Google Play ຈະຖືກລຶບອອກເມື່ອຣີສະຕາດຄັ້ງຕໍ່ໄປ.</string>
     <string name="google_restart_on">Google Play ຕິດຕັ້ງແລ້ວ. ເລີ່ມລະອຽດຄອມພິວເຕີເພື່ອໃຊ້ມັນ.</string>
     <string name="google_size">Google ບໍ່ອະນຸຍາດໃຫ້ລະບົບໃຫ້ເຮັດວຽກແອັບຂອງທ່ານ, ດັ່ງນີ້ຄອມພິວເຕີຂອງທ່ານໄດ້ຈາກ Googleเอง: ປະມານ 200 MB.ມັນເລີ່ມຕົ້ນໃຫມ່ໃນຫນ້າສຸດ.</string>
     <string name="google_terms">ຂໍ້ມູນຂອງ Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">ກໍາລັງດາວໂຫຼດ Ubuntu…</string>
     <string name="step_fonts">ກໍາລັງຕິດຕັ້ງຫນ້າຈໍ…</string>
     <string name="step_google_add">ກໍາລັງຕິດຕັ້ງ Google Play…</string>
+    <string name="step_arm_download">ກໍາລັງດາວໂຫຼດ ARM Translator…</string>
+    <string name="step_arm_make">ກໍາລັງພ້ອມ ARM Translator…</string>
+    <string name="step_arm_add">ກໍາລັງຕິດຕັ້ງ ARM Translator…</string>
     <string name="step_google_download">ກໍາລັງດາວໂຫຼດ Google Play…</string>
     <string name="step_google_make">ກໍາລັງພ້ອມ Google Play…</string>
     <string name="step_graphics">ກໍາລັງຕິດຕັ້ງ Direct3D ສໍາລັບเกມ…</string>

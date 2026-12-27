@@ -84,8 +84,14 @@
     <string name="google_register">Cofrestru\'r cyfrifiadur hwn</string>
     <string name="google_register_text">A yw\'r Play Store yn dweud nad yw\'r ddyfais hon wedi\'i hardystio? Dywedwch wrth Google am hyn unwaith ac am ddim. Mae’r botwm yn ei gopïo ac yn agor tudalen Google: llofnodwch yno, pastiwch y rhif a’i gofrestru. Ar ôl ychydig funudau, ailgychwynwch y cyfrifiadur.</string>
     <string name="google_remove_text">Mae’r Play Store a gwasanaethau Google yn mynd gyda’r ailgychwyn nesaf. Mae apiau wedi\'u gosod yn aros, ond nid yw rhai ohonynt yn rhedeg heb y gwasanaethau hyn.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Ar gyfer gemau ac apiau a wnaed ar gyfer proseswyr ARM yn unig</string>
+    <string name="arm_size">Mae’n gwneud i fwy ohonynt weithio, yn enwedig gemau. Mae eich cyfrifiadur yn ei lawrlwytho o’r rhyngrwyd: tua 55 MB. Mae’n ailgychwyn unwaith ar y diwedd.</string>
+    <string name="arm_restart_on">Mae ARM Translator wedi\'i osod. Gosodwch y cyfrifiadur i\'w ddefnyddio.</string>
+    <string name="arm_restart_off">Bydd ARM Translator yn cael ei dynnu wrth ailgychwyn nesaf.</string>
+    <string name="arm_remove_title">Tynnu ARM Translator?</string>
     <string name="google_remove_title">Tynnu Google Play?</string>
-    <string name="google_restart_off">Mae Google Play yn mynd gyda\'r ailgychwyn nesaf.</string>
+    <string name="google_restart_off">Bydd Google Play yn cael ei dynnu wrth ailgychwyn nesaf.</string>
     <string name="google_restart_on">Mae Google Play wedi\'i osod. Gosodwch y cyfrifiadur i\'w ddefnyddio.</string>
     <string name="google_size">Nid yw Google yn caniatáu i system gario ei apiau, felly mae\'ch cyfrifiadur yn eu cael o Google ei hun: tua 200 MB. Mae\'n ailddechrau unwaith ar y diwedd.</string>
     <string name="google_terms">Telerau Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Llwytho Ubuntu…</string>
     <string name="step_fonts">Gosod ffontiau…</string>
     <string name="step_google_add">Gosod Google Play…</string>
+    <string name="step_arm_download">Lawrlwytho ARM Translator…</string>
+    <string name="step_arm_make">Paratoi ARM Translator…</string>
+    <string name="step_arm_add">Gosod ARM Translator…</string>
     <string name="step_google_download">Lawrlwytho Google Play…</string>
     <string name="step_google_make">Paratoi Google Play…</string>
     <string name="step_graphics">Gosod Direct3D ar gyfer gemau…</string>

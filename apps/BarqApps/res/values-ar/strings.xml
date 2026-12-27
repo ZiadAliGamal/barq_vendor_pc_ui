@@ -92,6 +92,12 @@
     <string name="google_open_page">نسخ وفتح الصفحة</string>
     <string name="google_remove_title">هل تريد إزالة Google Play؟</string>
     <string name="google_remove_text">سيُزال متجر Play وخدمات Google بعد إعادة التشغيل. ستبقى التطبيقات المثبّتة، لكن بعضها لا يعمل من دون هذه الخدمات.</string>
+    <string name="arm_title">مترجم ARM</string>
+    <string name="arm_about">للألعاب والتطبيقات المصنوعة لمعالجات ARM فقط، مثل معالجات الهواتف</string>
+    <string name="arm_size">يشغّل عددًا أكبر منها، وخصوصًا الألعاب. صنعته Google وIntel ولا تسمحان بوضعه داخل النظام، لذلك ينزّله جهازك من الإنترنت: حوالي 55 ميغابايت، ثم يُعاد تشغيله مرة واحدة.</string>
+    <string name="arm_restart_on">تم تثبيت مترجم ARM. أعد تشغيل الكمبيوتر لاستخدامه.</string>
+    <string name="arm_restart_off">سيُزال مترجم ARM بعد إعادة التشغيل.</string>
+    <string name="arm_remove_title">هل تريد إزالة مترجم ARM؟</string>
     <string name="windows_old">يوجد إصدار أحدث من هذا الجزء.</string>
     <string name="windows_summary">الإصدار واللغة والألعاب والبرامج</string>
     <string name="windows_intro">شكل برامج Windows وصوتها وطريقة عملها.</string>
@@ -178,6 +184,9 @@
     <string name="step_google_download">جارٍ تنزيل Google Play…</string>
     <string name="step_google_make">جارٍ تجهيز Google Play…</string>
     <string name="step_google_add">جارٍ تثبيت Google Play…</string>
+    <string name="step_arm_download">جارٍ تنزيل مترجم ARM…</string>
+    <string name="step_arm_make">جارٍ تجهيز مترجم ARM…</string>
+    <string name="step_arm_add">جارٍ تثبيت مترجم ARM…</string>
     <string name="failure_live">يعمل Barq OS الآن من فلاشة USB. ثبّته على الكمبيوتر أولًا.</string>
     <string name="google_terms">شروط Google</string>
     <string name="mac_title">برامج Mac</string>

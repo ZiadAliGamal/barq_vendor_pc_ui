@@ -85,8 +85,14 @@
     <string name="google_register">Энэ компьютерийн компьютерийг нэвтрэх</string>
     <string name="google_register_text">Play Store-г энэ төхөөрөмжийг баталгаажуулдаггүй гэж хэлж байна уу? Дараа нь Google-д энэ дугаарыг, нэг удаа, чөлөөтэй хэлнэ. Товч үүнийг хуулбарлаж, Google-н хуудсыг нээж байна: энд нэвтэрнэ үү, дугаарыг шилжүүлнэ үү. Хэдэн минутын дараа компьютерыг эхлүүлнэ үү.</string>
     <string name="google_remove_text">Play Store болон Google-н үйлчилгээнүүд дараагийн дахин эхлүүлж байна. Суулгасан аппууд үлдсэн ч зарим нь эдгээр үйлчилгээгүйгээр ажиллахгүй байна.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Зөвхөн ARM процессорт зориулсан тоглоом, аппад зориулав</string>
+    <string name="arm_size">Үүгээр тэдгээрийн олонх нь, ялангуяа тоглоомууд ажиллана. Компьютер үүнийг интернэтээс татна: ойролцоогоор 55 МБ. Төгсгөлд нь нэг удаа дахин асна.</string>
+    <string name="arm_restart_on">ARM Translator-г суулгасан. Ашиглахын тулд компьютерийг дахин эхлүүлнэ үү.</string>
+    <string name="arm_restart_off">ARM Translator-г дараагийн удаа дахин асаахад устгана.</string>
+    <string name="arm_remove_title">ARM Translator-г устгах уу?</string>
     <string name="google_remove_title">Google Play-г устгах уу?</string>
-    <string name="google_restart_off">Google Play-г дараагийн дахин дахин эхлүүлнэ үү.</string>
+    <string name="google_restart_off">Google Play-г дараагийн удаа дахин асаахад устгана.</string>
     <string name="google_restart_on">Google Play-г суулгасан. Ашиглахын тулд компьютерийг дахин эхлүүлнэ үү.</string>
     <string name="google_size">Google системээ аппыг авахыг зөвшөөрөөгүй. Тэгэхээр таны компьютер тэднийг Google-н өөрсдөө олгосон: 200 МБ-р орчим. Энэ нь төгсгөл дээр нэг удаа дахин эхлүүлнэ.</string>
     <string name="google_terms">Google-н үг</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu-г татаж байна…</string>
     <string name="step_fonts">Түгжээг суулгаж байна…</string>
     <string name="step_google_add">Google Play-г суулгаж байна…</string>
+    <string name="step_arm_download">ARM Translator-г татаж байна…</string>
+    <string name="step_arm_make">ARM Translator-г бэлтгэж байна…</string>
+    <string name="step_arm_add">ARM Translator-г суулгаж байна…</string>
     <string name="step_google_download">Google Play-г татаж байна…</string>
     <string name="step_google_make">Google Play-г бэлтгэж байна…</string>
     <string name="step_graphics">Тоглоомд Direct3D-г суулгаж байна…</string>

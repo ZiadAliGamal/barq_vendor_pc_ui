@@ -383,7 +383,7 @@
     <string name="pc_startup_sound_screen_reader">مع قارئ الشاشة</string>
     <string name="pc_startup_sound_summary">يشغّل صوتًا بعد بدء الكمبيوتر.</string>
     <string name="pc_startup_sound_title">صوت بدء التشغيل</string>
-    <string name="pc_tablet_mode_summary">إيقاف لوحة المفاتيح ولوحة اللمس المدمجتين لتُظهر الألعاب أزرار اللمس. في أجهزة 2 في 1، يتفعّل عند طي الشاشة للخلف.</string>
+    <string name="pc_tablet_mode_summary">أوقِف لوحة المفاتيح ولوحة اللمس المدمجتين كي تُظهر الألعاب أزرار اللمس.</string>
     <string name="pc_tablet_mode_title">وضع الجهاز اللوحي</string>
     <string name="pc_taskbar_autohide_summary">إخفاء شريط المهام حتى يصل المؤشر إلى الحافة السفلية للشاشة. في الشريط الواحد والتخطيط الكلاسيكي يختفي الشريط بالكامل.</string>
     <string name="pc_taskbar_autohide_title">إخفاء شريط المهام تلقائيًا</string>
@@ -439,4 +439,15 @@
     <string name="tethering_allow_vpn_upstreams_summary">عندما يستخدم هذا الجهاز شبكة VPN، تستخدم كل الأجهزة المتصلة بنقطة الاتصال الشبكة نفسها</string>
     <string name="tethering_allow_vpn_upstreams_title">استخدام VPN للأجهزة المتصلة</string>
     <string name="lineagelicense_title">تراخيص Barq OS</string>
+    <string name="pc_tablet_mode_auto_summary">على جهاز 2 في 1، يعمل وضع الجهاز اللوحي عند طيّ الشاشة إلى الخلف ويتوقف عند فتحها.</string>
+    <string name="pc_tablet_mode_auto_title">وضع الجهاز اللوحي عند الطيّ</string>
+    <string name="pc_tablet_mode_switch_ui_summary">استخدِم التطبيقات بملء الشاشة وواجهة مناسبة للّمس عندما يكون وضع الجهاز اللوحي مفعَّلًا.</string>
+    <string name="pc_tablet_mode_switch_ui_title">واجهة لوحية مناسبة للّمس</string>
+    <string name="pc_top_bar_opacity_less_desc">أكثر شفافية</string>
+    <string name="pc_top_bar_opacity_more_desc">أقل شفافية</string>
+    <string name="pc_top_bar_opacity_summary" formatted="false">من شفاف بلا ضبابية عند 0% إلى معتم عند 100%. ينطبق على الشريط العلوي في تخطيط الشريطين.</string>
+    <string name="pc_top_bar_opacity_title">تعتيم الشريط العلوي</string>
+    <string name="pc_touchpad_scroll_speed_make_faster_desc">تسريع التمرير</string>
+    <string name="pc_touchpad_scroll_speed_make_slower_desc">إبطاء التمرير</string>
+    <string name="pc_touchpad_scroll_speed_title">سرعة التمرير</string>
 </resources>

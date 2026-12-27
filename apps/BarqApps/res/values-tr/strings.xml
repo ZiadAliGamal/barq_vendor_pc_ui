@@ -85,8 +85,14 @@
     <string name="google_register">Bu bilgisayarı kaydettir</string>
     <string name="google_register_text">Play Store bu cihazın sertifikalı olmadığını söylüyor mu? Ardından Google\'a bu numarayı bir kez ve ücretsiz olarak anlatın. Düğme onu kopyalar ve Google\'ın sayfasını açar: Orada oturum açın, sayıyı yapıştırın ve kaydedin. Birkaç dakika sonra bilgisayarı yeniden başlatın.</string>
     <string name="google_remove_text">Play Store ve Google\'ın hizmetleri bir sonraki yeniden başlatma ile devam ediyor. Yüklü uygulamalar kalır ancak bazıları bu hizmetler olmadan çalışmaz.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Yalnızca ARM işlemciler için yapılmış oyunlar ve uygulamalar için</string>
+    <string name="arm_size">Bunların daha fazlasının, özellikle de oyunların çalışmasını sağlar. Bilgisayarınız bunu internetten indirir: yaklaşık 55 MB. Sonunda bir kez yeniden başlatılır.</string>
+    <string name="arm_restart_on">ARM Translator yüklendi. Bu özelliği kullanmak için bilgisayarı yeniden başlatın.</string>
+    <string name="arm_restart_off">ARM Translator bir sonraki yeniden başlatmada kaldırılacak.</string>
+    <string name="arm_remove_title">ARM Translator kaldırılsın mı?</string>
     <string name="google_remove_title">Google Play kaldırılsın mı?</string>
-    <string name="google_restart_off">Google Play, bir sonraki yeniden başlatma işlemiyle birlikte çalışır.</string>
+    <string name="google_restart_off">Google Play bir sonraki yeniden başlatmada kaldırılacak.</string>
     <string name="google_restart_on">Google Play yüklendi. Bu özelliği kullanmak için bilgisayarı yeniden başlatın.</string>
     <string name="google_size">Google, bir sistemin uygulamalarını taşımasına izin vermiyor, bu nedenle bilgisayarınız bunları Google\'ın kendisinden alıyor: yaklaşık 200 MB. En sonunda yeniden başlatılıyor.</string>
     <string name="google_terms">Google\'ın şartları</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Ubuntu indiriliyor…</string>
     <string name="step_fonts">Yazı tipleri yükleniyor…</string>
     <string name="step_google_add">Google Play yükleniyor…</string>
+    <string name="step_arm_download">ARM Translator indiriliyor…</string>
+    <string name="step_arm_make">ARM Translator hazırlanıyor…</string>
+    <string name="step_arm_add">ARM Translator yükleniyor…</string>
     <string name="step_google_download">Google Play indiriliyor…</string>
     <string name="step_google_make">Google Play hazırlanıyor…</string>
     <string name="step_graphics">Oyunlar için Direct3D yükleniyor…</string>

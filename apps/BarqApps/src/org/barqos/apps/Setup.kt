@@ -21,8 +21,8 @@ import org.barqos.apps.core.Shares
 import org.tukaani.xz.SeekableFileInputStream
 import org.tukaani.xz.SeekableXZInputStream
 
-/** What this app turns on. Windows and Mac programs run inside the Ubuntu one, so it comes along with them; Google's is a part of the system. */
-enum class Part { GOOGLE, UBUNTU, WINDOWS, MAC }
+/** What this app turns on. Windows and Mac programs run inside the Ubuntu one, so it comes along with them; the first two are parts of the system. */
+enum class Part { GOOGLE, ARM, UBUNTU, WINDOWS, MAC }
 
 sealed interface State {
     /** Not known yet. */
@@ -52,7 +52,7 @@ class SetupFailure(val reason: String) : IOException(reason)
 
 /**
  * Makes the Ubuntu container and puts what Windows programs need into it. One at a time, in SetupService. What was finished is
- * kept when a later step fails, and the next try goes on from there. Google's part is in Google.kt.
+ * kept when a later step fails, and the next try goes on from there. What is a part of the system is in AddOn.kt.
  */
 object Setup {
     const val RELEASE = "resolute"
@@ -62,13 +62,13 @@ object Setup {
     private const val FALLBACK_NAME = "ubuntu-2604"
 
     /** Free space that a setup must find, in megabytes: what it leaves on the disk, and room for the downloads. */
-    private val SPACE = mapOf(Part.GOOGLE to 1_000L, Part.UBUNTU to 2_000L, Part.WINDOWS to 5_000L, Part.MAC to 4_500L)
+    private val SPACE = mapOf(Part.GOOGLE to 1_000L, Part.ARM to 500L, Part.UBUNTU to 2_000L, Part.WINDOWS to 5_000L, Part.MAC to 4_500L)
 
     /** Counts up when windows.sh or a file it uses changes, so that a set up one gets the new ones. */
-    private const val WINDOWS_VERSION = 3
+    private const val WINDOWS_VERSION = 4
 
     /** The same for mac.sh and barq-mac. */
-    private const val MAC_VERSION = 2
+    private const val MAC_VERSION = 3
 
     /** What a new container needs before the scripts: Ubuntu's image, and sound and graphics from the Terminal's service. */
     private val IMAGE = listOf(Share("image", 131, 0), Share("unpack", 0, 40))
@@ -119,8 +119,9 @@ object Setup {
         val done = finished(context)
         for (part in Part.entries) {
             if (known.value[part] is State.Working) continue
+            val addOn = AddOn.of(part)
             val now = when {
-                part == Part.GOOGLE -> Google.look()
+                addOn != null -> addOn.look()
                 container == null -> State.Off
                 mark(part, container) in done -> State.On
                 done.any { it.startsWith("$part ${container.name}") } -> State.Old
@@ -150,7 +151,7 @@ object Setup {
         show(part, State.Working("prepare", 0f))
         val result = runCatching {
             if (freeMegabytes() < SPACE.getValue(part)) throw SetupFailure("space")
-            if (part == Part.GOOGLE) return@runCatching Google.add(context, stopper) { step, done -> show(part, State.Working(step, done)) }
+            AddOn.of(part)?.let { addOn -> return@runCatching addOn.add(context, stopper) { step, done -> show(part, State.Working(step, done)) } }
             val there = container()
             val isReady = there != null && mark(Part.UBUNTU, there) in finished(context)
             val progress = Progress(part, Shares(buildList {
@@ -186,7 +187,7 @@ object Setup {
         val failure = result.exceptionOrNull()
         if (failure != null) Log.w(TAG, "turning on $part: $failure")
         show(part, when {
-            failure == null -> if (part == Part.GOOGLE) State.Restart(isOn = true) else State.On
+            failure == null -> if (AddOn.of(part) != null) State.Restart(isOn = true) else State.On
             stopper.isStopped -> State.Off
             // Whatever failed, a full disk is the reason that helps.
             else -> State.Failed(if (freeMegabytes() < 100) "space" else reasonOf(failure))

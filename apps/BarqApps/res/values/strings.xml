@@ -92,6 +92,12 @@
     <string name="google_open_page">Copy and open the page</string>
     <string name="google_remove_title">Remove Google Play?</string>
     <string name="google_remove_text">The Play Store and Google’s services go with the next restart. Installed apps stay, but some of them do not run without these services.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">For games and apps made only for ARM processors, as phones have</string>
+    <string name="arm_size">Makes more of them run, games above all. Google and Intel made it and do not allow a system to carry it, so your computer gets it from the internet: about 55 MB. It restarts once at the end.</string>
+    <string name="arm_restart_on">ARM Translator is installed. Restart the computer to use it.</string>
+    <string name="arm_restart_off">ARM Translator goes with the next restart.</string>
+    <string name="arm_remove_title">Remove ARM Translator?</string>
     <string name="windows_old">A newer version of this part is ready.</string>
     <string name="windows_summary">Version, language, games, programs</string>
     <string name="windows_intro">How programs made for Windows look, sound and run.</string>
@@ -178,6 +184,9 @@
     <string name="step_google_download">Downloading Google Play…</string>
     <string name="step_google_make">Preparing Google Play…</string>
     <string name="step_google_add">Installing Google Play…</string>
+    <string name="step_arm_download">Downloading ARM Translator…</string>
+    <string name="step_arm_make">Preparing ARM Translator…</string>
+    <string name="step_arm_add">Installing ARM Translator…</string>
     <string name="failure_live">Barq OS runs from the USB drive now. Install it on the computer first.</string>
     <string name="google_terms">Google’s terms</string>
     <string name="mac_title">Mac programs</string>

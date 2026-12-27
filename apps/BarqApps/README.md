@@ -3,6 +3,8 @@
 Adds what a system of its own cannot carry, one press each:
 
 - **Google Play**: Google's services and the Play Store, laid over the system as an add-on that stays through updates.
+- **ARM translator**: runs more of the apps and games that are made only for ARM processors, those for 32 bits too. It takes the place of the
+  open one that the system has from the start, as an add-on like Google Play. Most large games, PUBG Mobile among them, need it.
 - **Ubuntu programs**: Ubuntu 26.04 LTS in a container of the system. Twelve popular programs with a button each, a search in the
   other packages, and a double click on a `.deb` or an AppImage in Files. An AppImage becomes a package, so it is removed like one.
 - **Windows programs**: a double click on an `.exe` or `.msi` in Files opens it; what an installer puts into the start menu of Windows
@@ -27,11 +29,12 @@ done, in percent, counted from what has really come and what is really installed
 | | Download | On the disk | From |
 |---|---|---|---|
 | Google Play | about 200 MB | 0.2 GB | Google's own servers (`dl.google.com`): its system image of Android 17 for PCs, of which only the needed pieces are fetched |
+| ARM translator | about 55 MB | 0.2 GB | Google's own servers, as above, and [github.com](https://github.com/SGNight/Arm-NativeBridge) for Intel's part |
 | Ubuntu programs | about 300 MB | 1.2 GB | images.linuxcontainers.org and Ubuntu's own archive |
 | Windows programs | about 750 MB more | 2.7 GB more | dl.winehq.org, Microsoft, github.com, nuget.org, pypi.org and Ubuntu's archive |
 | Mac programs | about 330 MB more | 2 GB more | the builds of its makers, and Ubuntu's archive |
 
-Every file from elsewhere than Ubuntu's archive has its SHA-256 in the source, Google's 17 files one by one. The makers of what runs Mac
+Every file from elsewhere than Ubuntu's archive has its SHA-256 in the source, Google's files and those of the ARM translator one by one. The makers of what runs Mac
 programs keep a build for some days only; when the one that this was tried with is gone, the newest comes, checked with their own sums.
 
 ## What does not work
@@ -40,6 +43,7 @@ programs keep a build for some days only; when the one that this was tried with 
   center opens it), and then sign in. Some banking apps and protected videos may still refuse.
 - **Windows programs**: drivers, most programs that look for cheating in games, and some large ones such as current versions of Microsoft
   Office and Adobe's.
+- **Mac programs**: about half of those that were tried. One that closes at once says so in a notification.
 - **Ubuntu programs**: snap packages. Ubuntu's Firefox and Chromium are such, so this app keeps their stubs out.
 
 ## How it works
@@ -53,6 +57,8 @@ containers of the user who is signed in.
 | `src/…/Setup.kt`, `SetupService.kt` | Downloads, checks and unpacks Ubuntu, runs the scripts below, goes on while the window is closed |
 | `src/…/core/Shares.kt`, `assets/watch.sh` | The percentage: every script has a table of what it does and how large each thing is |
 | `src/…/Google.kt`, `core/Piece.kt`, `core/Erofs.kt` | Fetches the pieces of Google's image, takes the files out of them and makes the add-on, on the computer itself |
+| `src/…/Arm.kt`, `core/Untar.kt`, `assets/arm.json`, `arm.prop`, `pc-arm-cpuinfo.*` | The same for the ARM translator: where each file is, its checksum, the bytes in it that are mended, and its settings |
+| `src/…/AddOn.kt` | What both add-ons share |
 | `src/…/Installer.kt` | Hands the add-on to the installer's service, which lays it over the system |
 | `src/…/GoogleActivity.kt` | The same for the first setup's page about Google Play |
 | `src/…/Containers.kt` | The protocol of the service for containers |

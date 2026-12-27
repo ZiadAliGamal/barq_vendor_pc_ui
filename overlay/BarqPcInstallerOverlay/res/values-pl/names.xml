@@ -35,4 +35,20 @@
     <string name="updates_welcome_body">Zainstaluj aktualizacje i łatki dla systemu Barq OS.</string>
     <string name="welcome_body">Barq OS trafi do folderu na partycji, którą już posiadasz. Twoje pliki pozostaną tam, gdzie są.</string>
     <string name="welcome_title">Zainstaluj Barq OS na tym komputerze</string>
+    <string name="auto_update_body">Barq OS %1$s jest gotowy do pobrania.</string>
+    <string name="error_esp_full">Na partycji rozruchowej brakuje miejsca na Barq OS. Zwolnij na niej trochę miejsca lub uruchom ponownie instalator z pamięci USB w trybie Legacy (BIOS).</string>
+    <string name="shrink_body">Miejsce zwolnione przez tę partycję stanie się wolnym miejscem na %1$s dla Barq OS. Pliki na niej pozostaną.</string>
+    <string name="shrink_freed">Wolne miejsce dla Barq OS: %1$s</string>
+    <string name="tour_welcome_title">Witaj w Barq OS</string>
+    <string name="tour_where_lead">Twoje pliki zostają na miejscu. Menu przy starcie pozwala wybrać Barq OS albo Windowsa.</string>
+    <string name="tour_where_partition_body">Wolne miejsce lub pusty dysk staje się partycją dla Barq OS. Twoje dane rosną w miarę używania.</string>
+    <string name="tour_google_installer">Po instalacji otwórz <b>App center</b> i włącz Google Play.</string>
+    <string name="tour_google_later">Komputer pobiera go bezpośrednio od Google, około 200 MB, i raz uruchamia się ponownie.</string>
+    <string name="tour_google_register">Następnie zarejestruj ten komputer w Google: w <b>App center</b>, w sekcji Google Play.</string>
+    <string name="tour_linux_eyebrow">Inne systemy</string>
+    <string name="tour_linux_title">Programy z innych systemów</string>
+    <string name="tour_linux_lead">Otwórz <b>App center</b> i jednym kliknięciem włącz programy dla Ubuntu, Windows lub Maca.</string>
+    <string name="tour_linux_pick">Ich instalatory otwierają się dwukrotnym kliknięciem. Potrzebne jest połączenie z internetem.</string>
+    <string name="tour_linux_windows">Otwierają się we własnych oknach i są na liście aplikacji.</string>
+    <string name="tour_linux_files">Twoje pliki też tam są.</string>
 </resources>

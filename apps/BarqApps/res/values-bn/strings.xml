@@ -85,8 +85,14 @@
     <string name="google_register">এই কম্পিউটারে নিবন্ধন করুন</string>
     <string name="google_register_text">প্লে স্টোর কি বলে যে এই ডিভাইসটি প্রত্যয়িত নয়? তারপর গুগলকে এই নম্বর, একবার এবং বিনামূল্যে বলুন। Google-এর পৃষ্ঠা কপি করে খুলুন: সেখানে সাইন-ইন করুন, নম্বরটি পেস্ট করুন এবং এটি রেজিস্টার করুন। কয়েক মিনিট পরে, কম্পিউটারটি আবার চালু করুন।</string>
     <string name="google_remove_text">Play Store এবং Google-এর পরিষেবা পরবর্তী পুনরায় চালু হবে। অ্যাপ বন্ধ আছে, তবে কিছু অ্যাপ এই পরিষেবা ছাড়া চলবে না।</string>
-    <string name="google_remove_title">গুগল প্লে সরান?</string>
-    <string name="google_restart_off">গুগল প্লে পরবর্তী পুনরায় চালু হচ্ছে।</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">শুধু ARM প্রসেসরের জন্য তৈরি গেম ও অ্যাপের জন্য</string>
+    <string name="arm_size">এতে আরও বেশি অ্যাপ চলে, বিশেষ করে গেম। আপনার কম্পিউটার এটি ইন্টারনেট থেকে ডাউনলোড করে: প্রায় ৫৫ এমবি। শেষে একবার রিস্টার্ট হয়।</string>
+    <string name="arm_restart_on">ARM Translator ইনস্টল করা আছে। এটি ব্যবহার করতে কম্পিউটারটি পুনরায় চালু করুন।</string>
+    <string name="arm_restart_off">পরের রিস্টার্টে ARM Translator সরিয়ে দেওয়া হবে।</string>
+    <string name="arm_remove_title">ARM Translator সরাবেন?</string>
+    <string name="google_remove_title">Google Play সরাবেন?</string>
+    <string name="google_restart_off">পরের রিস্টার্টে Google Play সরিয়ে দেওয়া হবে।</string>
     <string name="google_restart_on">Google Play ইনস্টল করা আছে। এটি ব্যবহার করতে কম্পিউটারটি পুনরায় চালু করুন।</string>
     <string name="google_size">Google কোনও সিস্টেমকে তার অ্যাপ বহন করার অনুমতি দেয় না, তাই আপনার কম্পিউটার সেগুলি Google থেকে পায়: প্রায় 200 মেগাবাইট। এটি শেষ পর্যন্ত একবার পুনরায় চালু হয়।</string>
     <string name="google_terms">গুগলের শর্তাবলী</string>
@@ -147,6 +153,9 @@
     <string name="step_download">উবুন্টু ডাউনলোড করা হচ্ছে…</string>
     <string name="step_fonts">ফন্ট ইনস্টল করা হচ্ছে…</string>
     <string name="step_google_add">Google Play ইনস্টল করা হচ্ছে…</string>
+    <string name="step_arm_download">ARM Translator ডাউনলোড করা হচ্ছে…</string>
+    <string name="step_arm_make">ARM Translator-এর জন্য প্রস্তুত করুন…</string>
+    <string name="step_arm_add">ARM Translator ইনস্টল করা হচ্ছে…</string>
     <string name="step_google_download">Google Play ডাউনলোড করা হচ্ছে…</string>
     <string name="step_google_make">Google Play-এর জন্য প্রস্তুত করুন…</string>
     <string name="step_graphics">গেমের জন্য Direct3D ইনস্টল করা হচ্ছে…</string>

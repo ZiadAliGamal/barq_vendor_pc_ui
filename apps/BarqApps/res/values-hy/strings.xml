@@ -84,8 +84,14 @@
     <string name="google_register">Գրանցել այս համակարգիչը</string>
     <string name="google_register_text">Արդյո՞ք Play-ն ասում է, որ այս սարքը հաստատված չէ: Հետո Google-ին ասա այս համարը մեկ անգամ եւ ազատելու համար։ Կոճակների պատճենում եւ բացում է Google էջի էջը՝ մուտք գործելով այնտեղ եւ գրանցելով այն: Մի քանի րոպեից վերագործարկեք համակարգիչը:</string>
     <string name="google_remove_text">Google Store եւ Google ծառայությունները հաջորդ ռեժիմում են: Տեղադրված հավելվածները մնում են, սակայն նրանցից ոմանք չեն աշխատում առանց այս ծառայությունների։</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Միայն ARM պրոցեսորների համար ստեղծված խաղերի և հավելվածների համար</string>
+    <string name="arm_size">Դրա շնորհիվ դրանցից ավելի շատերն են աշխատում, հատկապես խաղերը։ Համակարգիչը ներբեռնում է այն ինտերնետից՝ մոտ 55 ՄԲ։ Վերջում մեկ անգամ վերագործարկվում է։</string>
+    <string name="arm_restart_on">ARM Translator-ը տեղադրված է։ Վերագործարկեք համակարգիչը՝ այն օգտագործելու համար։</string>
+    <string name="arm_restart_off">ARM Translator-ը կհեռացվի հաջորդ վերագործարկման ժամանակ։</string>
+    <string name="arm_remove_title">Հեռացնե՞լ ARM Translator-ը</string>
     <string name="google_remove_title">Հեռացնե՞լ Google Play-ը</string>
-    <string name="google_restart_off">Google Play-ը հաջորդ ռեժիմում է:</string>
+    <string name="google_restart_off">Google Play-ը կհեռացվի հաջորդ վերագործարկման ժամանակ։</string>
     <string name="google_restart_on">Google Play-ը տեղադրված է։ Վերագործարկեք համակարգիչը՝ այն օգտագործելու համար։</string>
     <string name="google_size">Google-ը չի թույլատրում համակարգչին պահել հավելվածները, ուստի ձեր համակարգիչը Google-ից ստանում է դրանք՝ մոտ 200 ՄԲ։ Այն միաժամանակ վերականգնվում է:</string>
     <string name="google_terms">Google-ի տերմիններ</string>
@@ -145,6 +151,9 @@
     <string name="step_download">Ներբեռնվում է USB-ի միջոցով…</string>
     <string name="step_fonts">Տեքստի տեղադրում…</string>
     <string name="step_google_add">Google Play-ի տեղադրում…</string>
+    <string name="step_arm_download">Ներբեռնվում է ARM Translator…</string>
+    <string name="step_arm_make">ARM Translator-ի նախապատրաստում…</string>
+    <string name="step_arm_add">ARM Translator-ի տեղադրում…</string>
     <string name="step_google_download">Ներբեռնվում է Google Play…</string>
     <string name="step_google_make">Google Play-ի նախապատրաստում…</string>
     <string name="step_graphics">Drive-ի Drive-ի տեղադրում…</string>

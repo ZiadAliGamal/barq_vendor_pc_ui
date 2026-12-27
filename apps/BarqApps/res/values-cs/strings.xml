@@ -84,8 +84,14 @@
     <string name="google_register">Zaregistrovat tento počítač</string>
     <string name="google_register_text">Říká obchod Play, že toto zařízení není certifikováno? Pak řekněte Google toto číslo, jednou zdarma. Tlačítko ji zkopíruje a otevře stránku Google: přihlaste se tam, vložte číslo a zaregistrujte se. Po několika minutách restartujte počítač.</string>
     <string name="google_remove_text">Služby Play Store a Google jdou s dalším restartem. Instalované aplikace zůstávají, ale některé z nich bez těchto služeb nejezdí.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Pro hry a aplikace vytvořené jen pro procesory ARM</string>
+    <string name="arm_size">Díky němu jich funguje víc, hlavně her. Počítač ho stáhne z internetu: asi 55 MB. Na konci se jednou restartuje.</string>
+    <string name="arm_restart_on">ARM Translator je nainstalován. Restartujte počítač, abyste ho mohli používat.</string>
+    <string name="arm_restart_off">ARM Translator bude při příštím restartu odstraněn.</string>
+    <string name="arm_remove_title">Odstranit ARM Translator?</string>
     <string name="google_remove_title">Odstranit Google Play?</string>
-    <string name="google_restart_off">Google Play přichází s dalším restartem.</string>
+    <string name="google_restart_off">Google Play bude při příštím restartu odstraněn.</string>
     <string name="google_restart_on">Google Play je nainstalován. Restartujte počítač, abyste ho mohli používat.</string>
     <string name="google_size">Google nepovoluje, aby systém nosil své aplikace, takže je počítač získává ze samotného Googlu: přibližně 200 MB. Restartuje se jednou na konci.</string>
     <string name="google_terms">Podmínky Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Stahování Ubuntu…</string>
     <string name="step_fonts">Instalace písem…</string>
     <string name="step_google_add">Instalace Google Play…</string>
+    <string name="step_arm_download">Stahování ARM Translator…</string>
+    <string name="step_arm_make">Příprava ARM Translator…</string>
+    <string name="step_arm_add">Instalace ARM Translator…</string>
     <string name="step_google_download">Stahování Google Play…</string>
     <string name="step_google_make">Příprava Google Play…</string>
     <string name="step_graphics">Instalace Direct3D pro hry…</string>

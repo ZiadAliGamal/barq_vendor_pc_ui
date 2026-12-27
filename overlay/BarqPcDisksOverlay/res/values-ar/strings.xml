@@ -415,4 +415,6 @@
     <string name="warning_esp">هذا قسم الإقلاع. بدونه قد لا يبدأ الكمبيوتر.</string>
     <string name="warning_mounted">سيتم إلغاء تحميله أولًا.</string>
     <string name="warning_system_disk">النظام الذي يعمل الآن موجود على هذا القرص.</string>
+    <string name="error_ntfs_dirty">يحتاج Windows إلى فحص هذا القسم أولًا. شغِّل Windows وأوقف تشغيله بالطريقة العادية، ثم أعد المحاولة.</string>
+    <string name="error_ntfs_hibernated">‏Windows في وضع السبات أو يستخدم «بدء التشغيل السريع». شغِّل Windows وأوقِف «بدء التشغيل السريع» ثم أوقف تشغيله وأعد المحاولة.</string>
 </resources>

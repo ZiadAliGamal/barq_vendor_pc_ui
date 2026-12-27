@@ -84,8 +84,14 @@
     <string name="google_register">Registrer denne computer</string>
     <string name="google_register_text">Siger Play Store, at denne enhed ikke er certificeret? Fortæl derefter Google dette nummer én gang gratis. Knappen kopierer den og åbner Googles side: Log ind, indsæt nummeret og registrer det. Efter nogle minutter, genstart computeren.</string>
     <string name="google_remove_text">Tjenesterne i Play Store og Google gør det muligt at genstarte. Installerede apps bliver, men nogle af dem kører ikke uden disse tjenester.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Til spil og apps, der kun er lavet til ARM-processorer</string>
+    <string name="arm_size">Får flere af dem til at køre, især spil. Din computer henter den fra internettet: ca. 55 MB. Den genstarter én gang til sidst.</string>
+    <string name="arm_restart_on">ARM Translator er installeret. Genstart computeren for at bruge den.</string>
+    <string name="arm_restart_off">ARM Translator fjernes ved næste genstart.</string>
+    <string name="arm_remove_title">Fjern ARM Translator?</string>
     <string name="google_remove_title">Fjern Google Play?</string>
-    <string name="google_restart_off">Google Play følger med næste genstart.</string>
+    <string name="google_restart_off">Google Play fjernes ved næste genstart.</string>
     <string name="google_restart_on">Google Play er installeret. Genstart computeren for at bruge den.</string>
     <string name="google_size">Google tillader ikke, at et system bærer sine apps, så din computer får dem fra Google selv: ca.200 MB. Den genstarter én gang i slutningen.</string>
     <string name="google_terms">Vilkår for Google</string>
@@ -146,6 +152,9 @@
     <string name="step_download">Downloader Ubuntu…</string>
     <string name="step_fonts">Installation af skrifttyper…</string>
     <string name="step_google_add">Installation af Google Play…</string>
+    <string name="step_arm_download">Henter ARM Translator…</string>
+    <string name="step_arm_make">Forberedelse af ARM Translator…</string>
+    <string name="step_arm_add">Installation af ARM Translator…</string>
     <string name="step_google_download">Henter Google Play…</string>
     <string name="step_google_make">Forberedelse af Google Play…</string>
     <string name="step_graphics">Installation af Direct3D for spil…</string>

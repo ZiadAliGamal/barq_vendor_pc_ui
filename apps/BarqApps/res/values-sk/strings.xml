@@ -85,8 +85,14 @@
     <string name="google_register">Zaregistrujte tento počítač</string>
     <string name="google_register_text">Hovorí Obchod Play, že toto zariadenie nie je certifikované? Potom povedzte Google toto číslo, raz a bezplatne. Tlačidlo ho skopíruje a otvorí stránku Google: prihláste sa tam, prilepte číslo a zaregistrujte ho. Po niekoľkých minútach reštartujte počítač.</string>
     <string name="google_remove_text">Obchod Play a služby Google idú s ďalším reštartom. Nainštalované aplikácie zostávajú, ale niektoré z nich nebežia bez týchto služieb.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Pre hry a aplikácie vytvorené len pre procesory ARM</string>
+    <string name="arm_size">Vďaka nemu ich funguje viac, najmä hier. Počítač ho stiahne z internetu: asi 55 MB. Na konci sa raz reštartuje.</string>
+    <string name="arm_restart_on">Služba ARM Translator je nainštalovaná. Ak ju chcete používať, reštartujte ju.</string>
+    <string name="arm_restart_off">ARM Translator sa pri ďalšom reštartovaní odstráni.</string>
+    <string name="arm_remove_title">Odstrániť ARM Translator?</string>
     <string name="google_remove_title">Odstrániť Google Play?</string>
-    <string name="google_restart_off">Služba Google Play prichádza s ďalším reštartom.</string>
+    <string name="google_restart_off">Google Play sa pri ďalšom reštartovaní odstráni.</string>
     <string name="google_restart_on">Služba Google Play je nainštalovaná. Ak ju chcete používať, reštartujte ju.</string>
     <string name="google_size">Spoločnosť Google nepovoľuje, aby systém prenášal svoje aplikácie, takže ich počítač dostane od samotnej spoločnosti Google: približne 200 MB. Na konci sa reštartuje.</string>
     <string name="google_terms">Podmienky spoločnosti Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Sťahovanie Ubuntu…</string>
     <string name="step_fonts">Inštalácia fontov…</string>
     <string name="step_google_add">Inštalovať Google Play…</string>
+    <string name="step_arm_download">Sťahovanie služby ARM Translator…</string>
+    <string name="step_arm_make">Aktivovať službu ARM Translator…</string>
+    <string name="step_arm_add">Inštalovať ARM Translator…</string>
     <string name="step_google_download">Sťahovanie služby Google Play…</string>
     <string name="step_google_make">Aktivovať službu Google Play…</string>
     <string name="step_graphics">Inštalácia aplikácie Direct3D pre hry…</string>

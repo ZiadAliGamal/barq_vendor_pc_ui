@@ -85,8 +85,14 @@
     <string name="google_register">ይህን ኮምፒውተር መዝግብ</string>
     <string name="google_register_text">የPlay መደብር ይህ መሣሪያ አይረጋገጥም ይላል? ከዚያ ይህን ቁጥር Google በአንዴ እና በነጻ ይወቁ። አዝራር የGoogleን ገፅ ይገልጸዋል፦ ወደ ውስጥ ይጫኑ፥ ቁጥሩን ይጫኑ እና ይመዝገቡ። ከተወሰኑ ደቂቃዎች በኋላ ኮምፒውተሩን እንደገና አስጀምር።</string>
     <string name="google_remove_text">የPlay መደብር እና የGoogle አገልግሎቶች በቀጣዩ ዳግም ያስቀምጡ። የተጫኑ መተግበሪያዎች ይቀጥላሉ፣ አንዳንዶች ግን ያለ እነዚህ አገልግሎቶች አይሮጡም።</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ለARM ፕሮሰሰሮች ብቻ ለተሠሩ ጨዋታዎች እና መተግበሪያዎች</string>
+    <string name="arm_size">ብዙዎቹ እንዲሠሩ ያደርጋል፣ በተለይ ጨዋታዎች። ኮምፒውተርዎ ከበይነመረብ ያወርደዋል፦ 55 ሜባ ገደማ። በመጨረሻ አንዴ ዳግም ይጀምራል።</string>
+    <string name="arm_restart_on">ARM Translator ተጭኗል። ኮምፒውተሩን ለመጠቀም እንደገና ያስጀምሩት።</string>
+    <string name="arm_restart_off">ARM Translator በቀጣዩ ዳግም ማስጀመር ይወገዳል።</string>
+    <string name="arm_remove_title">ARM Translator ያስወግዱ?</string>
     <string name="google_remove_title">Google Play ያስወግዱ?</string>
-    <string name="google_restart_off">Google Play በቀጣዩ ዳግም ይጀምራል።</string>
+    <string name="google_restart_off">Google Play በቀጣዩ ዳግም ማስጀመር ይወገዳል።</string>
     <string name="google_restart_on">Google Play ተጭኗል። ኮምፒውተሩን ለመጠቀም እንደገና ያስጀምሩት።</string>
     <string name="google_size">Google አንድ ሥርዓት መተግበሪያዎቹን እንዲሸከም አይፈቅድም፥ ስለዚህ ኮምፒውተርዎ እነርሱን ከGoogle ራሱ ያመጣቸዋል፦ ወደ 200 MB ገደማ። በመጨረሻ ላይ አንድ ጊዜ ያስቀምጣል።</string>
     <string name="google_terms">የGoogle ቃላት</string>
@@ -147,6 +153,9 @@
     <string name="step_download">ዩቡንቱ በማውረድ ላይ…</string>
     <string name="step_fonts">ቅርጸቶችን በመጫን ላይ…</string>
     <string name="step_google_add">Google Play በመጫን ላይ…</string>
+    <string name="step_arm_download">ARM Translatorን በማውረድ ላይ…</string>
+    <string name="step_arm_make">ARM Translator በማዘጋጀት ላይ…</string>
+    <string name="step_arm_add">ARM Translator በመጫን ላይ…</string>
     <string name="step_google_download">Google Playን በማውረድ ላይ…</string>
     <string name="step_google_make">Google Play በማዘጋጀት ላይ…</string>
     <string name="step_graphics">ለጨዋታዎች Direct3D በመጫን ላይ…</string>

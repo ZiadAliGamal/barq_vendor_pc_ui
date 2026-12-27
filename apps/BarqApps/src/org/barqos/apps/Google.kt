@@ -3,26 +3,12 @@ package org.barqos.apps
 import android.content.Context
 import android.content.pm.PackageManager
 import android.net.Uri
-import android.os.ParcelFileDescriptor
-import android.os.PowerManager
-import android.system.Os
-import android.util.Log
 import java.io.File
-import java.io.IOException
-import java.io.OutputStream
 import java.io.RandomAccessFile
-import java.security.MessageDigest
-import java.util.Locale
-import java.util.zip.CRC32
-import java.util.zip.ZipEntry
-import java.util.zip.ZipOutputStream
-import kotlin.concurrent.thread
 import org.barqos.apps.core.Erofs
 import org.barqos.apps.core.Piece
 import org.barqos.apps.core.Share
-import org.barqos.apps.core.Shares
 import org.barqos.apps.core.Tar
-import org.json.JSONObject
 
 /**
  * Google's services and the Play Store. Google does not let a system carry them, so the person adds them: this computer fetches
@@ -32,19 +18,10 @@ import org.json.JSONObject
  *
  * The parts of the set belong together: services of another Android version end at the start.
  */
-object Google {
-    private const val TAG = "BarqApps"
-    private const val NAME = "google-apps"
-    private const val VERSION = "17-26.11.36"
-    private const val WATCH_MS = 300L
-    private const val BLOCK = 512f
+object Google : AddOn("google-apps", "Google Play", "17-26.11.36", "google", 207_500_000L) {
     private const val IMAGE = "https://dl.google.com/android/repository/sys-img/google_apis_playstore/x86_64-37.0_r08.zip"
 
-    /** What there is to do (core/Shares.kt). */
-    private val SHARES = listOf(Share("pieces", 199, 0), Share("files", 0, 12), Share("image", 0, 45), Share("zip", 0, 6), Share("system", 0, 12))
-
-    /** About the size of the image that comes out of it: the way its making has to go. */
-    private const val IMAGE_SIZE = 207_500_000L
+    override val shares = listOf(Share("pieces", 199, 0), Share("files", 0, 12), Share("image", 0, 45), Share("zip", 0, 6), Share("system", 0, 12))
 
     /** Where in that file the needed content is. */
     private val PIECES = listOf(
@@ -107,68 +84,21 @@ object Google {
         "product/etc/sysconfig/sysconfig-com.google.android.gms.xml", "product/etc/microg.xml",
     ).map { "system/$it" }
 
-    /** There while it lies over the running system. */
-    private val MARK = File("/system/product/etc/pc-addons/$NAME")
-
-    fun look(): State {
-        val isThere = MARK.isDirectory
-        val isListed = runCatching { NAME in Installer.addons() }.onFailure { Log.i(TAG, "add-ons: $it") }.getOrDefault(isThere)
-        return if (isListed != isThere) State.Restart(isOn = isListed) else if (isThere) State.On else State.Off
+    override fun fetch(job: Job, onPart: (Float) -> Unit) {
+        val total = PIECES.sumOf { it.size }.toFloat()
+        val images = PARTITIONS.associate { part -> File(job.folder, "${part.name}.img") to (part.start..<part.start + part.size) }
+        download(job, IMAGE, PIECES, images) { onPart(it / total) }
     }
 
-    /** Everything up to the restart. [onStep] gets the name of what it does, and how much of all is done. Blocks. */
-    fun add(context: Context, stopper: Containers.Stopper, onStep: (String, Float) -> Unit) {
-        // Nothing can lie over a system that runs from the USB drive.
-        runCatching { Installer.addons() }.onFailure { throw if ((it as? Refused)?.code == "not_installed") SetupFailure("live") else it }
-        val work = File(context.cacheDir, "google").apply { deleteRecursively(); mkdirs() }
-        val shares = Shares(SHARES)
-        fun <T> doing(step: String, share: String, work: ((Float) -> Unit) -> T): T {
-            onStep(step, shares.begin(share))
-            return work { onStep(step, if (share == "pieces") shares.loaded(it) else shares.worked(it)) }
-        }
-        try {
-            doing("google_download", "pieces") { download(work, stopper, it) }
-            doing("google_make", "files") { onPart ->
-                PARTITIONS.forEachIndexed { i, part -> takeOut(work, part) { onPart((i + it) / PARTITIONS.size) } }
-            }
-            val image = doing("google_make", "image") { makeImage(context, work, it) }
-            val zip = File(work, "$NAME.zip")
-            doing("google_make", "zip") { pack(image, zip, it) }
-            image.delete()
-            doing("google_add", "system") { onPart ->
-                ParcelFileDescriptor.open(zip, ParcelFileDescriptor.MODE_READ_ONLY).use { Installer.add(it.fileDescriptor, Locale.getDefault().toLanguageTag(), onPart) }
-            }
-        } finally {
-            work.deleteRecursively()
-        }
+    override fun takeOut(job: Job, onPart: (Float) -> Unit) = PARTITIONS.forEachIndexed { i, part ->
+        takeOut(job, part) { onPart((i + it) / PARTITIONS.size) }
     }
 
-    fun remove() = Installer.remove(NAME)
-
-    fun restart(context: Context) = context.getSystemService(PowerManager::class.java).reboot(null)
-
-    /** The pieces, unpacked, into images that are otherwise empty and take no room for that. */
-    private fun download(work: File, stopper: Containers.Stopper, onPart: (Float) -> Unit) {
-        val images = PARTITIONS.associateWith { part -> RandomAccessFile(File(work, "${part.name}.img"), "rw").apply { setLength(part.size) } }
-        try {
-            val total = PIECES.sumOf { it.size }.toFloat()
-            var before = 0L
-            for (piece in PIECES) {
-                val (part, image) = images.entries.first { (part, _) -> piece.first >= part.start && piece.end <= part.start + part.size }
-                image.seek(piece.first - part.start)
-                Network.part(IMAGE, piece.from, piece.to, stopper, { onPart((before + it) / total) }) { packed -> piece.unpack(packed, image::write) }
-                before += piece.size
-            }
-        } finally {
-            images.values.forEach(RandomAccessFile::close)
-        }
-    }
-
-    private fun takeOut(work: File, part: Partition, onPart: (Float) -> Unit) {
-        val image = File(work, "${part.name}.img")
+    private fun takeOut(job: Job, part: Partition, onPart: (Float) -> Unit) {
+        val image = File(job.folder, "${part.name}.img")
         RandomAccessFile(image, "rw").use { Erofs.setRoot(it, part.files.associate { item -> item.name to item.number }) }
-        val folder = File(work, part.name)
-        run(work, "/system/bin/fsck.erofs", "--extract=${folder.path}", image.path).close()
+        val folder = File(job.folder, part.name)
+        run(job, "/system/bin/fsck.erofs", "--extract=${folder.path}", image.path).close()
         image.delete()
         part.files.forEachIndexed { i, item ->
             onPart((1f + i) / (1 + part.files.size))
@@ -176,64 +106,18 @@ object Google {
         }
     }
 
-    /** Runs one of the system's programs; the result is its input, and closing that waits for a good end. */
-    private fun run(work: File, vararg words: String): OutputStream {
-        val log = File(work, "log")
-        val process = ProcessBuilder(*words).redirectErrorStream(true).redirectOutput(log).start()
-        return object : java.io.FilterOutputStream(process.outputStream) {
-            override fun write(bytes: ByteArray, at: Int, length: Int) = out.write(bytes, at, length)
+    override fun size(job: Job) = PARTITIONS.sumOf { part -> part.files.sumOf { File(File(job.folder, part.name), it.name).length() } }
 
-            override fun close() {
-                super.close()
-                if (process.waitFor() != 0) throw IOException("${words[0]}: ${log.readText().takeLast(300)}")
+    override fun fill(job: Job, tar: Tar) {
+        for (part in PARTITIONS) {
+            for (item in part.files) {
+                val file = File(File(job.folder, part.name), item.name)
+                file.inputStream().use { tar.file(item.place, file.length(), it) }
+                if (item.isPrivileged) tar.file("system/${part.name}/etc/permissions/privapp-permissions-barq-${item.name.removeSuffix(".apk")}.xml", allowlist(job.context, file))
+                file.delete()
             }
         }
-    }
-
-    private fun sumOf(file: File): String = file.inputStream().use { input ->
-        val digest = MessageDigest.getInstance("SHA-256")
-        val buffer = ByteArray(256 * 1024)
-        while (true) digest.update(buffer, 0, input.read(buffer).takeIf { it > 0 } ?: break)
-        digest.digest().joinToString("") { "%02x".format(it) }
-    }
-
-    /** An EROFS image: compressed, and read-only by its nature. */
-    private fun makeImage(context: Context, work: File, onPart: (Float) -> Unit): File {
-        val image = File(work, "addon.img")
-        // It puts all files behind each other first, and what it makes of them behind those: its room on the disk says how far it is.
-        val way = PARTITIONS.sumOf { part -> part.files.sumOf { File(File(work, part.name), it.name).length() } } + IMAGE_SIZE
-        val watcher = thread {
-            runCatching {
-                while (true) {
-                    Thread.sleep(WATCH_MS)
-                    if (image.exists()) onPart(Os.stat(image.path).st_blocks * BLOCK / way)
-                }
-            }
-        }
-        try {
-            fillImage(context, work, image)
-        } finally {
-            watcher.interrupt()
-            watcher.join()
-        }
-        return image
-    }
-
-    private fun fillImage(context: Context, work: File, image: File) {
-        run(work, "/system/bin/mkfs.erofs", "-zlz4hc,9", "-C65536", "--tar=f", image.path).use { pipe ->
-            val tar = Tar(pipe.buffered(256 * 1024))
-            for (part in PARTITIONS) {
-                for (item in part.files) {
-                    val file = File(File(work, part.name), item.name)
-                    file.inputStream().use { tar.file(item.place, file.length(), it) }
-                    if (item.isPrivileged) tar.file("system/${part.name}/etc/permissions/privapp-permissions-barq-${item.name.removeSuffix(".apk")}.xml", allowlist(context, file))
-                    file.delete()
-                }
-            }
-            tar.file("system/product/etc/pc-addons/$NAME/addon.json", manifest().toByteArray())
-            HIDDEN.forEach(tar::hide)
-            tar.finish()
-        }
+        HIDDEN.forEach(tar::hide)
     }
 
     /** The system does not start with an app in priv-app that asks for a permission which no list allows it: here is one with all. */
@@ -247,35 +131,6 @@ object Google {
 $lines    </privapp-permissions>
 </permissions>
 """.toByteArray()
-    }
-
-    private fun manifest() = JSONObject(mapOf("format" to 1, "name" to NAME, "title" to "Google Play", "android" to 17, "arch" to "x86_64", "version" to VERSION)).toString()
-
-    /** The add-on as the install service takes it: both files as they are, not compressed. */
-    private fun pack(image: File, zip: File, onPart: (Float) -> Unit) {
-        // Once for its checksum, which has to stand before it, and once into the file.
-        val way = 2f * image.length()
-        var done = 0L
-        fun each(use: (ByteArray, Int) -> Unit) = image.inputStream().use { input ->
-            val buffer = ByteArray(1024 * 1024)
-            while (true) {
-                val count = input.read(buffer).takeIf { it > 0 } ?: break
-                use(buffer, count)
-                done += count
-                onPart(done / way)
-            }
-        }
-        ZipOutputStream(zip.outputStream().buffered(256 * 1024)).use { out ->
-            out.setMethod(ZipOutputStream.STORED)
-            val crc = CRC32()
-            each { bytes, count -> crc.update(bytes, 0, count) }
-            fun entry(name: String, length: Long, sum: Long) = out.putNextEntry(ZipEntry(name).apply { size = length; compressedSize = length; this.crc = sum })
-            entry("addon.img", image.length(), crc.value)
-            each { bytes, count -> out.write(bytes, 0, count) }
-            val json = manifest().toByteArray()
-            entry("addon.json", json.size.toLong(), CRC32().apply { update(json) }.value)
-            out.write(json)
-        }
     }
 
     /**

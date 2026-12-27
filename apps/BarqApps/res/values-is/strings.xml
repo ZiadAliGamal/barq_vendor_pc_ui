@@ -83,8 +83,14 @@
     <string name="google_register">Skrá þessa tölvu</string>
     <string name="google_register_text">Segir Play Store að þetta tæki sé ekki vottað? Segðu síðan Google þetta númer, einu sinni og ókeypis. Hnappinn afritar hann og opnar síðu Google: Skráðu þig þar inn, límdu númerið og skráðu það. Eftir nokkrar mínútur skaltu endurræsa tölvuna.</string>
     <string name="google_remove_text">Þjónustur Play Store og Google fara með næstu endurgreiðslu. Uppsett forrit haldast, en sum þeirra keyra ekki án þessarar þjónustu.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Fyrir leiki og forrit sem eru aðeins gerð fyrir ARM-örgjörva</string>
+    <string name="arm_size">Lætur fleiri þeirra virka, einkum leiki. Tölvan sækir hann af netinu: um 55 MB. Hún endurræsist einu sinni í lokin.</string>
+    <string name="arm_restart_on">ARM Translator er uppsett. Endurræstu tölvuna til að nota hana.</string>
+    <string name="arm_restart_off">ARM Translator verður fjarlægt við næstu endurræsingu.</string>
+    <string name="arm_remove_title">Fjarlægja ARM Translator?</string>
     <string name="google_remove_title">Fjarlægja Google Play?</string>
-    <string name="google_restart_off">Google Play fer í næstu endurstillingu.</string>
+    <string name="google_restart_off">Google Play verður fjarlægt við næstu endurræsingu.</string>
     <string name="google_restart_on">Google Play er uppsett. Endurræstu tölvuna til að nota hana.</string>
     <string name="google_size">Google leyfir ekki kerfi til að bera forritin sín, þannig að tölvan þín fær þau frá Google sjálfum: um 200 MB. Það kemur aftur einu sinni í lokin.</string>
     <string name="google_terms">Skilmálar Google</string>
@@ -145,6 +151,9 @@
     <string name="step_download">Hlaða niður Ubuntu…</string>
     <string name="step_fonts">Setja upp leturgerðir…</string>
     <string name="step_google_add">Uppsetning Google Play…</string>
+    <string name="step_arm_download">Hlaða niður ARM Translator…</string>
+    <string name="step_arm_make">Undirbúningur ARM Translator…</string>
+    <string name="step_arm_add">Uppsetning ARM Translator…</string>
     <string name="step_google_download">Hlaða niður Google Play…</string>
     <string name="step_google_make">Undirbúningur Google Play…</string>
     <string name="step_graphics">Setja upp Direct3D fyrir leiki…</string>

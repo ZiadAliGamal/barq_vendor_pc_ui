@@ -85,8 +85,14 @@
     <string name="google_register">Registre este computador</string>
     <string name="google_register_text">A Play Store diz que este dispositivo não está certificado? Então diga ao Google este número, uma vez e de graça. O botão copia e abre a página do Google: faça login ali, cole o número e registre-o. Após alguns minutos, reinicie o computador.</string>
     <string name="google_remove_text">Os serviços da Play Store e do Google vão com a próxima reinicialização. Os apps instalados permanecem, mas alguns deles não são executados sem esses serviços.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Para jogos e apps feitos só para processadores ARM</string>
+    <string name="arm_size">Faz com que mais deles funcionem, principalmente jogos. O computador o baixa da internet: cerca de 55 MB. No final, ele reinicia uma vez.</string>
+    <string name="arm_restart_on">O ARM Translator está instalado. Reinicie o computador para usá-lo.</string>
+    <string name="arm_restart_off">ARM Translator será removido na próxima reinicialização.</string>
+    <string name="arm_remove_title">Remover o ARM Translator?</string>
     <string name="google_remove_title">Remover o Google Play?</string>
-    <string name="google_restart_off">O Google Play vai com a próxima reinicialização.</string>
+    <string name="google_restart_off">Google Play será removido na próxima reinicialização.</string>
     <string name="google_restart_on">O Google Play está instalado. Reinicie o computador para usá-lo.</string>
     <string name="google_size">O Google não permite que um sistema leve seus apps, então seu computador os recebe do próprio Google: cerca de 200 MB. Reinicia uma vez no final.</string>
     <string name="google_terms">Termos do Google</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Baixando o Ubuntu…</string>
     <string name="step_fonts">Instalando fontes…</string>
     <string name="step_google_add">Instalando Google Play…</string>
+    <string name="step_arm_download">Baixando o ARM Translator…</string>
+    <string name="step_arm_make">Preparando o ARM Translator…</string>
+    <string name="step_arm_add">Instalando ARM Translator…</string>
     <string name="step_google_download">Baixando o Google Play…</string>
     <string name="step_google_make">Preparando o Google Play…</string>
     <string name="step_graphics">Instalando o Direct3D para jogos…</string>

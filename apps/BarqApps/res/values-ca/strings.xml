@@ -83,8 +83,14 @@
     <string name="google_register">Registra aquest ordinador</string>
     <string name="google_register_text">Diu la Play Store que aquest dispositiu no està certificat? A continuació, digueu a Google aquest número, d\'una vegada i de manera gratuïta. El botó el copia i obre la pàgina de Google: inicia la sessió aquí, enganxa el número i registra\'l. Després d\'uns minuts, reiniciar l\'ordinador.</string>
     <string name="google_remove_text">Els serveis de Play Store i Google passen per la propera actualització. Les aplicacions instal·lades romanen, però algunes d\'elles no funcionen sense aquests serveis.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Per a jocs i aplicacions fets només per a processadors ARM</string>
+    <string name="arm_size">Fa que en funcionin més, sobretot jocs. L’ordinador el baixa d’internet: uns 55 MB. Al final es reinicia una vegada.</string>
+    <string name="arm_restart_on">S\'ha instal·lat ARM Translator. Reinicia l\'ordinador per utilitzar-lo.</string>
+    <string name="arm_restart_off">ARM Translator se suprimirà en el pròxim reinici.</string>
+    <string name="arm_remove_title">Vols eliminar ARM Translator?</string>
     <string name="google_remove_title">Vols eliminar Google Play?</string>
-    <string name="google_restart_off">Google Play passa per la propera actualització.</string>
+    <string name="google_restart_off">Google Play se suprimirà en el pròxim reinici.</string>
     <string name="google_restart_on">S\'ha instal·lat Google Play. Reinicia l\'ordinador per utilitzar-lo.</string>
     <string name="google_size">Google no permet que un sistema porti les seves aplicacions, de manera que l\'ordinador les obté de Google mateix: uns 200 MB. Es restableix un cop al final.</string>
     <string name="google_terms">Termes de Google</string>
@@ -145,6 +151,9 @@
     <string name="step_download">S\'està descarregant Ubuntu…</string>
     <string name="step_fonts">Instal·lació de fonts…</string>
     <string name="step_google_add">S\'està instal·lant Google Play…</string>
+    <string name="step_arm_download">S\'està baixant ARM Translator…</string>
+    <string name="step_arm_make">S\'està preparant ARM Translator…</string>
+    <string name="step_arm_add">S\'està instal·lant ARM Translator…</string>
     <string name="step_google_download">S\'està baixant Google Play…</string>
     <string name="step_google_make">S\'està preparant Google Play…</string>
     <string name="step_graphics">Instal·lant Direct3D per a jocs…</string>

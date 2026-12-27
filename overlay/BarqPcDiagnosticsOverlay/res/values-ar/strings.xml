@@ -287,4 +287,8 @@
     <string name="touchscreen_tester_hint">اضغط أو مرّر بإصبع أو أكثر.</string>
     <string name="touchscreen_tester_title">اختبر شاشة اللمس</string>
     <string name="value_unavailable">غير متاح</string>
+    <string name="logs_shortcut_channel">اختصار حفظ السجلّات</string>
+    <string name="logs_shortcut_saved">تم حفظ السجلّات في مجلد Download باسم %1$s، وكذلك على أي وحدة USB موصولة.</string>
+    <string name="logs_shortcut_saving">يجري حفظ السجلّات.</string>
+    <string name="logs_shortcut_title">حفظ السجلّات</string>
 </resources>

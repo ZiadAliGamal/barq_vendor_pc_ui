@@ -85,8 +85,14 @@
     <string name="google_register">Registreer hierdie rekenaar</string>
     <string name="google_register_text">Sê die Play-winkel dat hierdie toestel nie gesertifiseer is nie? Sê dan vir Google hierdie nommer, een keer en gratis. Die knoppie kopieer dit en maak Google se bladsy oop: teken daar aan, plak die nommer en registreer dit. Na \'n paar minute, herlaai die rekenaar.</string>
     <string name="google_remove_text">Die Play-winkel en Google se dienste gaan met die volgende heropening. Geïnstalleerde apps bly, maar sommige loop nie sonder hierdie dienste nie.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Vir speletjies en apps wat net vir ARM-verwerkers gemaak is</string>
+    <string name="arm_size">Laat meer van hulle werk, veral speletjies. Jou rekenaar laai dit van die internet af: omtrent 55 MB. Dit herbegin een keer aan die einde.</string>
+    <string name="arm_restart_on">ARM Translator is geïnstalleer. Herbegin die rekenaar om dit te gebruik.</string>
+    <string name="arm_restart_off">ARM Translator word met die volgende herbegin verwyder.</string>
+    <string name="arm_remove_title">Verwyder ARM Translator?</string>
     <string name="google_remove_title">Verwyder Google Play?</string>
-    <string name="google_restart_off">Google Play gaan voort met die volgende weergawe.</string>
+    <string name="google_restart_off">Google Play word met die volgende herbegin verwyder.</string>
     <string name="google_restart_on">Google Play is geïnstalleer. Herbegin die rekenaar om dit te gebruik.</string>
     <string name="google_size">Google laat nie toe dat \'n stelsel sy apps dra nie, dus kry jou rekenaar hulle van Google self: ongeveer 200 MB. Dit keer op keer terug.</string>
     <string name="google_terms">Google se terme</string>
@@ -147,6 +153,9 @@
     <string name="step_download">Laai Ubuntu af…</string>
     <string name="step_fonts">Installeer lettertipes…</string>
     <string name="step_google_add">Die installering van Google Play</string>
+    <string name="step_arm_download">Laai ARM Translator af…</string>
+    <string name="step_arm_make">Voorbereiding van ARM Translator…</string>
+    <string name="step_arm_add">Die installering van ARM Translator</string>
     <string name="step_google_download">Laai Google Play af…</string>
     <string name="step_google_make">Voorbereiding van Google Play…</string>
     <string name="step_graphics">Installeer Direct3D vir speletjies</string>

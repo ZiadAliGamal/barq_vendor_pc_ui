@@ -83,8 +83,14 @@
     <string name="google_register">I-record ang computer na ito</string>
     <string name="google_register_text">Sinasabi ba ng Play Store na hindi sertipikado ang device na ito? Saka sabihin sa Google ang numerong ito, minsan at para sa libre. Kinokopya ito ng button at binubuksan ang page ng Google. Mag-sign in doon, i-claim ang numero at i-rehistro ito. Pagkaraan ng ilang minuto, i-restart ang computer.</string>
     <string name="google_remove_text">Naka-restar ang mga serbisyo ng Play Store at Googleites sa susunod na restart. Nananatili ang mga naka-install na app, ngunit ang ilan sa mga ito ay hindi tumatakbo nang walang mga serbisyong ito.</string>
-    <string name="google_remove_title">Alisin ang Play ng Google?</string>
-    <string name="google_restart_off">Google Play ang susunod na pag-restart.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">Para sa mga laro at app na ginawa lang para sa mga ARM processor</string>
+    <string name="arm_size">Mas marami sa mga ito ang gagana, lalo na ang mga laro. Dina-download ito ng computer mo mula sa internet: humigit-kumulang 55 MB. Magre-restart ito nang isang beses sa dulo.</string>
+    <string name="arm_restart_on">Naka-install ang ARM Translator. I-restart ang computer para gamitin ito.</string>
+    <string name="arm_restart_off">Aalisin ang ARM Translator sa susunod na pag-restart.</string>
+    <string name="arm_remove_title">Alisin ang ARM Translator?</string>
+    <string name="google_remove_title">Alisin ang Google Play?</string>
+    <string name="google_restart_off">Aalisin ang Google Play sa susunod na pag-restart.</string>
     <string name="google_restart_on">Naka-install ang Google Play. I-restart ang computer para gamitin ito.</string>
     <string name="google_size">Hindi pinapayagan ng Google ang isang sistema na magdala ng mga app nito, kaya nakukuha ito ng iyong computer sa Google mismo: humigit-kumulang sa 200 MB. Minsan itong nag-restart sa dulo.</string>
     <string name="google_terms">Mga termino sa Google</string>
@@ -144,6 +150,9 @@
     <string name="step_download">I-download ang Ubuntu…</string>
     <string name="step_fonts">Nag-install ng mga font…</string>
     <string name="step_google_add">Pag-install ng Google Play…</string>
+    <string name="step_arm_download">Pag-download ng ARM Translator…</string>
+    <string name="step_arm_make">Paghahanda ng ARM Translator…</string>
+    <string name="step_arm_add">Pag-install ng ARM Translator…</string>
     <string name="step_google_download">Pag-download ng Google Play…</string>
     <string name="step_google_make">Paghahanda ng Google Play…</string>
     <string name="step_graphics">Nag-install ng Direct3D para sa mga laro…</string>

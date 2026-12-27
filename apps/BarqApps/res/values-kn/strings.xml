@@ -85,8 +85,14 @@
     <string name="google_register">ಈ ಗಣಕವನ್ನು ನೋಂದಾಯಿಸಿ</string>
     <string name="google_register_text">ಈ ಸಾಧನವು ಪ್ರಮಾಣೀಕರಿಸಲ್ಪಟ್ಟಿಲ್ಲ ಎಂದು ಪ್ಲೇ ಸ್ಟೋರ್ ಹೇಳುತ್ತದೆಯೇ? ನಂತರ ಈ ಸಂಖ್ಯೆಯನ್ನು, ಒಮ್ಮೆ ಮತ್ತು ಉಚಿತವಾಗಿ Google ಗೆ ತಿಳಿಸಿ. ಬಟನ್ ಅದನ್ನು ನಕಲಿಸಿ ಮತ್ತು Google ನ ಪುಟವನ್ನು ತೆರೆಯುತ್ತದೆ: ಅಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ, ಸಂಖ್ಯೆಯನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಅದನ್ನು ನೋಂದಾಯಿಸಿ. ಕೆಲವು ನಿಮಿಷಗಳ ನಂತರ, ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</string>
     <string name="google_remove_text">ಪ್ಲೇ ಸ್ಟೋರ್ ಮತ್ತು Google ನ ಸೇವೆಗಳು ಮುಂದಿನ ಪುನರಾರಂಭದೊಂದಿಗೆ ಹೋಗುತ್ತವೆ. ಸ್ಥಾಪಿಸಲಾದ ಅಪ್ಲಿಕೇಶನ್ಗಳು ಉಳಿಯುತ್ತವೆ, ಆದರೆ ಅವುಗಳಲ್ಲಿ ಕೆಲವು ಈ ಸೇವೆಗಳಿಲ್ಲದೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದಿಲ್ಲ.</string>
+    <string name="arm_title">ARM Translator</string>
+    <string name="arm_about">ARM ಪ್ರೊಸೆಸರ್‌ಗಳಿಗಾಗಿ ಮಾತ್ರ ತಯಾರಿಸಿದ ಗೇಮ್‌ಗಳು ಮತ್ತು ಆ್ಯಪ್‌ಗಳಿಗಾಗಿ</string>
+    <string name="arm_size">ಇದರಿಂದ ಹೆಚ್ಚಿನ ಆ್ಯಪ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ, ವಿಶೇಷವಾಗಿ ಗೇಮ್‌ಗಳು. ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಇದನ್ನು ಇಂಟರ್ನೆಟ್‌ನಿಂದ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ: ಸುಮಾರು 55 MB. ಕೊನೆಯಲ್ಲಿ ಒಮ್ಮೆ ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ.</string>
+    <string name="arm_restart_on">ARM Translator ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಅದನ್ನು ಬಳಸಲು ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</string>
+    <string name="arm_restart_off">ಮುಂದಿನ ಮರುಪ್ರಾರಂಭದಲ್ಲಿ ARM Translator ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.</string>
+    <string name="arm_remove_title">ARM Translator ಅನ್ನು ತೆಗೆದುಹಾಕುವುದೇ?</string>
     <string name="google_remove_title">Google Play ಅನ್ನು ತೆಗೆದುಹಾಕುವುದೇ?</string>
-    <string name="google_restart_off">Google Play ಮುಂದಿನ ಪುನರಾರಂಭದೊಂದಿಗೆ ಹೋಗುತ್ತದೆ.</string>
+    <string name="google_restart_off">ಮುಂದಿನ ಮರುಪ್ರಾರಂಭದಲ್ಲಿ Google Play ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ.</string>
     <string name="google_restart_on">Google Play ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಅದನ್ನು ಬಳಸಲು ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</string>
     <string name="google_size">Google ತನ್ನ ಅಪ್ಲಿಕೇಶನ್ಗಳನ್ನು ಸಾಗಿಸಲು ವ್ಯವಸ್ಥೆಯನ್ನು ಅನುಮತಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಅವುಗಳನ್ನು Google ನಿಂದ ಪಡೆಯುತ್ತದೆಃ ಸುಮಾರು 200 MB. ಇದು ಒಂದು ಬಾರಿ ಕೊನೆಯಲ್ಲಿ ಪುನರಾವರ್ತಿಸುತ್ತದೆ.</string>
     <string name="google_terms">Google ನ ನಿಯಮಗಳು</string>
@@ -147,6 +153,9 @@
     <string name="step_download">ಉಬುಂಟು ಡೌನ್ ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
     <string name="step_fonts">ಫಾಂಟ್ ಗಳನ್ನು ಅನುಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ…</string>
     <string name="step_google_add">Google Play ಅನ್ನು ಇನ್ಸ್ಟಾಲ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="step_arm_download">ARM Translator ಡೌನ್ ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="step_arm_make">ARM Translator ಅನ್ನು ಸಿದ್ಧಪಡಿಸುವುದು…</string>
+    <string name="step_arm_add">ARM Translator ಅನ್ನು ಇನ್ಸ್ಟಾಲ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
     <string name="step_google_download">Google Play ಡೌನ್ ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
     <string name="step_google_make">Google Play ಅನ್ನು ಸಿದ್ಧಪಡಿಸುವುದು…</string>
     <string name="step_graphics">ಗೇಮ್ ಗಳಿಗೆ ಡೈರೆಕ್ಟ್ 3D ಅನ್ನು ಇನ್ಸ್ಟಾಲ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>

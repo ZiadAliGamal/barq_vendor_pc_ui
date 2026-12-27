@@ -136,4 +136,6 @@
     <string name="toast_imported">تم استيراد ملف الإعدادات.</string>
     <string name="wheel_down">العجلة للأسفل</string>
     <string name="wheel_up">العجلة للأعلى</string>
+    <string name="editor_fold">إخفاء الأدوات</string>
+    <string name="editor_unfold">إظهار الأدوات</string>
 </resources>
