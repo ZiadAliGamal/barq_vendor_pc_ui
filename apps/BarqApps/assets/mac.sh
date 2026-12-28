@@ -3,8 +3,10 @@
 shares '
     lists          1   4
     libraries     56  35
-    host.tar.xz    7   2
-    macho.tar.xz 295  90
+    host.tar.xz    7   0
+    macho.tar.xz 295   0
+    host           0   2
+    macho          0  90
     folder         0  15
 '
 TOOLS=/usr/local/lib/barq PLACE=/var/lib/barq/mac
@@ -29,7 +31,8 @@ packages clean
 step mac_layer
 address() { echo "$STORE/$(echo "$1" | sed 's|/|%2F|g')"; }
 small() { /usr/lib/apt/apt-helper download-file "$1" "$2"; }
-if [ "$(cat /opt/darling/.barq)" != "$BUILD" ]; then
+is_there() { [ "$(cat /opt/darling/.barq)" = "$BUILD" ]; }
+if ! is_there; then
     mkdir -p "$FETCHED"
     # Its makers keep a build for some days only. When this one is gone the newest takes its place, with the sums that they give.
     if ! small "$(address "$BUILD-SHA256SUMS")" "$FETCHED/mac.sums"; then
@@ -38,14 +41,18 @@ if [ "$(cat /opt/darling/.barq)" != "$BUILD" ]; then
         [ -n "$BUILD" ] && small "$(address "$BUILD-SHA256SUMS")" "$FETCHED/mac.sums" || fail offline
         HOSTSUM=$(awk '/host-x86_64/ {print $1}' "$FETCHED/mac.sums") MACHOSUM=$(awk '/macho/ {print $1}' "$FETCHED/mac.sums")
     fi
-    fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz || fail offline
+fi
+if ! is_there; then
+    # All of it first: when the network goes away in between, the programs still have the one that is here.
+    fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz && fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
     # Nothing may run while its own libraries go away.
     [ -e /opt/darling/bin/darling ] && as_person barq-mac stop
+    share host
     rm -rf /opt/darling && unpack "$FETCHED/host.tar.xz" / || fail mac
-    fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
+    share macho
     unpack "$FETCHED/macho.tar.xz" / && echo "$BUILD" >/opt/darling/.barq || fail mac
-    rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 fi
+rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 
 # Parts of macOS that the layer lacks, and that browsers and programs made with Qt need among others (mended/mac/README.md).
 step mac_parts

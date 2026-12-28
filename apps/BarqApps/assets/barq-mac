@@ -27,6 +27,7 @@ import sys
 import tempfile
 import time
 from pathlib import Path
+from xml.parsers.expat import ExpatError
 
 PLACE = Path('/var/lib/barq/mac')
 LAYER = Path('/opt/darling/bin')
@@ -241,6 +242,15 @@ def read(path):
         return b''
 
 
+def program_of(app):
+    """The program in an app's folder, by the name that its description gives."""
+    try:
+        name = plistlib.loads(shell('cat "$1/Contents/Info.plist"', f'/Applications/{app}', capture_output=True).stdout).get('CFBundleExecutable')
+    except (ValueError, plistlib.InvalidFileException, ExpatError):
+        name = None
+    return f'/Applications/{app}/Contents/MacOS/{name or app.removesuffix(".app")}'
+
+
 def run(app):
     wait_for_screen()
     follow(os.environ.get('BARQ_LOOK', '').split())
@@ -248,10 +258,17 @@ def run(app):
         return 1
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
     browser = shell('ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}', capture_output=True).returncode == 0
-    result = darling('open', '-a', f'/Applications/{app}', *(['--args', '--no-first-run'] if browser else [])).returncode
+    words = ['--no-first-run'] if browser else []
+    if open_ones_of(app):
+        return darling('open', '-a', f'/Applications/{app}', *(['--args', *words] if words else [])).returncode
+    # Not with `open`: a program that it starts looks for the names of others in another place than the one where its own helpers write
+    # theirs. Browsers, and the many programs made of one, never got the picture that their helper drew, and their windows stayed empty.
+    subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program_of(app), *words], env=ENVIRONMENT, start_new_session=True,
+                     stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     if not stays_open(app):
         tell(app.removesuffix('.app'), 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
-    return result
+        return 1
+    return 0
 
 
 def main():
