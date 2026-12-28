@@ -5,5 +5,15 @@ service barq-defaults /system/bin/sh /product/bin/barq-defaults.sh
     disabled
     oneshot
 
+# How much of the memory Linux, Windows and Mac programs may take together (barq-room.sh).
+service barq-room /system/bin/sh /product/bin/barq-room.sh
+    user root
+    group root system
+    disabled
+    oneshot
+
+on boot
+    start barq-room
+
 on property:sys.boot_completed=1
     start barq-defaults

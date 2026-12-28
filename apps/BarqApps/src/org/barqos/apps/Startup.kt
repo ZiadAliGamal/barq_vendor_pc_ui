@@ -20,8 +20,11 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import org.barqos.apps.core.StartupList
 
 /** An app of the start menu: [id] is an activity, or the entry of a program for Ubuntu, Windows or Mac. */
@@ -204,6 +207,7 @@ class StartupService : Service() {
         if (job == null) job = scope.launch {
             // The desktop first.
             delay(DESKTOP_MS)
+            bringUpToDate()
             for (entry in withContext(Dispatchers.IO) { Startup.list(this@StartupService) }.filter { it.isOn }) {
                 runCatching { Startup.open(this@StartupService, entry) }.onFailure { Log.w("BarqApps", "${entry.id}: $it") }
             }
@@ -213,9 +217,23 @@ class StartupService : Service() {
         return START_NOT_STICKY
     }
 
+    /** After an update of the system: what it brought for Windows and Mac programs, before the first of them opens. */
+    private suspend fun bringUpToDate() {
+        withContext(Dispatchers.IO) { Setup.look(this@StartupService) }
+        for (part in listOf(Part.WINDOWS, Part.MAC)) {
+            if (Setup.states.value[part] != State.Old) continue
+            SetupService.start(this, part, isQuiet = true)
+            val state = Setup.states.map { it.getValue(part) }
+            withTimeoutOrNull(BEGIN_MS) { state.first { it is State.Working } } ?: continue
+            withTimeoutOrNull(UPDATE_MS) { state.first { it !is State.Working } }
+        }
+    }
+
     override fun onDestroy() = scope.cancel()
 
     private companion object {
         const val DESKTOP_MS = 4_000L
+        const val BEGIN_MS = 10_000L
+        const val UPDATE_MS = 15 * 60_000L
     }
 }

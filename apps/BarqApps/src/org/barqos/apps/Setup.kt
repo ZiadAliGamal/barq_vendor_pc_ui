@@ -64,8 +64,11 @@ object Setup {
     /** Free space that a setup must find, in megabytes: what it leaves on the disk, and room for the downloads. */
     private val SPACE = mapOf(Part.GOOGLE to 1_000L, Part.ARM to 500L, Part.UBUNTU to 2_000L, Part.WINDOWS to 5_000L, Part.MAC to 4_500L)
 
+    /** The same when it is there already and only gets what is new. */
+    private const val SPACE_FOR_NEW = 1_500L
+
     /** Counts up when windows.sh or a file it uses changes, so that a set up one gets the new ones. */
-    private const val WINDOWS_VERSION = 4
+    private const val WINDOWS_VERSION = 5
 
     /** The same for mac.sh and barq-mac. */
     private const val MAC_VERSION = 3
@@ -148,9 +151,10 @@ object Setup {
     /** Everything that [part] needs. Ends in On, Failed or, stopped by the person, Off. */
     suspend fun turnOn(context: Context, part: Part) = withContext(Dispatchers.IO) {
         stopper = Containers.Stopper()
+        val isOld = known.value[part] == State.Old
         show(part, State.Working("prepare", 0f))
         val result = runCatching {
-            if (freeMegabytes() < SPACE.getValue(part)) throw SetupFailure("space")
+            if (freeMegabytes() < (if (isOld) SPACE_FOR_NEW else SPACE.getValue(part))) throw SetupFailure("space")
             AddOn.of(part)?.let { addOn -> return@runCatching addOn.add(context, stopper) { step, done -> show(part, State.Working(step, done)) } }
             val there = container()
             val isReady = there != null && mark(Part.UBUNTU, there) in finished(context)

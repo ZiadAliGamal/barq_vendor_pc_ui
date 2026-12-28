@@ -49,8 +49,9 @@ class SetupService : Service() {
             Setup.turnOn(this@SetupService, part)
             shown.cancel()
             stopForeground(STOP_FOREGROUND_REMOVE)
-            // Stopped by the person: they know.
-            Setup.states.value.getValue(part).takeIf { it is State.On || it is State.Failed || it is State.Restart }?.let { manager.notify(RESULT, notificationOf(it, part)) }
+            // Stopped by the person: they know. And nobody asked for what the start of the computer brings up to date.
+            Setup.states.value.getValue(part).takeIf { it is State.On || it is State.Failed || it is State.Restart }
+                ?.takeIf { !intent.getBooleanExtra(EXTRA_QUIET, false) }?.let { manager.notify(RESULT, notificationOf(it, part)) }
             stopSelf()
         }
         return START_NOT_STICKY
@@ -81,13 +82,15 @@ class SetupService : Service() {
     companion object {
         private const val ACTION_RESTART = "restart"
         private const val EXTRA_PART = "part"
+        private const val EXTRA_QUIET = "quiet"
         private const val CHANNEL = "setup"
         private const val PROGRESS = 1
         private const val RESULT = 2
         private const val NOTIFY_MS = 700L
 
-        fun start(context: Context, part: Part) {
-            context.startForegroundService(Intent(context, SetupService::class.java).putExtra(EXTRA_PART, part.name))
+        /** [isQuiet]: without a word about how it ended. */
+        fun start(context: Context, part: Part, isQuiet: Boolean = false) {
+            context.startForegroundService(Intent(context, SetupService::class.java).putExtra(EXTRA_PART, part.name).putExtra(EXTRA_QUIET, isQuiet))
         }
 
         fun titleOf(part: Part) = when (part) {

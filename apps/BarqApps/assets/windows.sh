@@ -30,6 +30,8 @@ shares '
     vc2008x64.exe           5  40
     vc2005x86.exe           3  50
     vc2005x64.exe           3  50
+    net10x86.exe           56  35
+    net10x64.exe           60  35
     directx.exe           100   0
     d3dcompiler_47.dll      4   0
     d3dcompiler_47_32.dll   4   0
@@ -62,8 +64,10 @@ PIN
 # Libraries of it that this project mended (mended/README.md); `slim` puts them in their place.
 if [ -e "$TOOLS/mended.tar.xz" ]; then
     command -v xz || { packages update && packages install xz-utils; } || fail offline
-    rm -rf "$TOOLS/mended" && mkdir -p "$TOOLS/mended" && tar -C "$TOOLS/mended" -xJf "$TOOLS/mended.tar.xz" && rm -f /opt/wine-stable/.barq ||
+    rm -rf "$TOOLS/mended" && mkdir -p "$TOOLS/mended" && tar -C "$TOOLS/mended" -xJf "$TOOLS/mended.tar.xz" && touch "$TOOLS/mended/version" ||
         fail windows_folder
+    # What is new of them helps at once, also when the rest has to wait for the network.
+    [ -e /opt/wine-stable/bin/wine ] && barq-windows slim
 fi
 # Takes out what only its developers need, after every change of it.
 echo 'DPkg::Post-Invoke { "/usr/local/bin/barq-windows slim >/dev/null 2>&1 || true"; };' >/etc/apt/apt.conf.d/90barq-windows
@@ -115,6 +119,7 @@ Xvfb :97 -screen 0 1024x768x24 -nolisten tcp &
 SCREEN=$!
 trap 'kill $SCREEN' EXIT
 windows prepare || fail windows_folder
+windows menu
 
 # What programs bring along or miss, from Microsoft itself and under its license. A program that needs one of them can still
 # bring its own, so one that does not install here is no reason to stop: the settings show it and install it again.
@@ -152,6 +157,12 @@ if missing vc2005; then
     library vc2005 vc2005x86.exe "$MICROSOFT/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x86.EXE" 8648c5fc29c44b9112fe52f9a33f80e7fc42d10f3b5b42b2121542a13e44adfd
     library vc2005 vc2005x64.exe "$MICROSOFT/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x64.EXE" 4487570bd86e2e1aac29db2a1d0a91eb63361fcaac570808eb327cd4e0e2240d
 fi
+# .NET as it is made today, for programs of both kinds; the one for older programs (mono) is in the step above.
+if missing net10; then
+    NET=https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win
+    library net10 net10x86.exe "$NET-x86.exe" 4c2f5f103cabe571433fd5dea6e8bea2bb7a9128580d4f379cd1cbe5c4e7c1a6
+    library net10 net10x64.exe "$NET-x64.exe" cb64d47d25e65b95d9a33acacabc8742bf432db2cc687e0642765566fc3a3fd3
+fi
 if missing directx; then
     COMPILER=https://raw.githubusercontent.com/mozilla/fxc2/master/dll
     get directx.exe "$MICROSOFT/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe" 053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b
@@ -183,6 +194,6 @@ if [ "$DXVK" != none ] && [ "$(cat "$WINDOWS/graphics")" != "$DXVK" ]; then
     share graphics
     chown -R 1000:1000 "$LOADED/vulkan" && windows part vulkan && echo "$DXVK" | as_person tee "$WINDOWS/graphics" || fail graphics
 fi
-windows stop
+windows rest
 rm -rf /var/cache/barq/windows
 finish

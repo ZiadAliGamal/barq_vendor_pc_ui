@@ -11,7 +11,8 @@ PRODUCT_PACKAGES += BarqWallpapers
 # Settings that no overlay can reach, written once on the first start.
 PRODUCT_COPY_FILES += \
     $(BARQ_UI_DIR)/defaults/barq-defaults.rc:$(TARGET_COPY_OUT_PRODUCT)/etc/init/barq-defaults.rc \
-    $(BARQ_UI_DIR)/defaults/barq-defaults.sh:$(TARGET_COPY_OUT_PRODUCT)/bin/barq-defaults.sh
+    $(BARQ_UI_DIR)/defaults/barq-defaults.sh:$(TARGET_COPY_OUT_PRODUCT)/bin/barq-defaults.sh \
+    $(BARQ_UI_DIR)/defaults/barq-room.sh:$(TARGET_COPY_OUT_PRODUCT)/bin/barq-room.sh
 
 # Arabic in Google Sans (OFL): the font, and with patches/ the line in fonts_customization.xml that names it.
 PRODUCT_COPY_FILES += \

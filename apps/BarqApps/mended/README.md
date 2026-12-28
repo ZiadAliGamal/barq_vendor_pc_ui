@@ -1,9 +1,9 @@
 # Mended libraries for Windows programs
 
 Windows programs run with [Wine](https://www.winehq.org) 11.0, which `assets/windows.sh` installs on the person's computer from its
-makers' own packages. Small changes to twelve of its libraries make programs in Arabic and other right-to-left languages show as they do
-on Windows, keep two kinds of programs from ending at the start, let open programs follow the system into the dark, and let Google Chrome and
-other browsers install and draw:
+makers' own packages. Small changes to thirteen of its libraries make programs in Arabic and other right-to-left languages show as they do
+on Windows, keep two kinds of programs from ending at the start, let open programs follow the system into the dark, let Google Chrome and
+other browsers install and draw, and keep them and other large programs from filling the memory:
 
 | File | What was wrong |
 |---|---|
@@ -20,7 +20,11 @@ other browsers install and draw:
 | `rpcrt4/ndr_typelib.c` | Interfaces with texts among their arguments could not be called in another process |
 | `winhttp/request.c`, `session.c` | A line of a server's answer was cut after 1,460 characters, so the signature of Chrome's updates was never right; the system's proxy was not used when a program left the choice to Windows |
 | `shcore/main.c` | Every computer was said to belong to a company's domain: "Your browser is managed by your organization" |
+| `ntdll/unix/virtual.c` | Every process had a copy of its own of a large program's file, 330 MB for each of the ten processes of Chrome: most programs are linked in a way that cannot be mapped. The parts are now written once into `images/` of the Windows folder, in a way that can, and all share them |
+| `ntdll/unix/virtual.c` | The table of what may be done with each page was written also for addresses that a program only reserved: 250 to 600 MB for every tab of a browser. A new tab page of Chrome took 5.1 GB with these two, now it takes 0.75 GB |
+| `winex11.drv/init.c`, `window.c` | What one process drew for the window of another, as in all browsers, was copied there before the picture was ready, so it came one picture late and not evenly, and a few pixels too far to the left. It is drawn into that window itself now |
 | `winex11.drv/init.c`, `window.c` | What the graphics chip drew for a window of another process was not shown: white menus in browsers. Their menus have see-through corners and shadows |
+| `winex11.drv/window.c` | A maximized window could not be pulled off its place by its title bar |
 | `win32u/window.c` | A program that draws its own title bar, as browsers do for their tabs, got a second one over it |
 | `win32u/window.c` | Parts of a mirrored window kept their old picture when it changed its size |
 

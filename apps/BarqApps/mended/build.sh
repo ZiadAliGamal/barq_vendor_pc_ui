@@ -29,7 +29,7 @@ cd objects
 # Only these libraries are built; what they do not use stays out of the configuration.
 WITHOUT=(gstreamer cups sane usb pcap gphoto opencl capi oss alsa pulse wayland krb5 gnutls netapi udev sdl dbus v4l2 unwind)
 [[ -e Makefile ]] || ../source/configure --enable-archs=x86_64,i386 --disable-tests "${WITHOUT[@]/#/--without-}"
-UNIX=(dlls/win32u/win32u.so dlls/winex11.drv/winex11.so)
+UNIX=(dlls/ntdll/ntdll.so dlls/win32u/win32u.so dlls/winex11.drv/winex11.so)
 targets=("${UNIX[@]}")
 for arch in x86_64 i386; do
     for library in "${LIBRARIES[@]}"; do targets+=("dlls/$library/$arch-windows/$library.dll"); done

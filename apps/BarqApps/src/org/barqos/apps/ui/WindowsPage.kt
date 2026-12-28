@@ -196,7 +196,7 @@ private fun Drives(model: WindowsModel, drives: List<Drive>) = Group(stringResou
 }
 
 private val PARTS = mapOf(
-    "dotnet" to R.string.part_dotnet, "web" to R.string.part_web, "vc2022" to R.string.part_vc2022, "vc2013" to R.string.part_vc2013, "vc2012" to R.string.part_vc2012,
+    "dotnet" to R.string.part_dotnet, "net10" to R.string.part_net10, "web" to R.string.part_web, "vc2022" to R.string.part_vc2022, "vc2013" to R.string.part_vc2013, "vc2012" to R.string.part_vc2012,
     "vc2010" to R.string.part_vc2010, "vc2008" to R.string.part_vc2008, "vc2005" to R.string.part_vc2005, "directx" to R.string.part_directx, "vulkan" to R.string.part_vulkan,
 )
 

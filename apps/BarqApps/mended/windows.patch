@@ -293,6 +293,258 @@
   * WcsGetUsePerUserProfiles               [MSCMS.@]
   */
  BOOL WINAPI WcsGetUsePerUserProfiles( const WCHAR* name, DWORD class, BOOL* use_per_user_profile )
+--- a/dlls/ntdll/unix/virtual.c
++++ b/dlls/ntdll/unix/virtual.c
+@@ -37,6 +37,8 @@
+ #include <sys/stat.h>
+ #include <sys/mman.h>
+ #include <sys/ioctl.h>
++#include <sys/file.h>
++#include <sys/statvfs.h>
+ #ifdef HAVE_SYS_SYSINFO_H
+ # include <sys/sysinfo.h>
+ #endif
+@@ -1168,6 +1170,34 @@
+     return size;
+ }
+ 
++#ifdef _WIN64
++/***********************************************************************
++ *           fill_vprot
++ *
++ * Fill a part of the table of protection bytes. Web browsers reserve terabytes of addresses, whose bytes are all zero: writing them
++ * would take a quarter of a gigabyte for every process, while pages of the table that nobody wrote take nothing.
++ */
++static void fill_vprot( BYTE *ptr, BYTE vprot, size_t count )
++{
++#ifdef MADV_DONTNEED
++    if (!vprot && count >= 16 * host_page_size)
++    {
++        BYTE *start = (BYTE *)(((UINT_PTR)ptr + host_page_mask) & ~host_page_mask);
++        BYTE *end = (BYTE *)((UINT_PTR)(ptr + count) & ~host_page_mask);
++
++        if (!madvise( start, end - start, MADV_DONTNEED ))
++        {
++            memset( ptr, 0, start - ptr );
++            memset( end, 0, ptr + count - end );
++            return;
++        }
++    }
++#endif
++    memset( ptr, vprot, count );
++}
++#endif
++
++
+ /***********************************************************************
+  *           set_page_vprot
+  *
+@@ -1182,10 +1212,10 @@
+     while (idx >> pages_vprot_shift != end >> pages_vprot_shift)
+     {
+         size_t dir_size = pages_vprot_mask + 1 - (idx & pages_vprot_mask);
+-        memset( pages_vprot[idx >> pages_vprot_shift] + (idx & pages_vprot_mask), vprot, dir_size );
++        fill_vprot( pages_vprot[idx >> pages_vprot_shift] + (idx & pages_vprot_mask), vprot, dir_size );
+         idx += dir_size;
+     }
+-    memset( pages_vprot[idx >> pages_vprot_shift] + (idx & pages_vprot_mask), vprot, end - idx );
++    if (idx < end) fill_vprot( pages_vprot[idx >> pages_vprot_shift] + (idx & pages_vprot_mask), vprot, end - idx );
+ #else
+     memset( pages_vprot + idx, vprot, end - idx );
+ #endif
+@@ -3012,6 +3042,138 @@
+ 
+ 
+ /***********************************************************************
++ *           get_section_file_range
++ *
++ * Which part of the file a section takes its data from. The size is 0 when it takes nothing from there.
++ */
++static SIZE_T get_section_file_range( const IMAGE_SECTION_HEADER *sec, SIZE_T align_mask, SIZE_T *start )
++{
++    static const SIZE_T sector_align = 0x1ff;
++    SIZE_T size, map_size = ROUND_SIZE( 0, sec->Misc.VirtualSize ? sec->Misc.VirtualSize : sec->SizeOfRawData, align_mask );
++
++    /* file positions are rounded to sector boundaries regardless of OptionalHeader.FileAlignment */
++    *start = sec->PointerToRawData & ~sector_align;
++    size = ROUND_SIZE( sec->PointerToRawData, sec->SizeOfRawData, sector_align );
++    if (!sec->PointerToRawData) return 0;
++    return min( size, map_size );
++}
++
++
++/***********************************************************************
++ *           is_unaligned_section
++ *
++ * Whether the data of a section begins in the middle of a page of the file, so that it cannot be mapped.
++ */
++static BOOL is_unaligned_section( const IMAGE_SECTION_HEADER *sec, SIZE_T align_mask, SIZE_T *start, SIZE_T *size )
++{
++    const DWORD shared = IMAGE_SCN_MEM_SHARED | IMAGE_SCN_MEM_WRITE;
++
++    if ((sec->Characteristics & shared) == shared) return FALSE;
++    *size = get_section_file_range( sec, align_mask, start );
++    return *size && (*start & host_page_mask);
++}
++
++
++/***********************************************************************
++ *           write_aligned_image
++ */
++static BOOL write_aligned_image( int fd, int copy, const IMAGE_SECTION_HEADER *sec, int count, SIZE_T align_mask, off_t total )
++{
++    const size_t buffer_size = 1024 * 1024;
++    struct statvfs space;
++    SIZE_T start, size, done;
++    off_t pos = 0;
++    char *buffer;
++    int i;
++
++    if (fstatvfs( copy, &space ) || (UINT64)space.f_bavail * space.f_frsize < total + (UINT64)512 * 1024 * 1024) return FALSE;
++    if (ftruncate( copy, 0 ) || ftruncate( copy, total )) return FALSE;
++    if (!(buffer = malloc( buffer_size ))) return FALSE;
++    for (i = 0; i < count; i++)
++    {
++        if (!is_unaligned_section( &sec[i], align_mask, &start, &size )) continue;
++        for (done = 0; done < size;)
++        {
++            ssize_t len = pread( fd, buffer, min( size - done, buffer_size ), start + done );
++            if (!len) break;  /* the last sector may be shorter in the file */
++            if (len < 0 || pwrite( copy, buffer, len, pos + done ) != len) goto failed;
++            done += len;
++        }
++        pos += ROUND_SIZE( 0, size, host_page_mask );
++    }
++    free( buffer );
++    return !fdatasync( copy );
++
++failed:
++    free( buffer );
++    return FALSE;
++}
++
++
++/***********************************************************************
++ *           open_aligned_image
++ *
++ * Most programs are linked with sections that begin at any 512 bytes of the file, which mmap cannot do. Reading them instead gives
++ * every process a copy of its own: a third of a gigabyte for each of the dozen processes of a web browser. So the sections of large
++ * files are written once into a file where they begin at pages, and all processes map that one.
++ * Returns -1 when the sections have to be read.
++ */
++static int open_aligned_image( int fd, const struct stat *st, const IMAGE_SECTION_HEADER *sec, int count, SIZE_T align_mask )
++{
++    static const off_t min_size = 4 * 1024 * 1024;
++    char name[64], *path = NULL, *temp = NULL;
++    SIZE_T start, size;
++    struct stat info;
++    off_t total = 0;
++    int i, ret = -1, copy;
++
++    for (i = 0; i < count; i++)
++        if (is_unaligned_section( &sec[i], align_mask, &start, &size )) total += ROUND_SIZE( 0, size, host_page_mask );
++    if (total < min_size || !config_dir) return -1;
++
++    snprintf( name, sizeof(name), "%llx-%llx-%llx.%llx", (unsigned long long)st->st_ino, (unsigned long long)st->st_size,
++              (unsigned long long)st->st_mtime, (unsigned long long)st->st_mtim.tv_nsec );
++    if (asprintf( &path, "%s/images", config_dir ) == -1) return -1;
++    mkdir( path, 0700 );
++    free( path );
++    if (asprintf( &path, "%s/images/%s", config_dir, name ) == -1) return -1;
++    if (asprintf( &temp, "%s.new", path ) == -1)
++    {
++        free( path );
++        return -1;
++    }
++
++    if ((ret = open( path, O_RDONLY | O_CLOEXEC )) == -1 && errno == ENOENT &&
++        (copy = open( temp, O_RDWR | O_CREAT | O_CLOEXEC, 0600 )) != -1)
++    {
++        /* only one process writes it, the others wait here until it is there */
++        if (!flock( copy, LOCK_EX ) && (ret = open( path, O_RDONLY | O_CLOEXEC )) == -1)
++        {
++            if (write_aligned_image( fd, copy, sec, count, align_mask, total ) && !rename( temp, path ))
++                ret = open( path, O_RDONLY | O_CLOEXEC );
++            else
++                unlink( temp );
++        }
++        close( copy );
++    }
++    if (ret != -1 && (fstat( ret, &info ) || info.st_size != total))
++    {
++        close( ret );
++        unlink( path );
++        ret = -1;
++    }
++    if (ret != -1)
++    {
++        futimens( ret, NULL );  /* those that nobody uses any more can be found by their time */
++        posix_fadvise( ret, 0, total, POSIX_FADV_WILLNEED );
++    }
++    free( temp );
++    free( path );
++    return ret;
++}
++
++
++/***********************************************************************
+  *           map_image_into_view
+  *
+  * Map an executable (PE format) image into an existing view.
+@@ -3033,6 +3195,8 @@
+     char *ptr = view->base;
+     SIZE_T header_size, header_map_size, total_size = view->size;
+     SIZE_T align_mask = max( image_info->alignment - 1, page_mask );
++    int aligned_fd = -1;
++    off_t aligned_pos = 0;
+     INT_PTR delta;
+ 
+     TRACE_(module)( "mapping PE file %s at %p-%p\n", debugstr_us(nt_name), ptr, ptr + total_size );
+@@ -3093,10 +3257,13 @@
+ 
+     /* map all the sections */
+ 
++    if (!removable) aligned_fd = open_aligned_image( fd, &st, sec, nt->FileHeader.NumberOfSections, align_mask );
++
+     for (i = pos = 0; i < nt->FileHeader.NumberOfSections; i++)
+     {
+         static const SIZE_T sector_align = 0x1ff;
+         SIZE_T map_size, file_start, file_size, end;
++        NTSTATUS res;
+ 
+         if (!sec[i].Misc.VirtualSize)
+             map_size = ROUND_SIZE( 0, sec[i].SizeOfRawData, align_mask );
+@@ -3160,10 +3327,18 @@
+         end = file_start + file_size;
+         if (sec[i].PointerToRawData >= st.st_size ||
+             end > ((st.st_size + sector_align) & ~sector_align) ||
+-            end < file_start ||
+-            map_file_into_view( view, fd, sec[i].VirtualAddress, file_size, file_start,
+-                                VPROT_COMMITTED | VPROT_READ | VPROT_WRITECOPY,
+-                                removable ) != STATUS_SUCCESS)
++            end < file_start)
++            res = STATUS_INVALID_FILE_FOR_SECTION;
++        else if (aligned_fd != -1 && (file_start & host_page_mask))
++        {
++            res = map_file_into_view( view, aligned_fd, sec[i].VirtualAddress, file_size, aligned_pos,
++                                      VPROT_COMMITTED | VPROT_READ | VPROT_WRITECOPY, FALSE );
++            aligned_pos += ROUND_SIZE( 0, file_size, host_page_mask );
++        }
++        else
++            res = map_file_into_view( view, fd, sec[i].VirtualAddress, file_size, file_start,
++                                      VPROT_COMMITTED | VPROT_READ | VPROT_WRITECOPY, removable );
++        if (res != STATUS_SUCCESS)
+         {
+             ERR_(module)( "Could not map %s section %.8s, file probably truncated\n",
+                           debugstr_us(nt_name), sec[i].Name );
+@@ -3253,6 +3428,7 @@
+     status = STATUS_SUCCESS;
+ 
+ done:
++    if (aligned_fd != -1) close( aligned_fd );
+     free( sections );
+     return status;
+ }
 --- a/dlls/rpcrt4/ndr_typelib.c
 +++ b/dlls/rpcrt4/ndr_typelib.c
 @@ -178,6 +178,8 @@
@@ -479,7 +731,118 @@
      if (NtUserGetDpiForWindow( hwnd ) != NtUserGetWinMonitorDpi( hwnd, MDT_RAW_DPI )) return TRUE; /* needs DPI scaling */
      if (NtUserGetAncestor( hwnd, GA_PARENT ) != NtUserGetDesktopWindow()) return TRUE; /* child window, needs compositing */
      if (NtUserGetWindowRelative( hwnd, GW_CHILD )) return needs_client_window_clipping( hwnd ); /* window has children, needs compositing */
-@@ -484,6 +488,7 @@
+@@ -272,6 +276,7 @@
+     XWindowChanges changes;
+     Colormap colormap;
+     Window window;
++    Window parent; /* window of another process that the client window is in */
+     RECT rect;
+ 
+     HDC hdc_src;
+@@ -331,6 +336,8 @@
+                     data->rects.client.top - data->rects.visible.top );
+         release_win_data( data );
+     }
++    else if (surface->parent) /* set_foreign_parent knows better */
++        OffsetRect( &rect, changes.x - rect.left, changes.y - rect.top );
+ 
+     changes.x = rect.left;
+     changes.y = rect.top;
+@@ -351,16 +358,72 @@
+     XConfigureWindow( gdi_display, surface->window, mask, &changes );
+ }
+ 
++/**********************************************************************
++ *           get_foreign_parent
++ *
++ * Browsers and all programs made like them draw in one process, and the window belongs to another. Copying every picture from an
++ * offscreen window is not smooth: the copy is made before the picture is there, so it shows the one before. When nothing lies over the
++ * part of the window that is drawn, the client window can be in the other process' window itself.
++ */
++static Window get_foreign_parent( HWND hwnd, RECT *rect )
++{
++    HWND toplevel = NtUserGetAncestor( hwnd, GA_ROOT );
++    Window parent = 0;
++    HRGN region;
++    DWORD pid;
++    RECT box;
++    HDC hdc;
++
++    if (!toplevel || !NtUserGetWindowThread( toplevel, &pid ) || pid == GetCurrentProcessId()) return 0;
++    if (NtUserGetDpiForWindow( hwnd ) != NtUserGetWinMonitorDpi( hwnd, MDT_RAW_DPI )) return 0;
++    if (NtUserGetPresentRect( toplevel, &box, -1 /* raw dpi */ )) return 0;
++
++    if (!(hdc = NtUserGetDCEx( hwnd, 0, DCX_CACHE | DCX_USESTYLE ))) return 0;
++    if ((region = NtGdiCreateRectRgn( 0, 0, 0, 0 )))
++    {
++        if (NtGdiGetRandomRgn( hdc, region, SYSRGN ) > 0 && NtGdiGetRgnBox( region, &box ) == SIMPLEREGION)
++        {
++            parent = get_dc_drawable( hdc, rect );
++            if (box.right - box.left != rect->right - rect->left || box.bottom - box.top != rect->bottom - rect->top) parent = 0;
++        }
++        NtGdiDeleteObjectApp( region );
++    }
++    NtUserReleaseDC( hwnd, hdc );
++    return parent == root_window ? 0 : parent;
++}
++
++static void set_foreign_parent( struct x11drv_client_surface *surface, Window parent, const RECT *rect )
++{
++    if (surface->parent == parent && surface->changes.x == rect->left && surface->changes.y == rect->top) return;
++
++    TRACE( "%s in window %lx at %d,%d\n", debugstr_client_surface( &surface->client ), parent, rect->left, rect->top );
++    if (surface->parent == parent) XMoveWindow( gdi_display, surface->window, rect->left, rect->top );
++    else XReparentWindow( gdi_display, surface->window, parent, rect->left, rect->top );
++    surface->parent = parent;
++    surface->changes.x = rect->left;
++    surface->changes.y = rect->top;
++}
++
+ static void client_surface_update_offscreen( HWND hwnd, struct x11drv_client_surface *surface )
+ {
+     BOOL offscreen = needs_offscreen_rendering( hwnd );
+     struct x11drv_win_data *data;
++    Window parent = 0;
++    RECT rect;
++
++    if (offscreen && (parent = get_foreign_parent( hwnd, &rect ))) offscreen = FALSE;
++    if (!parent && surface->parent)
++    {
++        XReparentWindow( gdi_display, surface->window, get_dummy_parent(), 0, 0 );
++        surface->parent = 0;
++    }
+ 
+     TRACE( "%s offscreen %u\n", debugstr_client_surface( &surface->client ), offscreen );
+ 
+     if (InterlockedExchange( &surface->client.offscreen, offscreen ) == offscreen)
+     {
+-        if (!offscreen && (data = get_win_data( hwnd )))
++        if (parent) set_foreign_parent( surface, parent, &rect );
++        else if (!offscreen && (data = get_win_data( hwnd )))
+         {
+             attach_client_window( data, surface->window );
+             release_win_data( data );
+@@ -383,6 +446,11 @@
+             NtGdiDeleteObjectApp( surface->hdc_src );
+             surface->hdc_src = NULL;
+         }
++        if (parent)
++        {
++            set_foreign_parent( surface, parent, &rect );
++            return;
++        }
+     }
+     else
+     {
+@@ -451,6 +519,7 @@
+                     data->rects.client.top - data->rects.visible.top );
+         release_win_data( data );
+     }
++    else if (region) get_dc_drawable( hdc, &rect_dst ); /* only the DC knows where it is in the window of another process */
+ 
+     if (get_dc_drawable( surface->hdc_dst, &rect ) != window || !EqualRect( &rect, &rect_dst ))
+         set_dc_drawable( surface->hdc_dst, window, &rect_dst, IncludeInferiors );
+@@ -484,6 +553,7 @@
      Colormap colormap;
  
      if (format && !visual_from_pixel_format( format, &visual )) return None;
@@ -512,7 +875,39 @@
   *		create_client_window
   */
  Window create_client_window( HWND hwnd, RECT client_rect, const XVisualInfo *visual, Colormap colormap )
-@@ -3169,12 +3185,16 @@
+@@ -2469,6 +2485,23 @@
+ 
+ 
+ /**********************************************************************
++ *		release_foreign_client_windows
++ *
++ * Other processes may have put their client windows into this one (get_foreign_parent). They find its successor by themselves, but
++ * only when they still have a window.
++ */
++static void release_foreign_client_windows( struct x11drv_win_data *data )
++{
++    Window root, parent, *children;
++    unsigned int count, i;
++
++    if (!XQueryTree( data->display, data->whole_window, &root, &parent, &children, &count )) return;
++    for (i = 0; i < count; i++) XReparentWindow( data->display, children[i], get_dummy_parent(), 0, 0 );
++    if (children) XFree( children );
++}
++
++
++/**********************************************************************
+  *		destroy_whole_window
+  *
+  * Destroy the whole X window for a given window.
+@@ -2489,6 +2522,7 @@
+         if (!already_destroyed)
+         {
+             XSync( gdi_display, False ); /* make sure XReparentWindow requests have completed before destroying whole_window */
++            release_foreign_client_windows( data );
+             XDestroyWindow( data->display, data->whole_window );
+         }
+     }
+@@ -3169,12 +3203,16 @@
  BOOL X11DRV_WindowPosChanging( HWND hwnd, UINT swp_flags, BOOL shaped, const struct window_rects *rects )
  {
      struct x11drv_win_data *data = get_win_data( hwnd );
@@ -529,6 +924,16 @@
  
      ret = !!data->whole_window; /* use default surface if we don't have a window */
      release_win_data( data );
+@@ -3645,7 +3683,8 @@
+         goto failed;
+     }
+ 
+-    if (NtUserGetWindowLongW( hwnd, GWL_STYLE ) & WS_MAXIMIZE) goto failed;
++    /* a maximized window can be pulled off its place by its title bar */
++    if ((NtUserGetWindowLongW( hwnd, GWL_STYLE ) & WS_MAXIMIZE) && dir != _NET_WM_MOVERESIZE_MOVE) goto failed;
+ 
+     if (!is_net_supported( x11drv_atom(_NET_WM_MOVERESIZE) ))
+     {
 --- a/dlls/winex11.drv/x11drv.h
 +++ b/dlls/winex11.drv/x11drv.h
 @@ -723,6 +723,7 @@

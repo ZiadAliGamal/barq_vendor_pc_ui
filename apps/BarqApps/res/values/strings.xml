@@ -154,6 +154,7 @@
     <string name="part_vulkan_missing">Not for this graphics chip: games use OpenGL</string>
     <string name="part_dotnet">.NET</string>
     <string name="part_web">Web pages inside of programs</string>
+    <string name="part_net10" translatable="false">\u200E.NET 5–10</string>
     <string name="part_vc2022">Visual C++ 2015–2022</string>
     <string name="part_vc2013">Visual C++ 2013</string>
     <string name="part_vc2012">Visual C++ 2012</string>
