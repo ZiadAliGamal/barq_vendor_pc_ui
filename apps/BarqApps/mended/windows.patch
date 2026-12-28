@@ -1971,3 +1971,44 @@
  }
  
  static const struct IActivationFactoryVtbl data_writer_activation_factory_vtbl =
+--- a/dlls/wshom.ocx/shell.c
++++ b/dlls/wshom.ocx/shell.c
+@@ -736,11 +736,21 @@
+ 
+ static HRESULT WINAPI WshCollection_Item(IWshCollection *iface, VARIANT *index, VARIANT *value)
+ {
++    static const struct { const WCHAR *name; int csidl; } folders[] =
++    {
++        { L"AllUsersDesktop", CSIDL_COMMON_DESKTOPDIRECTORY }, { L"AllUsersPrograms", CSIDL_COMMON_PROGRAMS },
++        { L"AllUsersStartMenu", CSIDL_COMMON_STARTMENU }, { L"AllUsersStartup", CSIDL_COMMON_STARTUP },
++        { L"AppData", CSIDL_APPDATA }, { L"Desktop", CSIDL_DESKTOPDIRECTORY }, { L"Favorites", CSIDL_FAVORITES },
++        { L"Fonts", CSIDL_FONTS }, { L"MyDocuments", CSIDL_PERSONAL }, { L"NetHood", CSIDL_NETHOOD }, { L"PrintHood", CSIDL_PRINTHOOD },
++        { L"Programs", CSIDL_PROGRAMS }, { L"Recent", CSIDL_RECENT }, { L"SendTo", CSIDL_SENDTO }, { L"StartMenu", CSIDL_STARTMENU },
++        { L"Startup", CSIDL_STARTUP }, { L"Templates", CSIDL_TEMPLATES },
++    };
+     WshCollection *This = impl_from_IWshCollection(iface);
+     PIDLIST_ABSOLUTE pidl;
+     WCHAR pathW[MAX_PATH];
+     int kind = 0;
+     BSTR folder;
++    unsigned int i;
+     HRESULT hr;
+ 
+     TRACE("(%p)->(%s %p)\n", This, debugstr_variant(index), value);
+@@ -752,12 +762,10 @@
+     }
+ 
+     folder = V_BSTR(index);
+-    if (!wcsicmp(folder, L"Desktop"))
+-        kind = CSIDL_DESKTOP;
+-    else if (!wcsicmp(folder, L"AllUsersDesktop"))
+-        kind = CSIDL_COMMON_DESKTOPDIRECTORY;
+-    else if (!wcsicmp(folder, L"AllUsersPrograms"))
+-        kind = CSIDL_COMMON_PROGRAMS;
++    for (i = 0; i < ARRAY_SIZE(folders); i++)
++        if (!wcsicmp(folder, folders[i].name)) break;
++    if (i < ARRAY_SIZE(folders))
++        kind = folders[i].csidl;
+     else
+     {
+         FIXME("folder kind %s not supported\n", debugstr_w(folder));

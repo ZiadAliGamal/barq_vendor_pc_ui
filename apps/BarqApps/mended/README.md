@@ -1,7 +1,7 @@
 # Mended libraries for Windows programs
 
 Windows programs run with [Wine](https://www.winehq.org) 11.0, which `assets/windows.sh` installs on the person's computer from its
-makers' own packages. Small changes to 24 of its libraries make programs in Arabic and other right-to-left languages show as they do
+makers' own packages. Small changes to 25 of its libraries make programs in Arabic and other right-to-left languages show as they do
 on Windows, keep two kinds of programs from ending at the start, let open programs follow the system into the dark, let Google Chrome and
 other browsers install, draw and play films, and keep them and other large programs from filling the memory:
 
@@ -26,6 +26,7 @@ other browsers install, draw and play films, and keep them and other large progr
 | `winex11.drv/init.c`, `window.c` | What the graphics chip drew for a window of another process was not shown: white menus in browsers. Their menus have see-through corners and shadows |
 | `winex11.drv/window.c` | A maximized window could not be pulled off its place by its title bar |
 | `ntdll/unix/system.c`, `kernel32/powermgnt.c` | The computer did not know that a program plays a film, so the screen went off in the middle of it. `barq-awake` (`assets/barq-awake.py`) now tells the desktop, until the film stops or the program ends |
+| `wshom.ocx/shell.c` | Scripts and installers could ask for three of the 17 folders that Windows names for them, so some made no shortcut in the start menu |
 | `wintypes/storage.c`, `windows.storage/streams.c`, `bcp47langs/main.c`, `setupapi/stubs.c` | Functions that said "done" and gave nothing back; a program that believes that ends. They say now that they are not there |
 | `user32`, `kernelbase`, `kernel32`, `advapi32`, `combase`, `propsys`, `userenv`, `powrprof`, `uiautomationcore` | 40 functions that well-known programs link to were missing or only a name, and calling one ends the program. Those for touch and pens, for example, are called by all programs made with Qt when a finger touches the screen |
 | `win32u/window.c` | A program that draws its own title bar, as browsers do for their tabs, got a second one over it |

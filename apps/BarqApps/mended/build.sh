@@ -9,7 +9,7 @@ SOURCE=https://dl.winehq.org/wine/source/11.0/wine-11.0.tar.xz
 SUM=c07a6857933c1fc60dff5448d79f39c92481c1e9db5aa628db9d0358446e0701
 HERE=$(cd "$(dirname "$0")" && pwd) OUT=$(realpath -m "$1") WORK=${2:-$(mktemp -d)}
 LIBRARIES=(gdi32 comctl32 comctl32_v6 uxtheme mscms advapi32 combase rpcrt4 shcore winhttp
-    user32 kernel32 kernelbase setupapi wintypes windows.storage bcp47langs propsys userenv powrprof uiautomationcore)
+    user32 kernel32 kernelbase setupapi wintypes windows.storage bcp47langs propsys userenv powrprof uiautomationcore wshom.ocx)
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q
@@ -33,7 +33,11 @@ WITHOUT=(gstreamer cups sane usb pcap gphoto opencl capi oss alsa pulse wayland 
 UNIX=(dlls/ntdll/ntdll.so dlls/win32u/win32u.so dlls/winex11.drv/winex11.so)
 targets=("${UNIX[@]}")
 for arch in x86_64 i386; do
-    for library in "${LIBRARIES[@]}"; do targets+=("dlls/$library/$arch-windows/$library.dll"); done
+    for library in "${LIBRARIES[@]}"; do
+        file=$library
+        [[ $file == *.ocx ]] || file+=.dll
+        targets+=("dlls/$library/$arch-windows/$file")
+    done
 done
 make -j"$(nproc)" "${targets[@]}"
 
@@ -41,7 +45,7 @@ cp "${UNIX[@]}" ../made/x86_64-unix/
 for target in "${targets[@]:${#UNIX[@]}}"; do cp "$target" "../made/$(basename "$(dirname "$target")")/"; done
 cd ../made
 strip --strip-unneeded x86_64-unix/*.so
-strip --strip-debug ./*-windows/*.dll
+strip --strip-debug ./*-windows/*
 printf '%s\n' "$VERSION" >version
 tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -cf - version x86_64-unix x86_64-windows i386-windows | xz -9e >"$OUT"
 ls -la "$OUT"

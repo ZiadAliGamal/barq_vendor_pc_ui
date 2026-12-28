@@ -8,6 +8,7 @@
   barq-mac prepare          makes the folder that they see as their Mac
   barq-mac menu             brings the start menu up to date
   barq-mac stop             ends all of them
+  barq-mac rest             the same when none is open
   barq-mac speed WHAT       the test program of "Speed of the systems": measure or works
   barq-mac system KEY=VALUE...
                             what the system tells about its look (SystemLook of the App center); from the start menu a program brings
@@ -202,9 +203,9 @@ def follow(told):
         kept.write_text(repr(wanted))
 
 
-def open_ones_of(app):
-    """The numbers of an open program's processes."""
-    return [int(p.parent.name) for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(f'/Applications/{app}/'.encode())]
+def open_ones_of(app=''):
+    """The numbers of an open program's processes, or of all programs'."""
+    return [int(p.parent.name) for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(f'/Applications/{app and app + "/"}'.encode())]
 
 
 def close(app):
@@ -283,7 +284,7 @@ def main():
             print('@32 no')  # Mac programs have not had them since 2019
     elif command == 'system':
         follow(words)
-    elif command == 'stop':
+    elif command == 'stop' or command == 'rest' and not open_ones_of():
         darling('shutdown')
     elif command == 'erase':
         darling('shutdown')
@@ -291,7 +292,7 @@ def main():
             entry.unlink()
         shutil.rmtree(ICONS, ignore_errors=True)
         (PLACE.parent / 'mac.look').unlink(missing_ok=True)
-    else:
+    elif command != 'rest':
         print(__doc__)
 
 

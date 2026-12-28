@@ -39,6 +39,8 @@ if [ "$(cat /opt/darling/.barq)" != "$BUILD" ]; then
         HOSTSUM=$(awk '/host-x86_64/ {print $1}' "$FETCHED/mac.sums") MACHOSUM=$(awk '/macho/ {print $1}' "$FETCHED/mac.sums")
     fi
     fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz || fail offline
+    # Nothing may run while its own libraries go away.
+    [ -e /opt/darling/bin/darling ] && as_person barq-mac stop
     rm -rf /opt/darling && unpack "$FETCHED/host.tar.xz" / || fail mac
     fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
     unpack "$FETCHED/macho.tar.xz" / && echo "$BUILD" >/opt/darling/.barq || fail mac
@@ -56,5 +58,6 @@ fi
 step mac_folder
 share folder
 as_person barq-mac prepare && as_person barq-mac menu || fail mac
-as_person barq-mac stop
+# The next program finds what is new. One that the person opened meanwhile stays.
+as_person barq-mac rest
 finish

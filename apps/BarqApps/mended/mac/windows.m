@@ -1,4 +1,5 @@
 // What windows of programs for Mac expect from AppKit and the layer does in another way.
+#include <emmintrin.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -297,8 +298,36 @@ static void make_row(uint32_t *restrict to, const uint8_t *restrict light, const
     const int black = is_full ? 0 : 16, bright = is_full ? 8192 : 9539, blue = is_small ? (is_full ? 14516 : 16525) : (is_full ? 15201 : 17305);
     const int red = is_small ? (is_full ? 11485 : 13075) : (is_full ? 12901 : 14686);
     const int green_u = is_small ? (is_full ? 2819 : 3209) : (is_full ? 1535 : 1747), green_v = is_small ? (is_full ? 5850 : 6660) : (is_full ? 3835 : 4366);
+    size_t x = 0;
+    // Eight points at a time, with what every processor of a Mac has; [pair] is a * [first] + b * [second] for each point.
+    const __m128i none = _mm_setzero_si128(), half = _mm_set1_epi32(4096), middle = _mm_set1_epi16(128), dark = _mm_set1_epi16((short)black), full = _mm_set1_epi16(255);
+    #define FACTORS(first, second) _mm_set1_epi32((int)((uint32_t)(uint16_t)(first) | (uint32_t)(uint16_t)(second) << 16))
+    #define PAIRS(a, b, factors) _mm_madd_epi16(_mm_unpacklo_epi16(a, b), factors), _mm_madd_epi16(_mm_unpackhi_epi16(a, b), factors)
+    const __m128i for_red = FACTORS(bright, red), for_blue = FACTORS(bright, blue), for_green = FACTORS(bright, -green_u), more_green = FACTORS(-green_v, 4096);
+    const __m128i one = _mm_set1_epi16(1);
+    for (; x + 8 <= width; x += 8) {
+        __m128i y, c;
+        if (step == 1) {
+            y = _mm_unpacklo_epi8(_mm_loadl_epi64((const __m128i *)(light + x)), none);
+            c = _mm_unpacklo_epi8(_mm_loadl_epi64((const __m128i *)(color + x)), none);
+        } else {
+            y = _mm_srli_epi16(_mm_loadu_si128((const __m128i *)(light + 2 * x)), 8);
+            c = _mm_srli_epi16(_mm_loadu_si128((const __m128i *)(color + 2 * x)), 8);
+        }
+        y = _mm_sub_epi16(y, dark), c = _mm_sub_epi16(c, middle);
+        const __m128i u = _mm_shufflehi_epi16(_mm_shufflelo_epi16(c, 0xA0), 0xA0), v = _mm_shufflehi_epi16(_mm_shufflelo_epi16(c, 0xF5), 0xF5);
+        const __m128i yv0 = _mm_unpacklo_epi16(y, v), yv1 = _mm_unpackhi_epi16(y, v), yu0 = _mm_unpacklo_epi16(y, u), yu1 = _mm_unpackhi_epi16(y, u);
+        const __m128i v0 = _mm_unpacklo_epi16(v, one), v1 = _mm_unpackhi_epi16(v, one);
+        #define POINTS(low, high) _mm_packs_epi32(_mm_srai_epi32(low, 13), _mm_srai_epi32(high, 13))
+        const __m128i r = POINTS(_mm_add_epi32(_mm_madd_epi16(yv0, for_red), half), _mm_add_epi32(_mm_madd_epi16(yv1, for_red), half));
+        const __m128i b = POINTS(_mm_add_epi32(_mm_madd_epi16(yu0, for_blue), half), _mm_add_epi32(_mm_madd_epi16(yu1, for_blue), half));
+        const __m128i g = POINTS(_mm_add_epi32(_mm_madd_epi16(yu0, for_green), _mm_madd_epi16(v0, more_green)), _mm_add_epi32(_mm_madd_epi16(yu1, for_green), _mm_madd_epi16(v1, more_green)));
+        const __m128i bg = _mm_unpacklo_epi8(_mm_packus_epi16(b, b), _mm_packus_epi16(g, g)), ra = _mm_unpacklo_epi8(_mm_packus_epi16(r, r), _mm_packus_epi16(full, full));
+        _mm_storeu_si128((__m128i *)(to + x), _mm_unpacklo_epi16(bg, ra));
+        _mm_storeu_si128((__m128i *)(to + x + 4), _mm_unpackhi_epi16(bg, ra));
+    }
     light += step - 1, color += step - 1;
-    for (size_t x = 0; x < width; x++) {
+    for (; x < width; x++) {
         int y = (light[x * step] - black) * bright + 4096, u = color[(x & ~1UL) * step] - 128, v = color[(x | 1UL) * step] - 128;
         to[x] = 0xFF000000u | (uint32_t)byte_of(y + red * v) << 16 | (uint32_t)byte_of(y - green_u * u - green_v * v) << 8 | byte_of(y + blue * u);
     }

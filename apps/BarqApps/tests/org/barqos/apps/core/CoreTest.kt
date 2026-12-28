@@ -141,7 +141,10 @@ class CoreTest {
         assertEquals("/home/ana/Download/setup.exe", Names.inContainer("/storage/emulated/10/Download/setup.exe", 10, "/home/ana"))
         assertEquals("/mnt/android/تحميل/ملف.exe", Names.inContainer("/data/media/10/تحميل/ملف.exe", 10, "/mnt/android"))
         assertNull("another person's", Names.inContainer("/storage/emulated/11/a.exe", 10, "/home/ana"))
-        assertNull("a USB drive", Names.inContainer("/storage/1A2B-3C4D/a.exe", 10, "/home/ana"))
+        assertEquals("a USB drive", "/media/1A2B-3C4D/Office/setup.exe", Names.inContainer("/storage/1A2B-3C4D/Office/setup.exe", 10, "/home/ana"))
+        assertEquals("one from Windows", "/media/01D9A2B3C4D5E6F7/a.exe", Names.inContainer("/storage/01D9A2B3C4D5E6F7/a.exe", 10, "/home/ana"))
+        assertNull("the documents, which are no drive", Names.onDrive("home", "Games"))
+        assertNull("out of a drive", Names.inContainer("/storage/1A2B-3C4D/../../data/a", 10, "/home/ana"))
         assertNull("out of it again", Names.inContainer("/storage/emulated/10/../../data/system/a", 10, "/home/ana"))
         assertNull("the storage itself", Names.inContainer("/storage/emulated/10", 10, "/home/ana"))
     }

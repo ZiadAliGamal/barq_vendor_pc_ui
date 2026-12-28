@@ -32,14 +32,21 @@ shares '
     vc2005x64.exe           3  50
     net10x86.exe           56  35
     net10x64.exe           60  35
-    directx.exe           100   0
     d3dcompiler_47.dll      4   0
     d3dcompiler_47_32.dll   4   0
+    directx.exe           100   0
     directx                 0  20
     dxvk.tar.gz            19   0
     vkd3d.tar.zst           6   0
     graphics                0   5
 '
+
+# A file that its maker took away or changed is no reason to stop when things go without it: get NAME URL SHA256
+get() {
+    fetch "$2" "$3" "$1" && return
+    tail -n 12 "$LOG" | grep -qE ' (403|404|410) |Hash Sum mismatch' || fail offline
+    return 1
+}
 
 # The setup may run without a screen, and libraries want one that nobody sees.
 windows() { as_person env DISPLAY=:97 WAYLAND_DISPLAY= SAYS=1 barq-windows "$@"; }
@@ -127,10 +134,8 @@ windows menu
 step libraries
 MICROSOFT=https://download.microsoft.com/download STUDIO=https://download.visualstudio.microsoft.com/download/pr
 missing() { ! windows parts | grep -q "^$1	yes"; }
-get() { fetch "$2" "$3" "$1" || fail offline; }
 library() { # PART FILE URL SHA256
-    get "$2" "$3" "$4"
-    windows part "$1" "$2"
+    get "$2" "$3" "$4" && windows part "$1" "$2"
 }
 if missing vc2022; then
     library vc2022 vc2022x86.exe "$STUDIO/ced55bd0-7b56-4221-832d-ba87f2f40e8c/0C09F2611660441084CE0DF425C51C11E147E6447963C3690F97E0B25C55ED64/VC_redist.x86.exe" \
@@ -166,12 +171,13 @@ if missing net10; then
 fi
 if missing directx; then
     COMPILER=https://raw.githubusercontent.com/mozilla/fxc2/master/dll
-    get directx.exe "$MICROSOFT/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe" 053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b
     get d3dcompiler_47.dll "$COMPILER/d3dcompiler_47.dll" 4432bbd1a390874f3f0a503d45cc48d346abc3a8c0213c289f4b615bf0ee84f3
     get d3dcompiler_47_32.dll "$COMPILER/d3dcompiler_47_32.dll" 2ad0d4987fc4624566b190e747c9d95038443956ed816abfd1e2d389b5ec0851
-    chown 1000:1000 "$LOADED"/*
-    share directx
-    windows part directx
+    if get directx.exe "$MICROSOFT/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe" 053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b; then
+        chown 1000:1000 "$LOADED"/*
+        share directx
+        windows part directx
+    fi
 fi
 
 # Direct3D 8 to 12 on Vulkan: games run far better with it. Which version depends on what the graphics chip can do; without a chip
@@ -183,12 +189,11 @@ if [ "$CAN" -ge 104 ]; then DXVK=3.2.1 DXVK_SUM=18798917339c189a6b310f7f72a52fb8
 elif [ "$CAN" -ge 103 ]; then DXVK=2.7.1 DXVK_SUM=d85ce7c79f57ecd765aaa1b9e7007cb875e6fde9f6d331df799bce73d513ce87
 elif [ "$CAN" -ge 101 ]; then DXVK=1.10.3 DXVK_SUM=8d1a3c912761b450c879f98478ae64f6f6639e40ce6848170a0f6b8596fd53c6
 else DXVK=none; fi
-if [ "$DXVK" != none ] && [ "$(cat "$WINDOWS/graphics")" != "$DXVK" ]; then
-    fetch "https://github.com/doitsujin/dxvk/releases/download/v$DXVK/dxvk-$DXVK.tar.gz" "$DXVK_SUM" dxvk.tar.gz || fail offline
+if [ "$DXVK" != none ] && [ "$(cat "$WINDOWS/graphics")" != "$DXVK" ] &&
+    get dxvk.tar.gz "https://github.com/doitsujin/dxvk/releases/download/v$DXVK/dxvk-$DXVK.tar.gz" "$DXVK_SUM"; then
     mkdir -p "$LOADED/vulkan" && tar -C "$LOADED/vulkan" --strip-components=1 -xzf "$FETCHED/dxvk.tar.gz" || fail graphics
-    if [ "$CAN" -ge 103 ]; then
-        fetch https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v3.1/vkd3d-proton-3.1.tar.zst \
-            b85ea8219b71093a3924913dd7aae6172333dc0c069983ed510816d67f02120b vkd3d.tar.zst || fail offline
+    if [ "$CAN" -ge 103 ] && get vkd3d.tar.zst https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v3.1/vkd3d-proton-3.1.tar.zst \
+        b85ea8219b71093a3924913dd7aae6172333dc0c069983ed510816d67f02120b; then
         mkdir -p "$LOADED/vkd3d" && tar -C "$LOADED/vkd3d" --strip-components=1 --zstd -xf "$FETCHED/vkd3d.tar.zst" &&
             cp "$LOADED"/vkd3d/x64/*.dll "$LOADED/vulkan/x64/" && cp "$LOADED"/vkd3d/x86/*.dll "$LOADED/vulkan/x32/" || fail graphics
     fi

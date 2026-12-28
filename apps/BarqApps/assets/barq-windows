@@ -114,7 +114,8 @@ is_old() { [[ $ROOT/share/wine/wine.inf -nt $WINEPREFIX/.update-timestamp ]]; }
 quiet() {
     if [[ -n ${PREPARING:-} ]] || is_old; then env WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d;mshtml=d' "$@"; else "$@"; fi
 }
-until_quiet() { wineserver -w; }
+# Until everything has ended. What does not end within two minutes never will.
+until_quiet() { timeout 120 wineserver -w; }
 
 # After the setup: nothing of it stays, and nothing of the person's ends.
 rest() { if [[ -e $TURN.person ]]; then timeout 10 wineserver -w; else wineserver -k; sleep 1; fi; return 0; }
@@ -450,24 +451,35 @@ FROM_DESKTOP=${START_MENUS[0]}/Programs/Barq
 
 # The shortcut that an entry stands for: the same path in one of the start menus.
 shortcut_of() {
-    local inside=${1#"$APPLICATIONS/wine/"} folder
+    local inside=${1#"$APPLICATIONS/wine/"} folder kind
     for folder in "${START_MENUS[@]}"; do
-        [[ -e $folder/${inside%.desktop}.lnk ]] && printf %s "$folder/${inside%.desktop}.lnk" && return
+        for kind in lnk url; do
+            [[ -e $folder/${inside%.desktop}.$kind ]] && printf %s "$folder/${inside%.desktop}.$kind" && return
+        done
     done
     return 1
 }
 
-shortcuts() { find "${START_MENUS[@]}" -name '*.lnk' "$@" 2>/dev/null; }
+shortcuts() { find "${START_MENUS[@]}" \( -name '*.lnk' -o -name '*.url' \) "$@" 2>/dev/null; }
+
+# Steam, Epic and others make their games' shortcuts as addresses that they open themselves (steam://rungameid/...). Those of web pages
+# are no programs.
+is_game() { [[ $1 == *.url && -e $1 ]] && grep -aqiE '^URL=[a-z][a-z0-9.+-]+:' "$1" && ! grep -aqiE '^URL=(https?|file|mailto|ftp):' "$1"; }
+
+# The file that a shortcut starts, where that is not the program: Discord, Slack and others are opened by what keeps them up to date
+# (Update.exe --processStart Discord.exe). Their windows are the program's.
+started_by() { tr -d '\0' <"$1" | grep -aoiE -- '--processStart(AndWait)?[ ="]+[^" ]+\.exe' | head -1 | sed -E 's/.*[ ="]//'; }
 
 from_desktop() {
     local file name
-    for file in "$FROM_DESKTOP"/*.lnk; do
+    for file in "$FROM_DESKTOP"/*.{lnk,url}; do
         name=${file##*/}
         [[ -e $file && ! -e $C/users/$USER/Desktop/$name && ! -e $C/users/Public/Desktop/$name ]] && rm -f "$file"
     done
-    for file in "$C/users/$USER/Desktop"/*.lnk "$C/users/Public/Desktop"/*.lnk; do
+    for file in {"$C/users/$USER/Desktop","$C/users/Public/Desktop"}/*.{lnk,url}; do
         name=${file##*/}
-        [[ -e $file && -z $(shortcuts -name "${name//[\\\[*?]/?}" -print -quit) ]] || continue
+        [[ -e $file && $file != *.url ]] || is_game "$file" || continue
+        [[ -z $(shortcuts -name "${name//[\\\[*?]/?}" -print -quit) ]] || continue
         mkdir -p "$FROM_DESKTOP" && cp "$file" "$FROM_DESKTOP/"
     done
 }
@@ -475,33 +487,38 @@ from_desktop() {
 # Windows makes an entry whenever a program writes a shortcut. For those that got none this asks for it once more: programs that were
 # there before, and those whose installer ended too early.
 missed() {
-    local shortcut inside folder
+    local shortcut inside folder kind
     while IFS= read -r -d '' shortcut; do
         for folder in "${START_MENUS[@]}"; do inside=${shortcut#"$folder/"}; [[ $inside == "$shortcut" ]] || break; done
-        [[ -e $APPLICATIONS/wine/${inside%.lnk}.desktop || -n ${ASKED[$shortcut]:-} ]] && continue
+        [[ -e $APPLICATIONS/wine/${inside%.*}.desktop || -n ${ASKED[$shortcut]:-} ]] && continue
         ASKED[$shortcut]=1
+        kind=()
+        if [[ $shortcut == *.url ]]; then is_game "$shortcut" && kind=(-u) || continue; fi
         inside=${shortcut#"$C/"}
-        timeout 60 wine winemenubuilder "C:\\${inside//\//\\}" >/dev/null 2>&1 8>&-
+        timeout 60 wine winemenubuilder "${kind[@]}" "C:\\${inside//\//\\}" >/dev/null 2>&1 8>&-
     done < <(shortcuts -print0)
 }
 declare -A ASKED=()
 
 menu() {
-    local entry shortcut class name made keep=()
+    local entry shortcut class name made found keep=()
     mkdir -p "$APPLICATIONS"
     from_desktop
     missed
     while IFS= read -r -d '' entry; do
         shortcut=$(shortcut_of "$entry") || { rm -f "$entry"; continue; }
         class=$(value "$entry" StartupWMClass) name=$(value "$entry" Name)
+        if [[ ${class,,} == update.exe ]]; then found=$(started_by "$shortcut"); class=${found:-$class}; fi
         # Programs only: manuals, web pages and uninstallers are in the way there.
-        [[ ${class,,} =~ \.(exe|bat|cmd)$ && ! ${class,,} =~ ^(unins|uninst|setup) && ! ${name,,} =~ (uninstall|remove) ]] || continue
+        if [[ $shortcut == *.url ]]; then is_game "$shortcut" || continue; class=''
+        else [[ ${class,,} =~ \.(exe|bat|cmd)$ && ! ${class,,} =~ ^(unins|uninst|setup) && ! ${name,,} =~ (uninstall|remove) ]] || continue; fi
         # A program that somebody deleted without its uninstaller leaves its shortcut, but has no picture any more.
-        [[ -n $(value "$entry" Icon) || -n $(find "$(value "$entry" Path)" -maxdepth 1 -iname "$class" -print -quit 2>/dev/null) ]] || continue
+        [[ -n $(value "$entry" Icon) || $shortcut == *.url ||
+            -n $(find "$(value "$entry" Path)" -maxdepth 1 -iname "$class" -print -quit 2>/dev/null) ]] || continue
         made=windows-$(printf %s "$shortcut" | cksum | cut -d' ' -f1).desktop
         keep+=("$made")
         printf '%s\n' '[Desktop Entry]' 'Type=Application' "Name=$name" "Exec=barq-windows run $(quoted "$shortcut")" \
-            "Icon=$(value "$entry" Icon)" "StartupWMClass=$class" 'Categories=Windows;' >"$APPLICATIONS/.$made"
+            "Icon=$(value "$entry" Icon)" ${class:+"StartupWMClass=$class"} 'Categories=Windows;' >"$APPLICATIONS/.$made"
         if cmp -s "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; then rm -f "$APPLICATIONS/.$made"
         else mv -f "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; fi
     done < <(find "$APPLICATIONS/wine" -name '*.desktop' -print0 2>/dev/null)
@@ -524,9 +541,11 @@ follow() {
     # Parts of large programs that all their processes share (mended/README.md), of those that nobody opened for a month.
     find "$WINEPREFIX/images" -type f -mtime +30 -delete 2>/dev/null
     for _ in {1..30}; do runs && break; sleep 1; done
+    # What all programs ask for their windows and keys. Before a game that keeps every core busy, like the X server.
+    renice -n -10 -p "$(pgrep -xu "$UID" wineserver)" &>/dev/null
     while runs; do
         now=$(find "$APPLICATIONS/wine" "${START_MENUS[@]}" "$C/users/$USER/Desktop/" "$C/users/Public/Desktop/" \
-            \( -name '*.lnk' -o -name '*.desktop' \) -printf '%p %T@\n' 2>/dev/null | sort | cksum)
+            \( -name '*.lnk' -o -name '*.url' -o -name '*.desktop' \) -printf '%p %T@\n' 2>/dev/null | sort | cksum)
         # Only when nothing has changed since the last look: an installer that writes them is through by then.
         [[ $now == "$seen" || $now != "$before" ]] || { menu; seen=$now; }
         before=$now
@@ -545,6 +564,17 @@ list() {
     file=$(mktemp) && quiet wine uninstaller --list >"$file" 2>&1 </dev/null
     tr -d '\r' <"$file" | sed -nE '/\|\|\|(Wine |Microsoft Visual C\+\+ )/d; s/\|\|\|/\t/p'
     rm -f "$file"
+}
+
+# Its own uninstaller often goes on as another program after it ended. Other programs may stay open meanwhile.
+remove() {
+    start /wait uninstaller --remove "$1"
+    for _ in {1..40}; do
+        runs && quiet wine uninstaller --list 2>/dev/null </dev/null | grep -qF -- "$1|||" || break
+        sleep 1
+    done
+    menu
+    beside follow
 }
 
 # Steam, Discord and others write a line for themselves into the registry, or put a shortcut into a folder, and Windows starts them when a
@@ -601,6 +631,7 @@ programs() {
     for entry in "$APPLICATIONS"/windows-*.desktop; do
         [[ -e $entry ]] || continue
         class=$(value "$entry" StartupWMClass)
+        [[ -n $class ]] || continue
         printf '%s\t%s\t%s\n' "$class" "$(value "$entry" Name)" "$(version_of "$class")"
     done | sort -u -t$'\t' -k1,1f
 }
@@ -698,7 +729,7 @@ part() {
             # shellcheck disable=SC2086 # several words
             for file in ${2:-${files//,/ }}; do quiet timeout 600 wine "$LOADED/$file" $words; done
             # Not until everything has ended when the person has a program open.
-            if [[ -e $TURN.person ]]; then for _ in {1..60}; do has_part "$1" && break; sleep 1; done; else until_quiet; fi
+            if [[ -e $TURN.person ]]; then for _ in {1..60}; do has_part "$1" && break; sleep 1; done; else until_quiet || wineserver -k; fi
             has_part "$1" ;;
         *) return 2 ;;
     esac
@@ -752,9 +783,8 @@ case $command in
 esac
 environment
 case $command in
-    open | list | menu | follow | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
+    open | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
     run) refresh; beside follow; start /unix "$1" ;;
-    remove) start /wait uninstaller --remove "$1"; until_quiet; menu ;;
     settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
     set) set_one "$1" "$2" ;;
     version) version_for "$1" "$2" ;;

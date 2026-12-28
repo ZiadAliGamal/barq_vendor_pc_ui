@@ -10,9 +10,9 @@ import java.util.UUID
 import org.barqos.apps.core.Names
 
 /**
- * A file as the container sees it. The person's storage is the container's home, so a file in it has a path there already. One from
- * a USB drive or out of another app is copied into the storage first, through Android's storage provider: the system's own apps
- * have no storage of their own.
+ * A file as the container sees it. The person's storage is the container's home, so a file in it has a path there already, and so has
+ * one on a USB drive, where an installer finds the files beside it. One out of another app is copied into the storage first, through
+ * Android's storage provider: the system's own apps have no storage of their own.
  */
 class Files(private val context: Context) {
     private val userId = Process.myUid() / 100_000
@@ -22,20 +22,30 @@ class Files(private val context: Context) {
 
     /** Null when the file cannot be read. Blocks. */
     fun inContainer(uri: Uri, container: Container): String? =
-        pathOf(uri)?.let { Names.inContainer(it, userId, container.home) } ?: copy(uri, container.home)
+        pathOf(uri)?.let { Names.inContainer(it, userId, container.home) }?.takeIf { it.startsWith("${container.home}/") || isThere(it, container) }
+            ?: copy(uri, container.home)
 
-    /** A folder that the person chose; null when it is not in their storage, which is all that the container sees. Blocks. */
+    /** A drive may be one that the container does not get. */
+    private fun isThere(path: String, container: Container): Boolean = runCatching {
+        Containers.start(context, container.name)
+        var isThere = false
+        Containers.run(container.name, listOf("sh", "-c", "[ -r \"\$0\" ] && echo yes", path)) { if (it.trim() == "yes") isThere = true }
+        isThere
+    }.getOrDefault(false)
+
+    /** A folder that the person chose; null when it is neither in their storage nor on a drive, which is all that the container sees. Blocks. */
     fun folderInContainer(tree: Uri, container: Container): String? {
-        val id = runCatching { DocumentsContract.getTreeDocumentId(tree) }.getOrNull() ?: return null
-        if (tree.authority != STORAGE || !id.startsWith("primary:")) return null
-        return "${container.home}/${id.substringAfter(':')}".trimEnd('/')
+        val id = runCatching { DocumentsContract.getTreeDocumentId(tree) }.getOrNull()?.takeIf { tree.authority == STORAGE } ?: return null
+        val inside = id.substringAfter(':')
+        return (if (id.startsWith("primary:")) "${container.home}/$inside" else Names.onDrive(id.substringBefore(':'), inside))?.trimEnd('/')
     }
 
     private fun pathOf(uri: Uri): String? {
         if (uri.scheme != "content") return null
         if (uri.authority != STORAGE) return column(uri, "_data")
         val id = runCatching { DocumentsContract.getDocumentId(uri) }.getOrNull() ?: return null
-        return if (id.startsWith("primary:")) "/storage/emulated/$userId/${id.substringAfter(':')}" else null
+        val inside = id.substringAfter(':')
+        return if (id.startsWith("primary:")) "/storage/emulated/$userId/$inside" else "/storage/${id.substringBefore(':')}/$inside"
     }
 
     private fun column(uri: Uri, name: String): String? = runCatching {

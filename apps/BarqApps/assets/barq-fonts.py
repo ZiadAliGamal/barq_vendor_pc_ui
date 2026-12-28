@@ -6,6 +6,7 @@ Windows joins Arabic letters only with a font that has the letters and the rules
 and the rest have both. The free fonts of the same widths have Latin letters only. So each gets the Arabic and Hebrew letters of
 a Noto font that looks right beside it. Needs fontTools (its wheel on PYTHONPATH will do).
 """
+import struct
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from io import BytesIO
@@ -113,7 +114,7 @@ def names_of(file):
     try:
         fonts = TTCollection(file, lazy=True).fonts if file.suffix.lower() == '.ttc' else [TTFont(file, lazy=True)]
         names = [(font['name'].getDebugName(4) or '').removesuffix(' Regular').strip() for font in fonts]
-    except (TTLibError, OSError, KeyError, AssertionError):
+    except (TTLibError, OSError, KeyError, AssertionError, ValueError, struct.error):  # a damaged one must not stop the others
         return []
     return [n for n in names if n]
 
