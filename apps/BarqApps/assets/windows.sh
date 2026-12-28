@@ -187,9 +187,11 @@ if missing directx; then
 fi
 
 # Direct3D 8 to 12 on Vulkan: games run far better with it. Which version depends on what the graphics chip can do; without a chip
-# that has Vulkan it stays with OpenGL. Of two chips the better one counts, with its own driver.
+# that has Vulkan it stays with OpenGL. Of two chips the better one counts, with its own driver. It is asked without a screen: when one
+# is named that is not there yet, as after the start of the computer, vulkaninfo tells about no chip at all.
 step graphics
-CAN=$(vulkaninfo --summary | awk 'function take() {if (!cpu && radv && can == 103) can = 104; if (!cpu && can > best) best = can; can = cpu = radv = 0}
+CHIPS=$(env -u DISPLAY -u WAYLAND_DISPLAY vulkaninfo --summary)
+CAN=$(printf '%s\n' "$CHIPS" | awk 'function take() {if (!cpu && radv && can == 103) can = 104; if (!cpu && can > best) best = can; can = cpu = radv = 0}
     /^GPU[0-9]+:/ {take()} /apiVersion/ {split($3, part, "."); can = part[1] * 100 + part[2]} /deviceType/ && /CPU/ {cpu = 1}
     /driverName/ && /radv/ {radv = 1} END {take(); print best + 0}')
 if [ "$CAN" -ge 104 ]; then DXVK=3.2.1 DXVK_SUM=18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c
@@ -200,7 +202,9 @@ VKD3D=3.1
 [ "$CAN" -ge 103 ] || VKD3D=none
 # "graphics" names what is there; what could not be downloaded is not in it and comes the next time.
 HERE=$(cat "$WINDOWS/graphics")
-if [ "$DXVK" = none ]; then
+# The processor alone counts as one, so there always is one: without an answer it stays as it is.
+if ! printf '%s\n' "$CHIPS" | grep -q '^GPU'; then echo "vulkaninfo said nothing"
+elif [ "$DXVK" = none ]; then
     # The disk is in another computer now.
     [ -z "$HERE" ] || { windows part vulkan off && rm -f "$WINDOWS/graphics"; }
 elif [ "$HERE" != "$DXVK $VKD3D" ] &&

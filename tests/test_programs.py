@@ -66,3 +66,31 @@ def test_the_one_that_opens_after_several_were_installed():
 def test_a_loader_of_another_kind_stays_as_it_is():
     for data in (thin(INTEL), fat(ARM), fat(INTEL) + bytes(9000)):
         assert mend.look_everywhere(data) == data
+
+
+def a_program(length=200):
+    """The smallest one that has a part: what is in the file from 0 on, LENGTH bytes."""
+    part = struct.pack('<2I16s4Q4I', 0x19, 72, b'__TEXT', 0, 4096, 0, length, 7, 5, 0, 0)
+    return (struct.pack('<8I', 0xFEEDFACF, INTEL, 3, 2, 1, len(part), 0, 0) + part).ljust(length, b'\0')
+
+
+def test_a_program_that_is_cut_off_is_not_installed(tmp_path):
+    whole = a_program()
+    both = struct.pack('>2I', 0xCAFEBABE, 2) + struct.pack('>5I', INTEL, 3, 4096, 200, 12) + struct.pack('>5I', ARM, 0, 8192, 200, 12)
+    both = both.ljust(4096, b'\0') + whole.ljust(4096, b'\0') + a_program()
+    for number, (data, answer) in enumerate([(whole, True), (whole[:-1], None), (whole[:8], None), (b'', None), (b'#!/bin/sh\n', True),
+                                             (both, True), (both[:-1], None), (both[:5000], None)]):
+        assert mac.is_for_here(an_app(tmp_path, f'{number}.app', data)) is answer, number
+
+
+def test_whether_a_program_that_was_opened_is_there(monkeypatch):
+    class Started:
+        def __init__(self, *states): self.states = list(states)
+        def poll(self): return self.states.pop(0) if len(self.states) > 1 else self.states[0]
+    monkeypatch.setattr(mac.time, 'sleep', lambda _: None)
+    is_open = []
+    monkeypatch.setattr(mac, 'open_ones_of', lambda app: is_open.pop(0) if len(is_open) > 1 else is_open[0])
+    for ones, started, answer in (([[7]], Started(None), True), ([[]], Started(None), None), ([[]], Started(1), False),
+                                  ([[], [], [7], []], Started(None, None, 0), False), ([[], [7], [], [], [8]], Started(None, 0), True)):
+        is_open[:] = ones
+        assert mac.stays_open('A.app', started) is answer

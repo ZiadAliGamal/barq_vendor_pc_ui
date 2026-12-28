@@ -34,6 +34,9 @@ object Containers {
     private const val SOCKET = "pc-containerd"
     private const val MAX_DNS = 3
     private const val LINE = 1024
+    /** The other commands answer within moments. A service that hangs must not keep a page, or the start of the desktop's programs, waiting for good. */
+    private val LONG = setOf("create", "provision", "delete", "start", "stats")
+    private const val ANSWER_MS = 90_000
 
     fun list(): List<Container> = ask("list") { reply, _ ->
         val all = reply.optJSONArray("containers") ?: JSONArray()
@@ -148,7 +151,7 @@ object Containers {
         file: FileDescriptor? = null,
         onEvent: (JSONObject) -> Unit = {},
         answer: (JSONObject, ParcelFileDescriptor?) -> T,
-    ): T = Connection().use { connection ->
+    ): T = Connection(if (command in LONG) 0 else ANSWER_MS).use { connection ->
         connection.send(JSONObject(members + mapOf("id" to 1, "cmd" to command)), file)
         while (true) {
             val reply = connection.read()
@@ -163,8 +166,11 @@ object Containers {
         error("the loop returns")
     }
 
-    private class Connection : Closeable {
-        private val socket = LocalSocket().apply { connect(LocalSocketAddress(SOCKET, LocalSocketAddress.Namespace.RESERVED)) }
+    private class Connection(patience: Int) : Closeable {
+        private val socket = LocalSocket().apply {
+            connect(LocalSocketAddress(SOCKET, LocalSocketAddress.Namespace.RESERVED))
+            soTimeout = patience
+        }
         private val line = ByteArrayOutputStream()
         private val files = ArrayDeque<ParcelFileDescriptor>()
         private val one = ByteArray(1)

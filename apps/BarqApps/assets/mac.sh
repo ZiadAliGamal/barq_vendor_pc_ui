@@ -32,10 +32,12 @@ packages clean
 step mac_layer
 address() { echo "$STORE/$(echo "$1" | sed 's|/|%2F|g')"; }
 small() { BEGAN=$(stat -c %s "$LOG"); /usr/lib/apt/apt-helper download-file "$1" "$2"; }
-is_there() { [ "$(cat /opt/darling/.barq)" = "$BUILD" ]; }
-# A new one is unpacked and mended beside the one that is here, and takes its place when all of it is ready.
-NEW=/opt/.barq-new
-rm -rf /opt/.barq-old
+# Or one that did not start on this computer: then the one from before stays, until a version of Barq OS brings another.
+is_there() { [ "$(cat /opt/darling/.barq)" = "$BUILD" ] || [ "$(cat /opt/darling/.refused)" = "$BUILD" ]; }
+# A new one is unpacked and mended beside the one that is here, and takes its place when all of it is ready. The old one goes when the
+# new one has started. When the computer went off in the middle, it goes on from where it was.
+NEW=/opt/.barq-new OLD=/opt/.barq-old
+if [ -e "$OLD" ] && [ ! -e /opt/darling ]; then mv -T "$OLD" /opt/darling || fail mac; fi
 if ! is_there; then
     mkdir -p "$FETCHED"
     # Its makers keep a build for some days only. When this one is gone the newest takes its place, with the sums that they give; one that
@@ -58,20 +60,18 @@ LAYER=/opt/darling
 if ! is_there; then
     LAYER=$NEW/opt/darling
     if [ "$(cat "$LAYER/.barq")" != "$BUILD" ]; then
+        rm -rf "$NEW"
+        # Both together need three gigabytes. Without them the one that works is worth more than a new one.
+        if [ -e /opt/darling ] && [ "$(df --output=avail -k /opt | tail -1)" -lt 3300000 ]; then echo "@fail space" >&3; exit 1; fi
         fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz && fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
         share host
-        rm -rf "$NEW"
-        # Both together need two gigabytes more; without them the old one has to go first.
-        if [ -e /opt/darling ] && [ "$(df --output=avail -k /opt | tail -1)" -lt 3000000 ]; then
-            as_person barq-mac stop
-            rm -rf /opt/darling
-        fi
         mkdir -p "$NEW" && unpack "$FETCHED/host.tar.xz" "$NEW" || fail mac
         share macho
         unpack "$FETCHED/macho.tar.xz" "$NEW" && [ -e "$LAYER/bin/darling" ] || fail mac
     fi
 fi
 rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
+[ "$LAYER" != /opt/darling ] || BUILD=$(cat /opt/darling/.barq)
 
 # Parts of macOS that the layer lacks, and that browsers and programs made with Qt need among others (mended/mac/README.md).
 step mac_parts
@@ -86,14 +86,24 @@ if [ "$LAYER" != /opt/darling ]; then
     # The person has a program for Mac open: it cannot go on with another layer, and would lose what is not saved. The new one waits.
     for _ in 1 2 3 4 5; do pgrep -r R,S,D -x darlingserver || break; sleep 1; done
     if [ -e /opt/darling ] && pgrep -r R,S,D -x darlingserver; then echo "@fail later" >&3; exit 1; fi
-    if [ -e /opt/darling ]; then mv -T /opt/darling /opt/.barq-old || fail mac; fi
-    mv -T "$LAYER" /opt/darling && cp -a "$NEW/." / || fail mac
-    rm -rf "$NEW" /opt/.barq-old
+    if [ -e /opt/darling ]; then rm -rf "$OLD"; mv -T /opt/darling "$OLD" || fail mac; fi
+    # Its archives have nothing outside of this folder.
+    mv -T "$LAYER" /opt/darling || { mv -T "$OLD" /opt/darling; fail mac; }
+    rm -rf "$NEW"
 fi
 
 step mac_folder
 share folder
-as_person barq-mac prepare && as_person barq-mac menu || fail mac
+if ! as_person barq-mac prepare; then
+    [ -e "$OLD" ] || fail mac
+    echo "$BUILD does not start here: the one from before comes back"
+    as_person barq-mac stop
+    rm -rf /opt/darling
+    mv -T "$OLD" /opt/darling && as_person barq-mac prepare || fail mac
+    echo "$BUILD" >/opt/darling/.refused
+fi
+rm -rf "$OLD"
+as_person barq-mac menu || fail mac
 # The next program finds what is new. One that the person opened meanwhile stays.
 as_person barq-mac rest
 finish

@@ -16,6 +16,7 @@
 
 They run with Darling (docs/licenses.md of the main repository), with its own libraries: nothing here is from Apple's macOS.
 """
+import fcntl
 import hashlib
 import os
 import plistlib
@@ -46,6 +47,8 @@ IS_ARABIC = os.environ.get('LANG', '').startswith('ar')
 INTEL = 0x1000007
 NOT_FOR_HERE = ('هذا البرنامج غير مخصّص لهذا المعالج. نزّل نسخة Intel ‏(64 بت) منه.' if IS_ARABIC else
                 'This program is not made for this processor. Download its version for Intel with 64 bits.')
+NOT_STARTED = 'لم تبدأ بيئة برامج Mac. جرّب مرة أخرى.' if IS_ARABIC else 'What runs programs for Mac did not start. Try it again.'
+DAMAGED = 'الملف ناقص أو تالف. نزّله من جديد.' if IS_ARABIC else 'The file is incomplete or damaged. Download it again.'
 
 
 def inside(path):
@@ -61,18 +64,48 @@ def shell(script, *words, **options):
     return darling('shell', 'sh', '-c', script, 'sh', *words, **options)
 
 
+def asked(script, *words):
+    """The lines that SCRIPT prints, or None when the layer does not start. After the start of a computer with a slow disk that can take
+    longer than it waits for itself; what it has read by then is in memory the next time."""
+    for _ in range(3):
+        lines = shell(f'{script}\necho =', *words, capture_output=True, text=True).stdout.split('\n')
+        if '=' in lines:
+            return [line for line in lines[:lines.index('=')] if line]
+        if not open_ones_of():
+            darling('shutdown', stdout=subprocess.DEVNULL)
+    return None
+
+
 def tell(title, text):
     if shutil.which('notify-send'):
         subprocess.run(['notify-send', '-a', 'Mac', title, text], stderr=subprocess.DEVNULL)
 
 
+def installing(how=fcntl.LOCK_SH):
+    """Held while a program gets into its place. With LOCK_EX it is only given when none does, and None otherwise."""
+    lock = open(PLACE.parent / 'mac.lock', 'w')
+    try:
+        fcntl.flock(lock, how if how == fcntl.LOCK_SH else how | fcntl.LOCK_NB)
+    except OSError:
+        lock.close()
+        return None
+    return lock
+
+
+# What an installation left that did not come to its end, such as when the computer went off: a program from before goes back into its
+# place, the rest goes.
+MEND = ('for place in /Applications/.new.*; do [ -d "$place" ] || continue; '
+        'for old in "$place"/old/*.app; do [ ! -d "$old" ] || [ -e "/Applications/${old##*/}" ] || mv "$old" /Applications/ || continue 2; done; rm -rf "$place"; done; ')
+
+
 def installed():
     """The programs, each with a sum of its description, which another version changes. None when the layer did not start: then nobody
     knows, which is not the same as none."""
-    done = shell('cd /Applications && { for a in *.app; do [ -d "$a" ] && echo "$(cksum <"$a/Contents/Info.plist" 2>/dev/null)/$a"; done; echo =; }',
-                 capture_output=True, text=True)
-    lines = done.stdout.split('\n')
-    if '=' not in lines:
+    lock = installing(fcntl.LOCK_EX)
+    lines = asked((MEND if lock else '') + 'cd /Applications && for a in *.app; do [ -d "$a" ] && echo "$(cksum <"$a/Contents/Info.plist" 2>/dev/null)/$a"; done')
+    if lock:
+        lock.close()
+    if lines is None:
         return None
     # Without what the layer brings along for itself.
     return {app: its for its, _, app in (line.partition('/') for line in lines) if app and app != 'System Preferences.app'}
@@ -110,9 +143,10 @@ def menu():
     for old in set(MENU.glob('mac-*.desktop')) - {entry_of(a) for a in apps}:
         old.unlink()
         (ICONS / f'{old.stem}.png').unlink(missing_ok=True)
-    for app in apps:
+    for app, its in apps.items():
         entry = entry_of(app)
-        if entry.exists():
+        # Some programs bring themselves up to date: with another description they may have another name and picture.
+        if f'X-Barq-Sum={its}'.encode() in read(entry).split(b'\n'):
             continue
         icon = ICONS / f'{entry.stem}.png'
         with tempfile.TemporaryDirectory(dir=PLACE) as work:
@@ -123,7 +157,7 @@ def menu():
         # In quotes a few letters need a backslash, which itself needs one in such a file; a percent sign stands for files.
         word = re.sub(r'(["`$\\])', r'\\\1', app).replace('\\', '\\\\').replace('%', '%%')
         lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{word}"', 'Terminal=false', f'StartupWMClass={name}',
-                 'Categories=Mac;', f'X-Barq-App={app}']
+                 'Categories=Mac;', f'X-Barq-App={app}', f'X-Barq-Sum={its}']
         if picture:
             icon.write_bytes(picture)
             lines.append(f'Icon={icon}')
@@ -142,30 +176,65 @@ def runs_here(head):
     return head[:4] != b'\xce\xfa\xed\xfe'  # of 32 bits
 
 
+def is_whole(path):
+    """Whether all of a program's file is there: its own description says up to where it goes."""
+    size = path.stat().st_size
+    with open(path, 'rb') as file:
+        def ends(start):
+            file.seek(start)
+            head = file.read(32)
+            if head[:4] != b'\xcf\xfa\xed\xfe':
+                return start + 1
+            count, length = int.from_bytes(head[16:20], 'little'), int.from_bytes(head[20:24], 'little')
+            words, at, end = file.read(length), 0, start + 32 + length
+            for _ in range(count):
+                kind, step = (int.from_bytes(words[at + i:at + i + 4], 'little') for i in (0, 4))
+                if step < 8:
+                    break
+                if kind == 0x19:  # a part of 64 bits: where it is in the file, and how long
+                    end = max(end, start + sum(int.from_bytes(words[at + i:at + i + 8], 'little') for i in (40, 48)))
+                at += step
+            return end
+        head = file.read(4096)
+        if head[:4] not in (b'\xca\xfe\xba\xbe', b'\xca\xfe\xba\xbf'):
+            return ends(0) <= size
+        wide = head[3] == 0xbf
+        for i in range(min(int.from_bytes(head[4:8]), 20)):
+            one = head[8 + (32 if wide else 20) * i:]
+            start, length = (int.from_bytes(one[8:16]), int.from_bytes(one[16:24])) if wide else (int.from_bytes(one[8:12]), int.from_bytes(one[12:16]))
+            if start + length > size or int.from_bytes(one[:4]) == INTEL and ends(start) > size:
+                return False
+        return True
+
+
 def is_for_here(folder):
-    """Whether what is in an app's folder is a program, and one for this processor; None when it is no program."""
+    """Whether what is in an app's folder is a program, and one for this processor; None when it is no program, or not all of one."""
     try:
         name = plistlib.loads((folder / 'Contents/Info.plist').read_bytes()).get('CFBundleExecutable') or folder.stem
-        with open(folder / 'Contents/MacOS' / name, 'rb') as file:
-            return runs_here(file.read(4096))
+        path = folder / 'Contents/MacOS' / name
+        with open(path, 'rb') as file:
+            return runs_here(file.read(4096)) and (is_whole(path) or None)
     except (TypeError, *UNREADABLE):
         return None
 
 
 def install_app(folder):
     """The program's own folder is all of it. One that is there already stays, and stays open, until all of the new one is there, and comes
-    back when that does not get into its place."""
+    back when that does not get into its place: now, or else the next time that somebody looks (MEND)."""
     name = f'{folder.stem}.app'
+    lock = installing()  # until this returns
     done = shell('new=$(mktemp -d /Applications/.new.XXXXXX) && { cp -R "$1" "$new/new" && [ -e "$new/new/Contents/Info.plist" ] && echo "$new" || { rm -rf "$new"; exit 1; }; }',
                  inside(folder), capture_output=True, text=True)
     place = done.stdout.strip()
     if done.returncode or not place.startswith('/Applications/.new.'):
         return None
     close(name)
-    done = shell('cd /Applications && { [ ! -e "$2" ] || mv "$2" "$1/old"; } && { mv "$1/new" "$2" || { [ ! -e "$1/old" ] || mv "$1/old" "$2"; false; }; }; done=$?; '
-                 'rm -rf "$1"; exit $done', place, name, stdout=subprocess.DEVNULL)
+    done = shell('cd /Applications && { [ ! -e "$2" ] || { mkdir "$1/old" && mv "$2" "$1/old/$2"; }; } && '
+                 '{ mv "$1/new" "$2" || { [ ! -e "$1/old/$2" ] || mv "$1/old/$2" "$2"; false; }; }; done=$?; '
+                 '[ -e "$1/old/$2" ] && [ ! -e "$2" ] || rm -rf "$1"; exit $done', place, name, stdout=subprocess.DEVNULL)
     if done.returncode:
         return None
+    lock.close()
     entry_of(name).unlink(missing_ok=True)
     return name
 
@@ -200,15 +269,15 @@ def main_of(apps, name):
 def open_file(file):
     kind, name = file.suffix.lower(), file.name
     if kind == '.app':
-        if is_for_here(file) is False:
-            tell(name, NOT_FOR_HERE)
+        if not is_for_here(file):
+            tell(name, NOT_FOR_HERE if is_for_here(file) is False else DAMAGED)
             return 1
         return run(install_app(file) or '')
     if kind not in ('.dmg', '.zip', '.pkg'):
         return darling(file, stdin=subprocess.DEVNULL).returncode
     before = installed()
     if before is None:
-        tell(name, 'لم تبدأ بيئة برامج Mac. جرّب مرة أخرى.' if IS_ARABIC else 'What runs programs for Mac did not start. Try it again.')
+        tell(name, NOT_STARTED)
         return 1
     tell(name, 'جارٍ التثبيت…' if IS_ARABIC else 'Installing…')
     new, wrong, is_through = [], '', False
@@ -224,7 +293,7 @@ def open_file(file):
                 if 'space' in what[0]:
                     tell(name, 'لا توجد مساحة كافية على القرص.' if IS_ARABIC else 'There is not enough space on the disk.')
                 else:
-                    tell(name, 'الملف ناقص أو تالف. نزّله من جديد.' if IS_ARABIC else 'The file is incomplete or damaged. Download it again.')
+                    tell(name, DAMAGED)
                 return 1
             apps, packages = look_through(work)
             if any(is_for_here(app) is False for app in apps):
@@ -232,10 +301,10 @@ def open_file(file):
             new = [n for app in apps if is_for_here(app) and (n := install_app(app))]
             for package in packages if not new and not wrong else []:
                 is_through = install_package(package) or is_through
+            if apps and not new and not packages:
+                wrong = wrong or DAMAGED
     after = installed() or {}
     changed = sorted(app for app in after if before.get(app) != after[app])
-    for app in changed:
-        entry_of(app).unlink(missing_ok=True)
     menu()
     new = new or changed
     if not new and is_through:
@@ -283,8 +352,11 @@ def follow(told):
 
 
 def open_ones_of(app=''):
-    """The numbers of an open program's processes, or of all programs'."""
-    return [int(p.parent.name) for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(f'/Applications/{app and app + "/"}'.encode())]
+    """The numbers of an open program's processes, or of all programs'. Some are a script, which comes after what reads it."""
+    place = f'/Applications/{app and app + "/"}'.encode()
+    def is_its(words):
+        return words[0].startswith(place) or re.search(rb'(^|/)((ba|da|k|z)?sh|python[\d.]*|perl|ruby|osascript|java)$', words[0]) and words[1:2] and words[1].startswith(place)
+    return [int(p.parent.name) for p in Path('/proc').glob('[0-9]*/cmdline') if is_its(read(p).split(b'\0'))]
 
 
 def close(app):
@@ -303,7 +375,7 @@ def close(app):
 
 def stays_open(app, started):
     """Whether a program that was just opened still is after some seconds. STARTED is what opens it: as long as that goes on, so does the
-    start, which takes its time on a slow computer."""
+    start, which takes its time on a slow computer. None when that hangs: after two minutes there still is no program."""
     seen = gone = 0
     for _ in range(240):
         is_open = bool(open_ones_of(app))
@@ -313,7 +385,7 @@ def stays_open(app, started):
         if seen > 10 or gone > 2:
             break
         time.sleep(0.5)
-    return gone <= 2
+    return None if not seen and gone <= 2 else gone <= 2
 
 
 def read(path):
@@ -337,8 +409,15 @@ def run(app):
         return 1
     follow(os.environ.get('BARQ_LOOK', '').split())
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
-    browser = shell('ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}', capture_output=True).returncode == 0
-    words = ['--no-first-run'] if browser else []
+    looked = asked('[ -d "$1" ] || echo gone; ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}')
+    if looked is None:
+        tell(app.removesuffix('.app'), NOT_STARTED)
+        return 1
+    if 'gone' in looked and app not in (installed() or [app]):
+        tell(app.removesuffix('.app'), 'لم يعد هذا البرنامج موجودًا.' if IS_ARABIC else 'This program is not there any more.')
+        menu()
+        return 1
+    words = ['--no-first-run'] if any(line.endswith('handler') for line in looked) else []
     if open_ones_of(app):
         return darling('open', '-a', f'/Applications/{app}', *(['--args', *words] if words else [])).returncode
     # Not with `open`: a program that it starts looks for the names of others in another place than the one where its own helpers write
@@ -346,7 +425,11 @@ def run(app):
     program = program_of(app)
     started = subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program, *words], env=ENVIRONMENT, start_new_session=True,
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    if not stays_open(app, started):
+    stays = stays_open(app, started)
+    if stays is None:
+        tell(app.removesuffix('.app'), 'لم يبدأ البرنامج بعد دقيقتين. جرّب مرة أخرى.' if IS_ARABIC else 'It has not started after two minutes. Try it again.')
+        return 1
+    if not stays:
         head = shell('head -c 4096 "$1"', program, capture_output=True).stdout
         tell(app.removesuffix('.app'), NOT_FOR_HERE if not runs_here(head) else 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
         return 1
@@ -375,7 +458,7 @@ def main():
         menu()
         sys.exit(done.returncode)
     elif command == 'prepare':
-        sys.exit(shell('true').returncode)
+        sys.exit(asked('true') is None)
     elif command == 'menu':
         menu()
     elif command == 'speed':
