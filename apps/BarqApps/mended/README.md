@@ -1,9 +1,9 @@
 # Mended libraries for Windows programs
 
 Windows programs run with [Wine](https://www.winehq.org) 11.0, which `assets/windows.sh` installs on the person's computer from its
-makers' own packages. Small changes to thirteen of its libraries make programs in Arabic and other right-to-left languages show as they do
+makers' own packages. Small changes to 24 of its libraries make programs in Arabic and other right-to-left languages show as they do
 on Windows, keep two kinds of programs from ending at the start, let open programs follow the system into the dark, let Google Chrome and
-other browsers install and draw, and keep them and other large programs from filling the memory:
+other browsers install, draw and play films, and keep them and other large programs from filling the memory:
 
 | File | What was wrong |
 |---|---|
@@ -25,8 +25,15 @@ other browsers install and draw, and keep them and other large programs from fil
 | `winex11.drv/init.c`, `window.c` | What one process drew for the window of another, as in all browsers, was copied there before the picture was ready, so it came one picture late and not evenly, and a few pixels too far to the left. It is drawn into that window itself now |
 | `winex11.drv/init.c`, `window.c` | What the graphics chip drew for a window of another process was not shown: white menus in browsers. Their menus have see-through corners and shadows |
 | `winex11.drv/window.c` | A maximized window could not be pulled off its place by its title bar |
+| `ntdll/unix/system.c`, `kernel32/powermgnt.c` | The computer did not know that a program plays a film, so the screen went off in the middle of it. `barq-awake` (`assets/barq-awake.py`) now tells the desktop, until the film stops or the program ends |
+| `wintypes/storage.c`, `windows.storage/streams.c`, `bcp47langs/main.c`, `setupapi/stubs.c` | Functions that said "done" and gave nothing back; a program that believes that ends. They say now that they are not there |
+| `user32`, `kernelbase`, `kernel32`, `advapi32`, `combase`, `propsys`, `userenv`, `powrprof`, `uiautomationcore` | 40 functions that well-known programs link to were missing or only a name, and calling one ends the program. Those for touch and pens, for example, are called by all programs made with Qt when a finger touches the screen |
 | `win32u/window.c` | A program that draws its own title bar, as browsers do for their tabs, got a second one over it |
 | `win32u/window.c` | Parts of a mirrored window kept their old picture when it changed its size |
+
+The last ones were not found by trying programs but by comparing: all functions that 23 well-known programs with 1,300 files want from Windows,
+with what is there, what is only a name, and what says in its own code that it does nothing. The media keys of Windows are left out altogether
+(`windows.media.mediacontrol` in `assets/barq-windows`): only half of them is there, and every browser ended with the first film.
 
 `windows.patch` has the changes and `build.sh` makes `mended.tar.xz` out of the original source and them. `scripts/image/build.sh` of
 the main repository calls it and puts the result into the app (`assets/`), from where `barq-windows slim` lays it over the installed

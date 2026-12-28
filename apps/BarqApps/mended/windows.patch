@@ -1,3 +1,39 @@
+--- a/dlls/advapi32/advapi32.spec
++++ b/dlls/advapi32/advapi32.spec
+@@ -25,7 +25,7 @@
+ @ stdcall -import AddAuditAccessAce(ptr long long ptr long long)
+ @ stdcall -import AddAuditAccessAceEx(ptr long long long ptr long long)
+ @ stdcall -import AddAuditAccessObjectAce(ptr long long long ptr ptr ptr long long)
+-# @ stub AddConditionalAce
++@ stdcall AddConditionalAce(ptr long long long long ptr wstr ptr)
+ @ stdcall -import AddMandatoryAce(ptr long long long ptr)
+ # @ stub AddUsersToEncryptedFile
+ # @ stub AddUsersToEncryptedFileEx
+@@ -662,7 +662,7 @@
+ @ stdcall -import RegOpenKeyExA(long str long long ptr)
+ @ stdcall -import RegOpenKeyExW(long wstr long long ptr)
+ # @ stub RegOpenKeyTransactedA
+-# @ stub RegOpenKeyTransactedW
++@ stdcall RegOpenKeyTransactedW(long wstr long long ptr long ptr)
+ @ stdcall RegOpenKeyW(long wstr ptr)
+ @ stdcall -import RegOpenUserClassesRoot(ptr long long ptr)
+ @ stdcall RegOverridePredefKey(long long)
+--- a/dlls/advapi32/registry.c
++++ b/dlls/advapi32/registry.c
+@@ -687,3 +687,13 @@
+     FIXME("%p: stub\n", base);
+     return ERROR_SUCCESS;
+ }
++
++/******************************************************************************
++ * RegOpenKeyTransactedW   [ADVAPI32.@]
++ */
++LSTATUS WINAPI RegOpenKeyTransactedW( HKEY hkey, const WCHAR *name, DWORD options, REGSAM access, HKEY *retkey, HANDLE transaction, void *reserved )
++{
++    FIXME( "(%p,%s,%#lx,%#lx,%p,%p,%p): stub\n", hkey, debugstr_w(name), options, access, retkey, transaction, reserved );
++    if (retkey) *retkey = NULL;
++    return ERROR_CALL_NOT_IMPLEMENTED;
++}
 --- a/dlls/advapi32/security.c
 +++ b/dlls/advapi32/security.c
 @@ -3081,8 +3081,26 @@
@@ -27,6 +63,139 @@
          break;
  
      default:
+@@ -3212,3 +3230,13 @@
+           access_list, audit_count, audit_list, descriptor);
+     return ERROR_CALL_NOT_IMPLEMENTED;
+ }
++
++/******************************************************************************
++ * AddConditionalAce [ADVAPI32.@]
++ */
++BOOL WINAPI AddConditionalAce( ACL *acl, DWORD revision, DWORD flags, UCHAR type, DWORD mask, SID *sid, WCHAR *condition, DWORD *len )
++{
++    FIXME( "%p, %lu, %#lx, %u, %#lx, %s, %s, %p: stub\n", acl, revision, flags, type, mask, debugstr_sid(sid), debugstr_w(condition), len );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
+--- a/dlls/bcp47langs/main.c
++++ b/dlls/bcp47langs/main.c
+@@ -60,5 +60,6 @@
+ HRESULT WINAPI GetUserLanguages(WCHAR delim, HSTRING *langs)
+ {
+     FIXME("%lc, %p\n", delim, langs);
+-    return S_OK;
++    *langs = NULL;
++    return E_NOTIMPL;
+ }
+--- a/dlls/combase/combase.spec
++++ b/dlls/combase/combase.spec
+@@ -279,7 +279,7 @@
+ @ stub InternalStubInvoke
+ @ stdcall InternalTlsAllocData(ptr)
+ @ stub InternalUnmarshalObjRef
+-@ stub IsErrorPropagationEnabled
++@ stdcall IsErrorPropagationEnabled()
+ @ stub NdrExtStubInitialize
+ @ stub NdrOleDllGetClassObject
+ @ stub NdrpFindInterface
+@@ -288,8 +288,8 @@
+ @ stdcall PropVariantCopy(ptr ptr)
+ @ stub ReleaseFuncDescs
+ @ stdcall RoActivateInstance(ptr ptr)
+-@ stub RoCaptureErrorContext
+-@ stub RoClearError
++@ stdcall RoCaptureErrorContext(long)
++@ stdcall RoClearError()
+ @ stub RoFailFastWithErrorContext
+ @ stub RoFreeParameterizedTypeExtra
+ @ stub RoGetActivatableClassRegistration
+@@ -297,7 +297,7 @@
+ @ stdcall RoGetAgileReference(long ptr ptr ptr)
+ @ stdcall RoGetApartmentIdentifier(ptr)
+ @ stdcall RoGetErrorReportingFlags(ptr)
+-@ stub RoGetMatchingRestrictedErrorInfo
++@ stdcall RoGetMatchingRestrictedErrorInfo(long ptr)
+ @ stdcall RoGetParameterizedTypeInstanceIID(long ptr ptr ptr ptr)
+ @ stdcall RoGetServerActivatableClasses(ptr ptr ptr)
+ @ stdcall RoInitialize(long)
+@@ -310,15 +310,15 @@
+ @ stdcall RoRegisterActivationFactories(ptr ptr long ptr)
+ @ stdcall RoRegisterForApartmentShutdown(ptr ptr ptr)
+ @ stub RoReportCapabilityCheckFailure
+-@ stub RoReportFailedDelegate
++@ stdcall RoReportFailedDelegate(ptr ptr)
+ @ stdcall RoReportUnhandledError(ptr)
+ @ stub RoResolveRestrictedErrorInfoReference
+-@ stub RoRevokeActivationFactories
++@ stdcall RoRevokeActivationFactories(ptr)
+ @ stdcall RoSetErrorReportingFlags(long)
+-@ stub RoTransformError
+-@ stub RoTransformErrorW
++@ stdcall RoTransformError(long long ptr)
++@ stdcall RoTransformErrorW(long long long wstr)
+ @ stdcall RoUninitialize()
+-@ stub RoUnregisterForApartmentShutdown
++@ stdcall RoUnregisterForApartmentShutdown(ptr)
+ @ stub SetCleanupFlag
+ @ stdcall SetErrorInfo(long ptr)
+ @ stdcall SetRestrictedErrorInfo(ptr)
+--- a/dlls/combase/roapi.c
++++ b/dlls/combase/roapi.c
+@@ -588,3 +588,54 @@
+ 
+     return REGDB_E_CLASSNOTREG;
+ }
++
++/* Programs made with C++/WinRT or C++/CX tell about each error with these. Nobody listens here, and that is no reason to end them. */
++BOOL WINAPI IsErrorPropagationEnabled(void)
++{
++    return FALSE;
++}
++
++void WINAPI RoClearError(void)
++{
++}
++
++HRESULT WINAPI RoCaptureErrorContext(HRESULT error)
++{
++    return S_OK;
++}
++
++BOOL WINAPI RoTransformError(HRESULT old_error, HRESULT new_error, HSTRING message)
++{
++    TRACE("%#lx, %#lx, %s\n", old_error, new_error, debugstr_hstring(message));
++    return FALSE;
++}
++
++BOOL WINAPI RoTransformErrorW(HRESULT old_error, HRESULT new_error, UINT max_len, const WCHAR *message)
++{
++    TRACE("%#lx, %#lx, %u, %p\n", old_error, new_error, max_len, message);
++    return FALSE;
++}
++
++HRESULT WINAPI RoReportFailedDelegate(IUnknown *delegate, IRestrictedErrorInfo *info)
++{
++    FIXME("%p, %p\n", delegate, info);
++    return S_OK;
++}
++
++HRESULT WINAPI RoGetMatchingRestrictedErrorInfo(HRESULT error, IRestrictedErrorInfo **info)
++{
++    TRACE("%#lx, %p\n", error, info);
++    *info = NULL;
++    return E_FAIL;
++}
++
++void WINAPI RoRevokeActivationFactories(RO_REGISTRATION_COOKIE cookie)
++{
++    FIXME("(%p): stub\n", cookie);
++}
++
++HRESULT WINAPI RoUnregisterForApartmentShutdown(APARTMENT_SHUTDOWN_REGISTRATION_COOKIE cookie)
++{
++    FIXME("(%p): stub\n", cookie);
++    return S_OK;
++}
 --- a/dlls/combase/rpc.c
 +++ b/dlls/combase/rpc.c
 @@ -424,7 +424,7 @@
@@ -261,6 +430,379 @@
  
          if (BIDI_Reorder( hdc, str, count, GCP_REORDER, bidi_flags, NULL, 0, NULL,
                        &glyphs, &glyphs_count, NULL ))
+--- a/dlls/kernel32/kernel32.spec
++++ b/dlls/kernel32/kernel32.spec
+@@ -225,6 +225,7 @@
+ @ stdcall -import ClearCommError(long ptr ptr)
+ @ stdcall CloseConsoleHandle(long)
+ @ stdcall -import CloseHandle(long)
++@ stdcall ClosePackageInfo(ptr) kernelbase.ClosePackageInfo
+ # @ stub ClosePrivateNamespace
+ @ stdcall CloseProfileUserMapping()
+ @ stdcall -import ClosePseudoConsole(ptr)
+@@ -514,6 +515,7 @@
+ @ stdcall -import FindNextVolumeW(long ptr long)
+ @ stdcall -import FindNLSString(long long wstr long wstr long ptr)
+ @ stdcall -import FindNLSStringEx(wstr long wstr long wstr long ptr ptr ptr long)
++@ stdcall FindPackagesByPackageFamily(wstr long ptr ptr ptr ptr ptr) kernelbase.FindPackagesByPackageFamily
+ @ stdcall FindResourceA(long str str)
+ @ stdcall FindResourceExA(long str str long)
+ @ stdcall -import FindResourceExW(long wstr wstr long)
+@@ -782,6 +784,7 @@
+ @ stdcall -import GetUserPreferredUILanguages(long ptr ptr ptr)
+ @ stdcall GetPackageFamilyName(long ptr ptr) kernelbase.GetPackageFamilyName
+ @ stdcall GetPackageFullName(long ptr ptr) kernelbase.GetPackageFullName
++@ stdcall GetPackageInfo(ptr long ptr ptr ptr) kernelbase.GetPackageInfo
+ @ stdcall GetPackagesByPackageFamily(wstr ptr ptr ptr ptr) kernelbase.GetPackagesByPackageFamily
+ @ stdcall GetPackagePathByFullName(wstr ptr wstr) kernelbase.GetPackagePathByFullName
+ @ stdcall -import GetPhysicallyInstalledSystemMemory(ptr)
+@@ -1156,6 +1159,7 @@
+ @ stdcall OpenJobObjectW(long long wstr)
+ @ stdcall OpenMutexA(long long str)
+ @ stdcall -import OpenMutexW(long long wstr)
++@ stdcall OpenPackageInfoByFullName(wstr long ptr) kernelbase.OpenPackageInfoByFullName
+ # @ stub OpenPrivateNamespaceA
+ # @ stub OpenPrivateNamespaceW
+ @ stdcall -import OpenProcess(long long long)
+@@ -1170,6 +1174,7 @@
+ @ stdcall -import OpenWaitableTimerW(long long wstr)
+ @ stdcall OutputDebugStringA(str)
+ @ stdcall -import OutputDebugStringW(wstr)
++@ stdcall PackageFamilyNameFromFullName(wstr ptr ptr) kernelbase.PackageFamilyNameFromFullName
+ @ stdcall -import PeekConsoleInputA(ptr ptr long ptr)
+ @ stdcall -import PeekConsoleInputW(ptr ptr long ptr)
+ @ stdcall -import PeekNamedPipe(long ptr long ptr ptr ptr)
+@@ -1189,6 +1194,12 @@
+ @ stdcall Process32Next (ptr ptr)
+ @ stdcall Process32NextW (ptr ptr)
+ @ stdcall -import ProcessIdToSessionId(long ptr)
++@ stdcall PssCaptureSnapshot(long long long ptr) kernelbase.PssCaptureSnapshot
++@ stdcall PssFreeSnapshot(long long) kernelbase.PssFreeSnapshot
++@ stdcall PssQuerySnapshot(long long ptr long) kernelbase.PssQuerySnapshot
++@ stdcall PssWalkMarkerCreate(ptr ptr) kernelbase.PssWalkMarkerCreate
++@ stdcall PssWalkMarkerFree(long) kernelbase.PssWalkMarkerFree
++@ stdcall PssWalkSnapshot(long long long ptr long) kernelbase.PssWalkSnapshot
+ @ stdcall -import PulseEvent(long)
+ @ stdcall -import PurgeComm(long long)
+ @ stdcall -i386 -private -norelay QT_Thunk() krnl386.exe16.QT_Thunk
+@@ -1508,7 +1519,9 @@
+ @ stdcall SetThreadpoolThreadMaximum(ptr long) NTDLL.TpSetPoolMaxThreads
+ @ stdcall SetThreadpoolThreadMinimum(ptr long) NTDLL.TpSetPoolMinThreads
+ @ stdcall SetThreadpoolTimer(ptr ptr long long) NTDLL.TpSetTimer
++@ stdcall SetThreadpoolTimerEx(ptr ptr long long) kernelbase.SetThreadpoolTimerEx
+ @ stdcall SetThreadpoolWait(ptr long ptr) NTDLL.TpSetWait
++@ stdcall SetThreadpoolWaitEx(ptr long ptr ptr) kernelbase.SetThreadpoolWaitEx
+ @ stdcall -import SetTimeZoneInformation(ptr)
+ @ stub SetTimerQueueTimer
+ @ stdcall -arch=win64 SetUmsThreadInformation(ptr long ptr long)
+--- a/dlls/kernel32/powermgnt.c
++++ b/dlls/kernel32/powermgnt.c
+@@ -139,6 +139,18 @@
+     return old;
+ }
+ 
++/* What all requests of the program want together; ntdll tells it apart from the wishes of single threads by a bit that Windows has not. */
++#define ES_ALL_THREADS ((EXECUTION_STATE)0x00100000)
++
++static LONG display_requests;
++
++static void keep_display_on(BOOL on)
++{
++    EXECUTION_STATE old;
++
++    NtSetThreadExecutionState(ES_CONTINUOUS | ES_ALL_THREADS | (on ? ES_DISPLAY_REQUIRED : 0), &old);
++}
++
+ /***********************************************************************
+  *           PowerCreateRequest      (KERNEL32.@)
+  */
+@@ -154,8 +166,10 @@
+  */
+ BOOL WINAPI PowerSetRequest(HANDLE request, POWER_REQUEST_TYPE type)
+ {
+-    FIXME("(%p, %u): stub\n", request, type);
++    TRACE("(%p, %u)\n", request, type);
+ 
++    if (type == PowerRequestDisplayRequired && InterlockedIncrement(&display_requests) == 1)
++        keep_display_on(TRUE);
+     return TRUE;
+ }
+ 
+@@ -164,7 +178,10 @@
+  */
+ BOOL WINAPI PowerClearRequest(HANDLE request, POWER_REQUEST_TYPE type)
+ {
+-    FIXME("(%p, %u): stub\n", request, type);
++    TRACE("(%p, %u)\n", request, type);
++
++    if (type == PowerRequestDisplayRequired && !InterlockedDecrement(&display_requests))
++        keep_display_on(FALSE);
+ 
+     return TRUE;
+ }
+--- a/dlls/kernelbase/kernelbase.spec
++++ b/dlls/kernelbase/kernelbase.spec
+@@ -138,7 +138,7 @@
+ @ stdcall ClearCommError(long ptr ptr)
+ # @ stub CloseGlobalizationUserSettingsKey
+ @ stdcall CloseHandle(long)
+-# @ stub ClosePackageInfo
++@ stdcall ClosePackageInfo(ptr)
+ # @ stub ClosePrivateNamespace
+ @ stdcall ClosePseudoConsole(ptr)
+ # @ stub CloseState
+@@ -380,7 +380,7 @@
+ @ stdcall FindNextFileW(long ptr)
+ @ stdcall FindNextStreamW(long ptr)
+ @ stdcall FindNextVolumeW(long ptr long)
+-# @ stub FindPackagesByPackageFamily
++@ stdcall FindPackagesByPackageFamily(wstr long ptr ptr ptr ptr ptr)
+ @ stdcall FindResourceExW(long wstr wstr long)
+ @ stdcall FindResourceW(long wstr wstr)
+ @ stdcall FindStringOrdinal(long wstr long wstr long long)
+@@ -633,7 +633,7 @@
+ @ stdcall GetPackageFullName(long ptr ptr)
+ # @ stub GetPackageFullNameFromToken
+ # @ stub GetPackageId
+-# @ stub GetPackageInfo
++@ stdcall GetPackageInfo(ptr long ptr ptr ptr)
+ # @ stub GetPackageInstallTime
+ # @ stub GetPackageOSMaxVersionTested
+ # @ stub GetPackagePath
+@@ -1030,7 +1030,7 @@
+ @ stdcall OpenFileMappingW(long long wstr)
+ # @ stub OpenGlobalizationUserSettingsKey
+ @ stdcall OpenMutexW(long long wstr)
+-# @ stub OpenPackageInfoByFullName
++@ stdcall OpenPackageInfoByFullName(wstr long ptr)
+ # @ stub OpenPackageInfoByFullNameForUser
+ # @ stub OpenPrivateNamespaceW
+ @ stdcall OpenProcess(long long long)
+@@ -1048,7 +1048,7 @@
+ @ stdcall OutputDebugStringA(str)
+ @ stdcall OutputDebugStringW(wstr)
+ # @ stub OverrideRoamingDataModificationTimesInRange
+-# @ stub PackageFamilyNameFromFullName
++@ stdcall PackageFamilyNameFromFullName(wstr ptr ptr)
+ # @ stub PackageFamilyNameFromId
+ # @ stub PackageFamilyNameFromProductId
+ # @ stub PackageFullNameFromId
+@@ -1220,16 +1220,16 @@
+ # @ stub PsmIsChildKey
+ # @ stub PsmIsDynamicKey
+ # @ stub PsmIsValidKey
+-# @ stub PssCaptureSnapshot
++@ stdcall PssCaptureSnapshot(long long long ptr)
+ # @ stub PssDuplicateSnapshot
+-# @ stub PssFreeSnapshot
+-# @ stub PssQuerySnapshot
+-# @ stub PssWalkMarkerCreate
+-# @ stub PssWalkMarkerFree
++@ stdcall PssFreeSnapshot(long long)
++@ stdcall PssQuerySnapshot(long long ptr long)
++@ stdcall PssWalkMarkerCreate(ptr ptr)
++@ stdcall PssWalkMarkerFree(long)
+ # @ stub PssWalkMarkerGetPosition
+ # @ stub PssWalkMarkerSeekToBeginning
+ # @ stub PssWalkMarkerSetPosition
+-# @ stub PssWalkSnapshot
++@ stdcall PssWalkSnapshot(long long long ptr long)
+ # @ stub PublishStateChangeNotification
+ @ stdcall PulseEvent(long)
+ @ stdcall PurgeComm(long long)
+@@ -1546,9 +1546,9 @@
+ @ stdcall SetThreadpoolThreadMaximum(ptr long) ntdll.TpSetPoolMaxThreads
+ @ stdcall SetThreadpoolThreadMinimum(ptr long) ntdll.TpSetPoolMinThreads
+ @ stdcall SetThreadpoolTimer(ptr ptr long long) ntdll.TpSetTimer
+-# @ stub SetThreadpoolTimerEx
++@ stdcall SetThreadpoolTimerEx(ptr ptr long long)
+ @ stdcall SetThreadpoolWait(ptr long ptr) ntdll.TpSetWait
+-# @ stub SetThreadpoolWaitEx
++@ stdcall SetThreadpoolWaitEx(ptr long ptr ptr)
+ @ stdcall SetTimeZoneInformation(ptr)
+ @ stdcall SetTokenInformation(long long ptr long)
+ @ stdcall SetUnhandledExceptionFilter(ptr)
+--- a/dlls/kernelbase/process.c
++++ b/dlls/kernelbase/process.c
+@@ -1874,3 +1874,63 @@
+ {
+     return set_ntstatus( NtCompareObjects( first, second ));
+ }
++
++
++/***********************************************************************
++ *           PssCaptureSnapshot   (kernelbase.@)
++ */
++DWORD WINAPI PssCaptureSnapshot( HANDLE process, DWORD flags, DWORD context_flags, HANDLE *snapshot )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
++
++
++/***********************************************************************
++ *           PssFreeSnapshot   (kernelbase.@)
++ */
++DWORD WINAPI PssFreeSnapshot( HANDLE process, HANDLE snapshot )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
++
++
++/***********************************************************************
++ *           PssQuerySnapshot   (kernelbase.@)
++ */
++DWORD WINAPI PssQuerySnapshot( HANDLE snapshot, DWORD class, void *buffer, DWORD len )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
++
++
++/***********************************************************************
++ *           PssWalkMarkerCreate   (kernelbase.@)
++ */
++DWORD WINAPI PssWalkMarkerCreate( const void *allocator, HANDLE *marker )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
++
++
++/***********************************************************************
++ *           PssWalkMarkerFree   (kernelbase.@)
++ */
++DWORD WINAPI PssWalkMarkerFree( HANDLE marker )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
++
++
++/***********************************************************************
++ *           PssWalkSnapshot   (kernelbase.@)
++ */
++DWORD WINAPI PssWalkSnapshot( HANDLE snapshot, DWORD class, HANDLE marker, void *buffer, DWORD len )
++{
++    FIXME( "stub\n" );
++    return ERROR_NOT_SUPPORTED;
++}
+--- a/dlls/kernelbase/sync.c
++++ b/dlls/kernelbase/sync.c
+@@ -1882,3 +1882,27 @@
+ 
+     return RtlBarrier( barrier, flags & SYNCHRONIZATION_BARRIER_FLAGS_NO_DELETE ? 0 : 0x10000 );
+ }
++
++
++/***********************************************************************
++ *           SetThreadpoolTimerEx   (kernelbase.@)
++ */
++BOOL WINAPI DECLSPEC_HOTPATCH SetThreadpoolTimerEx( TP_TIMER *timer, FILETIME *due, DWORD period, DWORD window )
++{
++    BOOL was_set = TpIsTimerSet( timer );
++
++    TpSetTimer( timer, (LARGE_INTEGER *)due, period, window );
++    return was_set;
++}
++
++
++/***********************************************************************
++ *           SetThreadpoolWaitEx   (kernelbase.@)
++ *
++ * The answer is whether a wait was taken back that had not come to its end: nobody knows here, and then programs wait for the callbacks.
++ */
++BOOL WINAPI DECLSPEC_HOTPATCH SetThreadpoolWaitEx( TP_WAIT *wait, HANDLE handle, FILETIME *timeout, void *reserved )
++{
++    TpSetWait( wait, handle, (LARGE_INTEGER *)timeout );
++    return FALSE;
++}
+--- a/dlls/kernelbase/version.c
++++ b/dlls/kernelbase/version.c
+@@ -1615,6 +1615,82 @@
+ 
+ 
+ /***********************************************************************
++ *         PackageFamilyNameFromFullName   (kernelbase.@)
++ *
++ * NAME_VERSION_ARCHITECTURE_RESOURCE_PUBLISHER becomes NAME_PUBLISHER.
++ */
++LONG WINAPI /* DECLSPEC_HOTPATCH */ PackageFamilyNameFromFullName( const WCHAR *full_name, UINT32 *length, WCHAR *family_name )
++{
++    const WCHAR *name_end, *publisher;
++    UINT32 needed, len;
++
++    TRACE( "(%s %p %p)\n", debugstr_w(full_name), length, family_name );
++
++    if (!full_name || !length || (*length && !family_name)) return ERROR_INVALID_PARAMETER;
++    if (!(name_end = wcschr( full_name, '_' )) || !(publisher = wcsrchr( full_name, '_' )) || publisher == name_end)
++        return ERROR_INVALID_PARAMETER;
++
++    len = name_end - full_name;
++    needed = len + wcslen( publisher ) + 1;
++    if (*length < needed)
++    {
++        *length = needed;
++        return ERROR_INSUFFICIENT_BUFFER;
++    }
++    memcpy( family_name, full_name, len * sizeof(WCHAR) );
++    wcscpy( family_name + len, publisher );
++    *length = needed;
++    return ERROR_SUCCESS;
++}
++
++
++/***********************************************************************
++ *         FindPackagesByPackageFamily   (kernelbase.@)
++ */
++LONG WINAPI /* DECLSPEC_HOTPATCH */ FindPackagesByPackageFamily( const WCHAR *family_name, UINT32 filters, UINT32 *count,
++                                                                 WCHAR **full_names, UINT32 *buffer_len, WCHAR *buffer,
++                                                                 UINT32 *properties )
++{
++    FIXME( "(%s %#x %p %p %p %p %p): stub\n", debugstr_w(family_name), filters, count, full_names, buffer_len, buffer, properties );
++
++    if (!count || !buffer_len) return ERROR_INVALID_PARAMETER;
++    *count = 0;
++    *buffer_len = 0;
++    return ERROR_SUCCESS;
++}
++
++
++/***********************************************************************
++ *         OpenPackageInfoByFullName   (kernelbase.@)
++ */
++LONG WINAPI /* DECLSPEC_HOTPATCH */ OpenPackageInfoByFullName( const WCHAR *full_name, UINT32 reserved, void **info )
++{
++    FIXME( "(%s %u %p): stub\n", debugstr_w(full_name), reserved, info );
++    if (info) *info = NULL;
++    return ERROR_NOT_FOUND;
++}
++
++
++/***********************************************************************
++ *         GetPackageInfo   (kernelbase.@)
++ */
++LONG WINAPI /* DECLSPEC_HOTPATCH */ GetPackageInfo( void *info, UINT32 flags, UINT32 *buffer_len, BYTE *buffer, UINT32 *count )
++{
++    FIXME( "(%p %#x %p %p %p): stub\n", info, flags, buffer_len, buffer, count );
++    return ERROR_INVALID_PARAMETER;
++}
++
++
++/***********************************************************************
++ *         ClosePackageInfo   (kernelbase.@)
++ */
++LONG WINAPI /* DECLSPEC_HOTPATCH */ ClosePackageInfo( void *info )
++{
++    return ERROR_SUCCESS;
++}
++
++
++/***********************************************************************
+  *         GetPackageFamilyName   (kernelbase.@)
+  */
+ LONG WINAPI /* DECLSPEC_HOTPATCH */ GetPackageFamilyName( HANDLE process, UINT32 *length, WCHAR *name )
 --- a/dlls/mscms/mscms.spec
 +++ b/dlls/mscms/mscms.spec
 @@ -86,7 +86,7 @@
@@ -293,6 +835,116 @@
   * WcsGetUsePerUserProfiles               [MSCMS.@]
   */
  BOOL WINAPI WcsGetUsePerUserProfiles( const WCHAR* name, DWORD class, BOOL* use_per_user_profile )
+--- a/dlls/ntdll/unix/system.c
++++ b/dlls/ntdll/unix/system.c
+@@ -36,6 +36,10 @@
+ #include <sys/time.h>
+ #include <time.h>
+ #include <dirent.h>
++#include <pthread.h>
++#include <signal.h>
++#include <spawn.h>
++#include <sys/wait.h>
+ #ifdef HAVE_SYS_PARAM_H
+ # include <sys/param.h>
+ #endif
+@@ -4645,6 +4649,84 @@
+ }
+ 
+ 
++/* The screen stays on while a program plays a film. A small program of the desktop (barq-awake) asks for that for as long as the
++ * pipe to it is open, so it is over when this one ends, however it ends. 'k' is until further notice, 't' for a little while. */
++static void tell_awake( char what )
++{
++    static const char command[] = "[ -x /usr/local/bin/barq-awake ] && /usr/local/bin/barq-awake <&3 >/dev/null 2>&1 &";
++    static int awake_fd = -1;
++    extern char **environ;
++    int i;
++
++    for (i = 0; what && i < 2; i++)
++    {
++        char *argv[] = { (char *)"sh", (char *)"-c", (char *)command, NULL };
++        posix_spawn_file_actions_t actions;
++        posix_spawnattr_t attr;
++        sigset_t set;
++        int fds[2];
++        pid_t pid;
++
++        if (awake_fd != -1 && write( awake_fd, &what, 1 ) == 1) return;
++        if (awake_fd != -1) close( awake_fd );
++        awake_fd = -1;
++        if (pipe2( fds, O_CLOEXEC )) return;
++        posix_spawn_file_actions_init( &actions );
++        posix_spawn_file_actions_adddup2( &actions, fds[0], 3 );
++        posix_spawnattr_init( &attr );
++        sigemptyset( &set );
++        posix_spawnattr_setsigmask( &attr, &set );
++        sigfillset( &set );
++        posix_spawnattr_setsigdefault( &attr, &set );
++        posix_spawnattr_setflags( &attr, POSIX_SPAWN_SETSIGMASK | POSIX_SPAWN_SETSIGDEF );
++        if (!posix_spawn( &pid, "/bin/sh", &actions, &attr, argv, environ ))
++        {
++            while (waitpid( pid, NULL, 0 ) == -1 && errno == EINTR) {}
++            awake_fd = fds[1];
++        }
++        else close( fds[1] );
++        posix_spawnattr_destroy( &attr );
++        posix_spawn_file_actions_destroy( &actions );
++        close( fds[0] );
++        if (awake_fd == -1) return;
++    }
++    if (!what && awake_fd != -1)
++    {
++        close( awake_fd );
++        awake_fd = -1;
++    }
++}
++
++/* key is a thread, or ES_ALL_THREADS for the power requests of the program (kernel32) */
++#define ES_ALL_THREADS 0x00100000
++
++static void keep_display_on( UINT key, EXECUTION_STATE state )
++{
++    static pthread_mutex_t mutex = PTHREAD_MUTEX_INITIALIZER;
++    static UINT keys[64], count;
++    BOOL wanted = !!(state & ES_DISPLAY_REQUIRED);
++    UINT i;
++
++    if (!(state & ES_CONTINUOUS) && !wanted) return;
++    mutex_lock( &mutex );
++    for (i = 0; i < count; i++) if (keys[i] == key) break;
++    if (!(state & ES_CONTINUOUS))
++    {
++        if (!count) tell_awake( 't' );
++    }
++    else if (wanted && i == count && count < ARRAY_SIZE(keys))
++    {
++        keys[count++] = key;
++        if (count == 1) tell_awake( 'k' );
++    }
++    else if (!wanted && i < count)
++    {
++        keys[i] = keys[--count];
++        if (!count) tell_awake( 0 );
++    }
++    mutex_unlock( &mutex );
++}
++
+ /******************************************************************************
+  *              NtSetThreadExecutionState  (NTDLL.@)
+  */
+@@ -4652,8 +4734,10 @@
+ {
+     static EXECUTION_STATE current = ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED | ES_USER_PRESENT;
+ 
+-    WARN( "(0x%x, %p): stub, harmless.\n", new_state, old_state );
++    TRACE( "(0x%x, %p)\n", new_state, old_state );
+     *old_state = current;
++    keep_display_on( (new_state & ES_ALL_THREADS) ? ES_ALL_THREADS : GetCurrentThreadId(), new_state );
++    if (new_state & ES_ALL_THREADS) return STATUS_SUCCESS;
+     if (!(current & ES_CONTINUOUS) || (new_state & ES_CONTINUOUS)) current = new_state;
+     return STATUS_SUCCESS;
+ }
 --- a/dlls/ntdll/unix/virtual.c
 +++ b/dlls/ntdll/unix/virtual.c
 @@ -37,6 +37,8 @@
@@ -545,6 +1197,64 @@
      free( sections );
      return status;
  }
+--- a/dlls/powrprof/powrprof.c
++++ b/dlls/powrprof/powrprof.c
+@@ -297,6 +297,12 @@
+    return ERROR_SUCCESS;
+ }
+ 
++DWORD WINAPI PowerReadACValue(HKEY RootPowerKey, const GUID *Scheme, const GUID *SubGroup, const GUID *PowerSettings, PULONG Type, PUCHAR Buffer, DWORD *BufferSize)
++{
++   FIXME("(%p,%s,%s,%s,%p,%p,%p) stub!\n", RootPowerKey, debugstr_guid(Scheme), debugstr_guid(SubGroup), debugstr_guid(PowerSettings), Type, Buffer, BufferSize);
++   return ERROR_CALL_NOT_IMPLEMENTED;
++}
++
+ DWORD WINAPI PowerReadDCValue(HKEY RootPowerKey, const GUID *Scheme, const GUID *SubGroup, const GUID *PowerSettings, PULONG Type, PUCHAR Buffer, DWORD *BufferSize)
+ {
+    FIXME("(%p,%s,%s,%s,%p,%p,%p) stub!\n", RootPowerKey, debugstr_guid(Scheme), debugstr_guid(SubGroup), debugstr_guid(PowerSettings), Type, Buffer, BufferSize);
+--- a/dlls/powrprof/powrprof.spec
++++ b/dlls/powrprof/powrprof.spec
+@@ -14,6 +14,7 @@
+ @ stdcall PowerDeterminePlatformRoleEx(long)
+ @ stdcall PowerEnumerate(long ptr ptr long long ptr ptr)
+ @ stdcall PowerGetActiveScheme (ptr ptr)
++@ stdcall PowerReadACValue (ptr ptr ptr ptr ptr ptr ptr)
+ @ stdcall PowerSetActiveScheme (ptr ptr)
+ @ stdcall PowerReadDCValue (ptr ptr ptr ptr ptr ptr ptr)
+ @ stdcall PowerReadFriendlyName (ptr ptr ptr ptr ptr ptr)
+--- a/dlls/propsys/propsys.spec
++++ b/dlls/propsys/propsys.spec
+@@ -153,7 +153,7 @@
+ @ stdcall PropVariantToVariant(ptr ptr)
+ @ stub StgDeserializePropVariant
+ @ stub StgSerializePropVariant
+-@ stub VariantCompare
++@ stdcall VariantCompare(ptr ptr)
+ @ stub VariantGetBooleanElem
+ @ stub VariantGetDoubleElem
+ @ stub VariantGetElementCount
+--- a/dlls/propsys/propvar.c
++++ b/dlls/propsys/propvar.c
+@@ -1372,3 +1372,19 @@
+     }
+     return E_NOTIMPL;
+ }
++
++/******************************************************************
++ *  VariantCompare   (PROPSYS.@)
++ */
++INT WINAPI VariantCompare(const VARIANT *var1, const VARIANT *var2)
++{
++    HRESULT hr;
++
++    TRACE("%s, %s.\n", debugstr_variant(var1), debugstr_variant(var2));
++
++    if (V_VT(var1) == VT_EMPTY || V_VT(var2) == VT_EMPTY)
++        return (V_VT(var1) != VT_EMPTY) - (V_VT(var2) != VT_EMPTY);
++
++    hr = VarCmp((VARIANT *)var1, (VARIANT *)var2, LOCALE_USER_DEFAULT, 0);
++    return hr == VARCMP_LT ? -1 : hr == VARCMP_EQ ? 0 : 1;
++}
 --- a/dlls/rpcrt4/ndr_typelib.c
 +++ b/dlls/rpcrt4/ndr_typelib.c
 @@ -178,6 +178,8 @@
@@ -580,6 +1290,28 @@
          *flags |= MustFree;
          break;
      case VT_PTR:
+--- a/dlls/setupapi/stubs.c
++++ b/dlls/setupapi/stubs.c
+@@ -87,7 +87,8 @@
+ {
+     FIXME("0x%08lx 0x%08lx 0x%08lx 0x%08lx %p 0x%08lx : stub\n", dnDevInst, access, ulHardwareProfile,
+           disposition, phkDevice, ulFlags);
+-    return CR_SUCCESS;
++    *phkDevice = NULL;
++    return CR_NO_SUCH_REGISTRY_KEY;
+ }
+ 
+ /***********************************************************************
+@@ -97,7 +98,8 @@
+     PDEVINST pdnDevInst, DEVINST dnDevInst, ULONG ulFlags)
+ {
+     FIXME("%p 0x%08lx 0x%08lx: stub\n", pdnDevInst, dnDevInst, ulFlags);
+-    return CR_SUCCESS;
++    *pdnDevInst = 0;
++    return CR_NO_SUCH_DEVNODE;
+ }
+ 
+ /***********************************************************************
 --- a/dlls/shcore/main.c
 +++ b/dlls/shcore/main.c
 @@ -2467,8 +2467,7 @@
@@ -592,6 +1324,255 @@
      case OS_ANYSERVER:
          ISOS_RETURN(platform == VER_PLATFORM_WIN32_NT);
      case OS_WOW6432:
+--- a/dlls/uiautomationcore/uia_main.c
++++ b/dlls/uiautomationcore/uia_main.c
+@@ -525,3 +525,12 @@
+ 
+     return CLASS_E_CLASSNOTAVAILABLE;
+ }
++
++/***********************************************************************
++ *          UiaDisconnectAllProviders (uiautomationcore.@)
++ */
++HRESULT WINAPI UiaDisconnectAllProviders(void)
++{
++    FIXME("(): stub\n");
++    return S_OK;
++}
+--- a/dlls/uiautomationcore/uiautomationcore.spec
++++ b/dlls/uiautomationcore/uiautomationcore.spec
+@@ -55,7 +55,7 @@
+ @ stub TransformPattern_Rotate
+ @ stdcall UiaAddEvent(ptr long ptr long ptr long ptr ptr)
+ @ stdcall UiaClientsAreListening()
+-#@ stub UiaDisconnectAllProviders
++@ stdcall UiaDisconnectAllProviders()
+ @ stdcall UiaDisconnectProvider(ptr)
+ @ stdcall UiaEventAddWindow(ptr long)
+ @ stdcall UiaEventRemoveWindow(ptr long)
+--- a/dlls/user32/input.c
++++ b/dlls/user32/input.c
+@@ -848,3 +848,81 @@
+     SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
+     return NULL;
+ }
++
++/* Programs link to these and call them for touch and pens. Whoever hears that there is nothing goes on with the mouse messages. */
++BOOL WINAPI GetPointerCursorId( UINT32 id, UINT32 *cursor )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerDevice( HANDLE device, POINTER_DEVICE_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFrameInfo( UINT32 id, UINT32 *count, POINTER_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFrameInfoHistory( UINT32 id, UINT32 *entries, UINT32 *count, POINTER_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFramePenInfo( UINT32 id, UINT32 *count, POINTER_PEN_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFramePenInfoHistory( UINT32 id, UINT32 *entries, UINT32 *count, POINTER_PEN_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFrameTouchInfo( UINT32 id, UINT32 *count, POINTER_TOUCH_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerFrameTouchInfoHistory( UINT32 id, UINT32 *entries, UINT32 *count, POINTER_TOUCH_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerInfoHistory( UINT32 id, UINT32 *entries, POINTER_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI GetPointerPenInfoHistory( UINT32 id, UINT32 *entries, POINTER_PEN_INFO *info )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
++
++BOOL WINAPI SkipPointerFrameMessages( UINT32 id )
++{
++    FIXME( "%s stub!\n", debugstr_a( __func__ ) );
++    SetLastError( ERROR_CALL_NOT_IMPLEMENTED );
++    return FALSE;
++}
+--- a/dlls/user32/menu.c
++++ b/dlls/user32/menu.c
+@@ -919,3 +919,56 @@
+         return 0;
+     }
+ }
++
++#define TPM_WORKAREA 0x10000
++
++/***********************************************************************
++ *		CalculatePopupWindowPosition (USER32.@)
++ */
++BOOL WINAPI CalculatePopupWindowPosition( const POINT *anchor, const SIZE *size, UINT flags, RECT *exclude, RECT *popup )
++{
++    MONITORINFO info = { .cbSize = sizeof(info) };
++    RECT area, overlap;
++    int x, y;
++
++    TRACE( "anchor %p, size %p, flags %#x, exclude %p, popup %p\n", anchor, size, flags, exclude, popup );
++
++    if (!anchor || !size || !popup || size->cx < 0 || size->cy < 0)
++    {
++        SetLastError( ERROR_INVALID_PARAMETER );
++        return FALSE;
++    }
++
++    GetMonitorInfoW( MonitorFromPoint( *anchor, MONITOR_DEFAULTTONEAREST ), &info );
++    area = (flags & TPM_WORKAREA) ? info.rcWork : info.rcMonitor;
++
++    x = anchor->x;
++    y = anchor->y;
++    if (flags & TPM_CENTERALIGN) x -= size->cx / 2;
++    else if (flags & TPM_RIGHTALIGN) x -= size->cx;
++    if (flags & TPM_VCENTERALIGN) y -= size->cy / 2;
++    else if (flags & TPM_BOTTOMALIGN) y -= size->cy;
++
++    x = max( area.left, min( x, area.right - size->cx ));
++    y = max( area.top, min( y, area.bottom - size->cy ));
++    SetRect( popup, x, y, x + size->cx, y + size->cy );
++
++    /* beside what it must not cover, where there is room */
++    if (exclude && IntersectRect( &overlap, popup, exclude ))
++    {
++        if (flags & TPM_VERTICAL)
++        {
++            if (!(flags & TPM_BOTTOMALIGN) && exclude->bottom + size->cy <= area.bottom) y = exclude->bottom;
++            else if (exclude->top - size->cy >= area.top) y = exclude->top - size->cy;
++            else if (exclude->bottom + size->cy <= area.bottom) y = exclude->bottom;
++        }
++        else
++        {
++            if (!(flags & TPM_RIGHTALIGN) && exclude->right + size->cx <= area.right) x = exclude->right;
++            else if (exclude->left - size->cx >= area.left) x = exclude->left - size->cx;
++            else if (exclude->right + size->cx <= area.right) x = exclude->right;
++        }
++        SetRect( popup, x, y, x + size->cx, y + size->cy );
++    }
++    return TRUE;
++}
+--- a/dlls/user32/user32.spec
++++ b/dlls/user32/user32.spec
+@@ -244,7 +244,7 @@
+ # @ stub BuildReasonArray
+ @ stdcall CalcChildScroll(long long)
+ @ stdcall CalcMenuBar(long long long long ptr) CalcMenuBar
+-# @ stub CalculatePopupWindowPosition
++@ stdcall CalculatePopupWindowPosition(ptr ptr long ptr ptr)
+ @ stdcall CallMsgFilter(ptr long) NtUserCallMsgFilter
+ @ stdcall CallMsgFilterA(ptr long) NtUserCallMsgFilter
+ @ stdcall CallMsgFilterW(ptr long) NtUserCallMsgFilter
+@@ -624,26 +624,26 @@
+ @ stdcall GetOpenClipboardWindow() NtUserGetOpenClipboardWindow
+ @ stdcall GetParent(long)
+ @ stdcall GetPhysicalCursorPos(ptr)
+-# @ stub GetPointerCursorId
+-# @ stub GetPointerDevice
++@ stdcall GetPointerCursorId(long ptr)
++@ stdcall GetPointerDevice(long ptr)
+ # @ stub GetPointerDeviceCursors
+ # @ stub GetPointerDeviceInputSpace
+ # @ stub GetPointerDeviceOrientation
+ @ stdcall GetPointerDeviceProperties(ptr ptr ptr)
+ @ stdcall GetPointerDeviceRects(ptr ptr ptr)
+ @ stdcall GetPointerDevices(ptr ptr)
+-# @ stub GetPointerFrameInfo
+-# @ stub GetPointerFrameInfoHistory
+-# @ stub GetPointerFramePenInfo
+-# @ stub GetPointerFramePenInfoHistory
++@ stdcall GetPointerFrameInfo(long ptr ptr)
++@ stdcall GetPointerFrameInfoHistory(long ptr ptr ptr)
++@ stdcall GetPointerFramePenInfo(long ptr ptr)
++@ stdcall GetPointerFramePenInfoHistory(long ptr ptr ptr)
+ # @ stub GetPointerFrameTimes
+-# @ stub GetPointerFrameTouchInfo
+-# @ stub GetPointerFrameTouchInfoHistory
++@ stdcall GetPointerFrameTouchInfo(long ptr ptr)
++@ stdcall GetPointerFrameTouchInfoHistory(long ptr ptr ptr)
+ @ stdcall GetPointerInfo(long ptr)
+-# @ stub GetPointerInfoHistory
++@ stdcall GetPointerInfoHistory(long ptr ptr)
+ # @ stub GetPointerInputTransform
+ @ stdcall GetPointerPenInfo(long ptr)
+-# @ stub GetPointerPenInfoHistory
++@ stdcall GetPointerPenInfoHistory(long ptr ptr)
+ @ stdcall GetPointerTouchInfo(long ptr)
+ @ stdcall GetPointerTouchInfoHistory(long ptr ptr)
+ @ stdcall GetPointerType(long ptr)
+@@ -1139,7 +1139,7 @@
+ @ stdcall ShutdownBlockReasonDestroy(long)
+ # @ stub ShutdownBlockReasonQuery
+ # @ stub SignalRedirectionStartComplete
+-# @ stub SkipPointerFrameMessages
++@ stdcall SkipPointerFrameMessages(long)
+ # @ stub SoftModalMessageBox
+ # @ stub SoundSentry
+ @ stdcall SubtractRect(ptr ptr ptr)
+--- a/dlls/userenv/userenv.spec
++++ b/dlls/userenv/userenv.spec
+@@ -2,6 +2,7 @@
+ 
+ @ stdcall CreateAppContainerProfile(wstr wstr wstr ptr long ptr)
+ @ stdcall CreateEnvironmentBlock(ptr ptr long)
++@ stdcall DeriveAppContainerSidFromAppContainerName(wstr ptr)
+ @ stdcall DestroyEnvironmentBlock(ptr)
+ @ stdcall EnterCriticalPolicySection(long)
+ @ stdcall ExpandEnvironmentStringsForUserA(ptr str ptr long)
+--- a/dlls/userenv/userenv_main.c
++++ b/dlls/userenv/userenv_main.c
+@@ -697,3 +697,10 @@
+ 
+     return E_NOTIMPL;
+ }
++
++HRESULT WINAPI DeriveAppContainerSidFromAppContainerName( PCWSTR name, PSID *sid )
++{
++    FIXME( "(%s, %p): stub\n", debugstr_w(name), sid );
++    if (sid) *sid = NULL;
++    return E_NOTIMPL;
++}
 --- a/dlls/uxtheme/buffer.c
 +++ b/dlls/uxtheme/buffer.c
 @@ -98,6 +98,7 @@
@@ -718,6 +1699,18 @@
  
          wvr_flags |= send_message( winpos->hwnd, WM_NCCALCSIZE, TRUE, (LPARAM)&params );
  
+--- a/dlls/windows.storage/streams.c
++++ b/dlls/windows.storage/streams.c
+@@ -98,7 +98,8 @@
+ static HRESULT WINAPI factory_ActivateInstance( IActivationFactory *iface, IInspectable **instance )
+ {
+     FIXME( "iface %p, instance %p stub!\n", iface, instance );
+-    return S_OK;
++    *instance = NULL;
++    return E_NOTIMPL;
+ }
+ 
+ static const struct IActivationFactoryVtbl factory_vtbl =
 --- a/dlls/winex11.drv/init.c
 +++ b/dlls/winex11.drv/init.c
 @@ -228,6 +228,10 @@
@@ -966,3 +1959,15 @@
      {
          WINHTTP_PROXY_INFO info;
  
+--- a/dlls/wintypes/storage.c
++++ b/dlls/wintypes/storage.c
+@@ -93,7 +93,8 @@
+         IInspectable **instance)
+ {
+     FIXME("iface %p, instance %p stub!\n", iface, instance);
+-    return S_OK;
++    *instance = NULL;
++    return E_NOTIMPL;
+ }
+ 
+ static const struct IActivationFactoryVtbl data_writer_activation_factory_vtbl =

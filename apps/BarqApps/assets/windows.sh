@@ -55,6 +55,8 @@ Components: main
 Architectures: amd64
 Signed-By: /etc/apt/keyrings/barq-windows.asc
 SOURCE
+# Asks the desktop to keep the screen on while a program plays a film (mended/README.md).
+install -m 755 "$TOOLS/awake.py" /usr/local/bin/barq-awake || fail windows_folder
 # The version that the other parts fit; an update of Barq OS brings the next one.
 cat >/etc/apt/preferences.d/barq-windows <<PIN
 Package: winehq-stable wine-stable*
@@ -74,7 +76,7 @@ echo 'DPkg::Post-Invoke { "/usr/local/bin/barq-windows slim >/dev/null 2>&1 || t
 share lists
 packages update || fail offline
 share layer
-packages install --no-install-recommends winehq-stable binutils python3 xz-utils zstd unzip cabextract xvfb vulkan-tools mesa-vulkan-drivers libgl1 libegl1 \
+packages install --no-install-recommends winehq-stable binutils python3 python3-gi xz-utils zstd unzip cabextract xvfb vulkan-tools mesa-vulkan-drivers libgl1 libegl1 \
     libvulkan1 libdbus-1-3 libfontconfig1 libfreetype6 libglu1-mesa libgnutls30t64 libgssapi-krb5-2 libkrb5-3 libodbc2 libsdl2-2.0-0 libcups2t64 libv4l-0t64 \
     libxcomposite1 libxcursor1 libxfixes3 libxi6 libxinerama1 libxrandr2 libxrender1 libxxf86vm1 gstreamer1.0-plugins-base gstreamer1.0-plugins-good \
     gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav ca-certificates locales \

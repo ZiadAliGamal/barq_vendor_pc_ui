@@ -81,7 +81,7 @@ object Setup {
     private val MAC_TOOLS = mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
     private val TOOLS = mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
-        "names.py" to "barq-names.py", "mended.tar.xz" to "mended.tar.xz",
+        "names.py" to "barq-names.py", "awake.py" to "barq-awake.py", "mended.tar.xz" to "mended.tar.xz",
     )
 
     private val known = MutableStateFlow(Part.entries.associateWith<Part, State> { State.Looking })
