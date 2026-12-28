@@ -59,8 +59,8 @@ class OpenActivity : ComponentActivity() {
     private suspend fun open(uri: Uri) {
         val files = Files(this)
         val name = withContext(Dispatchers.IO) { files.nameOf(uri) }
-        val kind = Names.kindOf(name)
-        val part = when (intent.getStringExtra(EXTRA_PART)?.let(Part::valueOf) ?: kind) {
+        val kind = Names.kindOf(name).takeIf { it != Kind.OTHER } ?: withContext(Dispatchers.IO) { Names.kindOf(files.headOf(uri)) }
+        val part = when (intent.getStringExtra(EXTRA_PART)?.let { asked -> Part.entries.firstOrNull { it.name == asked } } ?: kind) {
             Part.MAC, Kind.MAC -> Part.MAC
             Kind.DEB, Kind.APPIMAGE -> Part.UBUNTU
             else -> Part.WINDOWS

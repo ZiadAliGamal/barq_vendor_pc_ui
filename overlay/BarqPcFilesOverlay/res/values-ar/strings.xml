@@ -432,4 +432,5 @@
     <string name="action_select">تحديد</string>
     <string name="action_unselect">إلغاء التحديد</string>
     <string name="message_share_local_network">لا يُسمح لتطبيق «الملفات» بالوصول إلى «%1$s» على الشبكة المحلية. فعِّل «الأجهزة المجاورة» لتطبيق «الملفات» في الإعدادات، ثم أعد المحاولة.</string>
+    <string name="action_bookmarks_in_pickers">الإشارات المرجعية في نوافذ الملفات</string>
 </resources>

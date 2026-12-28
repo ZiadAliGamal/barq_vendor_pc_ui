@@ -86,4 +86,9 @@
     <string name="status_bar_icons_title">أيقونات شريط الحالة</string>
     <string name="system_desktop_mode_toggle_always_on_top_window">إبقاء النافذة فوق النوافذ دائمًا</string>
     <string name="group_system_save_logs">حفظ السجلّات</string>
+    <string name="handle_menu_move_to_desk_text">النقل إلى سطح المكتب %1$d</string>
+    <string name="quick_settings_pc_ethernet_disconnected">غير متصل</string>
+    <string name="pc_status_power_options_description">خيارات الطاقة</string>
+    <string name="pc_app_volume_title">صوت التطبيقات</string>
+    <string name="pc_app_volume_toggle_mute">كتم صوت %1$s أو إلغاء كتمه</string>
 </resources>

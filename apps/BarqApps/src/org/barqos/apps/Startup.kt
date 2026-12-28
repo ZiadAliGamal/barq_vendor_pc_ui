@@ -119,11 +119,14 @@ object Startup {
         return context.getSystemService(ActivityManager::class.java).getRunningTasks(100).orEmpty()
     }
 
+    /** Of the container: for Ubuntu, Windows or Mac. */
+    fun isProgram(entry: StartupList.Entry) = entry.id.startsWith(ENTRY)
+
     /** Opens one of the list, and puts its window away when it is to work in the background. */
     suspend fun open(context: Context, entry: StartupList.Entry) {
         val launcher = context.getSystemService(LauncherApps::class.java)
         val before = tasks(context).map { it.taskId }.toSet()
-        val isProgram = entry.id.startsWith(ENTRY)
+        val isProgram = isProgram(entry)
         if (isProgram) {
             launcher.startShortcut(PROGRAMS, entry.id.removePrefix(ENTRY), null, null, Process.myUserHandle())
         } else {
@@ -207,14 +210,19 @@ class StartupService : Service() {
         if (job == null) job = scope.launch {
             // The desktop first.
             delay(DESKTOP_MS)
+            // Those that need nothing of what is brought up to date do not wait for it, which can take minutes.
+            val (programs, apps) = withContext(Dispatchers.IO) { Startup.list(this@StartupService) }.filter { it.isOn }.partition { Startup.isProgram(it) }
+            open(apps)
             bringUpToDate()
-            for (entry in withContext(Dispatchers.IO) { Startup.list(this@StartupService) }.filter { it.isOn }) {
-                runCatching { Startup.open(this@StartupService, entry) }.onFailure { Log.w("BarqApps", "${entry.id}: $it") }
-            }
+            open(programs)
             withContext(Dispatchers.IO) { Startup.beginWindows(this@StartupService) }
             stopSelf()
         }
         return START_NOT_STICKY
+    }
+
+    private suspend fun open(entries: List<StartupList.Entry>) {
+        for (entry in entries) runCatching { Startup.open(this, entry) }.onFailure { Log.w("BarqApps", "${entry.id}: $it") }
     }
 
     /** After an update of the system: what it brought for Windows and Mac programs, before the first of them opens. */

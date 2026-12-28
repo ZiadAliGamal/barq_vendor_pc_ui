@@ -113,4 +113,6 @@
     <string name="wakelock_source_system">النظام</string>
     <string name="wakelocks_none">لا شيء يمنع الكمبيوتر من السكون.</string>
     <string name="wakelocks_title">أقفال التنبيه (Wakelocks)</string>
+    <string name="fact_dedicated_memory">الذاكرة المخصّصة</string>
+    <string name="fact_shared_memory">الذاكرة المشتركة</string>
 </resources>

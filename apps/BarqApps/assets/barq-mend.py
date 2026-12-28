@@ -79,8 +79,10 @@ def places_of(data, start, *names):
 
 def look_everywhere(data):
     """The loader with a longer search for names. It stays as it is when it is not the one that this was made for."""
+    if data[:4] != b'\xca\xfe\xba\xbe':
+        return data
     parts = [offset for i in range(struct.unpack_from('>I', data, 4)[0]) for kind, _, offset in [struct.unpack_from('>3I', data, 8 + 20 * i)] if kind == X86_64]
-    if data[:4] != b'\xca\xfe\xba\xbe' or not parts:
+    if not parts:
         return data
     of = b'__ZN26ImageLoaderMachOCompressed'
     one, all_ = places_of(data, parts[0], of + b'15resolveTwolevel', of + b'11resolveFlat')
@@ -177,6 +179,7 @@ def main():
     new = look_everywhere(data.replace(PASSES_OVER, PASSES_OVER[:-1] + b'\1') if data.count(PASSES_OVER) == 1 else data)
     if new != data:
         put(loader, new)
+    print('loader:', 'mended' if new != data else 'as it was')
 
 
 if __name__ == '__main__':

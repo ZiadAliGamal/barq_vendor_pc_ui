@@ -122,7 +122,7 @@ private fun PartCard(part: Part, icon: ImageVector, title: Int, about: Int, size
                     if (part == Part.GOOGLE || part == Part.ARM) TextButton({ model.openTerms() }) { Text(stringResource(R.string.google_terms)) }
                 }
                 is State.Working -> Working(state) { model.stop() }
-                is State.Failed -> TurnOn(LocalContext.current.failureText(state.reason), R.string.try_again, !isOtherBusy, isError = true) { model.turnOn(part) }
+                is State.Failed -> TurnOn(LocalContext.current.failureText(state.reason), R.string.try_again, !isOtherBusy, isError = true) { model.turnOn(part) }.also { if (state.isUpdate) content() }
                 is State.Restart -> TurnOn(stringResource(restartText(part, state.isOn)), R.string.restart, !isOtherBusy) { model.restart() }
                 State.Old -> {
                     TurnOn(stringResource(if (part == Part.MAC) R.string.mac_old else R.string.windows_old), R.string.update, !isOtherBusy) { model.turnOn(part) }

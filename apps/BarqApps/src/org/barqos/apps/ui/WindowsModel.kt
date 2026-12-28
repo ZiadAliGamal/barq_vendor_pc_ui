@@ -7,6 +7,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -31,6 +32,10 @@ class WindowsModel(private val app: Application) : AndroidViewModel(app) {
     /** Null while it is being read. */
     val windows = MutableStateFlow<WindowsState?>(null)
     val isBusy = MutableStateFlow(false)
+
+    /** How much goes on at once. Only on the main thread. */
+    private var works = 0
+    private var reading: Job? = null
     val messages = SnackbarHostState()
 
     /** Set by the activity: what only it can open. */
@@ -56,19 +61,32 @@ class WindowsModel(private val app: Application) : AndroidViewModel(app) {
     }
 
     private fun withContainer(work: suspend (Container) -> Unit) = viewModelScope.launch {
+        works++
         isBusy.value = true
         val failure = runCatching {
             val container = withContext(Dispatchers.IO) { Setup.container()?.also { Containers.start(app, it.name) } } ?: return@runCatching
             work(container)
         }.exceptionOrNull()
-        isBusy.value = false
+        isBusy.value = --works > 0
         if (failure is CancellationException) throw failure
         if (failure != null) messages.showSnackbar(app.failureText("service"))
     }
 
-    private fun read() = withContainer { container ->
-        withContext(Dispatchers.IO) { runCatching { Windows.tellSystem(app, container) } }
-        windows.value = Windows.state(container)
+    /** What was read last counts: one that is still on its way is out of date. */
+    private fun read() {
+        reading?.cancel()
+        reading = withContainer { container ->
+            withContext(Dispatchers.IO) { runCatching { Windows.tellSystem(app, container) } }
+            readSettings(container)
+            val installed = Windows.installed(container)
+            windows.update { it?.copy(installed = installed) }
+        }
+    }
+
+    /** All that is quick to know. The list of the installed programs stays as it is. */
+    private suspend fun readSettings(container: Container) {
+        val now = Windows.state(container)
+        windows.update { now.copy(installed = it?.installed) }
     }
 
     fun set(key: String, value: String) {
@@ -76,13 +94,13 @@ class WindowsModel(private val app: Application) : AndroidViewModel(app) {
         windows.update { it?.copy(settings = it.settings + (key to value)) }
         withContainer { container ->
             Windows.set(container, key, value)
-            windows.value = Windows.state(container)
+            readSettings(container)
         }
     }
 
     fun setVersion(file: String, version: String) = withContainer { container ->
         Windows.setVersion(container, file, version)
-        windows.value = Windows.state(container)
+        readSettings(container)
     }
 
     fun open(vararg words: String) = withContainer { Windows.open(it, *words) }
@@ -103,12 +121,12 @@ class WindowsModel(private val app: Application) : AndroidViewModel(app) {
             return@withContainer
         }
         Windows.setDrive(container, chosen, folder)
-        windows.value = Windows.state(container)
+        readSettings(container)
     }
 
     fun removeDrive(letter: String) = withContainer { container ->
         Windows.setDrive(container, letter, null)
-        windows.value = Windows.state(container)
+        readSettings(container)
     }
 
     fun stopAll() = withContainer { container ->

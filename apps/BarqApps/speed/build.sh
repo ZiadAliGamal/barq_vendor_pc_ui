@@ -25,5 +25,6 @@ zig x86-linux-musl -static -O2 -s -o ubuntu32 "$HERE/bits.c"
 zig x86-windows-gnu -O2 -s -o windows32.exe "$HERE/bits.c"
 zig x86_64-windows-gnu -O2 -s -o look.exe "$HERE/look.c" -luser32
 rm -f ./*.pdb
-tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --mode=755 -cf - ./* | xz -9e >"$OUT/speed.tar.xz"
+tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --mode=755 -cf - ./* | xz -9e >"$OUT/speed.tar.xz.part"
+mv "$OUT/speed.tar.xz.part" "$OUT/speed.tar.xz"
 ls -la "$OUT"

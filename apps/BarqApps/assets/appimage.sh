@@ -24,14 +24,15 @@ id=$(printf %s "$name" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-' | sed 
 version=$(value X-AppImage-Version | tr -cd '0-9A-Za-z.+~')
 case $version in [0-9]*) ;; *) version=1 ;; esac
 place=/opt/appimages/$id
-icon=$(find squashfs-root -maxdepth 1 -name "$(value Icon).*" 2>/dev/null | head -1)
-[ -n "$icon" ] || icon=squashfs-root/.DirIcon
-class=$(value StartupWMClass)
+icon=squashfs-root/.DirIcon
+for file in png svg xpm; do [ -e "squashfs-root/$(value Icon).$file" ] && icon="squashfs-root/$(value Icon).$file" && break; done
+# Before the folder with it moves.
+class=$(value StartupWMClass) categories=$(value Categories)
 # As a package it is removed and replaced like every other program.
 mkdir -p package/DEBIAN package/usr/share/applications package/opt/appimages && mv squashfs-root "package$place" || fail space
 {
     printf '[Desktop Entry]\nType=Application\nName=%s\nExec=env APPDIR=%s %s/AppRun %%F\nIcon=%s/%s\nCategories=%s\n' \
-        "$name" "$place" "$place" "$place" "$(basename "$icon")" "$(value Categories)"
+        "$name" "$place" "$place" "$place" "$(basename "$icon")" "$categories"
     [ -z "$class" ] || printf 'StartupWMClass=%s\n' "$class"
 } >"package/usr/share/applications/appimage-$id.desktop"
 printf 'Package: appimage-%s\nVersion: %s\nArchitecture: amd64\nMaintainer: Barq OS\nDescription: %s\n' "$id" "$version" "$name" >package/DEBIAN/control

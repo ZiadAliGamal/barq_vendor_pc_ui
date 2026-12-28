@@ -16,8 +16,13 @@ static const char *const NAMES[] = {
 };
 enum { COLORS = sizeof NAMES / sizeof *NAMES };
 
+/* A program that does not answer is waited for, but all of them together not for more than a few seconds: then they only get told. */
+enum { PATIENCE_MS = 4000 };
+static ULONGLONG begin;
+
 static void tell(HWND window, UINT message, const wchar_t *what) {
-    SendMessageTimeoutW(window, message, 0, (LPARAM)what, SMTO_ABORTIFHUNG, 1000, NULL);
+    if (GetTickCount64() - begin < PATIENCE_MS) SendMessageTimeoutW(window, message, 0, (LPARAM)what, SMTO_ABORTIFHUNG, 1000, NULL);
+    else if (!what) PostMessageW(window, message, 0, 0);
 }
 
 static BOOL CALLBACK inside(HWND window, LPARAM unused) {
@@ -54,6 +59,7 @@ int main(int count, char **words) {
     HRESULT result = open && apply ? open(style, NULL, NULL, &theme, 0) : E_FAIL;
     if (SUCCEEDED(result)) result = apply(theme, NULL, NULL);
     if (have) SetSysColors(have, numbers, colors);
+    begin = GetTickCount64();
     /* Programs with a dark side of their own wait for this. */
     tell(HWND_BROADCAST, WM_SETTINGCHANGE, L"ImmersiveColorSet");
     EnumWindows(whole, 0);

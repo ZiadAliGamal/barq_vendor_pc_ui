@@ -28,6 +28,9 @@ class CoreTest {
         // Half as fast in one, twice in another; the many small files do not count.
         assertEquals(1f, windows.beside(android)!!, 0.001f)
         assertNull(of("@single 200").beside(android))
+        // Without what the other one has it would look better than it is.
+        assertNull(windows.beside(android.with("@graphics 60")))
+        assertEquals(1f, windows.with("@graphics 60").beside(android)!!, 0.001f)
         val all = mapOf(Host.ANDROID to android, Host.WINDOWS to windows)
         assertEquals(all, SpeedsText.read(SpeedsText.of(all)))
         assertEquals(emptyMap<Host, Speeds>(), SpeedsText.read(""))
@@ -159,6 +162,36 @@ class CoreTest {
         assertEquals(Kind.APPIMAGE, Names.kindOf("Shotcut-26.11.AppImage"))
         assertEquals("evil", Names.safe("../../.evil"))
         assertEquals("file", Names.safe("..."))
+        // As long as a file system takes, in bytes, and still the same kind of file.
+        val long = Names.safe("برنامج ".repeat(60) + ".exe")
+        assertTrue(long, long.endsWith(".exe") && long.toByteArray().size in 190..200)
+        assertTrue(Names.safe("\uD83D\uDE00".repeat(100)).let { it.toByteArray().size == 200 && it.length == 100 })
+        assertEquals("a.b".repeat(70).take(200).length, Names.safe("a.b".repeat(70)).length)
+    }
+
+    @Test
+    fun `a file whose name says nothing is known by how it begins`() {
+        fun head(text: String) = text.toByteArray(Charsets.ISO_8859_1)
+        assertEquals(Kind.WINDOWS, Names.kindOf(head("MZ\u0090\u0000")))
+        assertEquals(Kind.MAC, Names.kindOf(head("xar!\u0000\u001c")))
+        assertEquals(Kind.DEB, Names.kindOf(head("!<arch>\ndebian-binary   1410122664")))
+        assertEquals(Kind.APPIMAGE, Names.kindOf(head("\u007fELF\u0002\u0001\u0001\u0000AI\u0002")))
+        assertEquals(Kind.OTHER, Names.kindOf(head("\u007fELF\u0002\u0001\u0001\u0000\u0000\u0000\u0000")))
+        assertEquals(Kind.OTHER, Names.kindOf(ByteArray(0)))
+    }
+
+    @Test
+    fun `what was finished belongs to one container, not to all of its name`() {
+        val mark = Mark("WINDOWS", "ubuntu", 5, 1766890000)
+        assertEquals(mark, Mark.read(mark.toString()))
+        assertTrue(mark.isOf("WINDOWS", "ubuntu", 1766890000))
+        assertTrue(!mark.isOf("WINDOWS", "ubuntu", 1766890001))
+        assertTrue(!mark.isOf("WINDOWS", "ubuntu-2604", 1766890000))
+        // As earlier versions wrote them.
+        assertEquals(Mark("UBUNTU", "ubuntu", 0, null), Mark.read("UBUNTU ubuntu"))
+        assertTrue(Mark.read("WINDOWS ubuntu 4")!!.isOf("WINDOWS", "ubuntu", 1))
+        assertNull(Mark.read("WINDOWS ubuntu five"))
+        assertNull(Mark.read(""))
     }
 
     @Test

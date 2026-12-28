@@ -4,6 +4,7 @@ package org.barqos.apps.core
 enum class Kind { WINDOWS, MAC, DEB, APPIMAGE, OTHER }
 
 object Names {
+    private const val MOST_BYTES = 200
     private val WINDOWS = setOf("exe", "msi", "bat", "cmd")
     private val MAC = setOf("dmg", "pkg")
     private val DRIVE = Regex("[0-9A-Fa-f]+(-[0-9A-Fa-f]+)+|[0-9A-Fa-f]{16}")
@@ -23,9 +24,29 @@ object Names {
         return valid.take(32).ifEmpty { "user" }
     }
 
-    /** A name for a copy: no folders, not hidden, never empty. */
-    fun safe(fileName: String): String =
-        fileName.substringAfterLast('/').replace(Regex("[\u0000-\u001F]"), "").trimStart('.').take(200).ifEmpty { "file" }
+    /** The same for a file whose name does not say it, by its first bytes. */
+    fun kindOf(head: ByteArray): Kind {
+        fun has(at: Int, text: String) = head.size >= at + text.length && text.indices.all { head[at + it] == text[it].code.toByte() }
+        return when {
+            has(0, "MZ") -> Kind.WINDOWS
+            has(0, "xar!") -> Kind.MAC
+            has(0, "!<arch>\ndebian-binary") -> Kind.DEB
+            has(0, "\u007fELF") && has(8, "AI") -> Kind.APPIMAGE
+            else -> Kind.OTHER
+        }
+    }
+
+    /**
+     * A name for a copy: no folders, not hidden, never empty. A file system takes 255 bytes, which are half as many letters in most
+     * languages; what is too long loses letters before the dot, since what is after it says what the file is.
+     */
+    fun safe(fileName: String): String {
+        val name = fileName.substringAfterLast('/').replace(Regex("[\u0000-\u001F]"), "").trimStart('.').ifEmpty { "file" }
+        val kind = name.substringAfterLast('.', "").takeIf { it.length in 1..12 }?.let { ".$it" }.orEmpty()
+        var first = name.removeSuffix(kind)
+        while ((first + kind).toByteArray().size > MOST_BYTES) first = first.dropLast(if (first.last().isLowSurrogate()) 2 else 1)
+        return first + kind
+    }
 
     /** A place on a USB drive or a memory card; null when [drive] is not the name of one. */
     fun onDrive(drive: String, inside: String): String? = if (DRIVE.matches(drive)) "/media/$drive/$inside" else null

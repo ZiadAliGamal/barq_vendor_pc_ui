@@ -19,12 +19,15 @@ apt-get install -y -q --no-install-recommends ca-certificates curl xz-utils patc
     libxrender-dev libxi-dev libxinerama-dev libxcursor-dev libxfixes-dev libxxf86vm-dev gcc-mingw-w64-x86-64 gcc-mingw-w64-i686
 
 cd "$WORK"
-if [[ ! -e source/configure ]]; then
+PATCH=$(sha256sum <"$HERE/windows.patch")
+if [[ ! -e source.patched || $(<source.patched) != "$PATCH" ]]; then
+    rm -rf source objects made source.patched
     curl -fsSL -o source.tar.xz "$SOURCE"
     echo "$SUM  source.tar.xz" | sha256sum -c
     mkdir source
     tar -C source --strip-components=1 -xJf source.tar.xz
     patch -d source -p1 <"$HERE/windows.patch"
+    echo "$PATCH" >source.patched
 fi
 perl "$HERE/missing.pl" source
 mkdir -p objects made/{x86_64-unix,x86_64-windows,i386-windows}
@@ -50,5 +53,6 @@ cd ../made
 strip --strip-unneeded x86_64-unix/*.so
 strip --strip-debug ./*-windows/*
 printf '%s\n' "$VERSION" >version
-tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -cf - version x86_64-unix x86_64-windows i386-windows | xz -9e >"$OUT"
+tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -cf - version x86_64-unix x86_64-windows i386-windows | xz -9e >"$OUT.part"
+mv "$OUT.part" "$OUT"
 ls -la "$OUT"

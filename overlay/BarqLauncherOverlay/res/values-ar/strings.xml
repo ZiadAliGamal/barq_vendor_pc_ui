@@ -107,4 +107,7 @@
     <string name="teardrop_shape_title">قطرة</string>
     <string name="vessel_shape_title">وعاء</string>
     <string name="all_apps_library_mode_alphabetical">أ–ي</string>
+    <string name="move_to_desk_taskbar">النقل إلى سطح المكتب %1$d</string>
+    <string name="added_to_desktop_toast">تمت إضافة %1$s إلى سطح المكتب</string>
+    <string name="taskbar_hover_preview_close">إغلاق النافذة</string>
 </resources>

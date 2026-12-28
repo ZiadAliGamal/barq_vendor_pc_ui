@@ -32,10 +32,14 @@ data class Speeds(val speeds: Map<Measure, Float> = emptyMap(), val works: Map<S
         return mine / (other.speeds[measure] ?: return null)
     }
 
-    /** All kinds of work together: their geometric mean, in which half as fast in one and twice in another make up for each other. */
+    /**
+     * All kinds of work together: their geometric mean, in which half as fast in one and twice in another make up for each other. Null when
+     * this one lacks something that the other has: without the graphics, say, it would look better than it is.
+     */
     fun beside(other: Speeds): Float? {
-        val parts = Measure.entries.filter { it.isWork }.mapNotNull { beside(other, it) }
-        return if (parts.size < 3) null else exp(parts.sumOf { ln(it.toDouble()) } / parts.size).toFloat()
+        val all = Measure.entries.filter { it.isWork && it in other.speeds }
+        val parts = all.mapNotNull { beside(other, it) }
+        return if (parts.size < 3 || parts.size < all.size) null else exp(parts.sumOf { ln(it.toDouble()) } / parts.size).toFloat()
     }
 
     fun lines(): List<String> = speeds.map { (measure, value) -> "@${measure.name.lowercase()} $value" } + works.map { (word, answer) -> "@$word ${answer.name.lowercase()}" }

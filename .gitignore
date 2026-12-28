@@ -36,3 +36,6 @@ __pycache__/
 
 # Drawn by wallpapers/make_wallpapers.py.
 wallpapers/app/res/drawable-nodpi/
+
+# Written by scripts/image/build.sh of the main repository.
+apps/BarqApps/assets/origins.txt

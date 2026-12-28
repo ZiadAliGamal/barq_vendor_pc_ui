@@ -87,4 +87,6 @@
         <item>Płytki Quick settings</item>
         <item>A–Z</item>
     </string-array>
+    <string name="pc_phone_hub_battery">Barq Connect: bateria telefonu %1$d%%</string>
+    <string name="pc_phone_hub_label">Barq Connect</string>
 </resources>

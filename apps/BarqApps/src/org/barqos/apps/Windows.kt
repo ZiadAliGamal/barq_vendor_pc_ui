@@ -21,7 +21,8 @@ data class Drive(val letter: String, val folder: String, val shown: String?)
 data class WindowsState(
     val settings: Map<String, String> = emptyMap(),
     val programs: List<StartProgram> = emptyList(),
-    val installed: List<WindowsProgram> = emptyList(),
+    /** Null while it is being asked for: that starts Windows. */
+    val installed: List<WindowsProgram>? = null,
     val drives: List<Drive> = emptyList(),
     val parts: Map<String, Boolean> = emptyMap(),
 )
@@ -37,11 +38,11 @@ object Windows {
 
     private fun fields(line: String, count: Int) = line.split('\t', limit = count).map { it.trim() }.takeIf { it.size == count && it.all(String::isNotEmpty) }
 
+    /** All but the installed programs, which take longer ([installed]). */
     suspend fun state(container: Container): WindowsState = blocking {
         WindowsState(
             settings = linesOf(container, "settings").filter { '=' in it }.associate { it.substringBefore('=') to it.substringAfter('=').trim() },
             programs = linesOf(container, "programs").mapNotNull { line -> fields(line, 3)?.let { StartProgram(it[0], it[1], it[2]) } }.sortedBy { it.name.lowercase() },
-            installed = installedNow(container),
             drives = linesOf(container, "drives").mapNotNull { line -> fields(line, 2)?.let { Drive(it[0], it[1], placeOf(it[1], container)) } },
             parts = linesOf(container, "parts").mapNotNull { line -> fields(line, 2)?.let { it[0] to (it[1] == "yes") } }.toMap(),
         )

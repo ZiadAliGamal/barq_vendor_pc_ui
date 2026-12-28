@@ -6,6 +6,7 @@ import android.net.LocalSocket
 import android.net.LocalSocketAddress
 import android.net.NetworkCapabilities
 import android.os.ParcelFileDescriptor
+import android.system.Os
 import java.io.ByteArrayOutputStream
 import java.io.Closeable
 import java.io.FileDescriptor
@@ -17,7 +18,7 @@ import org.barqos.apps.core.LineReader
 import org.json.JSONArray
 import org.json.JSONObject
 
-data class Container(val name: String, val distro: String, val release: String, val user: String, val isOwnHome: Boolean, val isRunning: Boolean = false) {
+data class Container(val name: String, val distro: String, val release: String, val user: String, val isOwnHome: Boolean, val isRunning: Boolean = false, val created: Long = 0) {
     /** Where the person's files are inside. */
     val home get() = if (isOwnHome) "/mnt/android" else "/home/$user"
 }
@@ -61,7 +62,7 @@ object Containers {
     fun run(name: String, words: List<String>, values: Map<String, String> = emptyMap(), isRoot: Boolean = false, stopper: Stopper = Stopper(), onLine: (String) -> Unit) {
         val request = mutableMapOf<String, Any?>("name" to name, "argv" to JSONArray(words), "env" to JSONObject(values), "pty" to true, "rows" to 50, "cols" to 1000)
         if (isRoot) request["user"] = "root"
-        val terminal = ask("exec", request) { _, file -> ParcelFileDescriptor.dup(file ?: throw IOException("no terminal")) }
+        val terminal = ask("exec", request) { _, file -> file ?: throw IOException("no terminal") }
         stopper.watch(terminal)
         val lines = LineReader(onLine)
         val buffer = ByteArray(16 * 1024)
@@ -78,10 +79,10 @@ object Containers {
     /** Writes [bytes] into the file [path], as the container's root. */
     fun put(name: String, path: String, bytes: ByteArray) {
         // A terminal carries text: base64 there, and a file again inside. It must not send back what it gets.
-        val words = listOf("sh", "-c", "stty -echo && echo @ready && base64 -d >\"$0\" && echo @done", path)
-        val terminal = ask("exec", mapOf("name" to name, "user" to "root", "argv" to JSONArray(words), "pty" to true)) { _, file ->
-            ParcelFileDescriptor.dup(file ?: throw IOException("no terminal"))
-        }
+        // It takes its place when all of it is there: a half one of a setup that broke off would be used.
+        val write = "stty -echo && echo @ready && base64 -d >\"$0.new\" && [ \"$(stat -c %s \"$0.new\")\" = \"$1\" ] && mv -f \"$0.new\" \"$0\" && echo @done"
+        val words = listOf("sh", "-c", write, path, bytes.size.toString())
+        val terminal = ask("exec", mapOf("name" to name, "user" to "root", "argv" to JSONArray(words), "pty" to true)) { _, file -> file ?: throw IOException("no terminal") }
         terminal.use {
             val input = FileInputStream(it.fileDescriptor)
             if (!waitFor(input, "@ready")) throw IOException("$path: no answer")
@@ -122,7 +123,7 @@ object Containers {
 
     private fun containerOf(json: JSONObject) =
         Container(json.getString("name"), json.optString("distro"), json.optString("release"), json.optString("user", "user"), json.optBoolean("own_home"),
-            json.optString("state") == "running")
+            json.optString("state") == "running", json.optLong("created"))
 
     /** The name servers for the container, and the VPN that it may follow (the Terminal's NetworkInfo). */
     private fun network(context: Context): Map<String, Any?> {
@@ -146,7 +147,7 @@ object Containers {
         members: Map<String, Any?> = emptyMap(),
         file: FileDescriptor? = null,
         onEvent: (JSONObject) -> Unit = {},
-        answer: (JSONObject, FileDescriptor?) -> T,
+        answer: (JSONObject, ParcelFileDescriptor?) -> T,
     ): T = Connection().use { connection ->
         connection.send(JSONObject(members + mapOf("id" to 1, "cmd" to command)), file)
         while (true) {
@@ -165,7 +166,7 @@ object Containers {
     private class Connection : Closeable {
         private val socket = LocalSocket().apply { connect(LocalSocketAddress(SOCKET, LocalSocketAddress.Namespace.RESERVED)) }
         private val line = ByteArrayOutputStream()
-        private val files = ArrayDeque<FileDescriptor>()
+        private val files = ArrayDeque<ParcelFileDescriptor>()
         private val one = ByteArray(1)
 
         fun send(request: JSONObject, file: FileDescriptor?) {
@@ -178,15 +179,19 @@ object Containers {
         fun read(): JSONObject {
             line.reset()
             while (socket.inputStream.read(one) == 1) {
-                socket.ancillaryFileDescriptors?.let(files::addAll)
+                // They come as plain numbers that nobody closes, and a terminal that stays open somewhere keeps its program running.
+                socket.ancillaryFileDescriptors?.forEach { files += ParcelFileDescriptor.dup(it); Os.close(it) }
                 if (one[0] == '\n'.code.toByte()) return JSONObject(line.toString(Charsets.UTF_8.name()))
                 line.write(one[0].toInt())
             }
             throw IOException("the container service hung up")
         }
 
-        fun takeFile(): FileDescriptor? = files.removeFirstOrNull()
+        fun takeFile(): ParcelFileDescriptor? = files.removeFirstOrNull()
 
-        override fun close() = socket.close()
+        override fun close() {
+            files.forEach { it.close() }
+            socket.close()
+        }
     }
 }

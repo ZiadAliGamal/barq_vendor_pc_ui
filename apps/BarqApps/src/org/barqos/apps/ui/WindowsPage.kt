@@ -56,7 +56,7 @@ fun WindowsPage(model: WindowsModel, hasBack: Boolean, onBack: () -> Unit) {
                     Title(hasBack, onBack)
                     when {
                         state is State.Looking -> LinearProgressIndicator(Modifier.fillMaxWidth())
-                        state.isUsable -> windows?.let { Sections(model, it, isOld = state == State.Old) } ?: LinearProgressIndicator(Modifier.fillMaxWidth())
+                        state.isUsable -> windows?.let { Sections(model, it, state) } ?: LinearProgressIndicator(Modifier.fillMaxWidth())
                         else -> Card {
                             when (state) {
                                 is State.Working -> Working(state, model::stopSetup)
@@ -91,8 +91,9 @@ private fun Card(content: @Composable () -> Unit) =
     Surface(Modifier.fillMaxWidth(), RoundedCornerShape(24.dp), MaterialTheme.colorScheme.surfaceContainerLow) { Box(Modifier.padding(20.dp)) { content() } }
 
 @Composable
-private fun Sections(model: WindowsModel, windows: WindowsState, isOld: Boolean) {
-    if (isOld) Card { TurnOn(stringResource(R.string.windows_old), R.string.update, isEnabled = true, onClick = model::turnOn) }
+private fun Sections(model: WindowsModel, windows: WindowsState, state: State) {
+    if (state == State.Old) Card { TurnOn(stringResource(R.string.windows_old), R.string.update, isEnabled = true, onClick = model::turnOn) }
+    if (state is State.Failed) Card { TurnOn(LocalContext.current.failureText(state.reason), R.string.try_again, isEnabled = true, isError = true, model::turnOn) }
     General(model, windows)
     Display(model, windows)
     Games(model, windows)
@@ -173,7 +174,8 @@ private fun Games(model: WindowsModel, windows: WindowsState) = Group(stringReso
 private fun Installed(model: WindowsModel, windows: WindowsState) {
     Group(stringResource(R.string.windows_programs), stringResource(R.string.windows_limits)) {
         ActionRow(stringResource(R.string.open_file), stringResource(R.string.windows_hint)) { model.chooseFile() }
-        for (program in windows.installed) ButtonRow(program.name, null, stringResource(R.string.remove)) { model.open("remove", program.id) }
+        if (windows.installed == null) LinearProgressIndicator(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp))
+        for (program in windows.installed.orEmpty()) ButtonRow(program.name, null, stringResource(R.string.remove)) { model.open("remove", program.id) }
     }
     if (windows.programs.isEmpty()) return
     Group(stringResource(R.string.windows_single), stringResource(R.string.windows_single_hint)) {

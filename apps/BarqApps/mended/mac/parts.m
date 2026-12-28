@@ -50,6 +50,7 @@ INSTEAD_OF(CGImageDestinationCopyTypeIdentifiers, picture_types)
 CFArrayRef CTFontCopyDefaultCascadeListForLanguages(const void *font, CFArrayRef languages);
 const void *CTFontDescriptorCreateWithNameAndSize(CFStringRef name, double size);
 double CTFontGetSize(const void *font);
+void CFRelease(const void *object);
 static CFArrayRef other_fonts(const void *font, CFArrayRef languages) {
 #define NAME(text) (CFStringRef)__builtin___CFStringMakeConstantString(text)
     CFStringRef names[] = {
@@ -61,7 +62,10 @@ static CFArrayRef other_fonts(const void *font, CFArrayRef languages) {
     (void)languages;
     for (unsigned i = 0; i < sizeof(names) / sizeof(*names); i++)
         if ((fonts[count] = CTFontDescriptorCreateWithNameAndSize(names[i], font ? CTFontGetSize(font) : 12))) count++;
-    return CFArrayCreate(NULL, fonts, count, &kCFTypeArrayCallBacks);
+    CFArrayRef all = CFArrayCreate(NULL, fonts, count, &kCFTypeArrayCallBacks);
+    // The list has them now.
+    for (long i = 0; i < count; i++) CFRelease(fonts[i]);
+    return all;
 }
 INSTEAD_OF(CTFontCopyDefaultCascadeListForLanguages, other_fonts)
 

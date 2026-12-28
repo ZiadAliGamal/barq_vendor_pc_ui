@@ -44,7 +44,7 @@ shares '
 # A file that its maker took away or changed is no reason to stop when things go without it: get NAME URL SHA256
 get() {
     fetch "$2" "$3" "$1" && return
-    tail -n 12 "$LOG" | grep -qE ' (403|404|410) |Hash Sum mismatch' || fail offline
+    recent | grep -qE ' (403|404|410) |Hash Sum mismatch' || fail offline
     return 1
 }
 
@@ -77,6 +77,8 @@ if [ -e "$TOOLS/mended.tar.xz" ]; then
     # What is new of them helps at once, also when the rest has to wait for the network.
     [ -e /opt/wine-stable/bin/wine ] && barq-windows slim
 fi
+# What changes the look of open programs is packed with the test program.
+if [ -e "$TOOLS/speed.tar.xz" ]; then tar -C "$TOOLS" -xJf "$TOOLS/speed.tar.xz" --no-same-owner ./look.exe || fail windows_folder; fi
 # Takes out what only its developers need, after every change of it.
 echo 'DPkg::Post-Invoke { "/usr/local/bin/barq-windows slim >/dev/null 2>&1 || true"; };' >/etc/apt/apt.conf.d/90barq-windows
 share lists
@@ -89,7 +91,7 @@ packages install --no-install-recommends winehq-stable binutils python3 python3-
     fonts-noto-core fonts-noto-ui-core fonts-noto-color-emoji fonts-liberation fonts-dejavu-core fonts-dejavu-extra fonts-crosextra-carlito \
     fonts-crosextra-caladea fonts-droid-fallback || fail packages
 packages clean
-barq-windows slim
+barq-windows slim || fail packages
 
 # Free fonts in the place of Windows' own, from their makers.
 step fonts
@@ -127,6 +129,9 @@ step windows_folder
 Xvfb :97 -screen 0 1024x768x24 -nolisten tcp &
 SCREEN=$!
 trap 'kill $SCREEN' EXIT
+# Stopped by the person: the terminal that this runs in closes.
+trap 'exit 1' HUP TERM
+for _ in $(seq 100); do [ -e /tmp/.X11-unix/X97 ] && break; sleep 0.1; done
 windows prepare || fail windows_folder
 windows menu
 
@@ -182,24 +187,34 @@ if missing directx; then
 fi
 
 # Direct3D 8 to 12 on Vulkan: games run far better with it. Which version depends on what the graphics chip can do; without a chip
-# that has Vulkan it stays with OpenGL.
+# that has Vulkan it stays with OpenGL. Of two chips the better one counts, with its own driver.
 step graphics
-CAN=$(vulkaninfo --summary | awk '/apiVersion/ {split($3, part, ".")} /deviceType/ && !/CPU/ {can = part[1] * 100 + part[2]; if (can > best) best = can}
-    /driverName/ && /radv/ {radv = 1} END {if (radv && best == 103) best = 104; print best + 0}')
+CAN=$(vulkaninfo --summary | awk 'function take() {if (!cpu && radv && can == 103) can = 104; if (!cpu && can > best) best = can; can = cpu = radv = 0}
+    /^GPU[0-9]+:/ {take()} /apiVersion/ {split($3, part, "."); can = part[1] * 100 + part[2]} /deviceType/ && /CPU/ {cpu = 1}
+    /driverName/ && /radv/ {radv = 1} END {take(); print best + 0}')
 if [ "$CAN" -ge 104 ]; then DXVK=3.2.1 DXVK_SUM=18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c
 elif [ "$CAN" -ge 103 ]; then DXVK=2.7.1 DXVK_SUM=d85ce7c79f57ecd765aaa1b9e7007cb875e6fde9f6d331df799bce73d513ce87
 elif [ "$CAN" -ge 101 ]; then DXVK=1.10.3 DXVK_SUM=8d1a3c912761b450c879f98478ae64f6f6639e40ce6848170a0f6b8596fd53c6
 else DXVK=none; fi
-if [ "$DXVK" != none ] && [ "$(cat "$WINDOWS/graphics")" != "$DXVK" ] &&
+VKD3D=3.1
+[ "$CAN" -ge 103 ] || VKD3D=none
+# "graphics" names what is there; what could not be downloaded is not in it and comes the next time.
+HERE=$(cat "$WINDOWS/graphics")
+if [ "$DXVK" = none ]; then
+    # The disk is in another computer now.
+    [ -z "$HERE" ] || { windows part vulkan off && rm -f "$WINDOWS/graphics"; }
+elif [ "$HERE" != "$DXVK $VKD3D" ] &&
     get dxvk.tar.gz "https://github.com/doitsujin/dxvk/releases/download/v$DXVK/dxvk-$DXVK.tar.gz" "$DXVK_SUM"; then
+    rm -rf "$LOADED/vulkan" "$LOADED/vkd3d"
     mkdir -p "$LOADED/vulkan" && tar -C "$LOADED/vulkan" --strip-components=1 -xzf "$FETCHED/dxvk.tar.gz" || fail graphics
-    if [ "$CAN" -ge 103 ] && get vkd3d.tar.zst https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v3.1/vkd3d-proton-3.1.tar.zst \
+    if [ "$VKD3D" = none ]; then :
+    elif get vkd3d.tar.zst "https://github.com/HansKristian-Work/vkd3d-proton/releases/download/v$VKD3D/vkd3d-proton-$VKD3D.tar.zst" \
         b85ea8219b71093a3924913dd7aae6172333dc0c069983ed510816d67f02120b; then
         mkdir -p "$LOADED/vkd3d" && tar -C "$LOADED/vkd3d" --strip-components=1 --zstd -xf "$FETCHED/vkd3d.tar.zst" &&
             cp "$LOADED"/vkd3d/x64/*.dll "$LOADED/vulkan/x64/" && cp "$LOADED"/vkd3d/x86/*.dll "$LOADED/vulkan/x32/" || fail graphics
-    fi
+    else VKD3D=missing; fi
     share graphics
-    chown -R 1000:1000 "$LOADED/vulkan" && windows part vulkan && echo "$DXVK" | as_person tee "$WINDOWS/graphics" || fail graphics
+    chown -R 1000:1000 "$LOADED/vulkan" && windows part vulkan && echo "$DXVK $VKD3D" | as_person tee "$WINDOWS/graphics" || fail graphics
 fi
 windows rest
 rm -rf /var/cache/barq/windows

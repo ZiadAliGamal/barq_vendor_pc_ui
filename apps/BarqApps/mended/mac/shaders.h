@@ -130,11 +130,12 @@ static int first_elements(const char *at, Text *out, Words *pointers, Words *arr
 static int uses(const char *at, Text *out, const Words *pointers, const Words *arrays) {
     char before = '(';
     while (*at) {
-        const char *end = at[0] == '(' && at[1] == '*' ? close_of(at, '(', ')') : NULL, *name = end;
+        const char *end = at[0] == '(' && at[1] == '*' ? close_of(at, '(', ')') : NULL, *name = end, *next = end ? end + 1 : at;
         while (name && name > at && is_word(name[-1])) name--;
-        if (end && end[1] == '[' && is_known(pointers, name, (size_t)(end - name))) {
+        while (*next == ' ') next++;
+        if (end && *next == '[' && is_known(pointers, name, (size_t)(end - name))) {
             if (!put(out, at + 2, (size_t)(end - at - 2))) return 0;
-            at = end + 1;
+            at = next;
             continue;
         }
         if (*at == '&' && (is_word(at[1]) || at[1] == '(') && strchr("(=,{", before) && (name = last_name(at + 1, &end)) && is_known(arrays, name, word_at(name))) {
@@ -167,7 +168,8 @@ static char *without_unused_pointers(const char *text) {
     for (const char *at = text; (at = strstr(at, member)); at += word_at(at)) {
         size_t length = word_at(at);
         const char *line = at, *other = text;
-        while (line > text && line[-1] != '\n') line--;
+        // Where its own line begins, or what is before it on the same one ends.
+        while (line > text && !strchr("\n;{}", line[-1])) line--;
         if (at - line < 2 || at[-1] != ' ' || at[-2] != '*' || at[length] != ';') continue;
         while ((other = strstr(other, member)) && (other == at || word_at(other) != length || memcmp(other, at, length))) other += word_at(other);
         if (other) continue;

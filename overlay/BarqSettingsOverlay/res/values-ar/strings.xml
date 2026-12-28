@@ -450,4 +450,13 @@
     <string name="pc_touchpad_scroll_speed_make_faster_desc">تسريع التمرير</string>
     <string name="pc_touchpad_scroll_speed_make_slower_desc">إبطاء التمرير</string>
     <string name="pc_touchpad_scroll_speed_title">سرعة التمرير</string>
+    <string name="pc_mobile_mode_gpu_title">تطبيقات ترى معالج رسومات هاتف</string>
+    <string name="pc_mobile_mode_gpu_summary">للألعاب التي ترفض العمل على بطاقة رسومات كمبيوتر. إذا توقف تطبيق عن الفتح فأزِله من هنا.</string>
+    <string name="pc_mobile_mode_arm_all_title">كل التطبيقات ترى معالج ARM</string>
+    <string name="pc_mobile_mode_arm_all_summary">ينطبق على كل تطبيق يحصل على الجهاز.</string>
+    <string name="pc_mobile_mode_gpu_all_title">كل التطبيقات ترى معالج رسومات هاتف</string>
+    <string name="pc_mobile_mode_gpu_all_summary">ينطبق على كل تطبيق يحصل على الجهاز.</string>
+    <string name="pc_touchpad_three_finger_swipe_switch">التبديل بين أسطح المكتب</string>
+    <string name="pc_touchpad_four_finger_desks_title">السحب بأربعة أصابع يبدّل أسطح المكتب</string>
+    <string name="pc_touchpad_four_finger_desks_summary">السحب يسارًا أو يمينًا ينتقل إلى سطح المكتب التالي. عند الإيقاف يبقى التبديل السريع.</string>
 </resources>

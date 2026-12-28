@@ -21,5 +21,6 @@ library libbarqkit windows.m -lobjc -lCoreFoundation -lOpenGL -Wl,-undefined,dyn
 FRAMEWORK=LocalAuthenticationEmbeddedUI
 PLACE=/System/Library/Frameworks/$FRAMEWORK.framework/Versions/A/$FRAMEWORK library $FRAMEWORK embedded.m -lobjc
 PLACE=/System/Library/PrivateFrameworks/PIP.framework/Versions/A/PIP library PIP pip.m -lobjc -Wl,-undefined,dynamic_lookup
-tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --mode=644 -cf - ./*.dylib | xz -9e >"$OUT"
+tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --mode=644 -cf - ./*.dylib | xz -9e >"$OUT.part"
+mv "$OUT.part" "$OUT"
 ls -la "$OUT"

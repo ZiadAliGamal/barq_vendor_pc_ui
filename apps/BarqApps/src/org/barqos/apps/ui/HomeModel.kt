@@ -79,13 +79,16 @@ class HomeModel(private val app: Application) : AndroidViewModel(app) {
         buildList { Containers.run(container.name, listOf("barq-mac", *words)) { add(it) } }
     }
 
-    private fun lookAtMac() = withContainer { container ->
-        macPrograms.value = barqMac(container, "list").map { it.split('\t') }.filter { it.size == 2 }.map { it[0] to it[1].trim() }
-    }
+    private fun lookAtMac() = withContainer { macPrograms.value = macProgramsOf(it) }
 
+    private suspend fun macProgramsOf(container: Container) =
+        barqMac(container, "list").map { it.split('\t') }.filter { it.size == 2 }.map { it[0] to it[1].trim() }
+
+    /** One that could not be deleted is still in the list then. */
     fun removeMac(app: String) = withContainer { container ->
         barqMac(container, "remove", app)
-        macPrograms.value = macPrograms.value.filterNot { it.first == app }
+        macPrograms.value = macProgramsOf(container)
+        if (macPrograms.value.any { it.first == app }) throw SetupFailure("other")
     }
 
     fun chooseMacFile() = onChooseMacFile()
@@ -96,7 +99,9 @@ class HomeModel(private val app: Application) : AndroidViewModel(app) {
 
     fun removeAll() {
         viewModelScope.launch {
-            Setup.remove(app)
+            val failure = runCatching { Setup.remove(app) }.exceptionOrNull()
+            if (failure is kotlinx.coroutines.CancellationException) throw failure
+            if (failure != null) return@launch messages.showSnackbar(app.failureText("other")).let {}
             installed.value = emptySet()
             size.value = null
         }

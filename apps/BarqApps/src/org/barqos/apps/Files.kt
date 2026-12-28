@@ -20,6 +20,9 @@ class Files(private val context: Context) {
 
     fun nameOf(uri: Uri): String = column(uri, OpenableColumns.DISPLAY_NAME) ?: uri.lastPathSegment.orEmpty().substringAfterLast('/')
 
+    /** The first bytes of a file, none when it cannot be read. Blocks. */
+    fun headOf(uri: Uri): ByteArray = runCatching { resolver.openInputStream(uri)?.use { it.readNBytes(64) } }.getOrNull() ?: ByteArray(0)
+
     /** Null when the file cannot be read. Blocks. */
     fun inContainer(uri: Uri, container: Container): String? =
         pathOf(uri)?.let { Names.inContainer(it, userId, container.home) }?.takeIf { it.startsWith("${container.home}/") || isThere(it, container) }

@@ -56,6 +56,9 @@ static id same(id self, SEL selector, void *zone) { return SEND(id, self, "retai
 
 // What a key would give with other modifier keys held down.
 static id characters_with(id self, SEL selector, unsigned long modifiers) {
+    // With those that are held down it is what was typed: a shifted 1 is an exclamation mark, or another sign on another keyboard.
+    const unsigned long kept = 0xFUL << 16, control = 1UL << 18;
+    if (!((SEND(unsigned long, self, "modifierFlags") ^ modifiers) & kept) && !(modifiers & control)) return SEND(id, self, "characters");
     id text = SEND(id, self, "charactersIgnoringModifiers");
     return modifiers & (1UL << 16 | 1UL << 17) ? SEND(id, text, "uppercaseString") : SEND(id, text, "lowercaseString");
 }
@@ -248,7 +251,9 @@ static void invalidate_rects(id self, SEL selector, id view) {
 // The pictures of a film come as brightness and color apart (4:2:0, eight or ten bits). The layer shows nothing for those, so films were
 // empty places in browsers that draw with the graphics chip. They get the kind of picture that it does show.
 #include <dlfcn.h>
+#include <pthread.h>
 #include <stdint.h>
+#include <mach-o/dyld.h>
 typedef struct __IOSurface *Surface;
 static struct {
     unsigned long (*type)(void);
@@ -260,19 +265,26 @@ static struct {
     unsigned char (*in_use)(Surface);
     unsigned long (*type_of)(const void *);
 } surfaces;
+// Some of them come with a library that a program may load later: after each new one this looks again.
 static BOOL find_surfaces(void) {
-    static int found;
-    if (found) return found > 0;
+    enum { ALL_ARE_HERE = -1 };
+    static pthread_mutex_t one_at_a_time = PTHREAD_MUTEX_INITIALIZER;
+    static int looked_at;  // how many libraries there were
+    int count = (int)_dyld_image_count(), before = __atomic_load_n(&looked_at, __ATOMIC_ACQUIRE);
+    if (before == ALL_ARE_HERE || before == count) return before == ALL_ARE_HERE;
     void **places[] = {(void **)&surfaces.type, (void **)&surfaces.format, (void **)&surfaces.lock, (void **)&surfaces.unlock, (void **)&surfaces.plane,
                        (void **)&surfaces.base, (void **)&surfaces.pitch, (void **)&surfaces.row, (void **)&surfaces.width, (void **)&surfaces.height,
                        (void **)&surfaces.create, (void **)&surfaces.in_use, (void **)&surfaces.type_of};
     const char *names[] = {"IOSurfaceGetTypeID", "IOSurfaceGetPixelFormat", "IOSurfaceLock", "IOSurfaceUnlock", "IOSurfaceGetBaseAddressOfPlane",
                            "IOSurfaceGetBaseAddress", "IOSurfaceGetBytesPerRowOfPlane", "IOSurfaceGetBytesPerRow", "IOSurfaceGetWidth", "IOSurfaceGetHeight",
                            "IOSurfaceCreate", "IOSurfaceIsInUse", "CFGetTypeID"};
-    found = 1;
+    pthread_mutex_lock(&one_at_a_time);
+    BOOL are_here = YES;
     for (unsigned i = 0; i < sizeof(names) / sizeof(*names); i++)
-        if (!(*places[i] = dlsym(RTLD_DEFAULT, names[i]))) found = -1;
-    return found > 0;
+        if (!(*places[i] = dlsym(RTLD_DEFAULT, names[i]))) are_here = NO;
+    __atomic_store_n(&looked_at, are_here ? ALL_ARE_HERE : count, __ATOMIC_RELEASE);
+    pthread_mutex_unlock(&one_at_a_time);
+    return are_here;
 }
 
 static Surface new_surface(size_t width, size_t height) {
@@ -334,7 +346,9 @@ static void make_row(uint32_t *restrict to, const uint8_t *restrict light, const
 }
 
 static char pool_key;
-// The picture itself, or a new one of the kind that can be shown. Each layer keeps a few of them for its next pictures.
+enum { MOST_PICTURES = 8 };  // of one layer; a film in 4K needs 33 MB for each
+// The picture itself, or a new one of the kind that can be shown. Each layer keeps a few of them for its next pictures. When all are still
+// on their way to the screen, or one cannot be written, the picture before it stays for that moment.
 static id shown_picture(id layer, id contents) {
     if (!contents || !find_surfaces() || surfaces.type_of(contents) != surfaces.type()) return contents;
     Surface film = (Surface)contents;
@@ -356,19 +370,21 @@ static id shown_picture(id layer, id contents) {
         else if (!surfaces.in_use(kept)) to = kept;
     }
     if (!to) {
+        if (SEND(unsigned long, pool, "count") >= MOST_PICTURES) return SEND(id, layer, "contents");
         if (!(to = new_surface(width, height))) return contents;
         ((void (*)(id, SEL, id))objc_msgSend)(pool, sel_registerName("addObject:"), (id)to);
         SEND(void, (id)to, "release");
     }
     if (surfaces.lock(film, 1, NULL)) return contents;
-    if (!surfaces.lock(to, 0, NULL)) {
+    BOOL is_ours = !surfaces.lock(to, 0, NULL);
+    if (is_ours) {
         for (size_t y = 0; y < height; y++)
             make_row((uint32_t *)(surfaces.base(to) + y * surfaces.row(to)), surfaces.plane(film, 0) + y * surfaces.pitch(film, 0),
                      surfaces.plane(film, 1) + y / 2 * surfaces.pitch(film, 1), width, is_ten ? 2 : 1, is_full, height < 720);
         surfaces.unlock(to, 0, NULL);
     }
     surfaces.unlock(film, 1, NULL);
-    return (id)to;
+    return is_ours ? (id)to : SEND(id, layer, "contents");
 }
 static void (*contents_before)(id, SEL, id);
 static void set_contents(id self, SEL selector, id contents) { contents_before(self, selector, shown_picture(self, contents)); }

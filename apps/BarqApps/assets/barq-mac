@@ -39,7 +39,13 @@ ENVIRONMENT = {k: v for k, v in os.environ.items() if k != 'DPREFIX'} | {'HOME':
 # The layer puts letters beside each other as they come. Languages whose letters join, or that run from right to left, cannot be read
 # so: programs for Mac speak English there, with 123.
 UNJOINED = set('ar as bn ckb dv dz fa gu he hi iw km kn ks lo ml mr my ne or pa ps sa sd si ta te th ug ur yi'.split())
+# What a description that is damaged, or none, ends in.
+UNREADABLE = (OSError, ValueError, AttributeError, plistlib.InvalidFileException, ExpatError)
 IS_ARABIC = os.environ.get('LANG', '').startswith('ar')
+# Intel's processors with 64 bits, as the file of a program names them.
+INTEL = 0x1000007
+NOT_FOR_HERE = ('هذا البرنامج غير مخصّص لهذا المعالج. نزّل نسخة Intel ‏(64 بت) منه.' if IS_ARABIC else
+                'This program is not made for this processor. Download its version for Intel with 64 bits.')
 
 
 def inside(path):
@@ -61,11 +67,15 @@ def tell(title, text):
 
 
 def installed():
-    """None when the layer did not start: then nobody knows, which is not the same as none."""
-    done = shell('cd /Applications && { ls -d *.app 2>/dev/null; echo =; }', capture_output=True, text=True)
+    """The programs, each with a sum of its description, which another version changes. None when the layer did not start: then nobody
+    knows, which is not the same as none."""
+    done = shell('cd /Applications && { for a in *.app; do [ -d "$a" ] && echo "$(cksum <"$a/Contents/Info.plist" 2>/dev/null)/$a"; done; echo =; }',
+                 capture_output=True, text=True)
     lines = done.stdout.split('\n')
-    # What the layer brings along for itself.
-    return [a for a in lines if a.endswith('.app') and a not in ('System Preferences.app',)] if '=' in lines else None
+    if '=' not in lines:
+        return None
+    # Without what the layer brings along for itself.
+    return {app: its for its, _, app in (line.partition('/') for line in lines) if app and app != 'System Preferences.app'}
 
 
 def entry_of(app):
@@ -75,8 +85,8 @@ def entry_of(app):
 def picture_of(folder):
     """The largest PNG in the icon that the program names. Older kinds of icons have none."""
     try:
-        named = plistlib.loads((folder / 'Info.plist').read_bytes()).get('CFBundleIconFile', '')
-    except (OSError, ValueError, plistlib.InvalidFileException):
+        named = str(plistlib.loads((folder / 'Info.plist').read_bytes()).get('CFBundleIconFile', ''))
+    except UNREADABLE:
         named = ''
     files = sorted(folder.glob('*.icns'), key=lambda f: f.stem != named.removesuffix('.icns'))
     data = files[0].read_bytes() if files else b''
@@ -117,17 +127,47 @@ def menu():
         if picture:
             icon.write_bytes(picture)
             lines.append(f'Icon={icon}')
-        entry.write_text('\n'.join(lines) + '\n')
+        # All of it at once: the start menu reads it as soon as it is there.
+        entry.with_suffix('.new').write_text('\n'.join(lines) + '\n')
+        entry.with_suffix('.new').replace(entry)
+
+
+def runs_here(head):
+    """Whether a program can run on this processor, by its first bytes. Of what is not a program nobody knows, so it may try."""
+    if head[:4] == b'\xcf\xfa\xed\xfe':
+        return int.from_bytes(head[4:8], 'little') == INTEL
+    if head[:4] in (b'\xca\xfe\xba\xbe', b'\xca\xfe\xba\xbf'):
+        size = 20 if head[3] == 0xbe else 32
+        return INTEL in [int.from_bytes(head[8 + size * i:12 + size * i]) for i in range(min(int.from_bytes(head[4:8]), 20))]
+    return head[:4] != b'\xce\xfa\xed\xfe'  # of 32 bits
+
+
+def is_for_here(folder):
+    """Whether what is in an app's folder is a program, and one for this processor; None when it is no program."""
+    try:
+        name = plistlib.loads((folder / 'Contents/Info.plist').read_bytes()).get('CFBundleExecutable') or folder.stem
+        with open(folder / 'Contents/MacOS' / name, 'rb') as file:
+            return runs_here(file.read(4096))
+    except (TypeError, *UNREADABLE):
+        return None
 
 
 def install_app(folder):
-    """The program's own folder is all of it. One that is there already stays until all of the new one is."""
-    name = folder.name
+    """The program's own folder is all of it. One that is there already stays, and stays open, until all of the new one is there, and comes
+    back when that does not get into its place."""
+    name = f'{folder.stem}.app'
+    done = shell('new=$(mktemp -d /Applications/.new.XXXXXX) && { cp -R "$1" "$new/new" && [ -e "$new/new/Contents/Info.plist" ] && echo "$new" || { rm -rf "$new"; exit 1; }; }',
+                 inside(folder), capture_output=True, text=True)
+    place = done.stdout.strip()
+    if done.returncode or not place.startswith('/Applications/.new.'):
+        return None
     close(name)
-    done = shell('new=/Applications/.new; rm -rf "$new" && mkdir "$new" && cp -R "$1" "$new/" && [ -e "$new/$2/Contents/Info.plist" ] && '
-                 'rm -rf "/Applications/$2" && mv "$new/$2" /Applications/; done=$?; rm -rf "$new"; exit $done', inside(folder), name, stdout=subprocess.DEVNULL)
+    done = shell('cd /Applications && { [ ! -e "$2" ] || mv "$2" "$1/old"; } && { mv "$1/new" "$2" || { [ ! -e "$1/old" ] || mv "$1/old" "$2"; false; }; }; done=$?; '
+                 'rm -rf "$1"; exit $done', place, name, stdout=subprocess.DEVNULL)
+    if done.returncode:
+        return None
     entry_of(name).unlink(missing_ok=True)
-    return name if done.returncode == 0 else None
+    return name
 
 
 def look_through(folder):
@@ -135,10 +175,10 @@ def look_through(folder):
     apps, packages = [], []
     for at, folders, files in os.walk(folder):
         here = Path(at)
-        apps += [here / d for d in folders if d.endswith('.app') and not (here / d).is_symlink()]
-        packages += [here / f for f in files if f.endswith('.pkg')] + [here / d for d in folders if d.endswith('.pkg')]
-        folders[:] = [d for d in folders if not d.endswith(('.app', '.pkg', '.framework')) and not (here / d).is_symlink()]
-        if len(here.relative_to(folder).parts) > 3:
+        apps += [here / d for d in folders if d.lower().endswith('.app') and not (here / d).is_symlink()]
+        packages += [here / f for f in files + folders if f.lower().endswith('.pkg')]
+        folders[:] = [d for d in folders if not d.lower().endswith(('.app', '.pkg', '.framework')) and not (here / d).is_symlink()]
+        if len(here.relative_to(folder).parts) > 5:
             folders.clear()
     return apps, packages
 
@@ -147,42 +187,79 @@ def install_package(file):
     return shell('installer -pkg "$1" -target /', inside(file), stdout=subprocess.DEVNULL).returncode == 0
 
 
+def main_of(apps, name):
+    """The one to open of several that came together: not what removes or helps another, and rather the one that the file is called after."""
+    name = re.sub('[^a-z0-9]', '', name.lower())
+    def order(app):
+        its = app.lower().removesuffix('.app')
+        plain = re.sub('[^a-z0-9]', '', its)
+        return bool(re.search('uninstall|remove|helper|updater', its)), -len(plain) if plain in name else 0
+    return min(apps, key=order)
+
+
 def open_file(file):
     kind, name = file.suffix.lower(), file.name
     if kind == '.app':
+        if is_for_here(file) is False:
+            tell(name, NOT_FOR_HERE)
+            return 1
         return run(install_app(file) or '')
     if kind not in ('.dmg', '.zip', '.pkg'):
         return darling(file, stdin=subprocess.DEVNULL).returncode
-    before = set(installed() or [])
+    before = installed()
+    if before is None:
+        tell(name, 'لم تبدأ بيئة برامج Mac. جرّب مرة أخرى.' if IS_ARABIC else 'What runs programs for Mac did not start. Try it again.')
+        return 1
     tell(name, 'جارٍ التثبيت…' if IS_ARABIC else 'Installing…')
-    new = []
+    new, wrong, is_through = [], '', False
     if kind == '.pkg':
-        install_package(file)
+        is_through = install_package(file)
     else:
         with tempfile.TemporaryDirectory(dir=PLACE) as work:
             # Links inside of it stay links, also those that lead over another one, as every framework has them. Apple's extra streams of
             # a file are not files of their own.
-            subprocess.run(['7z', 'x', '-y', '-snld20', '-sns-', '-xr!__MACOSX', '-xr![HFS+ Private Data]', f'-o{work}', str(file)], stdout=subprocess.DEVNULL)
+            done = subprocess.run(['7z', 'x', '-y', '-snld20', '-sns-', '-xr!__MACOSX', '-xr![HFS+ Private Data]', f'-o{work}', str(file)], capture_output=True, text=True, errors='replace')
+            # It calls many things an error that a Mac's disk image has and a program can do without. These are not among them.
+            if done.returncode and (what := re.search(r'No space left|There is not enough space|Unexpected end|CRC Failed|Data Error|Is not archive|Can.?not open the file', done.stdout + done.stderr)):
+                if 'space' in what[0]:
+                    tell(name, 'لا توجد مساحة كافية على القرص.' if IS_ARABIC else 'There is not enough space on the disk.')
+                else:
+                    tell(name, 'الملف ناقص أو تالف. نزّله من جديد.' if IS_ARABIC else 'The file is incomplete or damaged. Download it again.')
+                return 1
             apps, packages = look_through(work)
-            new = [n for n in map(install_app, apps) if n]
-            for package in packages if not apps else []:
-                install_package(package)
+            if any(is_for_here(app) is False for app in apps):
+                wrong = NOT_FOR_HERE
+            new = [n for app in apps if is_for_here(app) and (n := install_app(app))]
+            for package in packages if not new and not wrong else []:
+                is_through = install_package(package) or is_through
+    after = installed() or {}
+    changed = sorted(app for app in after if before.get(app) != after[app])
+    for app in changed:
+        entry_of(app).unlink(missing_ok=True)
     menu()
-    new = new or sorted(set(installed() or []) - before)
+    new = new or changed
+    if not new and is_through:
+        # The same version once more, or something without a program of its own.
+        tell(name, 'تم التثبيت.' if IS_ARABIC else 'Installed.')
+        return 0
     if not new:
-        tell(name, 'لم يُعثر على برنامج يمكن تثبيته.' if IS_ARABIC else 'There is no program in it that can be installed.')
+        tell(name, wrong or ('لم يُعثر على برنامج يمكن تثبيته.' if IS_ARABIC else 'There is no program in it that can be installed.'))
         return 1
     tell(', '.join(n.removesuffix('.app') for n in new), 'تم التثبيت. تجده في قائمة ابدأ.' if IS_ARABIC else 'Installed. You find it in the start menu.')
-    return run(new[0])
+    return run(main_of(new, file.stem))
 
 
 def wait_for_screen():
-    """After a start of the computer the first program comes before the X server that it draws on."""
+    """After a start of the computer the first program comes before the X server that it draws on. False when that does not come at all."""
     display = os.environ.get('DISPLAY', '')
-    for _ in range(240 if display.startswith(':') else 0):
+    if not display.startswith(':'):
+        return True
+    for _ in range(240):
         if Path(f'/tmp/.X11-unix/X{display[1:].split(".")[0]}').exists():
-            break
+            return True
         time.sleep(0.25)
+    print(f'barq-mac: no screen {display}', file=sys.stderr)
+    return False
 
 
 def follow(told):
@@ -197,7 +274,8 @@ def follow(told):
     kept = PLACE.parent / 'mac.look'
     if kept.exists() and kept.read_text() == repr(wanted):
         return
-    done = shell('if [ "$1" = True ]; then defaults write -g AppleInterfaceStyle Dark; else defaults delete -g AppleInterfaceStyle; fi 2>/dev/null; '
+    # What is not dark has no such entry, and to delete one that is not there is no failure.
+    done = shell('if [ "$1" = True ]; then defaults write -g AppleInterfaceStyle Dark || exit 1; else defaults delete -g AppleInterfaceStyle 2>/dev/null; fi; '
                  'defaults write -g AppleLocale "$2" && defaults write -g AppleLanguages -array "$3" en',
                  wanted[1], wanted[0], wanted[0].replace('_', '-'), stdout=subprocess.DEVNULL)
     if done.returncode == 0:
@@ -223,16 +301,19 @@ def close(app):
             time.sleep(0.25)
 
 
-def stays_open(app):
-    """Whether a program that was just opened is there, and still is after some seconds."""
-    seen = 0
-    for _ in range(60):
-        open_ones = open_ones_of(app)
-        if seen and (not open_ones or seen > 10):
-            return bool(open_ones)
-        seen += bool(open_ones)
+def stays_open(app, started):
+    """Whether a program that was just opened still is after some seconds. STARTED is what opens it: as long as that goes on, so does the
+    start, which takes its time on a slow computer."""
+    seen = gone = 0
+    for _ in range(240):
+        is_open = bool(open_ones_of(app))
+        seen += is_open
+        # One that hands over to another of its own is not there for a moment.
+        gone = 0 if is_open or started.poll() is None else gone + 1
+        if seen > 10 or gone > 2:
+            break
         time.sleep(0.5)
-    return False
+    return gone <= 2
 
 
 def read(path):
@@ -246,16 +327,15 @@ def program_of(app):
     """The program in an app's folder, by the name that its description gives."""
     try:
         name = plistlib.loads(shell('cat "$1/Contents/Info.plist"', f'/Applications/{app}', capture_output=True).stdout).get('CFBundleExecutable')
-    except (ValueError, plistlib.InvalidFileException, ExpatError):
+    except UNREADABLE:
         name = None
     return f'/Applications/{app}/Contents/MacOS/{name or app.removesuffix(".app")}'
 
 
 def run(app):
-    wait_for_screen()
-    follow(os.environ.get('BARQ_LOOK', '').split())
-    if not app:
+    if not app or not wait_for_screen():
         return 1
+    follow(os.environ.get('BARQ_LOOK', '').split())
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
     browser = shell('ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}', capture_output=True).returncode == 0
     words = ['--no-first-run'] if browser else []
@@ -263,10 +343,12 @@ def run(app):
         return darling('open', '-a', f'/Applications/{app}', *(['--args', *words] if words else [])).returncode
     # Not with `open`: a program that it starts looks for the names of others in another place than the one where its own helpers write
     # theirs. Browsers, and the many programs made of one, never got the picture that their helper drew, and their windows stayed empty.
-    subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program_of(app), *words], env=ENVIRONMENT, start_new_session=True,
+    program = program_of(app)
+    started = subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program, *words], env=ENVIRONMENT, start_new_session=True,
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    if not stays_open(app):
-        tell(app.removesuffix('.app'), 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
+    if not stays_open(app, started):
+        head = shell('head -c 4096 "$1"', program, capture_output=True).stdout
+        tell(app.removesuffix('.app'), NOT_FOR_HERE if not runs_here(head) else 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
         return 1
     return 0
 
@@ -279,22 +361,26 @@ def main():
         sys.exit(run(words[0]))
     if command == 'list':
         # What the start menu has, without starting the layer for it.
-        for entry in sorted(MENU.glob('mac-*.desktop')):
+        apps = set()
+        for entry in MENU.glob('mac-*.desktop'):
             lines = dict(line.split('=', 1) for line in entry.read_text().splitlines() if '=' in line)
-            app = lines.get('X-Barq-App') or lines['Exec'].split('"')[1]
+            apps.add(lines.get('X-Barq-App') or (lines.get('Exec', '').split('"') + ['', ''])[1])
+        for app in sorted(apps - {''}, key=str.lower):
             print(f'{app}\t{app.removesuffix(".app")}')
     elif command == 'remove':
         if '/' in words[0] or not words[0].endswith('.app'):
             sys.exit(2)
         close(words[0])
-        shell('rm -rf "/Applications/$1"', words[0])
+        done = shell('rm -rf "/Applications/$1"', words[0])
         menu()
+        sys.exit(done.returncode)
     elif command == 'prepare':
         sys.exit(shell('true').returncode)
     elif command == 'menu':
         menu()
     elif command == 'speed':
-        wait_for_screen()
+        if not wait_for_screen():
+            sys.exit(1)
         folder = inside(PERSON) if words[0] == 'works' else '/tmp'
         darling('shell', inside('/usr/local/lib/barq/speed/mac'), words[0], folder, stderr=subprocess.DEVNULL)
         if words[0] == 'works':

@@ -8,6 +8,8 @@ import android.os.UserManager
 import android.util.Log
 import java.io.File
 import java.io.IOException
+import java.util.concurrent.ConcurrentHashMap
+import java.util.zip.CRC32
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -15,6 +17,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 import org.barqos.apps.core.Image
 import org.barqos.apps.core.Line
+import org.barqos.apps.core.Mark
 import org.barqos.apps.core.Names
 import org.barqos.apps.core.Share
 import org.barqos.apps.core.Shares
@@ -36,8 +39,8 @@ sealed interface State {
      */
     data class Working(val step: String, val done: Float, val isUpdate: Boolean = false) : State
 
-    /** [reason] is a name in strings.xml (failure_…). */
-    data class Failed(val reason: String) : State
+    /** [reason] is a name in strings.xml (failure_…). With [isUpdate] what was there before still works. */
+    data class Failed(val reason: String, val isUpdate: Boolean = false) : State
 
     data object On : State
 
@@ -47,7 +50,7 @@ sealed interface State {
     /** The computer has to start again before it is [isOn] or off. */
     data class Restart(val isOn: Boolean) : State
 
-    val isUsable get() = this is On || this is Old
+    val isUsable get() = this is On || this is Old || this is Failed && isUpdate
 
     /** Programs open, also while a setup brings what is new. */
     val opensPrograms get() = isUsable || this is Working && isUpdate
@@ -66,18 +69,13 @@ object Setup {
     private const val NAME = "ubuntu"
     private const val WATCH_AFTER_MS = 3_000L
     private const val FALLBACK_NAME = "ubuntu-2604"
+    private const val MADE = "made"
 
     /** Free space that a setup must find, in megabytes: what it leaves on the disk, and room for the downloads. */
     private val SPACE = mapOf(Part.GOOGLE to 1_000L, Part.ARM to 500L, Part.UBUNTU to 2_000L, Part.WINDOWS to 5_000L, Part.MAC to 4_500L)
 
     /** The same when it is there already and only gets what is new. */
     private const val SPACE_FOR_NEW = 1_500L
-
-    /** Counts up when windows.sh or a file it uses changes, so that a set up one gets the new ones. */
-    private const val WINDOWS_VERSION = 5
-
-    /** The same for mac.sh and barq-mac. */
-    private const val MAC_VERSION = 4
 
     /** What a new container needs before the scripts: Ubuntu's image, and sound and graphics from the Terminal's service. */
     private val IMAGE = listOf(Share("image", 131, 0), Share("unpack", 0, 40))
@@ -89,7 +87,12 @@ object Setup {
     private val TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
         "names.py" to "barq-names.py", "net.py" to "barq-net.py", "mended.tar.xz" to "mended.tar.xz",
+        "speed.tar.xz" to "speed.tar.xz",
     )
+
+    /** What the archives among them were made from, a line of text of scripts/image/build.sh: packed again they differ and are the same. */
+    private const val ORIGINS = "origins.txt"
+    private val versions = ConcurrentHashMap<Part, Int>()
 
     private val known = MutableStateFlow(Part.entries.associateWith<Part, State> { State.Looking })
     val states: StateFlow<Map<Part, State>> = known
@@ -133,25 +136,52 @@ object Setup {
             val now = when {
                 addOn != null -> addOn.look()
                 container == null -> State.Off
-                mark(part, container) in done -> State.On
-                done.any { it.startsWith("$part ${container.name}") } -> State.Old
-                else -> State.Off
+                else -> when (done.firstOrNull { it.isOf(part.name, container.name, container.created) }?.version) {
+                    null -> State.Off
+                    versionOf(context, part) -> State.On
+                    else -> State.Old
+                }
             }
-            known.update { all -> if (now == State.Off && all[part] is State.Failed) all else all + (part to now) }
+            // The reason of a failure stays until something else is there.
+            known.update { all ->
+                val before = all[part]
+                if (before is State.Failed && now == (if (before.isUpdate) State.Old else State.Off)) all else all + (part to now)
+            }
         }
     }
 
     private fun preferences(context: Context) = context.getSharedPreferences("setup", Context.MODE_PRIVATE)
-    private fun finished(context: Context): Set<String> = preferences(context).getStringSet("finished", emptySet()).orEmpty()
-    private fun mark(part: Part, container: Container) = "$part ${container.name}" + when (part) {
-        Part.WINDOWS -> " $WINDOWS_VERSION"
-        Part.MAC -> " $MAC_VERSION"
-        else -> ""
+    private fun finished(context: Context): List<Mark> = preferences(context).getStringSet("finished", emptySet()).orEmpty().mapNotNull(Mark::read)
+
+    /**
+     * Another number for every change of the script of [part] or of a file that it takes along, so that those who have it already get what
+     * is new. Ubuntu itself has none: what is new in it comes with its own updates.
+     */
+    private fun versionOf(context: Context, part: Part): Int = versions.getOrPut(part) {
+        val (script, tools) = when (part) {
+            Part.WINDOWS -> "windows.sh" to TOOLS
+            Part.MAC -> "mac.sh" to MAC_TOOLS
+            else -> return 0
+        }
+        val there = context.assets.list("").orEmpty()
+        val files = (tools.values + listOf("common.sh", script, ORIGINS)).filter { it in there && (ORIGINS !in there || !it.endsWith(".tar.xz")) }
+        val sum = CRC32()
+        val buffer = ByteArray(64 * 1024)
+        for (name in files.sorted()) {
+            sum.update(name.toByteArray())
+            context.assets.open(name).use { input -> while (true) sum.update(buffer, 0, input.read(buffer).takeIf { it > 0 } ?: break) }
+        }
+        sum.value.toInt() and Int.MAX_VALUE
     }
     private fun keep(context: Context, part: Part, container: Container) {
-        val others = finished(context).filterNot { it.startsWith("$part ${container.name}") }
-        preferences(context).edit().putStringSet("finished", (others + mark(part, container)).toSet()).apply()
+        val others = finished(context).filterNot { it.part == part.name && it.container == container.name }
+        val all = others + Mark(part.name, container.name, versionOf(context, part), container.created)
+        preferences(context).edit().putStringSet("finished", all.map { it.toString() }.toSet()).apply()
     }
+
+    /** Whether this app made it. One that the person made in the Terminal is theirs. Versions before this was kept made those of their two names. */
+    private fun isOurs(context: Context, container: Container): Boolean =
+        preferences(context).getString(MADE, null)?.let { it == "${container.name} ${container.created}" } ?: (container.name == NAME || container.name == FALLBACK_NAME)
 
     // ---- turning on ----
 
@@ -164,7 +194,8 @@ object Setup {
             if (freeMegabytes() < (if (wasThere) SPACE_FOR_NEW else SPACE.getValue(part))) throw SetupFailure("space")
             AddOn.of(part)?.let { addOn -> return@runCatching addOn.add(context, stopper) { step, done -> show(part, State.Working(step, done)) } }
             val there = container()
-            val isReady = there != null && mark(Part.UBUNTU, there) in finished(context)
+            val isReady = there != null && finished(context).any { it.isOf(Part.UBUNTU.name, there.name, there.created) }
+            if (there != null && finished(context).isEmpty() && !preferences(context).contains(MADE)) preferences(context).edit().putString(MADE, "").apply()
             val progress = Progress(part, Shares(buildList {
                 if (there == null) addAll(IMAGE)
                 if (!isReady) addAll(SOUND + sharesOf(context, "ubuntu"))
@@ -200,9 +231,10 @@ object Setup {
         if (failure != null) Log.w(TAG, "turning on $part: $failure")
         show(part, when {
             failure == null -> if (AddOn.of(part) != null) State.Restart(isOn = true) else State.On
-            stopper.isStopped -> State.Off
+            // Or a program that the person has open is in the way: it is still old then, and the next start of the computer tries again.
+            stopper.isStopped || (failure as? SetupFailure)?.reason == "later" -> State.Off
             // Whatever failed, a full disk is the reason that helps.
-            else -> State.Failed(if (freeMegabytes() < 100) "space" else reasonOf(failure))
+            else -> State.Failed(if (freeMegabytes() < 100) "space" else reasonOf(failure), isUpdate = wasThere && AddOn.of(part) == null)
         })
         look(context)
     }
@@ -218,12 +250,24 @@ object Setup {
         }
     }
 
-    /** Deletes the container with everything in it. The person's files are not in it. */
+    /**
+     * Deletes the container with everything in it. The person's files are not in it. Out of one that they made themselves only goes what the
+     * setups put there. Throws when that did not work; then it is still turned on.
+     */
     suspend fun remove(context: Context) = withContext(Dispatchers.IO) {
         listOf(Part.UBUNTU, Part.WINDOWS, Part.MAC).forEach { show(it, State.Looking) }
-        runCatching { container()?.let { Containers.delete(it.name) } }.onFailure { Log.w(TAG, "delete: $it") }
-        preferences(context).edit().remove("finished").apply()
-        look(context)
+        try {
+            val its = container()
+            if (its != null && isOurs(context, its)) {
+                Containers.delete(its.name)
+            } else if (its != null) {
+                Containers.start(context, its.name)
+                script(context, its, "leave") {}
+            }
+            preferences(context).edit().remove("finished").remove(MADE).apply()
+        } finally {
+            look(context)
+        }
     }
 
     private fun makeContainer(context: Context, progress: Progress): Container {
@@ -236,7 +280,7 @@ object Setup {
             if (Network.download(image.rootfs, file, stopper) { progress.take(Line.Loaded(it)) } != sum) throw SetupFailure("damaged")
             progress.step("unpack")
             progress.begin("unpack")
-            return unpack(context, file) { progress.take(Line.Worked(it)) }
+            return unpack(context, file) { progress.take(Line.Worked(it)) }.also { preferences(context).edit().putString(MADE, "${it.name} ${it.created}").apply() }
         } finally {
             file.delete()
         }
@@ -249,7 +293,7 @@ object Setup {
         val tar = SeekableXZInputStream(SeekableFileInputStream(file))
         val feeder = Thread {
             // The service stops reading when something is wrong, and says so itself.
-            runCatching { ParcelFileDescriptor.AutoCloseOutputStream(write).use { out -> tar.use { it.copyTo(out, 64 * 1024) } } }
+            runCatching { ParcelFileDescriptor.AutoCloseOutputStream(write).use { out -> tar.use { it.copyTo(out, 64 * 1024) } } }.onFailure { Log.w(TAG, "unpacking: $it") }
         }.apply { start() }
         return read.use {
             Containers.create(if (NAME in taken) FALLBACK_NAME else NAME, "ubuntu", RELEASE, person, it.fileDescriptor) { bytes ->

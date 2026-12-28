@@ -48,9 +48,15 @@ object Network {
             } catch (e: IOException) {
                 if (stopper.isStopped || again == TRIES - 1 || (e is SetupFailure && e.reason != "offline")) throw e
                 Log.w(TAG, "$url: $e, again")
-                Thread.sleep(2000L * (again + 1))
+                pause(2000L * (again + 1), stopper)
             }
         }
+    }
+
+    /** Waits, but not on when the person has had enough. */
+    private fun pause(time: Long, stopper: Containers.Stopper) {
+        val end = System.nanoTime() + time * 1_000_000
+        while (!stopper.isStopped && System.nanoTime() < end) Thread.sleep(200)
     }
 
     /** [at] is the next byte, [end] the one after the last, as soon as it is known. */
@@ -74,7 +80,7 @@ object Network {
                 } catch (e: IOException) {
                     Log.w(TAG, "$at of $end: $e")
                     if (again++ == TRIES || end == null) throw SetupFailure("offline")
-                    Thread.sleep(2000L * again)
+                    pause(2000L * again, stopper)
                     connection.disconnect()
                     connection = connect()
                     stream = connection.inputStream
@@ -106,14 +112,26 @@ object Network {
                     if (end == null) end = new.contentLengthLong.takeIf { it >= 0 }?.plus(at)
                     return new
                 }
+                // A server that cannot go on in the middle sends it all once more: what is here already is passed over.
+                if (code == HttpURLConnection.HTTP_OK && !isPart && new.contentLengthLong == end && skip(new.inputStream, at)) return new
                 Log.w(TAG, "$code $url")
                 val wait = new.getHeaderField("Retry-After")?.toLongOrNull()
                 new.disconnect()
                 // Without a connection the third try is the last; an answer that will not change is one.
                 if (code == 0 && again > 1 || code in 1..<TOO_MANY || code in TOO_MANY + 1..<500) throw SetupFailure("offline")
-                Thread.sleep((wait ?: if (code == 0) 3L else 15L * (again + 1)).coerceIn(1, 90) * 1000)
+                pause((wait ?: if (code == 0) 3L else 15L * (again + 1)).coerceIn(1, 90) * 1000, stopper)
             }
             throw SetupFailure("offline")
+        }
+
+        private fun skip(input: InputStream, count: Long): Boolean = try {
+            val buffer = ByteArray(BUFFER)
+            var left = count
+            while (left > 0 && !stopper.isStopped) left -= input.read(buffer, 0, minOf(left, BUFFER.toLong()).toInt()).also { if (it < 0) throw IOException("ended early") }
+            left == 0L
+        } catch (e: IOException) {
+            Log.w(TAG, "$url: $e")
+            false
         }
     }
 }

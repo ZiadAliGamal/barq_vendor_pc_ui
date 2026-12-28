@@ -12,7 +12,8 @@ shares '
 TOOLS=/usr/local/lib/barq PLACE=/var/lib/barq/mac
 STORE=https://objectstorage.eu-frankfurt-1.oraclecloud.com/n/frkl6trjljgg/b/darlinghq/o
 # The build that this version was tried with.
-BUILD=nightly/20261227/darling-20261227-adb2b703fd
+TRIED=nightly/20261227/darling-20261227-adb2b703fd
+BUILD=$TRIED
 HOSTSUM=4037b74e93b3d9375d122aba8a498055e508bb8e9a54bff78fb8806e2db89746
 MACHOSUM=42d3a2602d315a938bdb62632bbd89b22d53de7bc46f04cb115eef7e5b69989d
 
@@ -30,27 +31,45 @@ packages clean
 
 step mac_layer
 address() { echo "$STORE/$(echo "$1" | sed 's|/|%2F|g')"; }
-small() { /usr/lib/apt/apt-helper download-file "$1" "$2"; }
+small() { BEGAN=$(stat -c %s "$LOG"); /usr/lib/apt/apt-helper download-file "$1" "$2"; }
 is_there() { [ "$(cat /opt/darling/.barq)" = "$BUILD" ]; }
+# A new one is unpacked and mended beside the one that is here, and takes its place when all of it is ready.
+NEW=/opt/.barq-new
+rm -rf /opt/.barq-old
 if ! is_there; then
     mkdir -p "$FETCHED"
-    # Its makers keep a build for some days only. When this one is gone the newest takes its place, with the sums that they give.
+    # Its makers keep a build for some days only. When this one is gone the newest takes its place, with the sums that they give; one that
+    # is here already and no older stays. A network that fails is not that: then it waits for the next time.
     if ! small "$(address "$BUILD-SHA256SUMS")" "$FETCHED/mac.sums"; then
-        small "$STORE?prefix=nightly/&fields=name&limit=1000" "$FETCHED/mac.list" || fail offline
-        BUILD=$(grep -o 'nightly/[0-9]*/darling-[0-9]*-[0-9a-f]*-SHA256SUMS' "$FETCHED/mac.list" | sort | tail -1 | sed 's/-SHA256SUMS$//')
-        [ -n "$BUILD" ] && small "$(address "$BUILD-SHA256SUMS")" "$FETCHED/mac.sums" || fail offline
-        HOSTSUM=$(awk '/host-x86_64/ {print $1}' "$FETCHED/mac.sums") MACHOSUM=$(awk '/macho/ {print $1}' "$FETCHED/mac.sums")
+        recent | grep -qE ' (403|404|410) ' || fail offline
+        day() { echo "$1" | sed -n 's|^nightly/\([0-9]*\)/.*|\1|p'; }
+        HERE=$(cat /opt/darling/.barq)
+        if [ "$(day "${HERE:-nightly/0/}")" -ge "$(day "$TRIED")" ]; then
+            BUILD=$HERE
+        else
+            small "$STORE?prefix=nightly/&fields=name&limit=1000" "$FETCHED/mac.list" || fail offline
+            BUILD=$(grep -o 'nightly/[0-9]*/darling-[0-9]*-[0-9a-f]*-SHA256SUMS' "$FETCHED/mac.list" | sort | tail -1 | sed 's/-SHA256SUMS$//')
+            [ -n "$BUILD" ] && small "$(address "$BUILD-SHA256SUMS")" "$FETCHED/mac.sums" || fail offline
+            HOSTSUM=$(awk '/host-x86_64/ {print $1}' "$FETCHED/mac.sums") MACHOSUM=$(awk '/macho/ {print $1}' "$FETCHED/mac.sums")
+        fi
     fi
 fi
+LAYER=/opt/darling
 if ! is_there; then
-    # All of it first: when the network goes away in between, the programs still have the one that is here.
-    fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz && fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
-    # Nothing may run while its own libraries go away.
-    [ -e /opt/darling/bin/darling ] && as_person barq-mac stop
-    share host
-    rm -rf /opt/darling && unpack "$FETCHED/host.tar.xz" / || fail mac
-    share macho
-    unpack "$FETCHED/macho.tar.xz" / && echo "$BUILD" >/opt/darling/.barq || fail mac
+    LAYER=$NEW/opt/darling
+    if [ "$(cat "$LAYER/.barq")" != "$BUILD" ]; then
+        fetch "$(address "$BUILD-host-x86_64.tar.xz")" "$HOSTSUM" host.tar.xz && fetch "$(address "$BUILD-macho.tar.xz")" "$MACHOSUM" macho.tar.xz || fail offline
+        share host
+        rm -rf "$NEW"
+        # Both together need two gigabytes more; without them the old one has to go first.
+        if [ -e /opt/darling ] && [ "$(df --output=avail -k /opt | tail -1)" -lt 3000000 ]; then
+            as_person barq-mac stop
+            rm -rf /opt/darling
+        fi
+        mkdir -p "$NEW" && unpack "$FETCHED/host.tar.xz" "$NEW" || fail mac
+        share macho
+        unpack "$FETCHED/macho.tar.xz" "$NEW" && [ -e "$LAYER/bin/darling" ] || fail mac
+    fi
 fi
 rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 
@@ -58,8 +77,18 @@ rm -f "$FETCHED"/host.tar.xz "$FETCHED"/macho.tar.xz "$FETCHED"/mac.*
 step mac_parts
 if [ -e "$TOOLS/mac-parts.tar.xz" ]; then
     # As new files (-m), or the folder that programs see as their Mac would keep the old ones.
-    install -d /opt/darling/libexec/darling/usr/lib/barq && tar -C /opt/darling/libexec/darling/usr/lib/barq -xmJf "$TOOLS/mac-parts.tar.xz" &&
-        python3 "$TOOLS/mend.py" /opt/darling/libexec/darling
+    install -d "$LAYER/libexec/darling/usr/lib/barq" && tar -C "$LAYER/libexec/darling/usr/lib/barq" -xmJf "$TOOLS/mac-parts.tar.xz" &&
+        python3 "$TOOLS/mend.py" "$LAYER/libexec/darling" || [ "$BUILD" != "$TRIED" ] || fail mac
+fi
+if [ "$LAYER" != /opt/darling ]; then
+    echo "$BUILD" >"$LAYER/.barq"
+    as_person barq-mac rest
+    # The person has a program for Mac open: it cannot go on with another layer, and would lose what is not saved. The new one waits.
+    for _ in 1 2 3 4 5; do pgrep -r R,S,D -x darlingserver || break; sleep 1; done
+    if [ -e /opt/darling ] && pgrep -r R,S,D -x darlingserver; then echo "@fail later" >&3; exit 1; fi
+    if [ -e /opt/darling ]; then mv -T /opt/darling /opt/.barq-old || fail mac; fi
+    mv -T "$LAYER" /opt/darling && cp -a "$NEW/." / || fail mac
+    rm -rf "$NEW" /opt/.barq-old
 fi
 
 step mac_folder
