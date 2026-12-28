@@ -1,7 +1,7 @@
 # What a fresh Ubuntu needs to be at home on Barq OS, after the Terminal's service has given it sound and graphics.
 shares '
     lists   1  4
-    basics 36 15
+    basics 37 15
 '
 step packages
 # Ubuntu's Firefox, Chromium and Thunderbird are only stubs that install a snap, which needs a system of its own. Better to say
@@ -17,8 +17,9 @@ packages update || fail offline
 share basics
 packages install --no-install-recommends fonts-ubuntu fonts-noto-core fonts-noto-ui-core fonts-noto-color-emoji fonts-liberation fonts-dejavu-core \
     fonts-droid-fallback fonts-inter fonts-crosextra-carlito fonts-crosextra-caladea locales file xdg-utils shared-mime-info desktop-file-utils \
-    hicolor-icon-theme adwaita-icon-theme gsettings-desktop-schemas dconf-gsettings-backend gnome-themes-extra-data libglib2.0-bin || fail packages
+    hicolor-icon-theme adwaita-icon-theme gsettings-desktop-schemas dconf-gsettings-backend gnome-themes-extra-data libglib2.0-bin python3-gi || fail packages
 packages clean
+awake
 
 # Ubuntu's own letters for its programs. And the names that documents and programs of other systems use lead to the font that comes
 # nearest, unless the real one was added (fonts.sh).

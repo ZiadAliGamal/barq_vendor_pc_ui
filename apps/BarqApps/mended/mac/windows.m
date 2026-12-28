@@ -68,6 +68,39 @@ static const int *depths(id self, SEL selector) {
 // Downloads that go on without their program: here they go on while it is open.
 static id background_session(id self, SEL selector, id name) { return SEND(id, self, "defaultSessionConfiguration"); }
 
+// A list to choose from that opens in any place of a window, as the lists on the pages of a browser do.
+typedef struct { double x, y, width, height; } Rectangle;
+static void attach_list(id self, SEL selector, Rectangle place, id view) {}
+static void leave_list(id self, SEL selector) {}
+static void open_list(id self, SEL selector, Rectangle place, id view) {
+    id app = SEND(id, (id)objc_getClass("NSApplication"), "sharedApplication"), event = SEND(id, app, "currentEvent");
+    BOOL is_chosen = ((BOOL (*)(id, SEL, id, Rectangle, id, BOOL))objc_msgSend)(
+        self, sel_registerName("trackMouse:inRect:ofView:untilMouseUp:"), event, place, view, YES);
+    id item = is_chosen ? SEND(id, self, "selectedItem") : nil;
+    if (!item) return;
+    SEL action = SEND(SEL, item, "action");
+    id target = SEND(id, item, "target");
+    ((BOOL (*)(id, SEL, SEL, id, id))objc_msgSend)(app, sel_registerName("sendAction:to:from:"), action ? action : SEND(SEL, self, "action"),
+                                                   action && target ? target : SEND(id, self, "target"), action ? item : view);
+}
+
+// The view of a window that the mouse points at. Browsers change this for the frame around a window before they go to full screen, and end
+// when it is not there or is the frame's own.
+typedef struct { double x, y; } Point;
+static id view_of_event(id self, SEL selector, id event) {
+    Point at = ((Point (*)(id, SEL))objc_msgSend)(event, sel_registerName("locationInWindow"));
+    id around = SEND(id, self, "superview");
+    if (around) at = ((Point (*)(id, SEL, Point, id))objc_msgSend)(around, sel_registerName("convertPoint:fromView:"), at, nil);
+    return ((id (*)(id, SEL, Point))objc_msgSend)(self, sel_registerName("hitTest:"), at);
+}
+
+// The three buttons of a window are of a class with another name here. Browsers in full screen make sure that they are what macOS has.
+static BOOL is_kind(id self, SEL selector, Class asked) {
+    for (Class class = object_getClass(self); class; class = class_getSuperclass(class))
+        if (class == asked) return YES;
+    return asked && asked == objc_getClass("_NSThemeWidget");
+}
+
 static void add_methods(void) {
     Method init = class_getInstanceMethod(objc_getClass("NSOpenGLContext"), sel_registerName("initWithFormat:shareContext:"));
     if (init && !class_getInstanceMethod(objc_getClass("NSOpenGLContext"), sel_registerName("pixelFormat"))) {
@@ -79,6 +112,13 @@ static void add_methods(void) {
     add("NSScreen", sel_registerName("supportedWindowDepths"), (IMP)depths, "^i@:");
     add_to_class("NSURLSessionConfiguration", sel_registerName("backgroundSessionConfigurationWithIdentifier:"), (IMP)background_session, "@@:@");
     add_to_class("NSScreen", sel_registerName("screensHaveSeparateSpaces"), (IMP)yes, "c@:");
+#define PLACE_AND_VIEW "v@:{CGRect={CGPoint=dd}{CGSize=dd}}@"
+    add("NSPopUpButtonCell", sel_registerName("attachPopUpWithFrame:inView:"), (IMP)attach_list, PLACE_AND_VIEW);
+    add("NSPopUpButtonCell", sel_registerName("performClickWithFrame:inView:"), (IMP)open_list, PLACE_AND_VIEW);
+    add("NSPopUpButtonCell", sel_registerName("dismissPopUp"), (IMP)leave_list, "v@:");
+    Class button = objc_getClass("NSStandardWindowButton");
+    if (button) class_addMethod(button, sel_registerName("isKindOfClass:"), (IMP)is_kind, "c@:#");
+    add("NSView", sel_registerName("_hitTestForEvent:"), (IMP)view_of_event, "@24@0:8@16");
 }
 
 // A view that fills its layer by itself (displayLayer:) is asked for that whenever it needs to be drawn again.
@@ -96,7 +136,6 @@ static void view_needs(id self, SEL selector, BOOL needs) {
     needs_before(self, selector, needs);
     if (needs) ask_layer(self);
 }
-typedef struct { double x, y, width, height; } Rectangle;
 static void (*needs_rect_before)(id, SEL, Rectangle);
 static void view_needs_rect(id self, SEL selector, Rectangle rect) {
     needs_rect_before(self, selector, rect);
@@ -205,6 +244,133 @@ static void invalidate_rects(id self, SEL selector, id view) {
     *views = kept;
 }
 
+// The pictures of a film come as brightness and color apart (4:2:0, eight or ten bits). The layer shows nothing for those, so films were
+// empty places in browsers that draw with the graphics chip. They get the kind of picture that it does show.
+#include <dlfcn.h>
+#include <stdint.h>
+typedef struct __IOSurface *Surface;
+static struct {
+    unsigned long (*type)(void);
+    uint32_t (*format)(Surface);
+    int (*lock)(Surface, uint32_t, uint32_t *), (*unlock)(Surface, uint32_t, uint32_t *);
+    uint8_t *(*plane)(Surface, size_t), *(*base)(Surface);
+    size_t (*pitch)(Surface, size_t), (*row)(Surface), (*width)(Surface), (*height)(Surface);
+    Surface (*create)(const void *);
+    unsigned char (*in_use)(Surface);
+    unsigned long (*type_of)(const void *);
+} surfaces;
+static BOOL find_surfaces(void) {
+    static int found;
+    if (found) return found > 0;
+    void **places[] = {(void **)&surfaces.type, (void **)&surfaces.format, (void **)&surfaces.lock, (void **)&surfaces.unlock, (void **)&surfaces.plane,
+                       (void **)&surfaces.base, (void **)&surfaces.pitch, (void **)&surfaces.row, (void **)&surfaces.width, (void **)&surfaces.height,
+                       (void **)&surfaces.create, (void **)&surfaces.in_use, (void **)&surfaces.type_of};
+    const char *names[] = {"IOSurfaceGetTypeID", "IOSurfaceGetPixelFormat", "IOSurfaceLock", "IOSurfaceUnlock", "IOSurfaceGetBaseAddressOfPlane",
+                           "IOSurfaceGetBaseAddress", "IOSurfaceGetBytesPerRowOfPlane", "IOSurfaceGetBytesPerRow", "IOSurfaceGetWidth", "IOSurfaceGetHeight",
+                           "IOSurfaceCreate", "IOSurfaceIsInUse", "CFGetTypeID"};
+    found = 1;
+    for (unsigned i = 0; i < sizeof(names) / sizeof(*names); i++)
+        if (!(*places[i] = dlsym(RTLD_DEFAULT, names[i]))) found = -1;
+    return found > 0;
+}
+
+static Surface new_surface(size_t width, size_t height) {
+    id numbers = SEND(id, SEND(id, (id)objc_getClass("NSMutableDictionary"), "alloc"), "init");
+    const struct { const void *name; long value; } words[] = {
+        {__builtin___CFStringMakeConstantString("IOSurfaceWidth"), (long)width}, {__builtin___CFStringMakeConstantString("IOSurfaceHeight"), (long)height},
+        {__builtin___CFStringMakeConstantString("IOSurfaceBytesPerElement"), 4}, {__builtin___CFStringMakeConstantString("IOSurfacePixelFormat"), 'BGRA'},
+        {__builtin___CFStringMakeConstantString("IOSurfaceBytesPerRow"), (long)((width * 4 + 255) & ~255UL)},
+    };
+    for (unsigned i = 0; i < sizeof(words) / sizeof(*words); i++) {
+        id number = ((id (*)(id, SEL, long))objc_msgSend)((id)objc_getClass("NSNumber"), sel_registerName("numberWithLong:"), words[i].value);
+        ((void (*)(id, SEL, id, const void *))objc_msgSend)(numbers, sel_registerName("setObject:forKey:"), number, words[i].name);
+    }
+    Surface made = surfaces.create(numbers);
+    SEND(void, numbers, "release");
+    return made;
+}
+
+static inline uint8_t byte_of(int value) { value >>= 13; return (uint8_t)(value < 0 ? 0 : value > 255 ? 255 : value); }
+// One row; `step` is 1 for eight bits and 2 for ten, whose upper eight are in the second byte.
+static void make_row(uint32_t *restrict to, const uint8_t *restrict light, const uint8_t *restrict color, size_t width, int step, BOOL is_full, BOOL is_small) {
+    // What the standards for small (BT.601) and large pictures (BT.709) say, times 2^13.
+    const int black = is_full ? 0 : 16, bright = is_full ? 8192 : 9539, blue = is_small ? (is_full ? 14516 : 16525) : (is_full ? 15201 : 17305);
+    const int red = is_small ? (is_full ? 11485 : 13075) : (is_full ? 12901 : 14686);
+    const int green_u = is_small ? (is_full ? 2819 : 3209) : (is_full ? 1535 : 1747), green_v = is_small ? (is_full ? 5850 : 6660) : (is_full ? 3835 : 4366);
+    light += step - 1, color += step - 1;
+    for (size_t x = 0; x < width; x++) {
+        int y = (light[x * step] - black) * bright + 4096, u = color[(x & ~1UL) * step] - 128, v = color[(x | 1UL) * step] - 128;
+        to[x] = 0xFF000000u | (uint32_t)byte_of(y + red * v) << 16 | (uint32_t)byte_of(y - green_u * u - green_v * v) << 8 | byte_of(y + blue * u);
+    }
+}
+
+static char pool_key;
+// The picture itself, or a new one of the kind that can be shown. Each layer keeps a few of them for its next pictures.
+static id shown_picture(id layer, id contents) {
+    if (!contents || !find_surfaces() || surfaces.type_of(contents) != surfaces.type()) return contents;
+    Surface film = (Surface)contents;
+    uint32_t format = surfaces.format(film);
+    BOOL is_ten = format == 'x420' || format == 'xf20', is_full = format == '420f' || format == 'xf20';
+    if (!is_ten && !is_full && format != '420v') return contents;
+    size_t width = surfaces.width(film), height = surfaces.height(film);
+    id pool = objc_getAssociatedObject(layer, &pool_key);
+    if (!pool) {
+        pool = SEND(id, SEND(id, (id)objc_getClass("NSMutableArray"), "alloc"), "init");
+        objc_setAssociatedObject(layer, &pool_key, pool, OBJC_ASSOCIATION_RETAIN);
+        SEND(void, pool, "release");
+    }
+    Surface to = NULL;
+    for (unsigned long i = SEND(unsigned long, pool, "count"); i-- > 0;) {
+        Surface kept = ((Surface (*)(id, SEL, unsigned long))objc_msgSend)(pool, sel_registerName("objectAtIndex:"), i);
+        if (surfaces.width(kept) != width || surfaces.height(kept) != height)
+            ((void (*)(id, SEL, unsigned long))objc_msgSend)(pool, sel_registerName("removeObjectAtIndex:"), i);
+        else if (!surfaces.in_use(kept)) to = kept;
+    }
+    if (!to) {
+        if (!(to = new_surface(width, height))) return contents;
+        ((void (*)(id, SEL, id))objc_msgSend)(pool, sel_registerName("addObject:"), (id)to);
+        SEND(void, (id)to, "release");
+    }
+    if (surfaces.lock(film, 1, NULL)) return contents;
+    if (!surfaces.lock(to, 0, NULL)) {
+        for (size_t y = 0; y < height; y++)
+            make_row((uint32_t *)(surfaces.base(to) + y * surfaces.row(to)), surfaces.plane(film, 0) + y * surfaces.pitch(film, 0),
+                     surfaces.plane(film, 1) + y / 2 * surfaces.pitch(film, 1), width, is_ten ? 2 : 1, is_full, height < 720);
+        surfaces.unlock(to, 0, NULL);
+    }
+    surfaces.unlock(film, 1, NULL);
+    return (id)to;
+}
+static void (*contents_before)(id, SEL, id);
+static void set_contents(id self, SEL selector, id contents) { contents_before(self, selector, shown_picture(self, contents)); }
+
+// In full screen the three buttons of a window are only there while the pointer is at the top, as on macOS: they were in front of films.
+#define IS_FULL (1UL << 14)
+#define POINTER_MOVED (1UL << 5)
+static void show_buttons(id window, BOOL are_shown) {
+    for (long i = 0; i < 3; i++) {
+        id button = ((id (*)(id, SEL, long))objc_msgSend)(window, sel_registerName("standardWindowButton:"), i);
+        if (button && SEND(BOOL, button, "isHidden") == are_shown)
+            ((void (*)(id, SEL, BOOL))objc_msgSend)(button, sel_registerName("setHidden:"), !are_shown);
+    }
+}
+static void (*full_before)(id, SEL, id, BOOL);
+static void window_full(id self, SEL selector, id platform, BOOL is_full) {
+    static id watching;
+    full_before(self, selector, platform, is_full);
+    is_full = (SEND(unsigned long, self, "styleMask") & IS_FULL) != 0;
+    show_buttons(self, !is_full);
+    if (!is_full || watching) return;
+    watching = ((id (*)(id, SEL, unsigned long, id))objc_msgSend)((id)objc_getClass("NSEvent"),
+        sel_registerName("addLocalMonitorForEventsMatchingMask:handler:"), POINTER_MOVED, (id)^id(id event) {
+            id window = SEND(id, event, "window");
+            if (window && SEND(unsigned long, window, "styleMask") & IS_FULL)
+                show_buttons(window, ((Point (*)(id, SEL))objc_msgSend)(event, sel_registerName("locationInWindow")).y > rectangle(window, "frame").height - 40);
+            return event;
+        });
+    watching = SEND(id, watching, "retain");
+}
+
 // A method that the layer does not have ended the program. Now it does nothing, says that nothing is the answer, and the program goes on.
 static struct { void *object; double number; } nothing(void) { return (typeof(nothing())){NULL, 0}; }
 static void (*unknown_before[2])(id, SEL, SEL);
@@ -229,6 +395,27 @@ static void unknown(id self, SEL selector, SEL asked) {
 - (void)plugMenu:(id)menu intoMenu:(id)parent {}
 @end
 
+// Classes that programs are linked to, so that they do not start without them: the frame around a window and the small help texts, which
+// the layer makes in another way, and the wish of a headset's button to play faster.
+#define SHOW __attribute__((visibility("default")))
+@interface NSView : NSObject @end
+SHOW @interface NSFrameView : NSView @end
+@implementation NSFrameView @end
+SHOW @interface NSToolTipManager : NSObject @end
+@implementation NSToolTipManager
++ (id)sharedToolTipManager {
+    static id manager;
+    if (!manager) manager = ((id (*)(id, SEL))objc_msgSend)((id)self, sel_registerName("new"));
+    return manager;
+}
+@end
+SHOW @interface MPChangePlaybackRateCommandEvent : NSObject
+@property(nonatomic, readonly) float playbackRate;
+@end
+@implementation MPChangePlaybackRateCommandEvent
+- (float)playbackRate { return 1; }
+@end
+
 __attribute__((objc_root_class)) @interface BarqKit @end
 @implementation BarqKit
 + (void)load {
@@ -244,6 +431,8 @@ __attribute__((objc_root_class)) @interface BarqKit @end
         noted = ivar_getOffset(list);
         invalidate_before = (void (*)(id, SEL, id))replace("NSWindow", "invalidateCursorRectsForView:", (IMP)invalidate_rects);
     }
+    contents_before = (void (*)(id, SEL, id))replace("CALayer", "setContents:", (IMP)set_contents);
+    full_before = (void (*)(id, SEL, id, BOOL))replace("NSWindow", "platformWindow:didChangeFullScreen:", (IMP)window_full);
     flush_before = (void (*)(id, SEL))replace("NSOpenGLContext", "flushBuffer", (IMP)flush_context);
     needs_before = (void (*)(id, SEL, BOOL))replace("NSView", "setNeedsDisplay:", (IMP)view_needs);
     needs_rect_before = (void (*)(id, SEL, Rectangle))replace("NSView", "setNeedsDisplayInRect:", (IMP)view_needs_rect);

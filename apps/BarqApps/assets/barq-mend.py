@@ -28,7 +28,7 @@ LOADER, PASSES_OVER = 'usr/lib/dyld', bytes.fromhex('f6c1080f944314c6431500')
 NOT_THERE = bytes.fromhex('807d10007429')  # cmpb $0, 0x10(%rbp); je: is it one that the program can do without?
 GIVES_UP = bytes.fromhex('c685d0feffff00488bbdc8feffff488b07')  # what follows only makes the message
 # Frameworks of macOS that the layer does not have at all.
-NEW_ONES = ('LocalAuthenticationEmbeddedUI',)
+NEW_ONES = {'LocalAuthenticationEmbeddedUI': 'Frameworks', 'PIP': 'PrivateFrameworks'}
 X86_64, SEGMENT, REEXPORT, NO_REEXPORTS = 0x1000007, 0x19, 0x8000001F, 0x100000
 
 
@@ -118,13 +118,16 @@ def main():
                          for processor, _, offset in [struct.unpack_from('>3I', data, 8 + 20 * i)]]
             if any([mend(data, start, f'/usr/lib/barq/{ours}.dylib'.encode()) for start, processor in parts if processor == X86_64]):
                 put(path, data)
-    for name in NEW_ONES:
-        ours, folder = Path(sys.argv[1], f'usr/lib/barq/{name}.dylib'), Path(sys.argv[1], f'System/Library/Frameworks/{name}.framework')
+    for name, place in NEW_ONES.items():
+        ours, folder = Path(sys.argv[1], f'usr/lib/barq/{name}.dylib'), Path(sys.argv[1], f'System/Library/{place}/{name}.framework')
         if ours.exists() and not folder.exists():
             (folder / 'Versions/A').mkdir(parents=True)
-            shutil.copy(ours, folder / 'Versions/A' / name)
+            (folder / 'Versions/A/barq').touch()
             (folder / 'Versions/Current').symlink_to('A')
             (folder / name).symlink_to(f'Versions/Current/{name}')
+        # When the layer has got its own meanwhile, that is the better one.
+        if ours.exists() and (folder / 'Versions/A/barq').exists():
+            shutil.copy(ours, folder / 'Versions/A' / name)
     for place in RENAMED:
         path = Path(sys.argv[1], 'System/Library/Frameworks', place)
         if path.is_file() and OLD in (data := path.read_bytes()):

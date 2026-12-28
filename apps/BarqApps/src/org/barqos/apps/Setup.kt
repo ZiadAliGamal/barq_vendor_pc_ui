@@ -71,17 +71,18 @@ object Setup {
     private const val WINDOWS_VERSION = 5
 
     /** The same for mac.sh and barq-mac. */
-    private const val MAC_VERSION = 3
+    private const val MAC_VERSION = 4
 
     /** What a new container needs before the scripts: Ubuntu's image, and sound and graphics from the Terminal's service. */
     private val IMAGE = listOf(Share("image", 131, 0), Share("unpack", 0, 40))
     private val SOUND = listOf(Share("sound", 0, 225))
 
     /** What the scripts find in /usr/local/lib/barq: the name there, and the one in assets/. */
-    private val MAC_TOOLS = mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
-    private val TOOLS = mapOf(
+    private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py")
+    private val MAC_TOOLS = UBUNTU_TOOLS + mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
+    private val TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
-        "names.py" to "barq-names.py", "awake.py" to "barq-awake.py", "mended.tar.xz" to "mended.tar.xz",
+        "names.py" to "barq-names.py", "mended.tar.xz" to "mended.tar.xz",
     )
 
     private val known = MutableStateFlow(Part.entries.associateWith<Part, State> { State.Looking })
@@ -169,6 +170,7 @@ object Setup {
                 progress.step("sound")
                 progress.begin("sound")
                 provision(context, container, progress)
+                sendTools(context, container, UBUNTU_TOOLS)
                 script(context, container, "ubuntu", stopper = stopper, onLine = progress::take)
                 keep(context, Part.UBUNTU, container)
             }

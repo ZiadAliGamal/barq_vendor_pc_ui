@@ -46,21 +46,6 @@ static CFArrayRef picture_types(void) {
 }
 INSTEAD_OF(CGImageDestinationCopyTypeIdentifiers, picture_types)
 
-__attribute__((objc_root_class)) @interface NSObject + (id)alloc; + (id)new; - (id)init; - (id)autorelease; @end
-__attribute__((visibility("default"))) @interface MTLStageInputOutputDescriptor : NSObject
-@property(nonatomic) unsigned long indexType, indexBufferIndex;
-+ (id)stageInputOutputDescriptor;
-- (void)reset;
-- (id)layouts;
-- (id)attributes;
-@end
-@implementation MTLStageInputOutputDescriptor
-+ (id)stageInputOutputDescriptor { return [[self new] autorelease]; }
-- (void)reset { _indexType = _indexBufferIndex = 0; }
-- (id)layouts { return (id)0; }
-- (id)attributes { return (id)0; }
-@end
-
 // The fonts that letters come from when a font does not have them.
 CFArrayRef CTFontCopyDefaultCascadeListForLanguages(const void *font, CFArrayRef languages);
 const void *CTFontDescriptorCreateWithNameAndSize(CFStringRef name, double size);
@@ -94,6 +79,11 @@ static const void *attribute_of(const void *font, CFStringRef attribute) {
 }
 INSTEAD_OF(CTFontCopyAttribute, attribute_of)
 
+// Browsers read the axes of a font that has some (every page with such a font). The layer had only that under this name which ends a program.
+CFArrayRef CTFontCopyVariationAxes(const void *font), CTFontCopyVariationAxesInternal(const void *font);
+static CFArrayRef axes_of(const void *font) { return CTFontCopyVariationAxes(font); }
+INSTEAD_OF(CTFontCopyVariationAxesInternal, axes_of)
+
 // The layer locks its list of files while it closes one. When a signal comes in just then whose handler closes a file as well (the end of
 // a program that this one started), that would wait for itself forever: so signals wait until the file is closed.
 #include <signal.h>
@@ -109,3 +99,40 @@ static int close_in_peace(int file) {
     return result;
 }
 INSTEAD_OF(close, close_in_peace)
+
+// Signing in with a company's account, which editors link to, and folders that a program does not want to hear about.
+TEXT(ASAuthorizationOperationLogin, "ASAuthorizationOperationLogin")
+TEXT(ASAuthorizationOperationRefresh, "ASAuthorizationOperationRefresh")
+SHOW unsigned char FSEventStreamSetExclusionPaths(void *stream, CFArrayRef paths) { return 0; }
+typedef struct { unsigned value[8]; } Token;
+SHOW int proc_signal_with_audittoken(const Token *token, int signal) { return kill((int)token->value[5], signal) ? errno : 0; }
+
+// Browsers write their programs for the graphics chip themselves and hand them over as text (shaders.h).
+#include <objc/message.h>
+#include <objc/runtime.h>
+#include <mach-o/dyld.h>
+#include "shaders.h"
+static id (*library_before)(id, SEL, id, id, id *);
+static id string_of(char *text) {
+    id string = text ? ((id (*)(id, SEL, const char *))objc_msgSend)((id)objc_getClass("NSString"), sel_registerName("stringWithUTF8String:"), text) : (id)0;
+    free(text);
+    return string;
+}
+static id library(id self, SEL selector, id source, id options, id *error) {
+    SEL letters = sel_registerName("UTF8String");
+    const char *text = source ? ((const char *(*)(id, SEL))objc_msgSend)(source, letters) : NULL;
+    id tidy = text ? string_of(without_unused_pointers(text)) : (id)0;
+    if (tidy) text = ((const char *(*)(id, SEL))objc_msgSend)(source = tidy, letters);
+    id made = library_before(self, selector, source, options, error);
+    if (made || !text) return made;
+    id again = string_of(without_array_pointers(text));
+    if (!again) return (id)0;
+    // Browsers look at the error, and not at what they got.
+    if (error) *error = (id)0;
+    return library_before(self, selector, again, options, error);
+}
+static void look_for_metal(const struct mach_header *header, intptr_t slide) {
+    Method method = library_before ? NULL : class_getInstanceMethod(objc_getClass("MTLDeviceInternal"), sel_registerName("newLibraryWithSource:options:error:"));
+    if (method) library_before = (id (*)(id, SEL, id, id, id *))method_setImplementation(method, (IMP)library);
+}
+__attribute__((constructor)) static void wait_for_metal(void) { _dyld_register_func_for_add_image(look_for_metal); }

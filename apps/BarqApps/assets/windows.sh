@@ -55,8 +55,7 @@ Components: main
 Architectures: amd64
 Signed-By: /etc/apt/keyrings/barq-windows.asc
 SOURCE
-# Asks the desktop to keep the screen on while a program plays a film (mended/README.md).
-install -m 755 "$TOOLS/awake.py" /usr/local/bin/barq-awake || fail windows_folder
+awake || fail windows_folder
 # The version that the other parts fit; an update of Barq OS brings the next one.
 cat >/etc/apt/preferences.d/barq-windows <<PIN
 Package: winehq-stable wine-stable*

@@ -2,7 +2,7 @@
 # this one come first, into /usr/local/lib/barq (Setup.kt).
 shares '
     lists          1   4
-    libraries     25  20
+    libraries     56  35
     host.tar.xz    7   2
     macho.tar.xz 295  90
     folder         0  15
@@ -15,11 +15,12 @@ HOSTSUM=4037b74e93b3d9375d122aba8a498055e508bb8e9a54bff78fb8806e2db89746
 MACHOSUM=42d3a2602d315a938bdb62632bbd89b22d53de7bc46f04cb115eef7e5b69989d
 
 step packages
-install -m 755 "$TOOLS/barq-mac" /usr/local/bin/barq-mac && install -d -o 1000 -g 1000 /var/lib/barq "$PLACE" || fail mac
+awake && install -m 755 "$TOOLS/barq-mac" /usr/local/bin/barq-mac && install -d -o 1000 -g 1000 /var/lib/barq "$PLACE" || fail mac
 share lists
 packages update || fail offline
 share libraries
-packages install --no-install-recommends python3 7zip xz-utils libnotify-bin libgl1 libegl1 libegl-mesa0 libgl1-mesa-dri libx11-6 libxext6 libxrandr2 \
+# libllvm21: without it no program for Mac draws with the graphics chip, and browsers draw all of a page and its films with the processor.
+packages install --no-install-recommends python3 python3-gi libllvm21 7zip xz-utils libnotify-bin libgl1 libegl1 libegl-mesa0 libgl1-mesa-dri libx11-6 libxext6 libxrandr2 \
     libxcursor1 libxkbfile1 libxi6 libxfixes3 libwayland-client0 libwayland-egl1 libwayland-cursor0 libxkbcommon0 libvulkan1 mesa-vulkan-drivers \
     libfontconfig1 libfreetype6 libcairo2 libasound2t64 libpulse0 libdbus-1-3 libjpeg-turbo8 libpng16-16t64 libtiff6 libgif7 libudev1 libavcodec62 \
     libavformat62 libswresample6 libgtk-3-0t64 fonts-liberation fonts-noto-core || fail packages

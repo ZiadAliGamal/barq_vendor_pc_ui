@@ -18,7 +18,9 @@ They run with Darling (docs/licenses.md of the main repository), with its own li
 import hashlib
 import os
 import plistlib
+import re
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -57,9 +59,11 @@ def tell(title, text):
 
 
 def installed():
-    done = shell('cd /Applications && ls -d *.app Utilities/*.app 2>/dev/null', capture_output=True, text=True)
+    """None when the layer did not start: then nobody knows, which is not the same as none."""
+    done = shell('cd /Applications && { ls -d *.app 2>/dev/null; echo =; }', capture_output=True, text=True)
+    lines = done.stdout.split('\n')
     # What the layer brings along for itself.
-    return [a for a in done.stdout.split('\n') if a.endswith('.app') and a not in ('System Preferences.app',) and not a.startswith('Utilities/')]
+    return [a for a in lines if a.endswith('.app') and a not in ('System Preferences.app',)] if '=' in lines else None
 
 
 def entry_of(app):
@@ -89,6 +93,8 @@ def menu():
     MENU.mkdir(parents=True, exist_ok=True)
     ICONS.mkdir(parents=True, exist_ok=True)
     apps = installed()
+    if apps is None:
+        return
     for old in set(MENU.glob('mac-*.desktop')) - {entry_of(a) for a in apps}:
         old.unlink()
         (ICONS / f'{old.stem}.png').unlink(missing_ok=True)
@@ -102,7 +108,10 @@ def menu():
             shell('cp "$1/Contents/Info.plist" "$2/"; cp "$1"/Contents/Resources/*.icns "$2/" 2>/dev/null', f'/Applications/{app}', inside(work), stdout=subprocess.DEVNULL)
             picture = picture_of(Path(work))
         name = app.removesuffix('.app')
-        lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{app}"', 'Terminal=false', f'StartupWMClass={name}', 'Categories=Mac;']
+        # In quotes a few letters need a backslash, which itself needs one in such a file; a percent sign stands for files.
+        word = re.sub(r'(["`$\\])', r'\\\1', app).replace('\\', '\\\\').replace('%', '%%')
+        lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{word}"', 'Terminal=false', f'StartupWMClass={name}',
+                 'Categories=Mac;', f'X-Barq-App={app}']
         if picture:
             icon.write_bytes(picture)
             lines.append(f'Icon={icon}')
@@ -110,9 +119,11 @@ def menu():
 
 
 def install_app(folder):
-    """The program's own folder is all of it."""
+    """The program's own folder is all of it. One that is there already stays until all of the new one is."""
     name = folder.name
-    done = shell('rm -rf "/Applications/$2" && cp -R "$1" /Applications/ && [ -e "/Applications/$2/Contents/Info.plist" ]', inside(folder), name, stdout=subprocess.DEVNULL)
+    close(name)
+    done = shell('new=/Applications/.new; rm -rf "$new" && mkdir "$new" && cp -R "$1" "$new/" && [ -e "$new/$2/Contents/Info.plist" ] && '
+                 'rm -rf "/Applications/$2" && mv "$new/$2" /Applications/; done=$?; rm -rf "$new"; exit $done', inside(folder), name, stdout=subprocess.DEVNULL)
     entry_of(name).unlink(missing_ok=True)
     return name if done.returncode == 0 else None
 
@@ -140,7 +151,7 @@ def open_file(file):
         return run(install_app(file) or '')
     if kind not in ('.dmg', '.zip', '.pkg'):
         return darling(file, stdin=subprocess.DEVNULL).returncode
-    before = set(installed())
+    before = set(installed() or [])
     tell(name, 'جارٍ التثبيت…' if IS_ARABIC else 'Installing…')
     new = []
     if kind == '.pkg':
@@ -155,7 +166,7 @@ def open_file(file):
             for package in packages if not apps else []:
                 install_package(package)
     menu()
-    new = new or sorted(set(installed()) - before)
+    new = new or sorted(set(installed() or []) - before)
     if not new:
         tell(name, 'لم يُعثر على برنامج يمكن تثبيته.' if IS_ARABIC else 'There is no program in it that can be installed.')
         return 1
@@ -191,11 +202,30 @@ def follow(told):
         kept.write_text(repr(wanted))
 
 
-def stays_open(folder):
+def open_ones_of(app):
+    """The numbers of an open program's processes."""
+    return [int(p.parent.name) for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(f'/Applications/{app}/'.encode())]
+
+
+def close(app):
+    """A program whose files go away or change may not stay open."""
+    for word in (signal.SIGTERM, signal.SIGKILL):
+        for number in open_ones_of(app):
+            try:
+                os.kill(number, word)
+            except OSError:
+                pass
+        for _ in range(20):
+            if not open_ones_of(app):
+                return
+            time.sleep(0.25)
+
+
+def stays_open(app):
     """Whether a program that was just opened is there, and still is after some seconds."""
     seen = 0
     for _ in range(60):
-        open_ones = [p for p in Path('/proc').glob('[0-9]*/cmdline') if read(p).startswith(folder.encode())]
+        open_ones = open_ones_of(app)
         if seen and (not open_ones or seen > 10):
             return bool(open_ones)
         seen += bool(open_ones)
@@ -218,7 +248,7 @@ def run(app):
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
     browser = shell('ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}', capture_output=True).returncode == 0
     result = darling('open', '-a', f'/Applications/{app}', *(['--args', '--no-first-run'] if browser else [])).returncode
-    if not stays_open(f'/Applications/{app}/'):
+    if not stays_open(app):
         tell(app.removesuffix('.app'), 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
     return result
 
@@ -232,11 +262,13 @@ def main():
     if command == 'list':
         # What the start menu has, without starting the layer for it.
         for entry in sorted(MENU.glob('mac-*.desktop')):
-            app = entry.read_text().split('Exec=barq-mac run "')[1].split('"')[0]
+            lines = dict(line.split('=', 1) for line in entry.read_text().splitlines() if '=' in line)
+            app = lines.get('X-Barq-App') or lines['Exec'].split('"')[1]
             print(f'{app}\t{app.removesuffix(".app")}')
     elif command == 'remove':
         if '/' in words[0] or not words[0].endswith('.app'):
             sys.exit(2)
+        close(words[0])
         shell('rm -rf "/Applications/$1"', words[0])
         menu()
     elif command == 'prepare':

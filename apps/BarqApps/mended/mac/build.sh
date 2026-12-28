@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds four libraries, the parts of macOS that the layer for Mac programs lacks: build.sh OUT.tar.xz
+# Builds five libraries, the parts of macOS that the layer for Mac programs lacks: build.sh OUT.tar.xz
 # Any Linux on x86_64 with curl, python3 and xz will do. stubs/ only has the names of what they use from the layer's own libraries.
 # ZIG is a folder for the compiler (../zig.sh), kept for the next time; without it, it goes away again.
 set -euo pipefail
@@ -17,8 +17,9 @@ library() { # NAME SOURCE LIBRARIES...
 }
 library libbarqcore core.m -Wl,-undefined,dynamic_lookup
 library libbarq parts.m -lobjc -lCoreFoundation -lImageIO -lCoreText
-library libbarqkit windows.m -lobjc -lCoreFoundation -lOpenGL
+library libbarqkit windows.m -lobjc -lCoreFoundation -lOpenGL -Wl,-undefined,dynamic_lookup
 FRAMEWORK=LocalAuthenticationEmbeddedUI
 PLACE=/System/Library/Frameworks/$FRAMEWORK.framework/Versions/A/$FRAMEWORK library $FRAMEWORK embedded.m -lobjc
+PLACE=/System/Library/PrivateFrameworks/PIP.framework/Versions/A/PIP library PIP pip.m -lobjc -Wl,-undefined,dynamic_lookup
 tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --mode=644 -cf - ./*.dylib | xz -9e >"$OUT"
 ls -la "$OUT"
