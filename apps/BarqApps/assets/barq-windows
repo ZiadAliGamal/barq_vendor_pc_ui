@@ -3,6 +3,7 @@
 # and slim and locale as root.
 #   open FILE            an installer or a program: .exe .msi .bat .cmd .lnk .reg
 #   run SHORTCUT         an entry of the start menu that `menu` made
+#   show LINK|FILE       opens it with the apps of Barq OS; Windows programs do that with every link, and with files that none of them knows
 #   menu                 makes those entries out of what the installers left, and takes back those of removed programs
 #   follow               does that whenever they change, until the last Windows program ends; open and run start it
 #   list                 the installed programs, a line each: ID<TAB>NAME
@@ -107,12 +108,17 @@ start() {
     else wine explorer "/desktop=Barq,${SETTINGS[desktop]}" start "$@"; fi
 }
 
-# While the Windows folder is made or brought up to date: without entries in the start menu and without questions about .NET, which the
-# setup brings. Everything that starts from here on gets that along, the services of Windows as well, and with them the programs that
-# those start: Chrome's installer is one. So nothing of it may stay until the first program (prepare ends all of them).
-is_old() { [[ $ROOT/share/wine/wine.inf -nt $WINEPREFIX/.update-timestamp ]]; }
+# While the Windows folder is made or brought up to date: without entries in the start menu, and without questions about .NET and web pages
+# when the setup has not brought them yet. When it has, they enter themselves in the registry now, where installers look for .NET and
+# programs for the part that shows web pages; folders without the mark .parts were made without that. Everything that starts from here on
+# gets that along, the services of Windows as well, and with them the programs that those start: Chrome's installer is one. So nothing of
+# it may stay until the first program (prepare ends all of them).
+is_old() { [[ $ROOT/share/wine/wine.inf -nt $WINEPREFIX/.update-timestamp || ! -e $WINEPREFIX/.parts ]]; }
 quiet() {
-    if [[ -n ${PREPARING:-} ]] || is_old; then env WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d;mshtml=d' "$@"; else "$@"; fi
+    local without='winemenubuilder.exe=d'
+    compgen -G "$ROOT/share/wine/mono/wine-mono-*" >/dev/null || without+=';mscoree=d'
+    [[ -d $ROOT/share/wine/gecko ]] || without+=';mshtml=d'
+    if [[ -n ${PREPARING:-} ]] || is_old; then env WINEDLLOVERRIDES="$without" "$@"; else "$@"; fi
 }
 # Until everything has ended. What does not end within two minutes never will.
 until_quiet() { timeout 120 wineserver -w; }
@@ -138,6 +144,21 @@ digits() {
     [[ -n ${zero[$1]:-} ]] && python3 -c 'import sys; print("".join(chr(int(sys.argv[1], 16) + i) for i in range(10)), end="")' "${zero[$1]}"
 }
 
+# Files that a program opens and no Windows program has taken: Windows has one for each of these. Text is for its Notepad, the others are
+# for the apps of Barq OS (`show`).
+TEXTS=(txt log csv md json xml yaml yml cfg conf)
+FILES=(jpg jpeg png gif bmp webp tif tiff heic avif svg mp3 wav flac ogg opus m4a aac wma mid mp4 m4v mkv webm avi mov wmv flv mpg mpeg 3gp ts
+    doc docx xls xlsx ppt pptx odt ods odp epub zip rar 7z tar gz xz apk)
+kinds() {
+    local kind taken
+    taken=" $(awk -F'[].]' '/^\[/ {kind = ""} tolower($0) ~ /^\[software\\\\classes\\\\\.[a-z0-9]+\]/ {kind = tolower($2)} /^@="/ && kind != "" {print kind}' \
+        "$WINEPREFIX/system.reg" "$WINEPREFIX/user.reg" 2>/dev/null | tr '\n' ' ') "
+    printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\WineBrowser'; echo '"Browsers"="/usr/local/bin/barq-windows show"'
+    printf '\n[%s]\n' 'HKEY_LOCAL_MACHINE\Software\Classes\Barq.File\shell\open\command'; echo '@="\"C:\\windows\\system32\\winebrowser.exe\" \"%1\""'
+    for kind in "${TEXTS[@]}"; do [[ $taken == *" $kind "* ]] || printf '\n[%s%s]\n@="txtfile"\n' 'HKEY_LOCAL_MACHINE\Software\Classes\.' "$kind"; done
+    for kind in "${FILES[@]}"; do [[ $taken == *" $kind "* ]] || printf '\n[%s%s]\n@="Barq.File"\n' 'HKEY_LOCAL_MACHINE\Software\Classes\.' "$kind"; done
+}
+
 # Everything that lives in the registry, as a file for it.
 registry() {
     local override=native,builtin smoothing=2 kind=2 order=1 grab=N name look=barq light=1
@@ -150,6 +171,7 @@ registry() {
     # No window about a crash, no entry for every kind of file.
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\WineDbg'; echo '"ShowCrashDialog"=dword:00000000'
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\FileOpenAssociations'; echo '"Enable"="N"'
+    kinds
     # A program for .NET 5 to 9 runs with the one that is here (net10).
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Environment'; echo '"DOTNET_ROLL_FORWARD"="Major"'
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\X11 Driver'; echo "\"GrabFullscreen\"=\"$grab\""
@@ -175,6 +197,10 @@ registry() {
     printf '"ThemeActive"="1"\n"LoadedBefore"="1"\n"ColorName"="Blue"\n"SizeName"="NormalSize"\n"DllName"="C:\\\\windows\\\\resources\\\\themes\\\\barq\\\\%s.msstyles"\n' "$look"
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
     printf '"AppsUseLightTheme"=dword:%08x\n"SystemUsesLightTheme"=dword:%08x\n' "$light" "$light"
+    # Notepad writes with the letters of 1990 until somebody chooses others.
+    if ! grep -qsF '[Software\\Microsoft\\Notepad]' "$WINEPREFIX/user.reg"; then
+        printf '\n[%s]\n"lfFaceName"="Consolas"\n"iPointSize"=dword:0000006e\n' 'HKEY_CURRENT_USER\Software\Microsoft\Notepad'
+    fi
     # The color that the person chose for the system.
     name=${SETTINGS[system-accent]}
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Microsoft\Windows\DWM'
@@ -364,8 +390,10 @@ prepare() {
     say share folder
     [[ -z ${SAYS:-} ]] || { while sleep 1; do say part "$(find "$WINDOWS" 2>/dev/null | wc -l)" "$files"; done & counter=$!; }
     if is_old || ! runs; then
-        # Without a window about it. What starts without a screen stays without one, so it has to end before the first program.
-        DISPLAY='' WAYLAND_DISPLAY='' quiet wineboot --update
+        # Without a window about it. What starts without a screen stays without one, so it has to end before the first program. With
+        # --restart the programs that start with the computer stay out of it (`begin` starts those).
+        DISPLAY='' WAYLAND_DISPLAY='' quiet wineboot --update --restart
+        touch "$WINEPREFIX/.parts"
         wineserver -k
         rm -f "$TURN.person"
     fi
@@ -437,6 +465,24 @@ open() {
     cd "$(dirname "$file")" 2>/dev/null || cd "$HOME" || return 1
     beside follow
     start /wait /unix "$file"
+}
+
+# Every program of the container opens things with xdg-open. The apps see the person's own folders only, so of a file from elsewhere,
+# such as a manual beside its program, they get a copy.
+show() {
+    local file=$1 storage=${PC_STORAGE:-$HOME} copies
+    if [[ $file == file:///* ]]; then
+        file=${file#file://} file=${file//\\/\\\\}
+        printf -v file %b "${file//%/\\x}"
+    fi
+    if [[ -f $file ]]; then
+        file=$(readlink -f -- "$file") storage=$(readlink -f -- "$storage") copies=$storage/.barq/opened
+        if [[ $file != "$storage"/* ]]; then
+            find "$copies" -mindepth 1 -mmin +1440 -delete 2>/dev/null
+            mkdir -p "$copies" && cp -f -- "$file" "$copies/" && file=$copies/$(basename -- "$file")
+        fi
+    fi
+    xdg-open "$file"
 }
 
 # A quoted word of an Exec line, by the rules of desktop entries.
@@ -783,7 +829,7 @@ case $command in
 esac
 environment
 case $command in
-    open | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
+    open | show | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
     run) refresh; beside follow; start /unix "$1" ;;
     settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
     set) set_one "$1" "$2" ;;

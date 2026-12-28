@@ -117,6 +117,7 @@ shared() { # FOLDER NAME FILE URL SHA256
 }
 shared mono "wine-mono-$MONO" mono.tar.xz "https://dl.winehq.org/wine/wine-mono/$MONO/wine-mono-$MONO-x86.tar.xz" \
     a16606ef0724202e6a6848ece6e0cbba64d11e2f11aefe744af1d93c6d9f99bb
+python3 "$TOOLS/net.py" "$SHARED/mono/wine-mono-$MONO"
 shared gecko "wine-gecko-$GECKO-x86_64" gecko64.tar.xz "https://dl.winehq.org/wine/wine-gecko/$GECKO/wine-gecko-$GECKO-x86_64.tar.xz" \
     fd88fc7e537d058d7a8abf0c1ebc90c574892a466de86706a26d254710a82814
 shared gecko "wine-gecko-$GECKO-x86" gecko32.tar.xz "https://dl.winehq.org/wine/wine-gecko/$GECKO/wine-gecko-$GECKO-x86.tar.xz" \
