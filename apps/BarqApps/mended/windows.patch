@@ -835,6 +835,316 @@
   * WcsGetUsePerUserProfiles               [MSCMS.@]
   */
  BOOL WINAPI WcsGetUsePerUserProfiles( const WCHAR* name, DWORD class, BOOL* use_per_user_profile )
+--- a/dlls/ntdll/exception.c
++++ b/dlls/ntdll/exception.c
+@@ -186,6 +186,42 @@
+ }
+ 
+ 
++#if defined(__x86_64__) && !defined(__arm64ec__)
++/*******************************************************************
++ *		leave_missing_function
++ *
++ * The same as stub_entry_point, for functions that the library itself knows to be missing: those raise an exception, and the program
++ * is three calls away from that. Only returns when this is something else.
++ */
++static void leave_missing_function( const EXCEPTION_RECORD *rec, const CONTEXT *context )
++{
++    static const BYTE stub_begin[] = { 0x48, 0x83, 0xec, 0x28 };  /* subq $0x28,%rsp, the first of the 23 bytes up to its call */
++    const char *dll = (const char *)rec->ExceptionInformation[0], *name = (const char *)rec->ExceptionInformation[1];
++    CONTEXT caller = *context;
++    void *module, *at, *data;
++    ULONG_PTR base, frame;
++    RUNTIME_FUNCTION *func;
++    int i;
++
++    if (rec->NumberParameters != 2 || !RtlPcToFileHeader( (void *)dll, &module )) return;
++    for (i = 0; i < 2; i++)
++    {
++        /* RaiseException, then __wine_spec_unimplemented_stub */
++        if (!(func = RtlLookupFunctionEntry( caller.Rip, &base, NULL ))) return;
++        RtlVirtualUnwind( UNW_FLAG_NHANDLER, base, caller.Rip, func, &caller, &data, &frame, NULL );
++        if (!RtlPcToFileHeader( (void *)caller.Rip, &at ) || at != module) return;
++    }
++    /* and the stub, which winebuild makes without a word on how to unwind it */
++    if (memcmp( (BYTE *)caller.Rip - 23, stub_begin, sizeof(stub_begin) )) return;
++    caller.Rsp += 0x28;
++    caller.Rip = *(ULONG64 *)caller.Rsp;
++    caller.Rsp += sizeof(ULONG64);
++    caller.Rax = missing_function_result( dll, name, (void *)caller.Rip );
++    NtContinue( &caller, FALSE );
++}
++#endif
++
++
+ /*******************************************************************
+  *		dispatch_exception
+  */
+@@ -197,6 +233,9 @@
+     switch (rec->ExceptionCode)
+     {
+     case EXCEPTION_WINE_STUB:
++#if defined(__x86_64__) && !defined(__arm64ec__)
++        leave_missing_function( rec, context );
++#endif
+         if (rec->ExceptionInformation[1] >> 16)
+             MESSAGE( "wine: Call from %p to unimplemented function %s.%s, aborting\n",
+                      rec->ExceptionAddress,
+--- a/dlls/ntdll/loader.c
++++ b/dlls/ntdll/loader.c
+@@ -372,7 +372,85 @@
+ #endif
+ 
+ 
+-#if defined(__i386__) || defined(__x86_64__) || defined(__arm__) || defined(__aarch64__)
++#if (defined(__x86_64__) && !defined(__arm64ec__)) || defined(__i386__)
++/*************************************************************************
++ *		missing_function_result
++ *
++ * A program that calls a function which is not there used to end, also when it could do without: most of those functions are new ones
++ * of Windows that programs only try. Now it goes on after the call, and hears that there is no such function, in the way that functions
++ * of that library say so.
++ */
++ULONG_PTR missing_function_result( const char *dll, const char *name, void *caller )
++{
++    enum { SAYS_ZERO, SAYS_HRESULT, SAYS_ERROR, SAYS_STATUS };
++    static const struct { const char *begin; int says; } libraries[] =
++    {
++        { "ntdll", SAYS_STATUS }, { "win32u", SAYS_STATUS }, { "bcrypt.", SAYS_STATUS },
++        { "api-ms-win-core-com", SAYS_HRESULT }, { "api-ms-win-core-winrt", SAYS_HRESULT }, { "api-ms-win-shcore", SAYS_HRESULT },
++        { "api-ms-win-shell", SAYS_HRESULT }, { "combase", SAYS_HRESULT }, { "ole", SAYS_HRESULT }, { "shcore", SAYS_HRESULT },
++        { "shell32", SAYS_HRESULT }, { "propsys", SAYS_HRESULT }, { "uiautomationcore", SAYS_HRESULT }, { "dcomp", SAYS_HRESULT },
++        { "dwmapi", SAYS_HRESULT }, { "uxtheme", SAYS_HRESULT }, { "d2d1", SAYS_HRESULT }, { "dwrite", SAYS_HRESULT },
++        { "dxgi", SAYS_HRESULT }, { "dxcore", SAYS_HRESULT }, { "d3d", SAYS_HRESULT }, { "directml", SAYS_HRESULT }, { "mf", SAYS_HRESULT },
++        { "evr", SAYS_HRESULT }, { "windowscodecs", SAYS_HRESULT }, { "urlmon", SAYS_HRESULT }, { "bcp47langs", SAYS_HRESULT },
++        { "wintypes", SAYS_HRESULT }, { "windows.", SAYS_HRESULT }, { "twinapi", SAYS_HRESULT }, { "coremessaging", SAYS_HRESULT },
++        { "xmllite", SAYS_HRESULT }, { "webservices", SAYS_HRESULT }, { "mscoree", SAYS_HRESULT }, { "wer.", SAYS_HRESULT },
++        { "wldp", SAYS_HRESULT }, { "ninput", SAYS_HRESULT }, { "xaudio", SAYS_HRESULT }, { "appxdeploymentclient", SAYS_HRESULT },
++        { "api-ms-win-appmodel", SAYS_ERROR }, { "api-ms-win-core-registry", SAYS_ERROR }, { "api-ms-win-eventing", SAYS_ERROR },
++        { "kernel.appcore", SAYS_ERROR }, { "iphlpapi", SAYS_ERROR }, { "wlanapi", SAYS_ERROR }, { "netapi32", SAYS_ERROR },
++        { "powrprof", SAYS_ERROR }, { "cfgmgr32", SAYS_ERROR }, { "rpcrt4", SAYS_ERROR }, { "mpr.", SAYS_ERROR }, { "dnsapi", SAYS_ERROR },
++        { "dhcpcsvc", SAYS_ERROR }, { "virtdisk", SAYS_ERROR }, { "fwpuclnt", SAYS_ERROR }, { "msi.", SAYS_ERROR }, { "pdh", SAYS_ERROR },
++        { "tdh", SAYS_ERROR }, { "winmm", SAYS_ERROR }, { "secur32", SAYS_ERROR }, { "sspicli", SAYS_ERROR }, { "ncrypt", SAYS_ERROR },
++        { "bluetoothapis", SAYS_ERROR },
++    };
++    /* some libraries have both kinds */
++    static const struct { const char *dll, *begin; int says; } functions[] =
++    {
++        { "advapi32", "Reg", SAYS_ERROR }, { "advapi32", "Event", SAYS_ERROR }, { "advapi32", "Perf", SAYS_ERROR },
++        { "advapi32", "Enumerate", SAYS_ERROR }, { "sechost", "Event", SAYS_ERROR }, { "setupapi", "CM_", SAYS_ERROR },
++        { "kernel", "Pss", SAYS_ERROR }, { "kernel", "AppPolicy", SAYS_ERROR }, { "kernel", "Wer", SAYS_HRESULT },
++        { "gdi32", "D3DKMT", SAYS_STATUS },
++    };
++    BOOL has_name = (ULONG_PTR)name >> 16;
++    int i, says = SAYS_ZERO;
++
++    for (i = 0; i < ARRAY_SIZE(libraries); i++)
++    {
++        if (_strnicmp( dll, libraries[i].begin, strlen(libraries[i].begin) )) continue;
++        says = libraries[i].says;
++        break;
++    }
++    for (i = 0; has_name && i < ARRAY_SIZE(functions); i++)
++    {
++        if (_strnicmp( dll, functions[i].dll, strlen(functions[i].dll) )) continue;
++        if (!strncmp( name, functions[i].begin, strlen(functions[i].begin) )) says = functions[i].says;
++    }
++    /* questions about apps of the store */
++    if (has_name && says == SAYS_ZERO && !_strnicmp( dll, "kernel", 6 ) && strstr( name, "Package" )) says = SAYS_ERROR;
++
++    if (has_name) ERR( "%s.%s is not there yet, called from %p\n", dll, name, caller );
++    else ERR( "%s.%u is not there yet, called from %p\n", dll, (USHORT)(ULONG_PTR)name, caller );
++
++    switch (says)
++    {
++    case SAYS_HRESULT: return 0x80004001; /* E_NOTIMPL */
++    case SAYS_ERROR: return ERROR_CALL_NOT_IMPLEMENTED;
++    case SAYS_STATUS: return (ULONG)STATUS_NOT_IMPLEMENTED;
++    }
++    RtlSetLastWin32Error( ERROR_CALL_NOT_IMPLEMENTED );
++    return 0;
++}
++
++#endif
++
++
++#if defined(__x86_64__) && !defined(__arm64ec__)
++/* the caller takes its arguments back from the stack */
++static ULONG_PTR WINAPI stub_entry_point( const char *dll, const char *name, void *ret_addr )
++{
++    return missing_function_result( dll, name, ret_addr );
++}
++
++#elif defined(__i386__) || defined(__arm__) || defined(__aarch64__)
+ /*************************************************************************
+  *		stub_entry_point
+  *
+@@ -391,8 +469,41 @@
+     rec.ExceptionInformation[1] = (ULONG_PTR)name;
+     for (;;) RtlRaiseException( &rec );
+ }
++#endif
+ 
+ 
++#if defined(__i386__) || defined(__x86_64__) || defined(__arm__) || defined(__aarch64__)
++#ifdef __i386__
++#include "missing_x86.h"
++
++/* The same for 32-bit programs, where the function takes the arguments from the stack. How many bytes they are is in missing_x86.h,
++ * which mended/missing.pl makes: numbers of 26 bits from the name and 6 for the count, in order. -1 for a function that is not in it. */
++static int get_missing_function_args( const char *dll, const char *name )
++{
++    UINT hash = 2166136261u;
++    int min = 0, max = ARRAY_SIZE(missing_x86) - 1;
++    const char *p;
++
++    if (!((ULONG_PTR)name >> 16)) return -1;
++    /* functions of C leave the arguments to the caller */
++    if (*name != '?' && (!_strnicmp( dll, "ucrt", 4 ) || !_strnicmp( dll, "msvcr", 5 ) || !_strnicmp( dll, "api-ms-win-crt-", 15 ))) return 0;
++    for (p = name; *p; p++) hash = (hash ^ (BYTE)*p) * 16777619u;
++    while (min <= max)
++    {
++        int pos = (min + max) / 2;
++        if (missing_x86[pos] >> 6 == hash >> 6) return (missing_x86[pos] & 63) * 4;
++        if (missing_x86[pos] < hash) min = pos + 1;
++        else max = pos - 1;
++    }
++    return -1;
++}
++
++static ULONG_PTR WINAPI answer_missing_function( const char *dll, const char *name )
++{
++    return missing_function_result( dll, name, NULL );
++}
++#endif
++
+ #pragma pack(push,1)
+ #ifdef __i386__
+ struct stub
+@@ -401,8 +512,10 @@
+     const char *name;
+     BYTE        pushl2;     /* pushl $dll */
+     const char *dll;
+-    BYTE        call;       /* call stub_entry_point */
++    BYTE        call;       /* call stub_entry_point or answer_missing_function */
+     DWORD       entry;
++    BYTE        ret;        /* ret $args */
++    WORD        args;
+ };
+ #elif defined(__arm__)
+ struct stub
+@@ -453,6 +566,12 @@
+     static struct stub *stubs;
+     static unsigned int nb_stubs;
+     struct stub *stub;
++#ifdef __i386__
++    int args = get_missing_function_args( dll, name );
++    unsigned int i;
++
++    for (i = 0; i < nb_stubs; i++) if (stubs[i].dll == dll && stubs[i].name == name) return (ULONG_PTR)&stubs[i];
++#endif
+ 
+     if (nb_stubs >= MAX_SIZE / sizeof(*stub)) return 0xdeadbeef;
+ 
+@@ -470,7 +589,9 @@
+     stub->pushl2    = 0x68;  /* pushl $dll */
+     stub->dll       = dll;
+     stub->call      = 0xe8;  /* call stub_entry_point */
+-    stub->entry     = (BYTE *)stub_entry_point - (BYTE *)(&stub->entry + 1);
++    stub->entry     = (args < 0 ? (BYTE *)stub_entry_point : (BYTE *)answer_missing_function) - (BYTE *)(&stub->entry + 1);
++    stub->ret       = 0xc2;  /* ret $args */
++    stub->args      = max( args, 0 );
+ #elif defined(__arm__)
+     stub->ldr_r0    = 0xe59f0008;   /* ldr r0, [pc, #8] ($dll) */
+     stub->ldr_r1    = 0xe59f1008;   /* ldr r1, [pc, #8] ($name) */
+@@ -512,6 +633,27 @@
+ static inline ULONG_PTR allocate_stub( const char *dll, const char *name ) { return 0xdeadbeef; }
+ #endif  /* __i386__ */
+ 
++#ifdef __i386__
++static WINE_MODREF *get_modref( HMODULE hmod );
++
++/* The code that winebuild makes for a function which a library itself knows to be missing: when it is known how many arguments that takes
++ * the program gets one instead which it can go on after. */
++static FARPROC replace_missing_function( HMODULE module, FARPROC proc )
++{
++    static const BYTE begin[] = { 0x90, 0x90, 0x90, 0x90, 0x90, 0x90, 0x90, 0x90, 0x90, 0x83, 0xec, 0x0c, 0xc7, 0x44, 0x24, 0x04 };
++    const BYTE *code = (const BYTE *)proc;
++    const char *dll, *name;
++    WINE_MODREF *wm = get_modref( module );
++
++    if (!wm || !(wm->ldr.Flags & LDR_WINE_INTERNAL)) return proc;
++    if (memcmp( code, begin, sizeof(begin) ) || code[20] != 0xc7 || code[21] != 0x04 || code[22] != 0x24) return proc;
++    name = *(const char * const *)(code + 16);
++    dll = *(const char * const *)(code + 23);
++    if (get_missing_function_args( dll, name ) < 0) return proc;
++    return (FARPROC)allocate_stub( dll, name );
++}
++#endif
++
+ /* call ldr notifications */
+ static void call_ldr_notifications( ULONG reason, LDR_DATA_TABLE_ENTRY *module )
+ {
+@@ -1040,6 +1182,9 @@
+         ((const char *)proc < (const char *)exports + exp_size))
+         return find_forwarded_export( module, (const char *)proc, load_path, importer, is_dynamic );
+ 
++#ifdef __i386__
++    proc = replace_missing_function( module, proc );
++#endif
+     if (TRACE_ON(snoop))
+     {
+         const WCHAR *user = !is_dynamic ? importer->ldr.BaseDllName.Buffer : NULL;
+--- a/dlls/ntdll/ntdll_misc.h
++++ b/dlls/ntdll/ntdll_misc.h
+@@ -53,6 +53,9 @@
+ 
+ /* exceptions */
+ extern NTSTATUS call_seh_handlers( EXCEPTION_RECORD *rec, CONTEXT *context );
++#if (defined(__x86_64__) && !defined(__arm64ec__)) || defined(__i386__)
++extern ULONG_PTR missing_function_result( const char *dll, const char *name, void *caller );
++#endif
+ extern NTSTATUS WINAPI dispatch_exception( EXCEPTION_RECORD *rec, CONTEXT *context );
+ extern NTSTATUS WINAPI dispatch_user_callback( void *args, ULONG len, ULONG id );
+ extern EXCEPTION_DISPOSITION WINAPI user_callback_handler( EXCEPTION_RECORD *record, void *frame,
+--- a/dlls/ntdll/unix/loader.c
++++ b/dlls/ntdll/unix/loader.c
+@@ -112,30 +112,15 @@
+ void *p__wine_ctrl_routine = NULL;
+ SYSTEM_DLL_INIT_BLOCK *pLdrSystemDllInitBlock = NULL;
+ 
+-static void stub_syscall( const char *name )
++/* The program hears that there is no such function, and goes on. */
++static NTSTATUS stub_syscall( const char *name )
+ {
+-    CONTEXT context = { .ContextFlags = CONTEXT_FULL };
+-    EXCEPTION_RECORD rec =
+-    {
+-        .ExceptionCode = EXCEPTION_WINE_STUB,
+-        .ExceptionFlags = EXCEPTION_NONCONTINUABLE,
+-        .NumberParameters = 2,
+-        .ExceptionInformation[0] = (ULONG_PTR)"ntdll",
+-        .ExceptionInformation[1] = (ULONG_PTR)name,
+-    };
+-    NtGetContextThread( GetCurrentThread(), &context );
+-#ifdef __i386__
+-    rec.ExceptionAddress = (void *)context.Eip;
+-#elif defined __x86_64__
+-    rec.ExceptionAddress = (void *)context.Rip;
+-#elif defined __arm__ || defined __aarch64__
+-    rec.ExceptionAddress = (void *)context.Pc;
+-#endif
+-    NtRaiseException( &rec, &context, TRUE );
++    ERR( "%s is not there yet\n", name );
++    return STATUS_NOT_IMPLEMENTED;
+ }
+ 
+ 
+-#define SYSCALL_STUB(name) static void name(void) { stub_syscall( #name ); }
++#define SYSCALL_STUB(name) static NTSTATUS name(void) { return stub_syscall( #name ); }
+ ALL_SYSCALL_STUBS
+ 
+ static void * const syscalls[] =
 --- a/dlls/ntdll/unix/system.c
 +++ b/dlls/ntdll/unix/system.c
 @@ -36,6 +36,10 @@
@@ -2012,3 +2322,443 @@
      else
      {
          FIXME("folder kind %s not supported\n", debugstr_w(folder));
+--- a/programs/notepad/dialog.c
++++ b/programs/notepad/dialog.c
+@@ -204,6 +204,9 @@
+     SHOW_SAVEAS_DIALOG
+ } SAVE_STATUS;
+ 
++/* Barq OS: whether the open file has UTF-8's mark in front, which stays then. */
++static BOOL has_utf8_mark;
++
+ /* szFileName is the filename to save under; enc is the encoding to use.
+  *
+  * If the function succeeds, it returns SAVED_OK.
+@@ -244,6 +247,7 @@
+         break;
+ 
+     case ENCODING_UTF8:
++        if (!has_utf8_mark) memmove(textW, textW + 1, --lenW * sizeof(WCHAR));
+         size = WideCharToMultiByte(CP_UTF8, 0, textW, lenW, NULL, 0, NULL, NULL);
+         pBytes = HeapAlloc(GetProcessHeap(), 0, size);
+         if (!pBytes)
+@@ -326,13 +330,24 @@
+         } /* switch */
+     } /* if */
+ 
+-    SetFileNameAndEncoding(L"", ENCODING_ANSI);
++    has_utf8_mark = FALSE;
++    SetFileNameAndEncoding(L"", ENCODING_UTF8);
+ 
+     UpdateWindowCaption();
+     return(TRUE);
+ }
+ 
+-static inline ENCODING detect_encoding_of_buffer(const void* buffer, int size)
++/* Barq OS: UTF-8 without a mark in front is what every other program of the system writes, and what Windows 10's own Notepad takes a file
++ * for that can be it. The buffer may end inside of a character when it is only the start of a file. */
++static BOOL is_utf8(const BYTE *buffer, int size, BOOL is_start)
++{
++    int cut;
++    for (cut = 0; cut <= (is_start ? 3 : 0) && cut < size; cut++)
++        if (MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, (const char *)buffer, size - cut, NULL, 0)) return TRUE;
++    return !size;
++}
++
++static inline ENCODING detect_encoding_of_buffer(const void* buffer, int size, BOOL is_start)
+ {
+     static const char bom_utf8[] = { 0xef, 0xbb, 0xbf };
+     if (size >= sizeof(bom_utf8) && !memcmp(buffer, bom_utf8, sizeof(bom_utf8)))
+@@ -348,7 +363,7 @@
+         else if (flags & IS_TEXT_UNICODE_REVERSE_SIGNATURE)
+             return ENCODING_UTF16BE;
+         else
+-            return ENCODING_ANSI;
++            return is_utf8(buffer, size, is_start) ? ENCODING_UTF8 : ENCODING_ANSI;
+     }
+ }
+ 
+@@ -405,7 +420,7 @@
+     size = dwNumRead;
+ 
+     if (enc == ENCODING_AUTO)
+-        enc = detect_encoding_of_buffer(pTemp, size);
++        enc = detect_encoding_of_buffer(pTemp, size, FALSE);
+     else if (size >= 2 && (enc==ENCODING_UTF16LE || enc==ENCODING_UTF16BE))
+     {
+         /* If UTF-16 (BE or LE) is selected, and there is a UTF-16 BOM,
+@@ -456,6 +471,7 @@
+             textW[i] = ' ';
+     textW[lenW] = '\0';
+ 
++    has_utf8_mark = enc == ENCODING_UTF8 && lenW >= 1 && textW[0] == 0xfeff;
+     if (lenW >= 1 && textW[0] == 0xfeff)
+         SetWindowTextW(Globals.hEdit, textW+1);
+     else
+@@ -516,7 +532,7 @@
+             return ENCODING_AUTO;
+         }
+         CloseHandle(hFile);
+-        return detect_encoding_of_buffer(buffer, dwNumRead);
++        return detect_encoding_of_buffer(buffer, dwNumRead, dwNumRead < size);
+     }
+ }
+ 
+--- a/programs/notepad/main.c
++++ b/programs/notepad/main.c
+@@ -752,7 +752,7 @@
+             {
+ 
+                 HANDLE file;
+-                SetFileNameAndEncoding(file_name, ENCODING_ANSI);
++                SetFileNameAndEncoding(file_name, ENCODING_UTF8);
+ 
+                 file = CreateFileW(file_name, GENERIC_WRITE, FILE_SHARE_WRITE,
+                                    NULL, OPEN_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL);
+@@ -792,6 +792,7 @@
+ 
+     ZeroMemory(&Globals, sizeof(Globals));
+     Globals.hInstance       = hInstance;
++    Globals.encFile         = ENCODING_UTF8;
+     NOTEPAD_LoadSettingFromRegistry();
+ 
+     ZeroMemory(&class, sizeof(class));
+--- a/dlls/gdiplus/graphics.c
++++ b/dlls/gdiplus/graphics.c
+@@ -36,6 +36,7 @@
+ #include "shlwapi.h"
+ 
+ #include "mlang.h"
++#include "usp10.h"
+ #include "gdiplus.h"
+ #include "gdiplus_private.h"
+ #include "wine/debug.h"
+@@ -5515,9 +5516,181 @@
+     free(glyph_indices);
+ }
+ 
++/* Barq OS: letters that join, change their shape or run from right to left. Everything below was made for letters that stand one after the
++ * other, so Arabic came as single letters in the wrong order in every picture, and as if it were English on the screen. */
++static BOOL is_complex_text(const WCHAR *text, int length)
++{
++    int i;
++    for (i = 0; i < length; i++)
++        if ((text[i] >= 0x0590 && text[i] < 0x1100) || (text[i] >= 0x1780 && text[i] < 0x1800) || (text[i] >= 0xfb1d && text[i] < 0xfe00) ||
++            (text[i] >= 0xfe70 && text[i] < 0xff00)) return TRUE;
++    return FALSE;
++}
++
++struct shaped_run
++{
++    int start, length; /* in the line */
++    GpFont *font;
++    SCRIPT_ANALYSIS analysis;
++    WORD *glyphs, *clusters;
++    SCRIPT_VISATTR *attributes;
++    int *advances;
++    GOFFSET *offsets;
++    int count, width;
++    LONG height;
++};
++
++struct shaped_line
++{
++    struct shaped_run *runs;
++    int *order; /* from left to right */
++    int count, width, height;
++};
++
++static void free_shaped_line(struct shaped_line *line)
++{
++    int i;
++    for (i = 0; i < line->count; i++)
++    {
++        free(line->runs[i].glyphs);
++        free(line->runs[i].clusters);
++        free(line->runs[i].attributes);
++        free(line->runs[i].advances);
++        free(line->runs[i].offsets);
++    }
++    free(line->runs);
++    free(line->order);
++    memset(line, 0, sizeof(*line));
++}
++
++/* The letters that a font lacks come from others when GDI draws the text itself. */
++static BOOL has_all_letters(HDC hdc, const WCHAR *text, int length)
++{
++    WORD *glyphs = calloc(length, sizeof(*glyphs));
++    BOOL ret = glyphs && GetGlyphIndicesW(hdc, text, length, glyphs, GGI_MARK_NONEXISTING_GLYPHS) == length;
++    int i;
++    for (i = 0; i < length && ret; i++)
++        if (glyphs[i] == 0xffff && text[i] >= ' ' && !(text[i] >= 0x200b && text[i] <= 0x206f) && text[i] != 0xfeff) ret = FALSE;
++    free(glyphs);
++    return ret;
++}
++
++static BOOL shape_run(struct gdip_format_string_info *info, const WCHAR *text, struct shaped_run *run)
++{
++    int room = run->length * 3 + 16;
++    SCRIPT_CACHE cache = NULL;
++    HFONT hfont, old_font;
++    HRESULT hr;
++    ABC abc;
++    int i;
++
++    run->glyphs = calloc(room, sizeof(*run->glyphs));
++    run->clusters = calloc(run->length, sizeof(*run->clusters));
++    run->attributes = calloc(room, sizeof(*run->attributes));
++    run->advances = calloc(room, sizeof(*run->advances));
++    run->offsets = calloc(room, sizeof(*run->offsets));
++    if (!run->glyphs || !run->clusters || !run->attributes || !run->advances || !run->offsets) return FALSE;
++
++    get_font_hfont(info->graphics, run->font, NULL, &hfont, NULL, NULL);
++    old_font = SelectObject(info->hdc, hfont);
++    if (has_gdi_dc(info->graphics) && !has_all_letters(info->hdc, text + run->start, run->length)) hr = E_FAIL;
++    else hr = ScriptShape(info->hdc, &cache, text + run->start, run->length, room, &run->analysis, run->glyphs, run->clusters, run->attributes, &run->count);
++    if (hr == USP_E_SCRIPT_NOT_IN_FONT)
++    {
++        run->analysis.eScript = SCRIPT_UNDEFINED;
++        hr = ScriptShape(info->hdc, &cache, text + run->start, run->length, room, &run->analysis, run->glyphs, run->clusters, run->attributes, &run->count);
++    }
++    if (SUCCEEDED(hr) && run->analysis.fNoGlyphIndex) hr = E_FAIL;
++    if (SUCCEEDED(hr))
++        hr = ScriptPlace(info->hdc, &cache, run->glyphs, run->count, run->attributes, &run->analysis, run->advances, run->offsets, &abc);
++    if (SUCCEEDED(hr)) hr = ScriptCacheGetHeight(info->hdc, &cache, &run->height);
++    ScriptFreeCache(&cache);
++    SelectObject(info->hdc, old_font);
++    DeleteObject(hfont);
++    if (FAILED(hr)) return FALSE;
++    for (i = 0; i < run->count; i++) run->width += run->advances[i];
++    return TRUE;
++}
++
++/* A part of info's string as glyphs. FALSE: it has to go the old way. */
++static BOOL shape_line(struct gdip_format_string_info *info, int index, int length, struct shaped_line *line)
++{
++    const WCHAR *text = info->string + index;
++    struct gdip_font_link_section *section;
++    SCRIPT_CONTROL control = {0};
++    SCRIPT_STATE state = {0};
++    SCRIPT_ITEM *items;
++    BYTE *levels = NULL;
++    int i, count, sections = 0;
++    BOOL ret = FALSE;
++
++    memset(line, 0, sizeof(*line));
++    if (length <= 0 || !is_complex_text(text, length)) return FALSE;
++
++    state.uBidiLevel = info->format && (info->format->attr & StringFormatFlagsDirectionRightToLeft) ? 1 : 0;
++    if (!(items = calloc(length + 2, sizeof(*items)))) return FALSE;
++    if (FAILED(ScriptItemize(text, length, length + 1, &control, &state, items, &count))) goto done;
++
++    LIST_FOR_EACH_ENTRY(section, &info->font_link_info.sections, struct gdip_font_link_section, entry) sections++;
++    line->runs = calloc(count + sections, sizeof(*line->runs));
++    line->order = calloc(count + sections, sizeof(*line->order));
++    levels = calloc(count + sections, sizeof(*levels));
++    if (!line->runs || !line->order || !levels) goto done;
++
++    for (i = 0; i < count; i++)
++    {
++        int at = items[i].iCharPos;
++        LIST_FOR_EACH_ENTRY(section, &info->font_link_info.sections, struct gdip_font_link_section, entry)
++        {
++            struct shaped_run *run = &line->runs[line->count];
++            int end = min(items[i + 1].iCharPos, (int)section->end - index);
++            if (end <= at) continue;
++            run->start = at;
++            run->length = end - at;
++            run->font = section->font;
++            run->analysis = items[i].a;
++            levels[line->count++] = items[i].a.s.uBidiLevel;
++            if (!shape_run(info, text, run)) goto done;
++            line->width += run->width;
++            line->height = max(line->height, run->height);
++            at = end;
++        }
++    }
++    ret = SUCCEEDED(ScriptLayout(line->count, levels, line->order, NULL));
++
++done:
++    free(levels);
++    free(items);
++    if (!ret) free_shaped_line(line);
++    return ret;
++}
++
++/* How many letters of it have room in a width. */
++static int shaped_line_fit(const struct shaped_line *line, int length, int room)
++{
++    int i, j, fit = 0;
++    if (line->width <= room) return length;
++    for (i = 0; i < line->count; i++)
++    {
++        const struct shaped_run *run = &line->runs[i];
++        int *widths = calloc(run->length, sizeof(*widths));
++        BOOL is_full = !widths || FAILED(ScriptGetLogicalWidths(&run->analysis, run->length, run->count, run->advances, run->clusters, run->attributes, widths));
++        for (j = 0; j < run->length && !is_full; j++)
++        {
++            if (widths[j] > room) is_full = TRUE;
++            else { room -= widths[j]; fit++; }
++        }
++        free(widths);
++        if (is_full) break;
++    }
++    return fit;
++}
++
+ static void font_link_get_text_extent_point(struct gdip_format_string_info *info,
+                                             INT index, int length, int max_ext, LPINT fit, SIZE *size)
+ {
++    struct shaped_line line;
++    int whole = length, rest = 0;
+     DWORD to_measure_length;
+     HFONT hfont, oldhfont;
+     SIZE sizeaux = { 0 };
+@@ -5528,7 +5701,25 @@
+     size->cy = 0;
+ 
+     if (fit)
++    {
+         *fit = 0;
++        /* Who asks how much fits looks for the end of the line in it. A long text is not shaped to its end for each of its lines. */
++        for (whole = 0; whole < length; whole++) if (info->string[index + whole] == '\n') { whole++; break; }
++        rest = max(whole - 256, 0);
++    }
++
++    while (shape_line(info, index, whole - rest, &line))
++    {
++        size->cx = line.width;
++        size->cy = line.height;
++        if (fit) *fit = shaped_line_fit(&line, whole - rest, max_ext);
++        free_shaped_line(&line);
++        if (!rest || *fit < whole - rest) return;
++        rest = max(whole - (whole - rest) * 4, 0);
++    }
++    size->cx = 0;
++    size->cy = 0;
++    if (fit) *fit = 0;
+ 
+     LIST_FOR_EACH_ENTRY(section, &info->font_link_info.sections, struct gdip_font_link_section, entry)
+     {
+@@ -5658,6 +5849,12 @@
+     length = j;
+ 
+     halign = format->align;
++    if (format->attr & StringFormatFlagsDirectionRightToLeft)
++    {
++        /* Near is where a line begins. */
++        if (halign == StringAlignmentFar) halign = StringAlignmentNear;
++        else if (halign != StringAlignmentCenter) halign = StringAlignmentFar;
++    }
+ 
+     generate_font_link_info(&info, length, font);
+ 
+@@ -5837,6 +6034,8 @@
+ 
+             font_link_get_text_extent_point(info, info->index, range_end - info->index, INT_MAX, NULL, &range_size);
+             range_rect.Width = (info->bounds->X + range_size.cx) / args->rel_width - range_rect.X;
++            if (info->format->attr & StringFormatFlagsDirectionRightToLeft)
++                range_rect.X = (info->bounds->X + info->bounds->Width - range_size.cx) / args->rel_width;
+ 
+             stat = GdipCombineRegionRect(args->regions[i], &range_rect, CombineModeUnion);
+             if (stat != Ok)
+@@ -6074,9 +6273,59 @@
+     REAL x, y, rel_width, rel_height, ascent;
+ };
+ 
++/* The line below the letter that opens a menu or presses a button, X from start_x to end_x beside the text's left end. */
++static void draw_hotkey_line(struct gdip_format_string_info *info, struct draw_string_args *args, PointF position, REAL start_x, REAL end_x)
++{
++    REAL underline_y, underline_height;
++    OUTLINETEXTMETRICW otm;
++
++    GetOutlineTextMetricsW(info->hdc, sizeof(otm), &otm);
++    /* Of small letters it is thinner than a point, and still there. */
++    underline_height = max(otm.otmsUnderscoreSize, 1) / args->rel_height;
++    underline_y = position.Y - min(otm.otmsUnderscorePosition, -1) / args->rel_height - underline_height / 2;
++    GdipFillRectangle(info->graphics, (GpBrush*)args->brush, position.X + start_x, underline_y, end_x - start_x, underline_height);
++}
++
++static GpStatus draw_shaped_line(struct gdip_format_string_info *info, struct draw_string_args *args, struct shaped_line *line, PointF position)
++{
++    GpStatus stat = Ok;
++    PointF *positions;
++    int i, j, x = 0;
++
++    for (i = 0; i < line->count && stat == Ok; i++)
++    {
++        struct shaped_run *run = &line->runs[line->order[i]];
++        int at = x;
++
++        if (run->count)
++        {
++            if (!(positions = calloc(run->count, sizeof(*positions)))) return OutOfMemory;
++            for (j = 0; j < run->count; j++)
++            {
++                positions[j].X = position.X + (at + run->offsets[j].du) / args->rel_width;
++                positions[j].Y = position.Y - run->offsets[j].dv / args->rel_height;
++                at += run->advances[j];
++            }
++            stat = draw_driver_string(info->graphics, run->glyphs, run->count, run->font, info->format, args->brush, positions, 0, NULL);
++            free(positions);
++        }
++        for (j = 0; j < info->underlined_index_count; j++)
++        {
++            int from, to, letter = info->underlined_indexes[j] - info->index - run->start;
++            if (letter < 0 || letter >= run->length) continue;
++            if (FAILED(ScriptCPtoX(letter, FALSE, run->length, run->count, run->clusters, run->attributes, run->advances, &run->analysis, &from)) ||
++                FAILED(ScriptCPtoX(letter, TRUE, run->length, run->count, run->clusters, run->attributes, run->advances, &run->analysis, &to))) continue;
++            draw_hotkey_line(info, args, position, (x + min(from, to)) / args->rel_width, (x + max(from, to)) / args->rel_width);
++        }
++        x += run->width;
++    }
++    return stat;
++}
++
+ static GpStatus draw_string_callback(struct gdip_format_string_info *info)
+ {
+     struct draw_string_args *args = info->user_data;
++    struct shaped_line line;
+     int i = info->index;
+     PointF position;
+     SIZE size;
+@@ -6087,6 +6336,13 @@
+     position.X = args->x + info->bounds->X / args->rel_width;
+     position.Y = args->y + info->bounds->Y / args->rel_height + args->ascent;
+ 
++    if (shape_line(info, info->index, info->length, &line))
++    {
++        stat = draw_shaped_line(info, args, &line, position);
++        free_shaped_line(&line);
++        return stat;
++    }
++
+     LIST_FOR_EACH_ENTRY(section, &info->font_link_info.sections, struct gdip_font_link_section, entry)
+     {
+         if (i >= section->end) continue;
+@@ -6104,15 +6360,9 @@
+ 
+     if (stat == Ok && info->underlined_index_count)
+     {
+-        OUTLINETEXTMETRICW otm;
+-        REAL underline_y, underline_height;
+         int i;
+ 
+-        GetOutlineTextMetricsW(info->hdc, sizeof(otm), &otm);
+-
+         position.X = args->x + info->bounds->X / args->rel_width;
+-        underline_height = otm.otmsUnderscoreSize / args->rel_height;
+-        underline_y = position.Y - otm.otmsUnderscorePosition / args->rel_height - underline_height / 2;
+ 
+         for (i=0; i<info->underlined_index_count; i++)
+         {
+@@ -6126,7 +6376,7 @@
+             font_link_get_text_extent_point(info, info->index, ofs+1, INT_MAX, NULL, &text_size);
+             end_x = text_size.cx / args->rel_width;
+ 
+-            GdipFillRectangle(info->graphics, (GpBrush*)args->brush, position.X+start_x, underline_y, end_x-start_x, underline_height);
++            draw_hotkey_line(info, args, position, start_x, end_x);
+         }
+     }
+ 

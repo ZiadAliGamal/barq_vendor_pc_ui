@@ -8,8 +8,9 @@ VERSION=11.0.0.0
 SOURCE=https://dl.winehq.org/wine/source/11.0/wine-11.0.tar.xz
 SUM=c07a6857933c1fc60dff5448d79f39c92481c1e9db5aa628db9d0358446e0701
 HERE=$(cd "$(dirname "$0")" && pwd) OUT=$(realpath -m "$1") WORK=${2:-$(mktemp -d)}
-LIBRARIES=(gdi32 comctl32 comctl32_v6 uxtheme mscms advapi32 combase rpcrt4 shcore winhttp
-    user32 kernel32 kernelbase setupapi wintypes windows.storage bcp47langs propsys userenv powrprof uiautomationcore wshom.ocx)
+LIBRARIES=(ntdll gdi32 comctl32 comctl32_v6 uxtheme mscms advapi32 combase rpcrt4 shcore winhttp
+    user32 kernel32 kernelbase setupapi wintypes windows.storage bcp47langs propsys userenv powrprof uiautomationcore wshom.ocx gdiplus)
+PROGRAMS=(notepad)
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q
@@ -25,9 +26,10 @@ if [[ ! -e source/configure ]]; then
     tar -C source --strip-components=1 -xJf source.tar.xz
     patch -d source -p1 <"$HERE/windows.patch"
 fi
+perl "$HERE/missing.pl" source
 mkdir -p objects made/{x86_64-unix,x86_64-windows,i386-windows}
 cd objects
-# Only these libraries are built; what they do not use stays out of the configuration.
+# Only these are built; what they do not use stays out of the configuration.
 WITHOUT=(gstreamer cups sane usb pcap gphoto opencl capi oss alsa pulse wayland krb5 gnutls netapi udev sdl dbus v4l2 unwind)
 [[ -e Makefile ]] || ../source/configure --enable-archs=x86_64,i386 --disable-tests "${WITHOUT[@]/#/--without-}"
 UNIX=(dlls/ntdll/ntdll.so dlls/win32u/win32u.so dlls/winex11.drv/winex11.so)
@@ -38,6 +40,7 @@ for arch in x86_64 i386; do
         [[ $file == *.ocx ]] || file+=.dll
         targets+=("dlls/$library/$arch-windows/$file")
     done
+    for program in "${PROGRAMS[@]}"; do targets+=("programs/$program/$arch-windows/$program.exe"); done
 done
 make -j"$(nproc)" "${targets[@]}"
 

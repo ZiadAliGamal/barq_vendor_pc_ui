@@ -1,7 +1,7 @@
 # Mended libraries for Windows programs
 
 Windows programs run with [Wine](https://www.winehq.org) 11.0, which `assets/windows.sh` installs on the person's computer from its
-makers' own packages. Small changes to 25 of its libraries make programs in Arabic and other right-to-left languages show as they do
+makers' own packages. Small changes to 27 of its libraries and to its Notepad make programs in Arabic and other right-to-left languages show as they do
 on Windows, keep two kinds of programs from ending at the start, let open programs follow the system into the dark, let Google Chrome and
 other browsers install, draw and play films, and keep them and other large programs from filling the memory:
 
@@ -13,6 +13,7 @@ other browsers install, draw and play films, and keep them and other large progr
 | `gdi32/dc.c`, `gdi32.spec`, `objects.c` | A program's own drawing in memory was mirrored on the screen: toolbars, icons and text of Notepad++ and WinRAR, for example |
 | `gdi32/text.c` | Mixed Arabic and English text in mirrored windows came in the wrong order |
 | `gdi32/objects.c`, `gdi32.spec` | OBS Studio and others that ask the graphics card for priority ended because a function was missing |
+| `gdiplus/graphics.c` | Text that a program draws with GDI+, as those made with .NET do and all that write into a picture, a report or for the printer: Arabic came into pictures as single letters in the wrong order, the choice "from right to left" did nothing, so labels and buttons stood on the left with their full stop at the wrong end, and the line below a menu's letter was missing. The letters go through Uniscribe now, and what is measured is what is drawn |
 | `mscms/profile.c`, `mscms.spec` | Programs made with newer Qt versions, such as Telegram, ended because a function was missing |
 | `uxtheme/system.c`, `win32u/sysparams.c`, `message.c`, `comctl32/listview.c` | A program that was open kept its colors and shapes when another one changed them for all |
 | `combase/rpc.c` | The name of a service had room for 38 characters: Chrome's installer ended with the error 0x124fb |
@@ -28,7 +29,9 @@ other browsers install, draw and play films, and keep them and other large progr
 | `ntdll/unix/system.c`, `kernel32/powermgnt.c` | The computer did not know that a program plays a film, so the screen went off in the middle of it. `barq-awake` (`assets/barq-awake.py`) now tells the desktop, until the film stops or the program ends |
 | `wshom.ocx/shell.c` | Scripts and installers could ask for three of the 17 folders that Windows names for them, so some made no shortcut in the start menu |
 | `wintypes/storage.c`, `windows.storage/streams.c`, `bcp47langs/main.c`, `setupapi/stubs.c` | Functions that said "done" and gave nothing back; a program that believes that ends. They say now that they are not there |
+| `ntdll/loader.c`, `exception.c`, `unix/loader.c`, and `missing.pl` | A program that called a function which is not there ended at once, also when it could do without: most of those are new functions of Windows that programs only try. Now the program goes on, and hears that there is no such function. For 32-bit programs that needs the number of its arguments: `missing.pl` makes a list of them out of the compiler's own files |
 | `user32`, `kernelbase`, `kernel32`, `advapi32`, `combase`, `propsys`, `userenv`, `powrprof`, `uiautomationcore` | 40 functions that well-known programs link to were missing or only a name, and calling one ends the program. Those for touch and pens, for example, are called by all programs made with Qt when a finger touches the screen |
+| `notepad/dialog.c`, `main.c` | Notepad read every file without a mark in front as if it came from the Windows of 1995: Arabic texts of all other programs were signs without a meaning, and those that it wrote were so for the others. It takes them for UTF-8 now, as the Notepad of Windows 10 does, and writes that |
 | `win32u/window.c` | A program that draws its own title bar, as browsers do for their tabs, got a second one over it |
 | `win32u/window.c` | Parts of a mirrored window kept their old picture when it changed its size |
 

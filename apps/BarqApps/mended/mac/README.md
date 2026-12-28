@@ -29,6 +29,7 @@ games, and mend some of what it does:
 messages that Qt has a different one for. It also changes one byte of the layer's loader: programs built with Apple's newer tools leave it to
 the loader to write the addresses of shared C++ names, and it passed over those that only one library has. Large programs such as
 Blender ended at the start because of that. And the loader looks for a name in all libraries when it is not in the one that the program
-says: macOS has moved some of them since, and every program made with today's tools ended because of that. `build.sh` builds them; `stubs/` has the names of what they use, nothing of Apple's.
+says: macOS has moved some of them since, and every program made with today's tools ended because of that. When no library has a name the program
+starts all the same, as most of those are for something that it does seldom or never: the function answers with nothing. `build.sh` builds them; `stubs/` has the names of what they use, nothing of Apple's.
 
 All of it is written for Barq OS and is under the Apache License 2.0.

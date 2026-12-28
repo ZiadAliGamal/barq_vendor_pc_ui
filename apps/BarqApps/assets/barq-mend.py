@@ -24,9 +24,15 @@ RENAMED = ('AppKit.framework/Versions/C/AppKit', 'AppKit.framework/Versions/C/Re
 LOADER, PASSES_OVER = 'usr/lib/dyld', bytes.fromhex('f6c1080f944314c6431500')
 # Programs say in which library each name is that they use. macOS has moved some since, and has names that only our libraries have here.
 # The loader ended a program for every name that was not where the program said. Now it looks through all libraries before that: where
-# ImageLoaderMachOCompressed::resolveTwolevel has not found a name it goes on to resolveFlat.
+# ImageLoaderMachOCompressed::resolveTwolevel has not found a name it goes on to resolveFlat. And when no library has it the program
+# starts all the same, as most of these names are for something that it does seldom or never: a function answers with nothing, the text
+# of a constant is not there, and neither is a class.
 NOT_THERE = bytes.fromhex('807d10007429')  # cmpb $0, 0x10(%rbp); je: is it one that the program can do without?
 GIVES_UP = bytes.fromhex('c685d0feffff00488bbdc8feffff488b07')  # what follows only makes the message
+ROOM = 130  # bytes of it
+BEFORE, LOOKED_ON = NOT_THERE[:4] + b'\xeb' + NOT_THERE[5:], bytes.fromhex('488bbdc8feffff4c89e64889da')
+# What the names of constants begin with that are texts, as NSAppearanceNameDarkAqua. All others are functions.
+CONSTANTS = b'NSAVUTCIUNASWKCNGCMPPHMTCB'
 # Frameworks of macOS that the layer does not have at all.
 NEW_ONES = {'LocalAuthenticationEmbeddedUI': 'Frameworks', 'PIP': 'PrivateFrameworks'}
 X86_64, SEGMENT, REEXPORT, NO_REEXPORTS = 0x1000007, 0x19, 0x8000001F, 0x100000
@@ -80,20 +86,54 @@ def look_everywhere(data):
     one, all_ = places_of(data, parts[0], of + b'15resolveTwolevel', of + b'11resolveFlat')
     if not one or not all_:
         return data
-    asks = data.find(NOT_THERE, one, one + 0x400)
+    # As it comes, or as an earlier version of this left it.
+    asks = max(data.find(NOT_THERE, one, one + 0x400), data.find(BEFORE, one, one + 0x400))
     ends = asks + len(NOT_THERE) + NOT_THERE[-1]
     back = data.find(bytes.fromhex('31c0'), asks, asks + 16) + 2
-    if asks < 0 or back < 2 or data[ends:ends + len(GIVES_UP)] != GIVES_UP:
+    if asks < 0 or back < 2 or not data.startswith((GIVES_UP, LOOKED_ON), ends):
         return data
-    code = bytes.fromhex('488bbdc8feffff'  # mov -0x138(%rbp), %rdi: the program or library that asks
-                         '4c89e6'  # mov %r12, %rsi
-                         '4889da'  # mov %rbx, %rdx: the name
-                         '0fb64d10'  # movzbl 0x10(%rbp), %ecx: whether it can do without
-                         '440fb64518'  # movzbl 0x18(%rbp), %r8d
-                         '4c8b4d20'  # mov 0x20(%rbp), %r9
-                         'e8')
-    code += struct.pack('<i', all_ - (ends + len(code) + 4)) + b'\xe9'
-    code += struct.pack('<i', back - (ends + len(code) + 4))
+    # Zeros between the loader's own list of parts and its code: what a constant is that nobody has.
+    zeros = parts[0] + 32 + struct.unpack_from('<I', data, parts[0] + 20)[0]
+    zeros += -zeros % 16
+    if any(data[zeros:zeros + 64]):
+        return data
+
+    code = bytearray()
+
+    def far(first, to):  # an instruction that ends with the way to a place
+        code.extend(bytes.fromhex(first) + struct.pack('<i', to - (ends + len(code) + len(first) // 2 + 4)))
+
+    def leave(first):  # a short jump to the end of the function
+        code.extend(bytes.fromhex(first) + struct.pack('<b', back - (ends + len(code) + 2)))
+
+    code += bytes.fromhex('488bbdc8feffff'  # mov -0x138(%rbp), %rdi: the program or library that asks
+                          '4c89e6'  # mov %r12, %rsi
+                          '4889da'  # mov %rbx, %rdx: the name
+                          '6a0159'  # push $1; pop %rcx: it is no error when it is not there
+                          '440fb64518'  # movzbl 0x18(%rbp), %r8d
+                          '4c8b4d20')  # mov 0x20(%rbp), %r9
+    far('e8', all_)
+    code += bytes.fromhex('4885c0')  # test %rax, %rax
+    leave('75')
+    code += bytes.fromhex('807d1000')  # cmpb $0, 0x10(%rbp): the program knows that it may be missing
+    leave('75')
+    code += b'\x81\x3b_OBJ'  # cmpl $'_OBJ', (%rbx): a class
+    leave('74')
+    far('488d05', zeros)  # lea zeros(%rip), %rax
+    code += b'\x80\x7b\x01k'  # cmpb $'k', 1(%rbx): kCGWindowName
+    leave('74')
+    code += bytes.fromhex('0fb75301')  # movzwl 1(%rbx), %edx
+    table = ends + len(code) + 7 + 3 + 5 + 2 + 2 + 7 + 5 + 3
+    far('488d35', table)  # lea table(%rip), %rsi
+    code += b'\x6a' + bytes([len(CONSTANTS) // 2]) + bytes.fromhex('59'  # push; pop %rcx
+                                                                 '6639544efe'  # cmp %dx, -2(%rsi, %rcx, 2)
+                                                                 'e0f9')  # loopne to the cmp
+    leave('74')
+    far('488d05', table - 3)  # lea (%rip), %rax: the function below
+    far('e9', back)  # a longer jump there
+    code += bytes.fromhex('31c0c3') + CONSTANTS  # xor %eax, %eax; ret
+    if len(code) > ROOM:
+        return data
     data = bytearray(data)
     data[asks + 4] = 0xEB  # jmp in the place of je
     data[ends:ends + len(code)] = code
