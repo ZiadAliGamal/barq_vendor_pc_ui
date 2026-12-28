@@ -28,6 +28,9 @@ class SetupService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var job: Job? = null
 
+    /** Those that run or wait for their turn. */
+    private val asked = mutableSetOf<Part>()
+
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -36,8 +39,11 @@ class SetupService : Service() {
         val manager = getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW))
         startForeground(PROGRESS, notificationOf(State.Working("prepare", 0f), part), ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
-        if (job?.isActive == true) return START_NOT_STICKY
+        if (!asked.add(part)) return START_NOT_STICKY
+        // One after the other: the start of the computer asks for the second when the first says that it is through, a moment before its end.
+        val before = job
         job = scope.launch {
+            before?.join()
             val shown = launch {
                 // Once for every percent, and no more often than the system likes.
                 Setup.states.map { it.getValue(part) }.filterIsInstance<State.Working>().distinctUntilChangedBy { it.step to (it.done * 100).toInt() }
@@ -48,11 +54,12 @@ class SetupService : Service() {
             }
             Setup.turnOn(this@SetupService, part)
             shown.cancel()
-            stopForeground(STOP_FOREGROUND_REMOVE)
+            asked -= part
+            if (asked.isEmpty()) stopForeground(STOP_FOREGROUND_REMOVE)
             // Stopped by the person: they know. And nobody asked for what the start of the computer brings up to date.
             Setup.states.value.getValue(part).takeIf { it is State.On || it is State.Failed || it is State.Restart }
                 ?.takeIf { !intent.getBooleanExtra(EXTRA_QUIET, false) }?.let { manager.notify(RESULT, notificationOf(it, part)) }
-            stopSelf()
+            if (asked.isEmpty()) stopSelf()
         }
         return START_NOT_STICKY
     }

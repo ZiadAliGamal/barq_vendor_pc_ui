@@ -66,7 +66,7 @@ class OpenActivity : ComponentActivity() {
             else -> Part.WINDOWS
         }
         withContext(Dispatchers.IO) { Setup.look(applicationContext) }
-        if (Setup.states.value[part]?.isUsable != true) {
+        if (Setup.states.value[part]?.opensPrograms != true) {
             opening.value = Opening.Missing(part, name, kind == Kind.APPIMAGE)
             return
         }

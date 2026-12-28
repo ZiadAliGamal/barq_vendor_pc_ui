@@ -116,8 +116,8 @@ data class SystemLook(val scale: Int, val isDark: Boolean, val accent: Int, val 
             if (told.getString("told", null) == look.toString()) return
             Setup.look(context)
             val container = Setup.container()?.takeIf { it.isRunning } ?: return
-            if (Setup.states.value[Part.WINDOWS]?.isUsable == true) Windows.tellSystem(context, container, look)
-            if (Setup.states.value[Part.MAC]?.isUsable == true) tellMac(container, look)
+            if (Setup.states.value[Part.WINDOWS]?.opensPrograms == true) Windows.tellSystem(context, container, look)
+            if (Setup.states.value[Part.MAC]?.opensPrograms == true) tellMac(container, look)
             told.edit().putString("told", look.toString()).apply()
         }
 

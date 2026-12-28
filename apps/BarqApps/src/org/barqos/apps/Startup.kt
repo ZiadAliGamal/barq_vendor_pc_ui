@@ -86,7 +86,7 @@ object Startup {
     /** The container with the Windows programs, started. Null without them. */
     private fun windows(context: Context): Container? {
         Setup.look(context)
-        if (Setup.states.value[Part.WINDOWS]?.isUsable != true) return null
+        if (Setup.states.value[Part.WINDOWS]?.opensPrograms != true) return null
         return Setup.container()?.also { Containers.start(context, it.name) }
     }
 

@@ -30,8 +30,11 @@ sealed interface State {
 
     data object Off : State
 
-    /** [step] is a name in strings.xml (step_…); [done] is how much of the whole setup is behind it, 0 to 1 (core/Shares.kt). */
-    data class Working(val step: String, val done: Float) : State
+    /**
+     * [step] is a name in strings.xml (step_…); [done] is how much of the whole setup is behind it, 0 to 1 (core/Shares.kt). With
+     * [isUpdate] it was there before, and what is installed goes on working meanwhile.
+     */
+    data class Working(val step: String, val done: Float, val isUpdate: Boolean = false) : State
 
     /** [reason] is a name in strings.xml (failure_…). */
     data class Failed(val reason: String) : State
@@ -45,6 +48,9 @@ sealed interface State {
     data class Restart(val isOn: Boolean) : State
 
     val isUsable get() = this is On || this is Old
+
+    /** Programs open, also while a setup brings what is new. */
+    val opensPrograms get() = isUsable || this is Working && isUpdate
 }
 
 /** Stops a setup, with the name of the reason. */
@@ -82,7 +88,7 @@ object Setup {
     private val MAC_TOOLS = UBUNTU_TOOLS + mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
     private val TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
-        "names.py" to "barq-names.py", "mended.tar.xz" to "mended.tar.xz",
+        "names.py" to "barq-names.py", "net.py" to "barq-net.py", "mended.tar.xz" to "mended.tar.xz",
     )
 
     private val known = MutableStateFlow(Part.entries.associateWith<Part, State> { State.Looking })
@@ -92,7 +98,7 @@ object Setup {
     private fun show(part: Part, state: State) = known.update { it + (part to state) }
 
     /** What the pages and the notification show of a setup that runs. */
-    private class Progress(private val part: Part, private val shares: Shares) {
+    private class Progress(private val part: Part, private val shares: Shares, private val isUpdate: Boolean) {
         private var step = "prepare"
 
         fun step(name: String) {
@@ -108,7 +114,7 @@ object Setup {
             tell()
         }
 
-        private fun tell() = show(part, State.Working(step, shares.done))
+        private fun tell() = show(part, State.Working(step, shares.done, isUpdate))
     }
 
     // ---- what is there ----
@@ -152,10 +158,10 @@ object Setup {
     /** Everything that [part] needs. Ends in On, Failed or, stopped by the person, Off. */
     suspend fun turnOn(context: Context, part: Part) = withContext(Dispatchers.IO) {
         stopper = Containers.Stopper()
-        val isOld = known.value[part] == State.Old
-        show(part, State.Working("prepare", 0f))
+        val wasThere = known.value.getValue(part).isUsable
+        show(part, State.Working("prepare", 0f, wasThere))
         val result = runCatching {
-            if (freeMegabytes() < (if (isOld) SPACE_FOR_NEW else SPACE.getValue(part))) throw SetupFailure("space")
+            if (freeMegabytes() < (if (wasThere) SPACE_FOR_NEW else SPACE.getValue(part))) throw SetupFailure("space")
             AddOn.of(part)?.let { addOn -> return@runCatching addOn.add(context, stopper) { step, done -> show(part, State.Working(step, done)) } }
             val there = container()
             val isReady = there != null && mark(Part.UBUNTU, there) in finished(context)
@@ -164,7 +170,7 @@ object Setup {
                 if (!isReady) addAll(SOUND + sharesOf(context, "ubuntu"))
                 if (part == Part.WINDOWS) addAll(sharesOf(context, "windows"))
                 if (part == Part.MAC) addAll(sharesOf(context, "mac"))
-            }))
+            }), wasThere)
             val container = there ?: makeContainer(context, progress)
             if (!isReady) {
                 progress.step("sound")
