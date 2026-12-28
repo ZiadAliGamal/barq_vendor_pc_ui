@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Tỷ lệ chuyển</string>
     <string name="fact_uptime">Thời gian hoạt động</string>
     <string name="fact_utilization">Mức sử dụng trong phần trăm</string>
-    <string name="fact_video_memory">Bộ nhớ video</string>
     <string name="fact_write">Viết</string>
     <string name="fact_write_speed">Tốc độ ghi</string>
     <string name="gpu_load_not_reported">Không được thiết bị báo cáo</string>

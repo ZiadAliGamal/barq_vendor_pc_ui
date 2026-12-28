@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">එය බොහෝ විට යතුරු පුවරුව අසල හෝ බල බොත්තමෙහි ඇත.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">එය බොහෝ විට යතුරු පුවරුව අසල හෝ බල බොත්තමෙහි ඇත.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">එය බොහෝ විට යතුරු පුවරුව අසල හෝ බල බොත්තමෙහි ඇත.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">එය බොහෝ විට යතුරු පුවරුව අසල හෝ බල බොත්තමෙහි ඇත.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">පරිගණකයේ ඇඟිලි සලකුණු සංවේදකය ස්පර්ශ කරන්න.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">පරිගණකයේ ඇඟිලි සලකුණු සංවේදකය ස්පර්ශ කරන්න.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">පරිගණකයේ ඇඟිලි සලකුණු සංවේදකය ස්පර්ශ කරන්න.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">පරිගණකයේ ඇඟිලි සලකුණු සංවේදකය ස්පර්ශ කරන්න.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">සංවේදකය මත ඔබේ ඇඟිල්ල තබා, පසුව ඔසවන්න.</string>
+</resources>

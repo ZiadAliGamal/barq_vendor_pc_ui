@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">転送速度</string>
     <string name="fact_uptime">稼働時間</string>
     <string name="fact_utilization">パーセンテージでの使用</string>
-    <string name="fact_video_memory">動画メモリ</string>
     <string name="fact_write">作成</string>
     <string name="fact_write_speed">書き込み速度</string>
     <string name="gpu_load_not_reported">デバイスによって報告されていません</string>

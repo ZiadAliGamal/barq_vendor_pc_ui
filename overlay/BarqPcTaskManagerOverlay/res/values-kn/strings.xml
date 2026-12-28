@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">ವರ್ಗಾವಣೆ ದರ</string>
     <string name="fact_uptime">ಹೆಚ್ಚುವರಿ ಸಮಯ</string>
     <string name="fact_utilization">% ನಲ್ಲಿ ಬಳಕೆ</string>
-    <string name="fact_video_memory">ವೀಡಿಯೊ ಮೆಮೊರಿ</string>
     <string name="fact_write">ಬರೆಯಿರಿ</string>
     <string name="fact_write_speed">ಬರವಣಿಗೆಯ ವೇಗ</string>
     <string name="gpu_load_not_reported">ಸಾಧನದಿಂದ ವರದಿ ಮಾಡಲಾಗಿಲ್ಲ</string>

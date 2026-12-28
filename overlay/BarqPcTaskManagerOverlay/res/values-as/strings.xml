@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">স্থানান্তৰৰ হাৰ</string>
     <string name="fact_uptime">চলি থকা সময়</string>
     <string name="fact_utilization">শতাংশত ব্যৱহাৰ</string>
-    <string name="fact_video_memory">ভিডিঅ’ মেমৰি</string>
     <string name="fact_write">লিখক</string>
     <string name="fact_write_speed">লিখাৰ গতি</string>
     <string name="gpu_load_not_reported">ডিভাইচটোৱে জানুওৱা নাই</string>

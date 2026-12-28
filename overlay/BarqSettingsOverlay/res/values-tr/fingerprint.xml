@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Genellikle klavyenin yanında veya güç düğmesindedir.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Genellikle klavyenin yanında veya güç düğmesindedir.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Genellikle klavyenin yanında veya güç düğmesindedir.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Genellikle klavyenin yanında veya güç düğmesindedir.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Bilgisayarın parmak izi sensörüne dokunun.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Bilgisayarın parmak izi sensörüne dokunun.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Bilgisayarın parmak izi sensörüne dokunun.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Bilgisayarın parmak izi sensörüne dokunun.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Parmağınızı sensöre koyun, sonra kaldırın.</string>
+</resources>

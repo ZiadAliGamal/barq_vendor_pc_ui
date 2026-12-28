@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">អត្រា ផ្ទេរ</string>
     <string name="fact_uptime">ម៉ោងដំណើរការ</string>
     <string name="fact_utilization">ការប្រើប្រាស់ ជា ភាគរយ</string>
-    <string name="fact_video_memory">សតិវីដេអូ</string>
     <string name="fact_write">សរសេរ</string>
     <string name="fact_write_speed">ល្បឿន សរសេរ</string>
     <string name="gpu_load_not_reported">មិនបាន រាយការណ៍ដោយឧបករណ៍ទេ</string>

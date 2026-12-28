@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">በተዋቀረበት ጊዜ ስልክ ይብራ</string>
     <string name="face_enrolling_close_to_continue_description">ስልኩ ተደርድሮ መልክ መቆለፍ ወይም መጠቀም አለበት</string>
     <string name="face_enrolling_do_it_later">በኋላ ላይ ያድርጉት</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">የጣት አሻራ ዳሳሹን በስልክዎ ፊት ላይ ያስቀምጡ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">የስልክዎ ጀርባ ላይ የጣት አሻራ ዳሳሹን ያንሸራትቱ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">የስልክዎ ዳር የጣት አሻራ ዳሳሹን ያንሸራትቱ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">በስልክዎ ፊት ላይ ያለውን ዳሳሹን ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">በስልክዎ ጀርባ ላይ ያለውን ዳሳሹን ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">በስልክዎ ዳር ያለውን ዳሳሽ ይንኩ።</string>
     <string name="heads_up_notifications_enabled_summary">ቀዳሚ ማሳወቂያዎችን በጥቃቅን መስኮት ውስጥ አሳይ</string>
     <string name="heads_up_notifications_enabled_title">ራስ ወደ ላይ</string>
     <string name="high_touch_polling_rate_summary">የመዳሰሻ ገፅ ማሳያ ፍጥነትን ያክሉ</string>

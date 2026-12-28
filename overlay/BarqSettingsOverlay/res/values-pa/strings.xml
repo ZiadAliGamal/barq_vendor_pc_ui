@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">ਸੈੱਟਅੱਪ ਦੌਰਾਨ ਫ਼ੋਨ ਨੂੰ ਫੋਲ ਕਰੋ</string>
     <string name="face_enrolling_close_to_continue_description">ਫ਼ੋਨ ਨੂੰ ਸਥਾਪਤ ਕਰਨ ਜਾਂ ਫੇਸ ਅਣਲਾਕ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਸਪਰਸ਼ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ</string>
     <string name="face_enrolling_do_it_later">ਇਸਨੂੰ ਬਾਅਦ ਵਿੱਚ ਕਰੋ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਸਾਮ੍ਹਣੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਨੂੰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਿੱਛੇ ਦੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਨੂੰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਨੂੰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਸਾਮ੍ਹਣੇ ਸੈਂਸਰ ਨੂੰ ਸਪਰਸ਼ ਕਰੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੇ ਪਿੱਛੇ ਸੈਂਸਰ ਨੂੰ ਸਪਰਸ਼ ਕਰੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਸਪਰਸ਼ ਕਰੋ।</string>
     <string name="heads_up_notifications_enabled_summary">ਛੋਟੀ ਝਲਕੀ ਵਿੰਡੋ ਵਿੱਚ ਤਰਜੀਹੀ ਸੂਚਨਾਵਾਂ ਦਿਖਾਓ</string>
     <string name="heads_up_notifications_enabled_title">ਹੈੱਡ-ਅੱਪ</string>
     <string name="high_touch_polling_rate_summary">ਟੱਚਲੂਸ ਪੋਲਿੰਗ ਦਰ ਵਧਾਓ</string>

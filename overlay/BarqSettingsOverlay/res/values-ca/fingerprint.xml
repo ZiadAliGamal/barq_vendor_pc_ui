@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Sovint és al costat del teclat o al botó d’engegada.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Sovint és al costat del teclat o al botó d’engegada.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Sovint és al costat del teclat o al botó d’engegada.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Sovint és al costat del teclat o al botó d’engegada.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Toca el sensor d’empremtes digitals de l’ordinador.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Toca el sensor d’empremtes digitals de l’ordinador.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Toca el sensor d’empremtes digitals de l’ordinador.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Toca el sensor d’empremtes digitals de l’ordinador.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Posa el dit al sensor i després aixeca’l.</string>
+</resources>

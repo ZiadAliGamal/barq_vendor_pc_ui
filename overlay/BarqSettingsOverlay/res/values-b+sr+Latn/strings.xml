@@ -38,12 +38,6 @@
     <string name="face_enrolling_close_to_continue">Preklopite telefon tokom podešavanja</string>
     <string name="face_enrolling_close_to_continue_description">Telefon mora biti isključen da bi podesio ili koristio Face Unlock</string>
     <string name="face_enrolling_do_it_later">Uradiću to kasnije</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Pronađite senzor otiska prsta na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Pronađite senzor otiska prsta na zadnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Pronađite senzor otiska prsta na bočnoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Dodirnite senzor na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Dodirnite senzor na zadnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Dodirnite senzor sa strane telefona.</string>
     <string name="high_touch_polling_rate_summary">Povećajte stopu glasanja na ekranu osetljivom na dodir</string>
     <string name="high_touch_polling_rate_title">Visoka stopa glasanja na dodir</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Arhivirane aplikacije se ne mogu upravljati kao neiskorišćene.</string>

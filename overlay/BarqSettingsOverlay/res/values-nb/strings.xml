@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Brett telefonen under oppsettet</string>
     <string name="face_enrolling_close_to_continue_description">Telefonen må brettes for å konfigurere eller bruke Face Unlock</string>
     <string name="face_enrolling_do_it_later">Gjør det senere</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Finn fingeravtrykkssensoren på forsiden av telefonen.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Finn fingeravtrykksensoren på baksiden av telefonen.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Finn fingeravtrykksensoren på siden av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Trykk på sensoren foran på telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Trykk på sensoren på baksiden av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Trykk på sensoren på siden av telefonen.</string>
     <string name="high_touch_polling_rate_summary">Øk meningsmålingshastigheten for berøringsskjermen</string>
     <string name="high_touch_polling_rate_title">Høy berøringsmålingshastighet</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Eksisterende programmer kan ikke administreres som ubrukte.</string>

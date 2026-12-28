@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Taxa de transferència</string>
     <string name="fact_uptime">Temps d\'activitat</string>
     <string name="fact_utilization">Ús en percentatge</string>
-    <string name="fact_video_memory">Memòria de vídeo</string>
     <string name="fact_write">Escriu</string>
     <string name="fact_write_speed">Velocitat d\'escriptura</string>
     <string name="gpu_load_not_reported">No s\'ha notificat pel dispositiu</string>

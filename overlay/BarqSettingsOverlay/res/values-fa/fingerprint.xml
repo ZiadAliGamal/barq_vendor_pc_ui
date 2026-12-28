@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">اغلب کنار صفحه‌کلید یا روی دکمه روشن/خاموش است.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">اغلب کنار صفحه‌کلید یا روی دکمه روشن/خاموش است.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">اغلب کنار صفحه‌کلید یا روی دکمه روشن/خاموش است.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">اغلب کنار صفحه‌کلید یا روی دکمه روشن/خاموش است.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">حسگر اثر انگشت رایانه را لمس کنید.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">حسگر اثر انگشت رایانه را لمس کنید.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">حسگر اثر انگشت رایانه را لمس کنید.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">حسگر اثر انگشت رایانه را لمس کنید.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">انگشتتان را روی حسگر بگذارید و سپس بردارید.</string>
+</resources>

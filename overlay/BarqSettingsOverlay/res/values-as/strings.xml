@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">ছেটআপৰ সময়ত ফ’ন ক্ষুদ্ৰ কৰক</string>
     <string name="face_enrolling_close_to_continue_description">ফ’নটো ছেট আপ কৰিবলৈ ফ’নটো ফ’নটো ফ’ল্ড কৰিব লাগিব অথবা মুখাৱয়ব আনলক ব্যৱহাৰ কৰিব লাগিব</string>
     <string name="face_enrolling_do_it_later">এইটো পাছত কৰিব</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">আপোনাৰ ফ’নৰ আগতে ফিংগাৰপ্ৰিণ্ট ছেন্সৰ অৱস্থিত কৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">আপোনাৰ ফ’নৰ পাছত ফিংগাৰপ্ৰিণ্ট ছেন্সৰ অৱস্থিত কৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">আপোনাৰ ফ’নৰ কাষত ফিংগাৰপ্ৰিণ্ট ছেন্সৰ অৱস্থিত কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">আপোনাৰ ফ’নৰ পূৰ্বে ছেন্সৰটো স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">আপোনাৰ ফ’নৰ পাছত ছেন্সৰটো স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">আপোনাৰ ফ’নৰ কাষত ছেন্সৰটো স্পৰ্শ কৰক।</string>
     <string name="heads_up_notifications_enabled_summary">এটা সৰু ফ্লোটিং ৱিণ্ড’ত প্ৰাথমিকতা জাননী দেখুৱাওক</string>
     <string name="heads_up_notifications_enabled_title">হেড-আপ</string>
     <string name="high_touch_polling_rate_summary">টাস্কলেশ্বৰ প\'লিংৰ হাৰ বৃদ্ধি কৰক</string>

@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">ସେଟିଂସ ସମୟରେ ଫୋନ୍‌କୁ ଫୋଲ୍ଡର କରନ୍ତୁ</string>
     <string name="face_enrolling_close_to_continue_description">ଫେସ ଅନଲକକୁ ସେଟ କରିବା କିମ୍ବା ବ୍ୟବହାର କରିବା ପାଇଁ ଫୋନକୁ ଫୋଲ୍ଡ କରାଯାଇଥିବା ହେବା ଆବଶ୍ୟକ</string>
     <string name="face_enrolling_do_it_later">ଏହାକୁ ପରେ କରନ୍ତୁ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ଆପଣଙ୍କ ଫୋନର ସ୍ୱିଚରରେ ଟିପଚିହ୍ନ ସେନ୍ସରକୁ ମୁଭ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ଆପଣଙ୍କ ଫୋନର ପଛରେ ଟିପଚିହ୍ନ ସେନ୍ସରକୁ ଜାରି ରଖନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ଆପଣଙ୍କ ଫୋନର ସାହାଯ୍ୟରେ ଟିପଚିହ୍ନ ସେନ୍ସରକୁ ମୁଭ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ଆପଣଙ୍କ ଫୋନର ସ୍ୱିଚ୍ଚରେ ସେନ୍ସରକୁ ଛବି କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ଆପଣଙ୍କ ଫୋନର ପଛରେ ସେନ୍ସର୍ ଛବି କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ଆପଣଙ୍କ ଫୋନର ସାହାଯ୍ୟରେ ସେନ୍ସରକୁ ଛବି କରନ୍ତୁ।</string>
     <string name="heads_up_notifications_enabled_summary">ଏକ ଛୋଟ ଫୋଲ୍ଡରିକ ୱିଣ୍ଡୋରେ ପ୍ରାଥମିକତା ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକୁ ଦର୍ଶାନ୍ତୁ</string>
     <string name="heads_up_notifications_enabled_title">ହେଡ- ଅପପ୍ କରନ୍ତୁ</string>
     <string name="high_touch_polling_rate_summary">ଟାସ୍କ୍‍ ਪੋଲିଂ ରିଟର ବଢ଼ାନ୍ତୁ</string>

@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">स्थानान्तरण दर</string>
     <string name="fact_uptime">अपटाइम</string>
     <string name="fact_utilization">प्रतिशत प्रयोग गर्नुहोस्</string>
-    <string name="fact_video_memory">भिडियो मेमोरी</string>
     <string name="fact_write">लेख</string>
     <string name="fact_write_speed">लेखन गति</string>
     <string name="gpu_load_not_reported">यन्त्रद्वारा रिपोर्ट गरिएको छैन</string>

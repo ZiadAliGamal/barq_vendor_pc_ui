@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">มักอยู่ข้างแป้นพิมพ์หรือในปุ่มเปิดปิด</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">มักอยู่ข้างแป้นพิมพ์หรือในปุ่มเปิดปิด</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">มักอยู่ข้างแป้นพิมพ์หรือในปุ่มเปิดปิด</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">มักอยู่ข้างแป้นพิมพ์หรือในปุ่มเปิดปิด</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">แตะเซ็นเซอร์ลายนิ้วมือของคอมพิวเตอร์</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">แตะเซ็นเซอร์ลายนิ้วมือของคอมพิวเตอร์</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">แตะเซ็นเซอร์ลายนิ้วมือของคอมพิวเตอร์</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">แตะเซ็นเซอร์ลายนิ้วมือของคอมพิวเตอร์</string>
+    <string name="security_settings_fingerprint_enroll_start_message">วางนิ้วบนเซ็นเซอร์แล้วยกขึ้น</string>
+</resources>

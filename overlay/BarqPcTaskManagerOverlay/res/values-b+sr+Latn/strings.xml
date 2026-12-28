@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Brzina prenosa</string>
     <string name="fact_uptime">Aktivno vreme</string>
     <string name="fact_utilization">Upotreba u procentima</string>
-    <string name="fact_video_memory">Video memorija</string>
     <string name="fact_write">Piši</string>
     <string name="fact_write_speed">Brzina pisanja</string>
     <string name="gpu_load_not_reported">Nije prijavljeno od strane uređaja</string>

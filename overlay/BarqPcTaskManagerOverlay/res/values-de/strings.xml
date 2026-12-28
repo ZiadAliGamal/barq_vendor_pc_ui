@@ -42,7 +42,6 @@
     <string name="fact_transfer_rate">Übertragungsrate</string>
     <string name="fact_uptime">Betriebszeit</string>
     <string name="fact_utilization">Nutzung in Prozent</string>
-    <string name="fact_video_memory">Videospeicher</string>
     <string name="fact_write">Schreiben</string>
     <string name="fact_write_speed">Schreibgeschwindigkeit</string>
     <string name="gpu_load_not_reported">Vom Gerät nicht gemeldet</string>

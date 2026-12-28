@@ -37,12 +37,6 @@
     <string name="face_enrolling_close_to_continue">Preklopi telefon tijekom postavljanja</string>
     <string name="face_enrolling_close_to_continue_description">Telefon mora biti presavijen za postavljanje ili upotrebu otključavanja licem</string>
     <string name="face_enrolling_do_it_later">Kasnije ću</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Pronađite senzor otiska prsta na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Pronađite senzor otiska prsta na stražnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Pronađite senzor otiska prsta na bočnoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Dodirnite senzor na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Dodirnite senzor na stražnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Dodirnite senzor na bočnoj strani telefona.</string>
     <string name="high_touch_polling_rate_summary">Povećajte brzinu anketiranja na dodir</string>
     <string name="high_touch_polling_rate_title">Visoka stopa anketiranja na dodir</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Podržanim aplikacijama ne može se upravljati kao neiskorišteno.</string>

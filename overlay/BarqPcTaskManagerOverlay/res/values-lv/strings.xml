@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Pārsūtīšanas ātrums</string>
     <string name="fact_uptime">Darbības laiks</string>
     <string name="fact_utilization">Izmantošana procentos</string>
-    <string name="fact_video_memory">Video atmiņa</string>
     <string name="fact_write">Rakstīt</string>
     <string name="fact_write_speed">Rakstīšanas ātrums</string>
     <string name="gpu_load_not_reported">Ierīce nav ziņojusi</string>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">센서는 보통 키보드 옆이나 전원 버튼에 있습니다.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">센서는 보통 키보드 옆이나 전원 버튼에 있습니다.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">센서는 보통 키보드 옆이나 전원 버튼에 있습니다.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">센서는 보통 키보드 옆이나 전원 버튼에 있습니다.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">컴퓨터의 지문 센서를 터치하세요.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">컴퓨터의 지문 센서를 터치하세요.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">컴퓨터의 지문 센서를 터치하세요.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">컴퓨터의 지문 센서를 터치하세요.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">손가락을 센서에 댄 다음 떼세요.</string>
+</resources>

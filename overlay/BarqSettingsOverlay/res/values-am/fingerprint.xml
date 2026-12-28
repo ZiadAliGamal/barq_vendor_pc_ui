@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">ብዙውን ጊዜ ከቁልፍ ሰሌዳው አጠገብ ወይም በኃይል አዝራሩ ውስጥ ነው።</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">ብዙውን ጊዜ ከቁልፍ ሰሌዳው አጠገብ ወይም በኃይል አዝራሩ ውስጥ ነው።</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">ብዙውን ጊዜ ከቁልፍ ሰሌዳው አጠገብ ወይም በኃይል አዝራሩ ውስጥ ነው።</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">ብዙውን ጊዜ ከቁልፍ ሰሌዳው አጠገብ ወይም በኃይል አዝራሩ ውስጥ ነው።</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">የኮምፒውተሩን የጣት አሻራ ዳሳሽ ይንኩ።</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">የኮምፒውተሩን የጣት አሻራ ዳሳሽ ይንኩ።</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">የኮምፒውተሩን የጣት አሻራ ዳሳሽ ይንኩ።</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">የኮምፒውተሩን የጣት አሻራ ዳሳሽ ይንኩ።</string>
+    <string name="security_settings_fingerprint_enroll_start_message">ጣትዎን ዳሳሹ ላይ ያድርጉ፣ ከዚያ ያንሱት።</string>
+</resources>

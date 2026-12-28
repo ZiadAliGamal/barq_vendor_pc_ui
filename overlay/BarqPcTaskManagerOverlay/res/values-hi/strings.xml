@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">ट्रांसफर करने की दर</string>
     <string name="fact_uptime">डिवाइस कब से चालू है</string>
     <string name="fact_utilization">उपयोग प्रतिशत में</string>
-    <string name="fact_video_memory">वीडियो मेमोरी</string>
     <string name="fact_write">लिखो</string>
     <string name="fact_write_speed">लिखने की स्पीड</string>
     <string name="gpu_load_not_reported">डिवाइस की जानकारी नहीं है</string>

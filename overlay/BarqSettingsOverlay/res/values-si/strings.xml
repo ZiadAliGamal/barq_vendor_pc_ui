@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">සැකසීමේදී දුරකථනය නවන්න</string>
     <string name="face_enrolling_close_to_continue_description">මුහුණ අගුළු ඇරීම සැකසීමට හෝ භාවිතා කිරීමට දුරකථනය සවි කළ යුතුය</string>
     <string name="face_enrolling_do_it_later">පසුව එය කරන්න</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ඔබේ දුරකථනයේ ඉදිරිපස ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ඔබේ දුරකථනයේ පිටුපස ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ඔබේ දුරකථනයේ පැත්තක ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ඔබේ දුරකථනයේ ඉදිරිපස සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ඔබේ දුරකථනයේ පිටුපස සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ඔබේ දුරකථනයේ පැත්තක සංවේදකය ස්පර්ශ කරන්න.</string>
     <string name="heads_up_notifications_enabled_summary">කුඩා පාවෙන කවුළුවක ප් රමුඛතා දැනුම්දීම් පෙන්වන්න</string>
     <string name="heads_up_notifications_enabled_title">හිස්-අප්</string>
     <string name="high_touch_polling_rate_summary">ස්පර්ශ තිර ඡන්ද අනුපාතය වැඩි කරන්න</string>

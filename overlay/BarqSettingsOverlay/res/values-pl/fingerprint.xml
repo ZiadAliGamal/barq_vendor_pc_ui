@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Często jest obok klawiatury lub w przycisku zasilania.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Często jest obok klawiatury lub w przycisku zasilania.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Często jest obok klawiatury lub w przycisku zasilania.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Często jest obok klawiatury lub w przycisku zasilania.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Dotknij czytnika linii papilarnych komputera.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Dotknij czytnika linii papilarnych komputera.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Dotknij czytnika linii papilarnych komputera.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dotknij czytnika linii papilarnych komputera.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Połóż palec na czytniku, a potem go podnieś.</string>
+</resources>

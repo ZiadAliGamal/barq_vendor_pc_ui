@@ -23,12 +23,6 @@
     <string name="face_enrolling_close_to_continue">Cartafol do teléfono durante a configuración</string>
     <string name="face_enrolling_close_to_continue_description">O teléfono debe estar conectado para configurar ou usar Face Deslock</string>
     <string name="face_enrolling_do_it_later">Facelo máis tarde</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Localiza o sensor de impresión na parte dianteira do teléfono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Localiza o sensor de impresión na parte traseira do teléfono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Localiza o sensor de impresión do lado do teu teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Toca o sensor na parte dianteira do teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Toca o sensor na parte traseira do teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Toca o sensor ao lado do teléfono.</string>
     <string name="high_touch_polling_rate_summary">Aumentar a taxa de votación da pantalla táctil</string>
     <string name="high_touch_polling_rate_title">Taxa de votación de toque alto</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">As aplicacións arquivadas non poden ser xestionadas como non utilizadas.</string>

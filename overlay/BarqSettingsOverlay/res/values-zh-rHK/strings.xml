@@ -17,12 +17,6 @@
     <string name="face_enrolling_close_to_continue">設置過程中摺疊手機</string>
     <string name="face_enrolling_close_to_continue_description">手機必須摺疊才能設置或使用面部解鎖功能</string>
     <string name="face_enrolling_do_it_later">以後再説</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">在您的手機正面找到指紋傳感器。</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">在您的手機背面找到指紋傳感器。</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">在您的手機側面找到指紋傳感器。</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">觸摸位於手機正面的指紋傳感器。</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">觸摸位於手機背面的指紋傳感器。</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">觸摸位於手機側面的指紋傳感器。</string>
     <string name="heads_up_notifications_enabled_summary">在一個小的浮動窗口中顯示優先通知</string>
     <string name="heads_up_notifications_enabled_title">浮動通知</string>
     <string name="high_touch_polling_rate_summary">提高觸摸屏採樣率</string>

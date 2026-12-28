@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Преклопете го телефонот за време на поставувањето</string>
     <string name="face_enrolling_close_to_continue_description">Телефонот мора да се преклопи за да се постави или да се користи Отклучување на лице</string>
     <string name="face_enrolling_do_it_later">Остави за подоцна</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Пронајдете го сензорот за отпечатоци на предниот дел од телефонот.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Пронајдете го сензорот за отпечатоци на задниот дел од телефонот.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Пронајдете го сензорот за отпечатоци на страната на телефонот.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Допрете го сензорот на предниот дел од телефонот.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Допрете го сензорот на задниот дел од телефонот.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Допрете го сензорот на страната на телефонот.</string>
     <string name="heads_up_notifications_enabled_summary">Прикажувај приоритетни известувања во мал лебдечки прозорец</string>
     <string name="heads_up_notifications_enabled_title">Раководители-up</string>
     <string name="high_touch_polling_rate_summary">Зголемете ја стапката на гласање на екранот на допир</string>

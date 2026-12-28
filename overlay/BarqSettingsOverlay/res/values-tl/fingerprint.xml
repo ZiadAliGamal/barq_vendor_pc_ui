@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Madalas itong nasa tabi ng keyboard o nasa power button.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Madalas itong nasa tabi ng keyboard o nasa power button.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Madalas itong nasa tabi ng keyboard o nasa power button.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Madalas itong nasa tabi ng keyboard o nasa power button.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Pindutin ang sensor para sa fingerprint ng computer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Pindutin ang sensor para sa fingerprint ng computer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Pindutin ang sensor para sa fingerprint ng computer.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Pindutin ang sensor para sa fingerprint ng computer.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Ilagay ang iyong daliri sa sensor, pagkatapos ay iangat ito.</string>
+</resources>

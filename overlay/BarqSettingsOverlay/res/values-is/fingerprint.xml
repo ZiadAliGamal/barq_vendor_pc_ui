@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Hann er oft við hlið lyklaborðsins eða í aflrofanum.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Hann er oft við hlið lyklaborðsins eða í aflrofanum.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Hann er oft við hlið lyklaborðsins eða í aflrofanum.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Hann er oft við hlið lyklaborðsins eða í aflrofanum.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Snertu fingrafaralesara tölvunnar.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Snertu fingrafaralesara tölvunnar.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Snertu fingrafaralesara tölvunnar.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Snertu fingrafaralesara tölvunnar.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Settu fingurinn á lesarann og lyftu honum svo.</string>
+</resources>

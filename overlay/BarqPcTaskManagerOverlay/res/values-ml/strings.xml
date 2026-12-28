@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">ട്രാൻസ്ഫർ നിരക്ക്</string>
     <string name="fact_uptime">ഉപയോഗ സമയം</string>
     <string name="fact_utilization">%-ൽ ഉപയോഗം</string>
-    <string name="fact_video_memory">വീഡിയോ മെമ്മറി</string>
     <string name="fact_write">എഴുതുക</string>
     <string name="fact_write_speed">എഴുത്ത് വേഗത</string>
     <string name="gpu_load_not_reported">ഉപകരണം റിപ്പോർട്ട് ചെയ്തിട്ടില്ല</string>

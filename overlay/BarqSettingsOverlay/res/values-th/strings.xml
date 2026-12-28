@@ -29,12 +29,6 @@
     <string name="face_enrolling_close_to_continue">เปิดโทรศัพท์ขณะตั้งค่า</string>
     <string name="face_enrolling_close_to_continue_description">ต้องพับโทรศัพท์เพื่อตั้งค่าหรือใช้การปลดล็อกด้วยใบหน้า</string>
     <string name="face_enrolling_do_it_later">ข้ามไปก่อน</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ค้นหาเซ็นเซอร์ลายนิ้วมือที่ด้านหน้าของโทรศัพท์</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ค้นหาเซ็นเซอร์ลายนิ้วมือที่ด้านหลังของโทรศัพท์</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ค้นหาเซ็นเซอร์ลายนิ้วมือที่ด้านข้างของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">แตะเซ็นเซอร์ที่ด้านหน้าของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">แตะเซ็นเซอร์ที่ด้านหลังของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">แตะเซ็นเซอร์ที่ด้านข้างของโทรศัพท์</string>
     <string name="heads_up_notifications_enabled_summary">แสดงการแจ้งเตือนที่สําคัญในหน้าต่างที่ลอยตัวขนาดเล็ก</string>
     <string name="high_touch_polling_rate_summary">เพิ่มอัตราการเลือกตั้งสัมผัส</string>
     <string name="high_touch_polling_rate_title">อัตราการสํารวจสัมผัสสูง</string>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Bieži tas ir blakus tastatūrai vai ieslēgšanas pogā.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Bieži tas ir blakus tastatūrai vai ieslēgšanas pogā.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Bieži tas ir blakus tastatūrai vai ieslēgšanas pogā.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Bieži tas ir blakus tastatūrai vai ieslēgšanas pogā.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Pieskarieties datora pirksta nospieduma sensoram.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Pieskarieties datora pirksta nospieduma sensoram.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Pieskarieties datora pirksta nospieduma sensoram.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Pieskarieties datora pirksta nospieduma sensoram.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Uzlieciet pirkstu uz sensora un pēc tam paceliet.</string>
+</resources>

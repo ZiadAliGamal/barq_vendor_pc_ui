@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Mara nyingi kiko kando ya kibodi au kwenye kitufe cha kuwasha.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Mara nyingi kiko kando ya kibodi au kwenye kitufe cha kuwasha.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Mara nyingi kiko kando ya kibodi au kwenye kitufe cha kuwasha.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Mara nyingi kiko kando ya kibodi au kwenye kitufe cha kuwasha.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Gusa kitambuzi cha alama ya kidole cha kompyuta.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Gusa kitambuzi cha alama ya kidole cha kompyuta.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Gusa kitambuzi cha alama ya kidole cha kompyuta.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Gusa kitambuzi cha alama ya kidole cha kompyuta.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Weka kidole chako kwenye kitambuzi, kisha kiinue.</string>
+</resources>

@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">O‘rnatish vaqtida telefon</string>
     <string name="face_enrolling_close_to_continue_description">Telefon qulfini ochish yoki undan foydalanish uchun o‘chirib qo‘yildi</string>
     <string name="face_enrolling_do_it_later">Keyinroq bajarish</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Telefonning old qismidagi barmoq izi sensorini toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Telefonning orqa qismidagi barmoq izi sensorini toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Telefonning yon tomonidagi barmoq izi sensorini toping.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Telefonning old qismidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Telefonning orqa qismidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Telefonning yon tomonidagi sensorga teging.</string>
     <string name="heads_up_notifications_enabled_summary">Kichkina suzuvchi oynada ustuvor oʻzgarishlarni koʻrsatish</string>
     <string name="heads_up_notifications_enabled_title">Bosh sahifa</string>
     <string name="high_touch_polling_rate_summary">Sensorli ekran tebranish tezligini oshirish</string>

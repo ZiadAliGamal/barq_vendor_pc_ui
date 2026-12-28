@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Preklopni telefon tokom postavke</string>
     <string name="face_enrolling_close_to_continue_description">Telefon se mora isključiti za postavljanje ili korištenje otključavanja lica</string>
     <string name="face_enrolling_do_it_later">Ostavi za kasnije</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Pronađite senzor za otisak prsta na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Pronađite senzor za otisak prsta na poleđini telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Pronađite senzor za otiske prsta na strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Dodirnite senzor na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Dodirnite senzor na poleđini telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Dodirnite senzor na strani telefona.</string>
     <string name="heads_up_notifications_enabled_summary">Prikaz prioritetnih obavještenja u malom plutajućem prozoru</string>
     <string name="high_touch_polling_rate_summary">Povećajte stopu glasanja na ekranu</string>
     <string name="high_touch_polling_rate_title">Visoka stopa glasanja dodirom</string>

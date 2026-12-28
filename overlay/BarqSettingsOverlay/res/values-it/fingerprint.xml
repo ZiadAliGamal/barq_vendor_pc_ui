@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Spesso è accanto alla tastiera o nel tasto di accensione.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Spesso è accanto alla tastiera o nel tasto di accensione.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Spesso è accanto alla tastiera o nel tasto di accensione.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Spesso è accanto alla tastiera o nel tasto di accensione.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Tocca il sensore di impronte digitali del computer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Tocca il sensore di impronte digitali del computer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Tocca il sensore di impronte digitali del computer.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Tocca il sensore di impronte digitali del computer.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Appoggia il dito sul sensore, poi sollevalo.</string>
+</resources>

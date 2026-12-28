@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">የመተግበሪያ ፍጥነት</string>
     <string name="fact_uptime">በሥራ ላይ</string>
     <string name="fact_utilization">በ% ውስጥ አጠቃቀም</string>
-    <string name="fact_video_memory">የቪዲዮ ትውስታ</string>
     <string name="fact_write">ይጻፉ</string>
     <string name="fact_write_speed">የጽሑፍ ፍጥነት</string>
     <string name="gpu_load_not_reported">በመሣሪያው ሪፖርት አላደረገም</string>

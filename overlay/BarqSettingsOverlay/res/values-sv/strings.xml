@@ -24,12 +24,6 @@
     <string name="face_enrolling_close_to_continue">Vik telefonen under installationen</string>
     <string name="face_enrolling_close_to_continue_description">Telefonen måste vikas för att konfigurera eller använda Face Unlock</string>
     <string name="face_enrolling_do_it_later">Gör det senare</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Hitta fingeravtryckssensorn på telefonens framsida.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Hitta fingeravtryckssensorn på telefonens baksida.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Hitta fingeravtryckssensorn på telefonens sida.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Tryck på sensorn på telefonens front.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Tryck på sensorn på baksidan av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Tryck på sensorn på telefonens sida.</string>
     <string name="heads_up_notifications_enabled_summary">Visa prioriterade aviseringar i ett litet flytande fönster</string>
     <string name="heads_up_notifications_enabled_title">Head-up</string>
     <string name="high_touch_polling_rate_summary">Öka röstfrekvensen på pekskärmen</string>

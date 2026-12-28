@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Швидкість переказу</string>
     <string name="fact_uptime">Безперервна робота</string>
     <string name="fact_utilization">Використання у відсотках</string>
-    <string name="fact_video_memory">Пам’ять відео</string>
     <string name="fact_write">Записати</string>
     <string name="fact_write_speed">Швидкість запису</string>
     <string name="gpu_load_not_reported">Не повідомляється пристроєм</string>

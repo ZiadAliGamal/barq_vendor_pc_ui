@@ -36,12 +36,6 @@
     <string name="face_enrolling_close_to_continue">Tolestu telefonoa konfigurazioan</string>
     <string name="face_enrolling_close_to_continue_description">Telefonoa tolestu egin behar da aurpegia desblokeatzeko</string>
     <string name="face_enrolling_do_it_later">Geroago</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Jarri hatz-sentsorea telefonoaren aurrealdean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Jarri hatz-markaren sentsorea telefonoaren atzeko aldean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Jarri hatz-markaren sentsorea telefonoaren ondoan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Ukitu sentsorea telefonoaren aurrealdean.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Telefonoaren atzealdean dagoen sentsorea ukitu.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Telefonoaren ondoan dagoen sentsorea ukitu.</string>
     <string name="high_touch_polling_rate_summary">Handiagotu ukipen-pantailaren inkesta-tasa</string>
     <string name="high_touch_polling_rate_title">Ukipen-tasa altua</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Ezin dira kudeatu artxibatutako aplikazioak.</string>

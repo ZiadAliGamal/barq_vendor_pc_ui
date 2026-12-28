@@ -45,7 +45,6 @@
     <string name="fact_transfer_rate">ráta tar-chur</string>
     <string name="fact_uptime">Am ruith</string>
     <string name="fact_utilization">Cleachdadh sa faoin gcéad</string>
-    <string name="fact_video_memory">Cuimhne video</string>
     <string name="fact_write">\'Ga sgrìobhadh</string>
     <string name="fact_write_speed">A’ sgrìobhadh</string>
     <string name="gpu_load_not_reported">Cha deach aithris a dhèanamh air an uidheam</string>

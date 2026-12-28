@@ -45,7 +45,6 @@
     <string name="fact_transfer_rate">Tasso di trasferimento</string>
     <string name="fact_uptime">Timp dal inviament</string>
     <string name="fact_utilization">Uso in percentuale</string>
-    <string name="fact_video_memory">Memorie video</string>
     <string name="fact_write">Scrittura</string>
     <string name="fact_write_speed">Velocità di scrittura</string>
     <string name="gpu_load_not_reported">No segnalazione dal dispositivo</string>

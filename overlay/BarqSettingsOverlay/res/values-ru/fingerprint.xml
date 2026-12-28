@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Чаще всего он рядом с клавиатурой или в кнопке питания.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Чаще всего он рядом с клавиатурой или в кнопке питания.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Чаще всего он рядом с клавиатурой или в кнопке питания.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Чаще всего он рядом с клавиатурой или в кнопке питания.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Прикоснитесь к сканеру отпечатков пальцев компьютера.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Прикоснитесь к сканеру отпечатков пальцев компьютера.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Прикоснитесь к сканеру отпечатков пальцев компьютера.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Прикоснитесь к сканеру отпечатков пальцев компьютера.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Приложите палец к сканеру, затем уберите его.</string>
+</resources>

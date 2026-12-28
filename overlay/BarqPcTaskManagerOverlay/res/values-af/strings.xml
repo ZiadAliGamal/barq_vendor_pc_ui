@@ -46,7 +46,6 @@
     <string name="fact_transfer_rate">Oordragkoers</string>
     <string name="fact_uptime">Gebruiktyd</string>
     <string name="fact_utilization">Gebruik in %</string>
-    <string name="fact_video_memory">Videogeheue</string>
     <string name="fact_write">Skryf</string>
     <string name="fact_write_speed">Skryfsnelheid</string>
     <string name="gpu_load_not_reported">Nie deur die toestel gerapporteer nie</string>

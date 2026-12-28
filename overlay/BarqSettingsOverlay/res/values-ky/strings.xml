@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">Орнотулганда бүдөмүк телефон</string>
     <string name="face_enrolling_close_to_continue_description">Телефонду тууралоо үчүн жүктөлүп коюңуз же жүзүңүздүн кулпусун ачыңыз</string>
     <string name="face_enrolling_do_it_later">Азыр эмес</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Телефонуңуздагы манжа изинин сенсору көрүнөт.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Телефонуңуздагы манжа изинин сенсору көрүнөт.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Телефонуңуздагы манжа изинин сенсору көрүнөт.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Телефонуңуздагы сенсорду колдонуңуз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Телефонуңуздагы сенсорду колдонуңуз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Телефонуңуздагы сенсорду колдонуңуз.</string>
     <string name="heads_up_notifications_enabled_summary">Маанилүү билдирмелерди чакан терезеде көрсөтүү</string>
     <string name="heads_up_notifications_enabled_title">Баштыктар</string>
     <string name="high_touch_polling_rate_summary">Агымдын деңгээлин жогорулатуу</string>

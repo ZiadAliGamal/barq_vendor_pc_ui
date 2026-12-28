@@ -38,12 +38,6 @@
     <string name="face_enrolling_close_to_continue">Преклопите телефон током подешавања</string>
     <string name="face_enrolling_close_to_continue_description">Телефон мора бити искључен да би подесио или користио Фаце Унлоцк</string>
     <string name="face_enrolling_do_it_later">Урадићу то касније</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Пронађите сензор отиска прста на предњој страни телефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Пронађите сензор отиска прста на задњој страни телефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Пронађите сензор отиска прста на бочној страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Додирните сензор на предњој страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Додирните сензор на задњој страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Додирните сензор са стране телефона.</string>
     <string name="high_touch_polling_rate_summary">Повећајте стопу гласања на екрану осетљивом на додир</string>
     <string name="high_touch_polling_rate_title">Висока стопа гласања на додир</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Архивиране апликације се не могу управљати као неискоришћене.</string>

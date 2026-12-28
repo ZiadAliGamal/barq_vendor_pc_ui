@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">तो बहुतेकदा कीबोर्डच्या बाजूला किंवा पॉवर बटणामध्ये असतो.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">तो बहुतेकदा कीबोर्डच्या बाजूला किंवा पॉवर बटणामध्ये असतो.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">तो बहुतेकदा कीबोर्डच्या बाजूला किंवा पॉवर बटणामध्ये असतो.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">तो बहुतेकदा कीबोर्डच्या बाजूला किंवा पॉवर बटणामध्ये असतो.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">काँप्युटरच्या फिंगरप्रिंट सेन्सरला स्पर्श करा.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">काँप्युटरच्या फिंगरप्रिंट सेन्सरला स्पर्श करा.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">काँप्युटरच्या फिंगरप्रिंट सेन्सरला स्पर्श करा.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">काँप्युटरच्या फिंगरप्रिंट सेन्सरला स्पर्श करा.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">सेन्सरवर तुमचे बोट ठेवा, नंतर उचला.</string>
+</resources>

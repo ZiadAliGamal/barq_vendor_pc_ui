@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Συχνά βρίσκεται δίπλα στο πληκτρολόγιο ή στο κουμπί λειτουργίας.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Συχνά βρίσκεται δίπλα στο πληκτρολόγιο ή στο κουμπί λειτουργίας.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Συχνά βρίσκεται δίπλα στο πληκτρολόγιο ή στο κουμπί λειτουργίας.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Συχνά βρίσκεται δίπλα στο πληκτρολόγιο ή στο κουμπί λειτουργίας.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Αγγίξτε τον αισθητήρα δακτυλικών αποτυπωμάτων του υπολογιστή.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Αγγίξτε τον αισθητήρα δακτυλικών αποτυπωμάτων του υπολογιστή.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Αγγίξτε τον αισθητήρα δακτυλικών αποτυπωμάτων του υπολογιστή.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Αγγίξτε τον αισθητήρα δακτυλικών αποτυπωμάτων του υπολογιστή.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Τοποθετήστε το δάχτυλό σας στον αισθητήρα και μετά σηκώστε το.</string>
+</resources>

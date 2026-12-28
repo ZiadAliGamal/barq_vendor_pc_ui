@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Gyakran a billentyűzet mellett vagy a bekapcsológombban van.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Gyakran a billentyűzet mellett vagy a bekapcsológombban van.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Gyakran a billentyűzet mellett vagy a bekapcsológombban van.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Gyakran a billentyűzet mellett vagy a bekapcsológombban van.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Érintse meg a számítógép ujjlenyomat-érzékelőjét.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Érintse meg a számítógép ujjlenyomat-érzékelőjét.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Érintse meg a számítógép ujjlenyomat-érzékelőjét.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Érintse meg a számítógép ujjlenyomat-érzékelőjét.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Helyezze az ujját az érzékelőre, majd emelje fel.</string>
+</resources>

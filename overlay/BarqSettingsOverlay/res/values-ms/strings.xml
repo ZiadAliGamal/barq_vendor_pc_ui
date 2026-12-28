@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">Lipat telefon semasa persediaan</string>
     <string name="face_enrolling_close_to_continue_description">Telefon mesti dilipat untuk menyediakan atau menggunakan Kunci Muka</string>
     <string name="face_enrolling_do_it_later">Buat kemudian</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Cari sensor cap jari di bahagian depan telefon anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Cari sensor cap jari di bahagian belakang telefon anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Cari sensor cap jari di sebelah telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Sentuh sensor pada bahagian hadapan telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Sentuh sensor pada bahagian belakang telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Sentuh sensor pada sebelah telefon anda.</string>
     <string name="heads_up_notifications_enabled_summary">Paparkan pemberitahuan keutamaan dalam tetingkap terapung kecil</string>
     <string name="heads_up_notifications_enabled_title">Head-up</string>
     <string name="high_touch_polling_rate_summary">Tingkatkan kadar pengundian mengundi</string>

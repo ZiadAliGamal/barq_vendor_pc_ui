@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">زۆرجار لە تەنیشت تەختەکلیلەکەیە یان لە دوگمەی کارپێکردندایە.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">زۆرجار لە تەنیشت تەختەکلیلەکەیە یان لە دوگمەی کارپێکردندایە.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">زۆرجار لە تەنیشت تەختەکلیلەکەیە یان لە دوگمەی کارپێکردندایە.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">زۆرجار لە تەنیشت تەختەکلیلەکەیە یان لە دوگمەی کارپێکردندایە.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">دەست لە هەستەوەری پەنجەمۆری کۆمپیوتەرەکە بدە.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">دەست لە هەستەوەری پەنجەمۆری کۆمپیوتەرەکە بدە.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">دەست لە هەستەوەری پەنجەمۆری کۆمپیوتەرەکە بدە.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">دەست لە هەستەوەری پەنجەمۆری کۆمپیوتەرەکە بدە.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">پەنجەت لەسەر هەستەوەرەکە دابنێ، پاشان هەڵیبگرە.</string>
+</resources>

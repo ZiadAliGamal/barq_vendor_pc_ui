@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">सेटअप दरम्यान फोन फोल्ड करा</string>
     <string name="face_enrolling_close_to_continue_description">फेस अनलॉक सेट करण्यासाठी किंवा वापरण्यासाठी फोन टॅप करणे आवश्यक आहे</string>
     <string name="face_enrolling_do_it_later">हे नंतर करा</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">तुमच्या फोनच्या पुढील बाजूस फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">तुमच्या फोनच्या मागील बाजूस फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">तुमच्या फोनच्या बाजूला फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">तुमच्या फोनच्या समोरच्या सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">तुमच्या फोनच्या मागील बाजूस सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">तुमच्या फोनच्या बाजूच्या सेन्सरला स्पर्श करा.</string>
     <string name="heads_up_notifications_enabled_summary">छोट्या फ्लोटिंग विंडोमध्ये प्राधान्य सूचना दाखवा</string>
     <string name="heads_up_notifications_enabled_title">हेड-अप</string>
     <string name="high_touch_polling_rate_summary">टचस्क्रीन मतदान दर वाढवा</string>

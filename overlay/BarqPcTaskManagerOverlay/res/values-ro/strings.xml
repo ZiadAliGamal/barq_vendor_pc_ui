@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Rata de transfer</string>
     <string name="fact_uptime">Durată de funcționare</string>
     <string name="fact_utilization">Utilizare în procente</string>
-    <string name="fact_video_memory">Memorie video</string>
     <string name="fact_write">Scriere</string>
     <string name="fact_write_speed">Viteza de scriere</string>
     <string name="gpu_load_not_reported">Nu a fost raportată de dispozitiv</string>

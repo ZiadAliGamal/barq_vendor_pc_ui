@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">ის ხშირად კლავიატურის გვერდით ან ჩართვის ღილაკშია.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">ის ხშირად კლავიატურის გვერდით ან ჩართვის ღილაკშია.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">ის ხშირად კლავიატურის გვერდით ან ჩართვის ღილაკშია.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">ის ხშირად კლავიატურის გვერდით ან ჩართვის ღილაკშია.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">შეეხეთ კომპიუტერის თითის ანაბეჭდის სენსორს.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">შეეხეთ კომპიუტერის თითის ანაბეჭდის სენსორს.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">შეეხეთ კომპიუტერის თითის ანაბეჭდის სენსორს.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">შეეხეთ კომპიუტერის თითის ანაბეჭდის სენსორს.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">დაადეთ თითი სენსორს და შემდეგ აუშვით.</string>
+</resources>

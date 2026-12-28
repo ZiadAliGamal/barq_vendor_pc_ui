@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Vou foon tydens opstelling</string>
     <string name="face_enrolling_close_to_continue_description">Die foon moet gevou word om FaceLock op te stel of te gebruik</string>
     <string name="face_enrolling_do_it_later">Doen dit later</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Vind die vingerafdruksensor aan die voorkant van jou foon.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Vind die vingerafdruksensor op die agterkant van jou foon.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Vind die vingerafdruksensor aan die kant van jou foon.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Raak die sensor aan die voorkant van jou foon.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Raak die sensor aan die agterkant van jou foon.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Raak die sensor aan die kant van jou foon.</string>
     <string name="high_touch_polling_rate_summary">Verhoog kruisbestuiwingtempo</string>
     <string name="high_touch_polling_rate_title">Hoë raakpeil</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Gearchiveerde aansoeke kan nie as ongebruik bestuur word nie.</string>

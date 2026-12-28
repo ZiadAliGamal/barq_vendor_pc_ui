@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Saliekamais tālrunis iestatīšanas laikā</string>
     <string name="face_enrolling_close_to_continue_description">Tālrunis ir jāsaliek, lai iestatītu vai izmantotu sejas atbloķēšanu</string>
     <string name="face_enrolling_do_it_later">Vēlāk</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Atrodiet pirkstu nospiedumu sensoru tālruņa priekšpusē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Atrodiet pirkstu nospiedumu sensoru tālruņa aizmugurē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Atrodiet pirkstu nospiedumu sensoru tālruņa pusē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Pieskarieties sensoram tālruņa priekšpusē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Pieskarieties sensoram tālruņa aizmugurē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Pieskarieties sensoram tālruņa pusē.</string>
     <string name="heads_up_notifications_enabled_summary">Rādīt prioritāros paziņojumus mazā peldošā logā</string>
     <string name="heads_up_notifications_enabled_title">Uz augšu</string>
     <string name="high_touch_polling_rate_summary">Palielināt skārienpaliktņa pieskāriena ātrumu</string>

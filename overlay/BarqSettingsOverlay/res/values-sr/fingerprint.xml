@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Често је поред тастатуре или у дугмету за укључивање.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Често је поред тастатуре или у дугмету за укључивање.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Често је поред тастатуре или у дугмету за укључивање.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Често је поред тастатуре или у дугмету за укључивање.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Додирните сензор за отисак прста на рачунару.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Додирните сензор за отисак прста на рачунару.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Додирните сензор за отисак прста на рачунару.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Додирните сензор за отисак прста на рачунару.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Ставите прст на сензор, па га подигните.</string>
+</resources>

@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Futa simu wakati wa usanidi</string>
     <string name="face_enrolling_close_to_continue_description">Simu lazima ifungwe ili isanidiwe au utumie Kufungua Uso</string>
     <string name="face_enrolling_do_it_later">Weka baadaye</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Pata sensor ya kibodi kwenye uso wa simu yako.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Pata sensor ya kibodi nyuma ya simu yako.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Pata sensor ya kibodi kwenye upande wa simu yako.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Weka sensor kwenye simu yako.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Tumia sensor kwenye simu yako ya mkononi.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Weka sensor kwenye simu yako.</string>
     <string name="heads_up_notifications_enabled_summary">Onyesha mipangilio ya kipaumbele katika dirisha dogo lililowashwa</string>
     <string name="heads_up_notifications_enabled_title">Kichwa-up</string>
     <string name="high_touch_polling_rate_summary">Ongeza kiwango cha ubadilishaji wa skrini</string>

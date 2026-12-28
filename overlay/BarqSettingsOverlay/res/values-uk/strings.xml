@@ -32,9 +32,6 @@
     <string name="face_enrolling_close_to_continue">Складіть телефон під час налаштування</string>
     <string name="face_enrolling_close_to_continue_description">Телефон повинен бути складений, щоб налаштувати або використовувати Face Unlock</string>
     <string name="face_enrolling_do_it_later">Не зараз</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Торкніться сенсора в передній частині телефону.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Торкніться сенсора на задній панелі телефону.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Торкніться сенсора збоку на телефоні.</string>
     <string name="high_touch_polling_rate_summary">Збільшити швидкість опитування на сенсорному екрані</string>
     <string name="high_touch_polling_rate_title">Висока швидкість опитування</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Не вдається керувати архівними додатками як невикористаними.</string>

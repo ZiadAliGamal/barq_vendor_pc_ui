@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">U odatda klaviatura yonida yoki quvvat tugmasida bo‘ladi.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">U odatda klaviatura yonida yoki quvvat tugmasida bo‘ladi.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">U odatda klaviatura yonida yoki quvvat tugmasida bo‘ladi.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">U odatda klaviatura yonida yoki quvvat tugmasida bo‘ladi.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Kompyuterning barmoq izi skaneriga tegining.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Kompyuterning barmoq izi skaneriga tegining.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Kompyuterning barmoq izi skaneriga tegining.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Kompyuterning barmoq izi skaneriga tegining.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Barmog‘ingizni skanerga qo‘ying, keyin ko‘taring.</string>
+</resources>

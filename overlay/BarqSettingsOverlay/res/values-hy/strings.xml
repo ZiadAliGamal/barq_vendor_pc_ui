@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">Բացեք հեռախոսը կարգավորման ընթացքում</string>
     <string name="face_enrolling_close_to_continue_description">հեռախոսը պետք է կարգավորվի եւ օգտագործեք դեմքով ապակողպումը</string>
     <string name="face_enrolling_do_it_later">Ավելի ուշ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Մուտքագրեք մատնահետքերի սկաները ձեր հեռախոսի դիմաց։</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Մուտքագրեք մատնահետքի սկաները ձեր հեռախոսի հետ։</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Մուտքագրեք մատնահետքերի սկաները ձեր հեռախոսի կողմում։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Հպեք ձեր հեռախոսի սկաներին:</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Հպեք ձեր հեռախոսի էկրանին:</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Հպեք ձեր հեռախոսի սկաներին:</string>
     <string name="heads_up_notifications_enabled_summary">Ցուցադրել առաջնահերթության ծանուցումները փոքր լողացող պատուհանում</string>
     <string name="heads_up_notifications_enabled_title">Ականջակալներ</string>
     <string name="high_touch_polling_rate_summary">Ավելացնել հպահարթակի արագությունը</string>

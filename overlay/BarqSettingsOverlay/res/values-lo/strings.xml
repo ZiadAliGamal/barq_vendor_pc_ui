@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">ໂທລະສັບແລ້ວຢ່າງການຕັ້ງຄ່າ</string>
     <string name="face_enrolling_close_to_continue_description">ຕ້ອງປຸ່ມໂທລະສັບເພື່ອຕັ້ງຄ່າ ຫຼື ໃຊ້ການປົດລັອກຫນ້າ</string>
     <string name="face_enrolling_do_it_later">ເຮັດໃນພາຍຫຼັງ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືຢູ່ຫນ້າໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືຢູ່ຫຼັງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ຊອກຫາເຊັນເຊີລິ້ງລາຍນິ້ວມືຢູ່ຂ້າງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ແຕະເຊັນເຊີຢູ່ຫນ້າໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ແຕະເຊັນເຊີຢູ່ຫຼັງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ແຕະຊັນເຊັນເຊີຢູ່ຫນ້າຂອງໂທລະສັບຂອງທ່ານ.</string>
     <string name="heads_up_notifications_enabled_summary">ສະແດງການແຈ້ງເຕືອນຕົວຢ່າງໃນຫນ້າຈໍທີ່ລົງຫນ້ອຍ</string>
     <string name="heads_up_notifications_enabled_title">ຫົວຂຶ້ນ</string>
     <string name="high_touch_polling_rate_summary">ເພີ່ມຂະຫຍາຍຮູບການບັນທຶກຫນ້າຈໍແລ້ວ</string>

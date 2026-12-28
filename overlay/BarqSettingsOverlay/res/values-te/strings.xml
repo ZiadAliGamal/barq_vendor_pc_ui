@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">సెటప్ సమయంలో ఫోల్డ్ ఫోన్</string>
     <string name="face_enrolling_close_to_continue_description">ఫేస్ అన్ లాక్ ను సెటప్ చేయడానికి లేదా ఉపయోగించడానికి ఫోన్ ను అన్ లాక్ చేయాలి</string>
     <string name="face_enrolling_do_it_later">తర్వాత చేస్తాను</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">మీ ఫోన్ ముందు భాగంలో ఫింగర్ ప్రింట్ సెన్సార్ ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">మీ ఫోన్ వెనుక భాగంలో ఫింగర్ ప్రింట్ సెన్సార్ ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">మీ ఫోన్ వైపు వేలిముద్ర సెన్సార్ ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">మీ ఫోన్ ముందు భాగంలో సెన్సార్ ను నొక్కండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">మీ ఫోన్ వెనుక భాగంలో సెన్సార్ ను నొక్కండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">మీ ఫోన్ వైపు సెన్సార్ ను నొక్కండి.</string>
     <string name="heads_up_notifications_enabled_summary">ఒక చిన్న ఫ్లోటింగ్ విండోలో ప్రాధాన్యత నోటిఫికేషన్ లను ప్రదర్శించండి</string>
     <string name="heads_up_notifications_enabled_title">హెడ్స్-అప్</string>
     <string name="high_touch_polling_rate_summary">ట్రాకింగ్ పోలింగ్ శాతాన్ని పెంచండి</string>

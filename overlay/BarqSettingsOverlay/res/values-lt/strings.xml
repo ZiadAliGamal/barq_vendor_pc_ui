@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">Sulankstomas telefonas sąrankos metu</string>
     <string name="face_enrolling_close_to_continue_description">Telefoną reikia sulankstyti, kad būtų galima nustatyti arba naudoti „Face Unlock“</string>
     <string name="face_enrolling_do_it_later">Atlikti vėliau</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Raskite pirštų atspaudų jutiklį telefono priekyje.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Raskite pirštų atspaudų jutiklį telefono gale.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Raskite pirštų atspaudų jutiklį telefono šone.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Palieskite telefono priekyje esantį jutiklį.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Palieskite jutiklį telefono gale.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Palieskite jutiklį telefono šone.</string>
     <string name="heads_up_notifications_enabled_summary">Rodyti prioritetinius pranešimus mažame plūduriuojančiame lange</string>
     <string name="heads_up_notifications_enabled_title">Galvutės</string>
     <string name="high_touch_polling_rate_summary">Padidinti jutiklinio ekrano skambėjimo dažnį</string>

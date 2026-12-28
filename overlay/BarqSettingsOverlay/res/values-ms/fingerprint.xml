@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Penderia ini selalunya di sebelah papan kekunci atau pada butang kuasa.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Penderia ini selalunya di sebelah papan kekunci atau pada butang kuasa.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Penderia ini selalunya di sebelah papan kekunci atau pada butang kuasa.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Penderia ini selalunya di sebelah papan kekunci atau pada butang kuasa.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Sentuh penderia cap jari komputer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Sentuh penderia cap jari komputer.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Sentuh penderia cap jari komputer.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Sentuh penderia cap jari komputer.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Letakkan jari anda pada penderia, kemudian angkat.</string>
+</resources>

@@ -25,12 +25,6 @@
     <string name="face_enrolling_close_to_continue">Taita puhelin asennuksen aikana</string>
     <string name="face_enrolling_close_to_continue_description">Puhelin on taitettava kasvojen lukituksen asettamiseksi tai käyttämiseksi</string>
     <string name="face_enrolling_do_it_later">Tee myöhemmin</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Etsi puhelimen etuosasta sormenjälkitunnistin.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Etsi puhelimen takaosasta sormenjälkitunnistin.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Etsi puhelimen puolelta sormenjälkitunnistin.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Kosketa puhelimen etuosassa olevaa anturia.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Kosketa puhelimen takaosassa olevaa anturia.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Kosketa puhelimen puolella olevaa anturia.</string>
     <string name="high_touch_polling_rate_summary">Lisää kosketusnäytön äänestysnopeutta</string>
     <string name="high_touch_polling_rate_title">Korkea kosketusmittausnopeus</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Arkistoituja sovelluksia ei voi hallita käyttämättöminä.</string>

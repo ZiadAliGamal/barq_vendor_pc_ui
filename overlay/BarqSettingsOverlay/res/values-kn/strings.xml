@@ -38,12 +38,6 @@
     <string name="face_enrolling_close_to_continue">ಸೆಟಪ್ ಸಮಯದಲ್ಲಿ ಫೋನ್ ಫೋಲ್ಡ್ ಮಾಡಿ</string>
     <string name="face_enrolling_close_to_continue_description">ಫೇಸ್ ಅನ್ ಲಾಕ್ ಅನ್ನು ಹೊಂದಿಸಲು ಅಥವಾ ಬಳಸಲು ಫೋನ್ ಅನ್ನು ಮುಚ್ಚಬೇಕು</string>
     <string name="face_enrolling_do_it_later">ನಂತರ ಮಾಡಿ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ನಿಮ್ಮ ಫೋನ್ ನ ಮುಂಭಾಗದಲ್ಲಿ ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಸೆನ್ಸರ್ ಅನ್ನು ಪತ್ತೆ ಮಾಡಿ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">ನಿಮ್ಮ ಫೋನಿನ ಹಿಂಭಾಗದಲ್ಲಿ ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಸೆನ್ಸರ್ ಅನ್ನು ಪತ್ತೆ ಮಾಡಿ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">ನಿಮ್ಮ ಫೋನ್ ನ ಬದಿಯಲ್ಲಿ ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಸೆನ್ಸರ್ ಅನ್ನು ಪತ್ತೆ ಮಾಡಿ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ನಿಮ್ಮ ಫೋನ್ನ ಮುಂಭಾಗದಲ್ಲಿ ಸೆನ್ಸರ್ ಅನ್ನು ಸ್ಪರ್ಶಿಸಿ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ನಿಮ್ಮ ಫೋನಿನ ಹಿಂಭಾಗದಲ್ಲಿರುವ ಸೆನ್ಸರ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ನಿಮ್ಮ ಫೋನ್ನ ಬದಿಯಲ್ಲಿರುವ ಸೆನ್ಸರ್ ಅನ್ನು ಸ್ಪರ್ಶಿಸಿ.</string>
     <string name="high_touch_polling_rate_summary">ಟಚ್ಸ್ಕ್ರೀನ್ ಮತದಾನ ದರವನ್ನು ಹೆಚ್ಚಿಸಿ</string>
     <string name="high_touch_polling_rate_title">ಹೈ ಟಚ್ ಮತದಾನ ದರ</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">ಆರ್ಕೈವ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್ ಗಳನ್ನು ಅನಧಿಕೃತವಾಗಿ ನಿರ್ವಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>

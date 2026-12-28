@@ -46,7 +46,6 @@
     <string name="fact_transfer_rate">Kadar pemindahan</string>
     <string name="fact_uptime">Masa hidup</string>
     <string name="fact_utilization">Penggunaan dalam peratus</string>
-    <string name="fact_video_memory">Memori video</string>
     <string name="fact_write">Tulis</string>
     <string name="fact_write_speed">Kecepatan penulisan</string>
     <string name="gpu_load_not_reported">Tidak dilaporkan oleh peranti</string>

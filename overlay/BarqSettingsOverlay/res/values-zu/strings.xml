@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">Songa ifoni phakathi nokusetha</string>
     <string name="face_enrolling_close_to_continue_description">Ifoni kufanele isongwe ukuze kusethwe noma kusetshenziswe Ukuvula Ngobuso</string>
     <string name="face_enrolling_do_it_later">Yenza kamuva</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Thola inzwa yezigxivizo zeminwe ngaphambili kwefoni yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Thola inzwa yezigxivizo zeminwe ngemuva kwefoni yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Thola inzwa yezigxivizo zeminwe eceleni kwefoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Thinta inzwa ngaphambili kwefoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Thinta inzwa ngemuva kwefoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Thinta inzwa eseceleni kwefoni yakho.</string>
     <string name="heads_up_notifications_enabled_summary">Bonisa izaziso eziyinhloko kuwindi elincane elintantayo</string>
     <string name="heads_up_notifications_enabled_title">Ukuphakama</string>
     <string name="high_touch_polling_rate_summary">Khulisa isilinganiso sokukhetha isikrini</string>

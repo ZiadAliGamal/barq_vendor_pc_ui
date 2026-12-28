@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Často je vedľa klávesnice alebo vo vypínači.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Často je vedľa klávesnice alebo vo vypínači.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Často je vedľa klávesnice alebo vo vypínači.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Často je vedľa klávesnice alebo vo vypínači.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Dotknite sa senzora odtlačkov prstov počítača.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Dotknite sa senzora odtlačkov prstov počítača.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Dotknite sa senzora odtlačkov prstov počítača.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dotknite sa senzora odtlačkov prstov počítača.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Položte prst na senzor a potom ho zdvihnite.</string>
+</resources>

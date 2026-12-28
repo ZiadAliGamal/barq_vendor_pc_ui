@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">Siirtonopeus</string>
     <string name="fact_uptime">Valmiusaika</string>
     <string name="fact_utilization">Käyttö prosentteina</string>
-    <string name="fact_video_memory">Videomuisti</string>
     <string name="fact_write">Kirjoita</string>
     <string name="fact_write_speed">Kirjoitusnopeus</string>
     <string name="gpu_load_not_reported">Laitetta ei ole ilmoitettu</string>

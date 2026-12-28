@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Shpesh ndodhet pranë tastierës ose te butoni i energjisë.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Shpesh ndodhet pranë tastierës ose te butoni i energjisë.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Shpesh ndodhet pranë tastierës ose te butoni i energjisë.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Shpesh ndodhet pranë tastierës ose te butoni i energjisë.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Prek sensorin e gjurmës së gishtit të kompjuterit.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Prek sensorin e gjurmës së gishtit të kompjuterit.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Prek sensorin e gjurmës së gishtit të kompjuterit.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Prek sensorin e gjurmës së gishtit të kompjuterit.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Vendos gishtin te sensori dhe më pas ngrije.</string>
+</resources>

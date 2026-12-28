@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">غالبًا ما يكون بجانب لوحة المفاتيح أو في زر التشغيل.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">غالبًا ما يكون بجانب لوحة المفاتيح أو في زر التشغيل.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">غالبًا ما يكون بجانب لوحة المفاتيح أو في زر التشغيل.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">غالبًا ما يكون بجانب لوحة المفاتيح أو في زر التشغيل.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">المس مستشعر بصمة الإصبع في الكمبيوتر.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">المس مستشعر بصمة الإصبع في الكمبيوتر.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">المس مستشعر بصمة الإصبع في الكمبيوتر.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">المس مستشعر بصمة الإصبع في الكمبيوتر.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">ضع إصبعك على المستشعر ثم ارفعه.</string>
+</resources>

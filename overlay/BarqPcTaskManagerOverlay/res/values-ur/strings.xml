@@ -48,7 +48,6 @@
     <string name="fact_transfer_rate">منتقلی کی شرح</string>
     <string name="fact_uptime">اپ ٹائم</string>
     <string name="fact_utilization">% میں استعمال کریں</string>
-    <string name="fact_video_memory">ویڈیو میموری</string>
     <string name="fact_write">لکھیں</string>
     <string name="fact_write_speed">لکھنے کی رفتار</string>
     <string name="gpu_load_not_reported">آلہ کے ذریعے اطلاع نہیں ہے</string>

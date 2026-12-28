@@ -39,12 +39,6 @@
     <string name="face_enrolling_close_to_continue">စနစ်ထည့်သွင်းနေစဉ် ဖုန်းဖောက်ခြင်း</string>
     <string name="face_enrolling_close_to_continue_description">မျက်နှာလော့ခ်ကို စနစ်ထည့်သွင်းရန် (သို့) ဖုန်းကို ဖိထားရမည်</string>
     <string name="face_enrolling_do_it_later">နောက်မှလုပ်ရန်</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">ဖုန်း ရှေ့တွင် လက်ဗွေ အာရုံခံကိရိယာကို သတ်မှတ်ပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">သင့်ဖုန်းပေါ်ရှိ လက်ဗွေ အာရုံခံကိရိယာကို သတ်မှတ်ပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">သင့်ဖုန်းအနားရှိ လက်ဗွေ အာရုံခံကိရိယာကို သတ်မှတ်ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">သင့်ဖုန်းပေါ်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">သင့်ဖုန်းပေါ်ရှိ အာရုံခံကိရိယာကို ထိပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">သင့်ဖုန်းအပေါ်ရှိ အာရုံခံကိရိယာကို ထိပါ။</string>
     <string name="heads_up_notifications_enabled_summary">မျောနေတဲ့ ဝင်းဒိုးငယ်တွင် ဦးစားပေး အကြောင်းကြားချက်များကို ပြရန်</string>
     <string name="heads_up_notifications_enabled_title">ခေါင်းစီး</string>
     <string name="high_touch_polling_rate_summary">touchscreen နှုန်းကို မြှင့်ရန်</string>

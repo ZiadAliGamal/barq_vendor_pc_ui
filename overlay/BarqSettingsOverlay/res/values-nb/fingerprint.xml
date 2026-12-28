@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Den er ofte ved siden av tastaturet eller i av/på-knappen.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Den er ofte ved siden av tastaturet eller i av/på-knappen.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Den er ofte ved siden av tastaturet eller i av/på-knappen.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Den er ofte ved siden av tastaturet eller i av/på-knappen.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Ta på fingeravtrykkssensoren på datamaskinen.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Ta på fingeravtrykkssensoren på datamaskinen.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Ta på fingeravtrykkssensoren på datamaskinen.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Ta på fingeravtrykkssensoren på datamaskinen.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Sett fingeren på sensoren, og løft den så.</string>
+</resources>

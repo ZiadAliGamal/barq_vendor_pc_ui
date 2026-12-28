@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">सेटअपको क्रममा फोन फोल्ड गर्नुहोस्</string>
     <string name="face_enrolling_close_to_continue_description">फेस अनलक सेटअप गर्न वा प्रयोग गर्न फोन अन गर्नुपर्छ</string>
     <string name="face_enrolling_do_it_later">यो काम पछि गर्नुहोस्‌</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">तपाईंको फोनको अगाडि फिंगरप्रिन्ट सेन्सर फेला पार्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">तपाईंको फोनको पछाडि फिंगरप्रिन्ट सेन्सर फेला पार्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">तपाईंको फोनको साइडमा फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">आफ्नो फोनको अगाडिको सेन्सरमा क्लिक गर्नुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">तपाईंको फोनको पछाडिको भागमा सेन्सर राख्नुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">तपाईंको फोनको साइडमा सेन्सर राख्नुहोस्।</string>
     <string name="heads_up_notifications_enabled_summary">एउटा सानो फ्लोटिङ विन्डोमा प्राथमिकताहरू प्रदर्शन गर्नुहोस्</string>
     <string name="heads_up_notifications_enabled_title">हेड-अप</string>
     <string name="high_touch_polling_rate_summary">टचस्क्रिनको मतदान दर बढाउनुहोस्</string>

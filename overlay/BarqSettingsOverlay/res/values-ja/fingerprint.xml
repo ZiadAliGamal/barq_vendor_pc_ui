@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">多くの場合、キーボードの横または電源ボタンにあります。</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">多くの場合、キーボードの横または電源ボタンにあります。</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">多くの場合、キーボードの横または電源ボタンにあります。</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">多くの場合、キーボードの横または電源ボタンにあります。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">パソコンの指紋認証センサーに触れてください。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">パソコンの指紋認証センサーに触れてください。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">パソコンの指紋認証センサーに触れてください。</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">パソコンの指紋認証センサーに触れてください。</string>
+    <string name="security_settings_fingerprint_enroll_start_message">センサーに指を置いてから離してください。</string>
+</resources>

@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">سیٹ اپ کے دوران فون کو فولڈ کریں</string>
     <string name="face_enrolling_close_to_continue_description">چہرے کو غیر مقفل کرنے یا استعمال کرنے کے لیے فون کو جوڑا بنانا ضروری ہے</string>
     <string name="face_enrolling_do_it_later">اسے بعد میں کریں</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">اپنے فون کے سامنے فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">اپنے فون کے پیچھے فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">اپنے فون کے سائیڈ پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">اپنے فون کے سامنے سینسر کو ٹچ کریں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">اپنے فون کے پیچھے سینسر کو ٹچ کریں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">اپنے فون کے سائیڈ پر سینسر کو ٹچ کریں۔</string>
     <string name="heads_up_notifications_enabled_summary">ایک چھوٹی فلوٹنگ ونڈو میں ترجیحی اطلاعات ڈسپلے کریں</string>
     <string name="heads_up_notifications_enabled_title">ہیڈز اپ</string>
     <string name="high_touch_polling_rate_summary">کیپشن پولنگ کی شرح میں اضافہ کریں</string>

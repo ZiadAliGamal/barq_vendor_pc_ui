@@ -42,12 +42,6 @@
     <string name="face_enrolling_close_to_continue">Орнату кезінде телефонды бүктеу</string>
     <string name="face_enrolling_close_to_continue_description">Телефонды бет құлпын орнату немесе пайдалану үшін жабу керек</string>
     <string name="face_enrolling_do_it_later">Кейін</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Телефонның алдыңғы жағындағы сенсорды табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Телефонның артқы жағындағы сенсорды табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Телефонның бүйіріндегі сенсорды табыңыз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Смартфонды телефоныңыздың алдыңғы жағында түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Смартфонды телефонның артқы жағында түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Смартфонды телефоныңыздың артқы жағында түртіңіз.</string>
     <string name="heads_up_notifications_enabled_summary">Кішкентай ұшу терезесінде басымдық сигналдарын көрсету</string>
     <string name="heads_up_notifications_enabled_title">Басу</string>
     <string name="high_touch_polling_rate_summary">сенсорлық экран таңдау жылдамдығын арттыру</string>

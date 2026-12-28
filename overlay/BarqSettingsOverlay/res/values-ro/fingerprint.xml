@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Este adesea lângă tastatură sau în butonul de pornire.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Este adesea lângă tastatură sau în butonul de pornire.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Este adesea lângă tastatură sau în butonul de pornire.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Este adesea lângă tastatură sau în butonul de pornire.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Atinge senzorul de amprentă al computerului.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Atinge senzorul de amprentă al computerului.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Atinge senzorul de amprentă al computerului.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Atinge senzorul de amprentă al computerului.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Pune degetul pe senzor, apoi ridică-l.</string>
+</resources>

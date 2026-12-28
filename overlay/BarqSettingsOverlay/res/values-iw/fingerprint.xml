@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">לרוב הוא ליד המקלדת או בלחצן ההפעלה.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">לרוב הוא ליד המקלדת או בלחצן ההפעלה.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">לרוב הוא ליד המקלדת או בלחצן ההפעלה.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">לרוב הוא ליד המקלדת או בלחצן ההפעלה.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">צריך לגעת בחיישן טביעות האצבע של המחשב.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">צריך לגעת בחיישן טביעות האצבע של המחשב.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">צריך לגעת בחיישן טביעות האצבע של המחשב.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">צריך לגעת בחיישן טביעות האצבע של המחשב.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">מניחים את האצבע על החיישן ואז מרימים אותה.</string>
+</resources>

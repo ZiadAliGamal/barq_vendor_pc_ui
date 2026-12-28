@@ -37,12 +37,6 @@
     <string name="face_enrolling_close_to_continue">اطوِ الهاتف أثناء الإعداد</string>
     <string name="face_enrolling_close_to_continue_description">يجب طي الهاتف لإعداد ميزة «فتح الجهاز بالتعرّف على الوجه» أو استخدامها</string>
     <string name="face_enrolling_do_it_later">لاحقًا</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">حدّد مكان مستشعر بصمة الإصبع في الجهة الأمامية من هاتفك.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">حدّد مكان مستشعر بصمة الإصبع في الجهة الخلفية من هاتفك.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">حدّد مكان مستشعر بصمة الإصبع على جانب هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">المس المستشعر في الجهة الأمامية من هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">المس المستشعر في الجهة الخلفية من هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">المس المستشعر على جانب هاتفك.</string>
     <string name="high_touch_polling_rate_summary">زيادة معدل استجابة شاشة اللمس</string>
     <string name="high_touch_polling_rate_title">معدل استجابة لمس عالٍ</string>
     <string name="network_manager_summary">احظر التطبيقات أو حدّد سرعتها</string>

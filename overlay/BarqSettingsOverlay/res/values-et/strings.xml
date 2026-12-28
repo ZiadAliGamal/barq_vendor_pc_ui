@@ -25,12 +25,6 @@
     <string name="face_enrolling_close_to_continue">Telefoni kordamine seadistamise ajal</string>
     <string name="face_enrolling_close_to_continue_description">Telefon tuleb häälestada või kasutada näoava</string>
     <string name="face_enrolling_do_it_later">Teen seda hiljem</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Leidke telefoni esiküljel sõrmejäljeandur.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Leidke telefoni tagaküljelt sõrmejäljeandur.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Leidke telefoni küljelt sõrmejäljeandur.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Puudutage telefoni esiküljel olevat sensorit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Puudutage telefoni tagaküljel olevat sensorit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Puudutage telefoni küljel olevat sensorit.</string>
     <string name="heads_up_notifications_enabled_summary">Esmatähtsate märguannete kuvamine väikeses ujuvas aknas</string>
     <string name="high_touch_polling_rate_summary">Suurendage puuteekraani küsitluskiirust</string>
     <string name="high_touch_polling_rate_title">Kõrge puutetundliku küsitluse määr</string>

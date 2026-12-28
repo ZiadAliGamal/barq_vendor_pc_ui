@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Dit is dikwels langs die sleutelbord of in die aan/af-skakelaar.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Dit is dikwels langs die sleutelbord of in die aan/af-skakelaar.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Dit is dikwels langs die sleutelbord of in die aan/af-skakelaar.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Dit is dikwels langs die sleutelbord of in die aan/af-skakelaar.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Raak die rekenaar se vingerafdruksensor.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Raak die rekenaar se vingerafdruksensor.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Raak die rekenaar se vingerafdruksensor.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Raak die rekenaar se vingerafdruksensor.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Sit jou vinger op die sensor en lig dit dan.</string>
+</resources>

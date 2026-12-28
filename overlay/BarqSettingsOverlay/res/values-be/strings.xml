@@ -38,12 +38,6 @@
     <string name="face_enrolling_close_to_continue">Скласці тэлефон падчас налады</string>
     <string name="face_enrolling_close_to_continue_description">Тэлефон павінен быць складзены, каб наладзіць або выкарыстоўваць разблакіроўку асобы</string>
     <string name="face_enrolling_do_it_later">Пазней</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Знайдзіце датчык адбіткаў пальцаў на пярэдняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Знайдзіце датчык адбіткаў пальцаў на задняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Знайдзіце датчык адбіткаў пальцаў на баку тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Дакраніцеся да датчыка на пярэдняй частцы тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Дакраніцеся да датчыка на задняй частцы тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Дакраніцеся да датчыка на баку тэлефона.</string>
     <string name="heads_up_notifications_enabled_title">Галаўныя ўборы</string>
     <string name="installed_app_detail_manage_app_unused_precondition_archived_app">Архіўныя праграмы не могуць быць апрацаваны як несанкцыянаваныя.</string>
     <string name="installed_app_detail_manage_app_unused_precondition_disabled_globally">Функцыя \"Упраўленне праграмай, калі яна недаступная,\" у цяперашні час выключана на ўзроўні прылады.</string>

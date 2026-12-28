@@ -43,7 +43,6 @@
     <string name="fact_threads">Programthreads</string>
     <string name="fact_transfer_rate">Overdrachtssnelheid</string>
     <string name="fact_utilization">Gebruik in procent</string>
-    <string name="fact_video_memory">Videogeheugen</string>
     <string name="fact_write">Schrijven</string>
     <string name="fact_write_speed">Schrijfsnelheid</string>
     <string name="gpu_load_not_reported">Niet gemeld door het apparaat</string>

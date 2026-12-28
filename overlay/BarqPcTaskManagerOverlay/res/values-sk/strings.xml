@@ -47,7 +47,6 @@
     <string name="fact_transfer_rate">Prenosová rýchlosť</string>
     <string name="fact_uptime">Doba prevádzky</string>
     <string name="fact_utilization">Použitie v percentách</string>
-    <string name="fact_video_memory">Pamäť videa</string>
     <string name="fact_write">Zapísať</string>
     <string name="fact_write_speed">Rýchlosť zápisu</string>
     <string name="gpu_load_not_reported">Zariadenie nenahlásené</string>

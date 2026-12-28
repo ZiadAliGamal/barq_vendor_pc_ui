@@ -40,11 +40,6 @@
     <string name="face_enrolling_close_to_continue">Тохиргоог тохируулж байх үед утас авах</string>
     <string name="face_enrolling_close_to_continue_description">Царайны түгжээг тайлахыг тохируулах эсвэл ашиглахын тулд утасыг буулгах ёстой</string>
     <string name="face_enrolling_do_it_later">Дараа хийх</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Утасны өмнөх хээний хээний хээ цэнэглэгчийг байлгана уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Хурууны хээний цэнэглэгчийг утасаа араасаа дамжуулна уу.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">Утасныхаа өмнөх сонсогчд хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">Утасныхаа араас цэнэглэгчийг хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">Утасныхаа талын цэнэглэгчийг хүрнэ үү.</string>
     <string name="heads_up_notifications_enabled_summary">Бага цонхонд энгийн мэдэгдлийг харуулах</string>
     <string name="heads_up_notifications_enabled_title">Толгой</string>
     <string name="high_touch_polling_rate_summary">Дэлгэцийн цэнэглэх хувьийг нэмэх</string>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Il se trouve souvent à côté du clavier ou dans le bouton Marche/Arrêt.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Il se trouve souvent à côté du clavier ou dans le bouton Marche/Arrêt.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Il se trouve souvent à côté du clavier ou dans le bouton Marche/Arrêt.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Il se trouve souvent à côté du clavier ou dans le bouton Marche/Arrêt.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Touchez le lecteur d’empreinte digitale de l’ordinateur.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Touchez le lecteur d’empreinte digitale de l’ordinateur.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Touchez le lecteur d’empreinte digitale de l’ordinateur.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Touchez le lecteur d’empreinte digitale de l’ordinateur.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Posez le doigt sur le lecteur, puis relevez-le.</string>
+</resources>

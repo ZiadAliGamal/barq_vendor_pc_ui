@@ -39,12 +39,6 @@
     <string name="face_enrolling_close_to_continue">ទូរស័ព្ទ Fold កំឡុង ពេល រៀបចំ</string>
     <string name="face_enrolling_close_to_continue_description">ទូរទូរទូរសព្ទ ត្រូវ តែ ភ្ជាប់ ដើម្បី រៀបចំ ឬ ប្រើ ដោះសោ Face</string>
     <string name="face_enrolling_do_it_later">ធ្វើ​នៅ​ពេលក្រោយ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">បង្ហោះ ឧបករណ៍ ចាប់ សញ្ញា ផ្ដិត ម្រាមដៃ នៅ ខាង មុខ ទូរស័ព្ទ របស់ អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">បង្ហោះ ឧបករណ៍ ចាប់ សញ្ញា ផ្ដិត ម្រាមដៃ នៅ ខាង ក្រោយ នៃ ទូរស័ព្ទ របស់ អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">បង្ហោះ ឧបករណ៍ ចាប់ សញ្ញា ផ្ដិត ម្រាមដៃ នៅលើ ផ្នែក បណ្តាញ របស់ អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">ចុច ឧបករណ៍ ចាប់ សញ្ញា នៅពី មុខ ទូរស័ព្ទ របស់ អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">ចុច ឧបករណ៍ ចាប់ សញ្ញា នៅ ខាង ក្រោយ ទូរស័ព្ទ របស់ អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">ចុច ឧបករណ៍ ចាប់ សញ្ញា នៅលើ ផ្នែក នៃ ទូរស័ព្ទ របស់ អ្នក។</string>
     <string name="heads_up_notifications_enabled_summary">បង្ហាញ ការជូនដំណឹង អាទិភាពនៅក្នុង វីនដូ អណ្តែត តូច</string>
     <string name="heads_up_notifications_enabled_title">រៀប ចំ</string>
     <string name="high_touch_polling_rate_summary">បង្កើន អត្រា ការបោះពុម្ព អេក្រង់ ប៉ះ</string>

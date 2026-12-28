@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">Ол көбіне пернетақтаның жанында немесе қуат түймесінде болады.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">Ол көбіне пернетақтаның жанында немесе қуат түймесінде болады.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">Ол көбіне пернетақтаның жанында немесе қуат түймесінде болады.</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Ол көбіне пернетақтаның жанында немесе қуат түймесінде болады.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">Компьютердің саусақ ізін оқу сканерін түртіңіз.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">Компьютердің саусақ ізін оқу сканерін түртіңіз.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">Компьютердің саусақ ізін оқу сканерін түртіңіз.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Компьютердің саусақ ізін оқу сканерін түртіңіз.</string>
+    <string name="security_settings_fingerprint_enroll_start_message">Саусағыңызды сканерге қойып, содан кейін көтеріңіз.</string>
+</resources>

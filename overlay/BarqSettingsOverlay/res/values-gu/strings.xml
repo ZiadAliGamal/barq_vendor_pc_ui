@@ -40,12 +40,6 @@
     <string name="face_enrolling_close_to_continue">સેટઅપ દરમિયાન ફોન ફોલ્ડ કરો</string>
     <string name="face_enrolling_close_to_continue_description">ફેસ અનલોક સેટ કરવા અથવા તેનો ઉપયોગ કરવા માટે ફોનને બંધ કરવો આવશ્યક છે</string>
     <string name="face_enrolling_do_it_later">તેને પછીથી કરો</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">તમારા ફોનના આગળના ભાગમાં ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">તમારા ફોનની પાછળ ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">તમારા ફોનની બાજુમાં ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">તમારા ફોનના આગળના ભાગમાં સેન્સરને ટચ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">તમારા ફોનની પાછળ સેન્સરને ટચ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">તમારા ફોનની બાજુ પર સેન્સરને ટચ કરો.</string>
     <string name="heads_up_notifications_enabled_summary">નાની ફ્લોટિંગ વિંડોમાં પ્રાધાન્યતા સૂચનાઓ દર્શાવો</string>
     <string name="heads_up_notifications_enabled_title">હેડ-અપ</string>
     <string name="high_touch_polling_rate_summary">ટચસ્ક્રીન મતદાન દરમાં વધારો</string>

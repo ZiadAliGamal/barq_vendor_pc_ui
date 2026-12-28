@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fingerprint readers of computers. Android knows them on the back, the front or the side of a phone, and tells it with a vibration. -->
+<resources>
+    <string name="fingerprint_enroll_find_sensor_message_front">感應器通常在鍵盤旁邊或電源按鈕上。</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear">感應器通常在鍵盤旁邊或電源按鈕上。</string>
+    <string name="fingerprint_enroll_find_sensor_message_side">感應器通常在鍵盤旁邊或電源按鈕上。</string>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">感應器通常在鍵盤旁邊或電源按鈕上。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front">請輕觸電腦的指紋感應器。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear">請輕觸電腦的指紋感應器。</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side">請輕觸電腦的指紋感應器。</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">請輕觸電腦的指紋感應器。</string>
+    <string name="security_settings_fingerprint_enroll_start_message">將手指放在感應器上，然後移開。</string>
+</resources>

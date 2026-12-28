@@ -47,7 +47,6 @@
     <string name="fact_transfer_rate">Stopnja prenosa</string>
     <string name="fact_uptime">Čas delovanja od vklopa</string>
     <string name="fact_utilization">Uporaba v odstotkih</string>
-    <string name="fact_video_memory">Video pomnilnik</string>
     <string name="fact_write">Napiši</string>
     <string name="fact_write_speed">Hitrost pisanja</string>
     <string name="gpu_load_not_reported">Naprava ni obveščena</string>

@@ -37,12 +37,6 @@
     <string name="face_enrolling_close_to_continue">Fold phone sa panahon ng pag-set up</string>
     <string name="face_enrolling_close_to_continue_description">Dapat i-titiklop ang telepono para ma-set up o magamit ang Face Unlock</string>
     <string name="face_enrolling_do_it_later">Gawin sa ibang oras</string>
-    <string name="fingerprint_enroll_find_sensor_message_front">Hanapin ang sensor ng fingerprint sa harap ng iyong telepono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear">Hanapin ang sensor ng fingerprint sa likod ng iyong telepono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side">Hanapin ang sensor ng fingerprint sa gilid ng iyong telepono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front">I-hipo ang sensor sa harap ng iyong telepono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear">I-hipo ang sensor sa likod ng iyong telepono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side">I-hipo ang sensor sa gilid ng iyong telepono.</string>
     <string name="heads_up_notifications_enabled_summary">Ipakita ang mga prime notification sa maliit na lumulutang na window</string>
     <string name="high_touch_polling_rate_summary">Dagdagan ang rate ng pag-poll ng touchscreen</string>
     <string name="high_touch_polling_rate_title">Mataas na rate ng pag-poll</string>
