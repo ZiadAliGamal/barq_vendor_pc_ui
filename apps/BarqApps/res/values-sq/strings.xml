@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Regjistrimi dhe redaktimi i zërit</string>
     <string name="about_blender">Modelet dhe animacionet 3D</string>
+    <string name="about_chrome">Një shfletues që luan edhe filma të mbrojtur, si ata të Netflix</string>
     <string name="about_filezilla">Skedarët në serverë: FTP dhe SFTP</string>
     <string name="about_geany">Redaktori i kodit</string>
     <string name="about_gimp">Editimi i fotove</string>

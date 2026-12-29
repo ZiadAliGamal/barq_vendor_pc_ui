@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Heli salvestamine ja muutmine</string>
     <string name="about_blender">3D-mudelid ja animatsioon</string>
+    <string name="about_chrome">Brauser, mis esitab ka kaitstud filme, näiteks Netflixist</string>
     <string name="about_filezilla">Failid serverites: FTP ja SFTP</string>
     <string name="about_geany">Koodi redaktor</string>
     <string name="about_gimp">Fotode redigeerimine</string>

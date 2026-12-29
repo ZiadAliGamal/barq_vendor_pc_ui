@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">音声の録音と編集</string>
     <string name="about_blender">3D モデルとアニメーション</string>
+    <string name="about_chrome">Netflix などの保護された映画も再生できるブラウザ</string>
     <string name="about_filezilla">サーバ上のファイル:FTPとSFTP</string>
     <string name="about_geany">コードのエディター</string>
     <string name="about_gimp">写真の編集</string>

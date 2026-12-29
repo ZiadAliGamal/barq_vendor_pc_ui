@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">အသံကို မှတ်တမ်းပြုခြင်းနှင့် တည်းဖြတ်ခြင်း</string>
     <string name="about_blender">3D မန်နေဂျာနှင့် သက်တမ်း</string>
+    <string name="about_chrome">Netflix ကဲ့သို့ ကာကွယ်ထားသော ရုပ်ရှင်များကိုပါ ဖွင့်ပေးသည့် ဘရောက်ဇာ</string>
     <string name="about_filezilla">ဆာဗာများတွင် ဖိုင်များ- FTP နှင့် SFTP</string>
     <string name="about_geany">ကုဒ်အတွက် အယ်ဒီတာ</string>
     <string name="about_gimp">ဓာတ်ပုံများ တည်းဖြတ်ရန်</string>

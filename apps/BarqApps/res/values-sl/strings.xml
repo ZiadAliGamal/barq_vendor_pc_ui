@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Snemanje in urejanje zvoka</string>
     <string name="about_blender">3D modeli in animacija</string>
+    <string name="about_chrome">Brskalnik, ki predvaja tudi zaščitene filme, na primer z Netflixa</string>
     <string name="about_filezilla">Datoteke v strežnikih: FTP in SFTP</string>
     <string name="about_geany">Urejevalnik kode</string>
     <string name="about_gimp">Urejanje fotografij</string>

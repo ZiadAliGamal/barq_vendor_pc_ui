@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ضبط و ویرایش صدا</string>
     <string name="about_blender">مدل های سه بعدی و پویانمایی</string>
+    <string name="about_chrome">مرورگری که فیلم‌های محافظت‌شده مانند Netflix را هم پخش می‌کند</string>
     <string name="about_filezilla">فایل های موجود در سرورها: FTP و SFTP</string>
     <string name="about_geany">ویرایشگری برای کد</string>
     <string name="about_gimp">درحال ویرایش عکس ها</string>

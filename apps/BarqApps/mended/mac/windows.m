@@ -1,4 +1,5 @@
 // What windows of programs for Mac expect from AppKit and the layer does in another way.
+#include <dlfcn.h>
 #include <emmintrin.h>
 #include <stddef.h>
 #include <stdio.h>
@@ -74,6 +75,9 @@ static id background_session(id self, SEL selector, id name) { return SEND(id, s
 
 // A list to choose from that opens in any place of a window, as the lists on the pages of a browser do.
 typedef struct { double x, y, width, height; } Rectangle;
+static Rectangle rectangle(id object, const char *name) {
+    return ((Rectangle (*)(id, SEL))objc_msgSend_stret)(object, sel_registerName(name));
+}
 static void attach_list(id self, SEL selector, Rectangle place, id view) {}
 static void leave_list(id self, SEL selector) {}
 static void open_list(id self, SEL selector, Rectangle place, id view) {
@@ -123,6 +127,80 @@ static void add_methods(void) {
     Class button = objc_getClass("NSStandardWindowButton");
     if (button) class_addMethod(button, sel_registerName("isKindOfClass:"), (IMP)is_kind, "c@:#");
     add("NSView", sel_registerName("_hitTestForEvent:"), (IMP)view_of_event, "@24@0:8@16");
+}
+
+// The lists that a program gets from these are its own on macOS: they stay as they are while it goes through them and adds or takes away
+// windows and views. The layer gave its own lists out, and every program that did so ended: Chrome with the first letter in its address
+// bar, when the list of suggestions opens there.
+static void give_copies(void) {
+    static const struct { const char *class, *list; } own[] = {
+        {"NSWindow", "childWindows"}, {"NSWindow", "drawers"}, {"NSApplication", "windows"}, {"NSView", "subviews"}, {"CALayer", "sublayers"},
+        {"NSDocument", "windowControllers"}, {"NSDocumentController", "documents"}, {"NSTabView", "tabViewItems"}, {"NSToolbar", "items"},
+        {"NSTableView", "tableColumns"}, {"NSImage", "representations"}, {"NSMatrix", "cells"},
+    };
+    for (unsigned i = 0; i < sizeof(own) / sizeof(*own); i++) {
+        Method method = class_getInstanceMethod(objc_getClass(own[i].class), sel_registerName(own[i].list));
+        if (!method) continue;
+        SEL name = method_getName(method);
+        id (*before)(id, SEL) = (id (*)(id, SEL))method_getImplementation(method);
+        method_setImplementation(method, imp_implementationWithBlock(^id(id self) {
+            id list = before(self, name);
+            return list ? SEND(id, SEND(id, list, "copy"), "autorelease") : nil;
+        }));
+    }
+}
+
+// What is in a window has the size of the window, whatever it says itself. The frame of windows without a title bar left that out: what is
+// in them stayed as large as it was made, which is one point when a browser makes them. The list below the address bar, its bubbles and
+// the small windows of many programs were there, but nobody saw them, and they caught the clicks.
+typedef struct { double width, height; } Size;
+static void (*resize_plain)(id, SEL, Size);
+static void resize_content(id self, SEL selector, Size before) {
+    resize_plain(self, selector, before);
+    id window = SEND(id, self, "window"), content = window ? SEND(id, window, "contentView") : nil;
+    if (!content || SEND(id, content, "superview") != self) return;
+    Rectangle inside = ((Rectangle (*)(id, SEL, Rectangle, unsigned long))objc_msgSend_stret)((id)object_getClass(window),
+        sel_registerName("contentRectForFrameRect:styleMask:"), rectangle(self, "bounds"), SEND(unsigned long, window, "styleMask"));
+    ((void (*)(id, SEL, Rectangle))objc_msgSend)(content, sel_registerName("setFrame:"), inside);
+}
+static void fill_plain_frames(void) {
+    SEL name = sel_registerName("resizeSubviewsWithOldSize:");
+    Class plain = objc_getClass("NSNextStepFrame");
+    Method every = class_getInstanceMethod(objc_getClass("NSView"), name);
+    // A layer that does it has a method of its own there.
+    if (!plain || !every || class_getInstanceMethod(plain, name) != every) return;
+    resize_plain = (void (*)(id, SEL, Size))method_getImplementation(every);
+    class_addMethod(plain, name, (IMP)resize_content, method_getTypeEncoding(every));
+}
+
+// The green button makes a window as large as the screen. A window here cannot say where it stands, only the desktop can, so one that made
+// itself that large stood over the edge of the screen with its right and lower parts. So the desktop is asked to do it, and to undo it.
+#define MAXIMIZE 9
+#define RESTORE 10
+static void (*zoom_before)(id, SEL, id);
+static BOOL (*zoomed_before)(id, SEL);
+static BOOL is_large(id platform) {
+    Ivar large = platform ? class_getInstanceVariable(object_getClass(platform), "_maximized") : NULL;
+    return large && *((BOOL *)platform + ivar_getOffset(large));
+}
+static BOOL window_is_zoomed(id self, SEL selector) { return is_large(SEND(id, self, "_platformWindow")) || zoomed_before(self, selector); }
+static void window_zoom(id self, SEL selector, id sender) {
+    id platform = SEND(id, self, "_platformWindow"), delegate = SEND(id, self, "delegate");
+    void *(*ask)(void *, unsigned, const void *, unsigned, void *) = NULL;
+    Method top = platform ? class_getInstanceMethod(object_getClass(platform), sel_registerName("toplevel")) : NULL;
+    Dl_info its;
+    // What sends it is in the part of the layer that the window's own class is from.
+    if (top && dladdr((void *)method_getImplementation(top), &its) && its.dli_fname) {
+        void *part = dlopen(its.dli_fname, RTLD_LAZY | RTLD_NOLOAD);
+        if (part) *(void **)&ask = dlsym(part, "WaylandMarshal");
+    }
+    void *window = ask ? SEND(void *, platform, "toplevel") : NULL;
+    if (!window) { zoom_before(self, selector, sender); return; }
+    SEL may = sel_registerName("windowShouldZoom:toFrame:");
+    if (delegate && class_getInstanceMethod(object_getClass(delegate), may) &&
+        !((BOOL (*)(id, SEL, id, Rectangle))objc_msgSend)(delegate, may, self, rectangle(SEND(id, self, "screen"), "visibleFrame"))) return;
+    void *nothing_more[1] = {NULL};
+    ask(window, is_large(platform) ? RESTORE : MAXIMIZE, NULL, 0, nothing_more);
 }
 
 // A view that fills its layer by itself (displayLayer:) is asked for that whenever it needs to be drawn again.
@@ -198,9 +276,6 @@ static void keep_contexts(void) {
 // So it looks again whenever something about that has changed.
 typedef struct { Rectangle view, window; id shown; } Place;
 static char place_key;
-static Rectangle rectangle(id object, const char *name) {
-    return ((Rectangle (*)(id, SEL))objc_msgSend_stret)(object, sel_registerName(name));
-}
 static void (*flush_before)(id, SEL);
 static void flush_context(id self, SEL selector) {
     id view = SEND(id, self, "view"), window = view ? SEND(id, view, "window") : nil;
@@ -250,7 +325,6 @@ static void invalidate_rects(id self, SEL selector, id view) {
 
 // The pictures of a film come as brightness and color apart (4:2:0, eight or ten bits). The layer shows nothing for those, so films were
 // empty places in browsers that draw with the graphics chip. They get the kind of picture that it does show.
-#include <dlfcn.h>
 #include <pthread.h>
 #include <stdint.h>
 #include <mach-o/dyld.h>
@@ -466,6 +540,8 @@ __attribute__((objc_root_class)) @interface BarqKit @end
 + (void)load {
     keep_colors();
     add_methods();
+    give_copies();
+    fill_plain_frames();
     keep_contexts();
     SEL name = sel_registerName("doesNotRecognizeSelector:");
     Method methods[] = {class_getInstanceMethod(objc_getClass("NSObject"), name), class_getClassMethod(objc_getClass("NSObject"), name)};
@@ -477,6 +553,8 @@ __attribute__((objc_root_class)) @interface BarqKit @end
         invalidate_before = (void (*)(id, SEL, id))replace("NSWindow", "invalidateCursorRectsForView:", (IMP)invalidate_rects);
     }
     contents_before = (void (*)(id, SEL, id))replace("CALayer", "setContents:", (IMP)set_contents);
+    zoom_before = (void (*)(id, SEL, id))replace("NSWindow", "zoom:", (IMP)window_zoom);
+    zoomed_before = (BOOL (*)(id, SEL))replace("NSWindow", "isZoomed", (IMP)window_is_zoomed);
     full_before = (void (*)(id, SEL, id, BOOL))replace("NSWindow", "platformWindow:didChangeFullScreen:", (IMP)window_full);
     flush_before = (void (*)(id, SEL))replace("NSOpenGLContext", "flushBuffer", (IMP)flush_context);
     needs_before = (void (*)(id, SEL, BOOL))replace("NSView", "setNeedsDisplay:", (IMP)view_needs);

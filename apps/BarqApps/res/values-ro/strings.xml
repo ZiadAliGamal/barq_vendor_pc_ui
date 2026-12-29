@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Se înregistrează și se editează sunetul</string>
     <string name="about_blender">Modele 3D și animație</string>
+    <string name="about_chrome">Un browser care redă și filme protejate, precum cele de pe Netflix</string>
     <string name="about_filezilla">Fișiere pe servere: FTP și SFTP</string>
     <string name="about_geany">Un editor pentru cod</string>
     <string name="about_gimp">Se editează fotografii</string>

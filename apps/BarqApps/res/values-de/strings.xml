@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Ton aufnehmen und bearbeiten</string>
     <string name="about_blender">3D-Modelle und Animation</string>
+    <string name="about_chrome">Ein Browser, der auch geschützte Filme abspielt, etwa von Netflix</string>
     <string name="about_filezilla">Dateien auf Servern: FTP und SFTP</string>
     <string name="about_geany">Ein Editor für Code</string>
     <string name="about_gimp">Fotos werden bearbeitet</string>

@@ -1989,18 +1989,28 @@
  extern UINT get_system_dpi(void);
 --- a/dlls/win32u/window.c
 +++ b/dlls/win32u/window.c
-@@ -2006,6 +2006,10 @@
-     if (!user_driver->pGetWindowStyleMasks( hwnd, style, ex_style, &style_mask, &ex_style_mask )) return rects->window;
+@@ -2007,6 +2007,20 @@
      if (!NtUserAdjustWindowRect( &rect, style & style_mask, FALSE, ex_style & ex_style_mask, dpi )) return rects->window;
  
-+    /* a window that draws into the place of its title bar, as browsers do for their tabs, has its own */
-+    if ((style & style_mask & WS_CAPTION) == WS_CAPTION && !IsRectEmpty( &rects->client ) &&
-+        rects->client.top - rects->window.top < -rect.top / 2) return rects->window;
-+
      visible_rect = rects->window;
++
++    /* A window that draws into the place of its title bar, as browsers do for their tabs, has its own. The frame around it is not seen
++     * either, as on Windows 10 and later; a maximized window has it outside of the screen. */
++    if ((style & style_mask & WS_CAPTION) == WS_CAPTION && !IsRectEmpty( &rects->client ) &&
++        rects->client.top - rects->window.top < -rect.top / 2)
++    {
++        int frame = max( 0, -rect.left );
++        visible_rect.left   = min( visible_rect.left + frame, max( visible_rect.left, rects->client.left ) );
++        visible_rect.top    = min( visible_rect.top + frame, max( visible_rect.top, rects->client.top ) );
++        visible_rect.right  = max( visible_rect.right - frame, min( visible_rect.right, rects->client.right ) );
++        visible_rect.bottom = max( visible_rect.bottom - frame, min( visible_rect.bottom, rects->client.bottom ) );
++        return visible_rect;
++    }
++
      visible_rect.left   -= rect.left;
      visible_rect.right  -= rect.right;
-@@ -3636,6 +3640,8 @@
+     visible_rect.top    -= rect.top;
+@@ -3636,6 +3650,8 @@
          class_style = get_class_long( winpos->hwnd, GCL_STYLE, FALSE );
          if (class_style & CS_VREDRAW) wvr_flags |= WVR_VREDRAW;
          if (class_style & CS_HREDRAW) wvr_flags |= WVR_HREDRAW;
@@ -2023,7 +2033,7 @@
  static const struct IActivationFactoryVtbl factory_vtbl =
 --- a/dlls/winex11.drv/init.c
 +++ b/dlls/winex11.drv/init.c
-@@ -228,6 +228,10 @@
+@@ -228,13 +228,17 @@
  
  BOOL needs_offscreen_rendering( HWND hwnd )
  {
@@ -2034,15 +2044,40 @@
      if (NtUserGetDpiForWindow( hwnd ) != NtUserGetWinMonitorDpi( hwnd, MDT_RAW_DPI )) return TRUE; /* needs DPI scaling */
      if (NtUserGetAncestor( hwnd, GA_PARENT ) != NtUserGetDesktopWindow()) return TRUE; /* child window, needs compositing */
      if (NtUserGetWindowRelative( hwnd, GW_CHILD )) return needs_client_window_clipping( hwnd ); /* window has children, needs compositing */
-@@ -272,6 +276,7 @@
+     return FALSE;
+ }
+ 
+-void set_dc_drawable( HDC hdc, Drawable drawable, const RECT *rect, int mode )
++static void set_dc_drawable_visual( HDC hdc, Drawable drawable, const RECT *rect, int mode, const XVisualInfo *visual )
+ {
+     struct x11drv_escape_set_drawable escape =
+     {
+@@ -243,9 +247,15 @@
+         .dc_rect = *rect,
+         .mode = mode,
+     };
++    if (visual) escape.visual = *visual;
+     NtGdiExtEscape( hdc, NULL, 0, X11DRV_ESCAPE, sizeof(escape), (LPSTR)&escape, 0, NULL );
+ }
+ 
++void set_dc_drawable( HDC hdc, Drawable drawable, const RECT *rect, int mode )
++{
++    set_dc_drawable_visual( hdc, drawable, rect, mode, NULL );
++}
++
+ Drawable get_dc_drawable( HDC hdc, RECT *rect )
+ {
+     struct x11drv_escape_get_drawable escape = {.code = X11DRV_GET_DRAWABLE};
+@@ -272,6 +282,8 @@
      XWindowChanges changes;
      Colormap colormap;
      Window window;
 +    Window parent; /* window of another process that the client window is in */
++    XVisualInfo visual;
      RECT rect;
  
      HDC hdc_src;
-@@ -331,6 +336,8 @@
+@@ -331,6 +343,8 @@
                      data->rects.client.top - data->rects.visible.top );
          release_win_data( data );
      }
@@ -2051,7 +2086,7 @@
  
      changes.x = rect.left;
      changes.y = rect.top;
-@@ -351,16 +358,72 @@
+@@ -351,16 +365,72 @@
      XConfigureWindow( gdi_display, surface->window, mask, &changes );
  }
  
@@ -2125,7 +2160,7 @@
          {
              attach_client_window( data, surface->window );
              release_win_data( data );
-@@ -383,6 +446,11 @@
+@@ -383,6 +453,11 @@
              NtGdiDeleteObjectApp( surface->hdc_src );
              surface->hdc_src = NULL;
          }
@@ -2137,25 +2172,118 @@
      }
      else
      {
-@@ -451,6 +519,7 @@
+@@ -390,7 +465,7 @@
+         UNICODE_STRING device_str = RTL_CONSTANT_STRING(displayW);
+         surface->hdc_dst = NtGdiOpenDCW( &device_str, NULL, NULL, 0, TRUE, NULL, NULL, NULL );
+         surface->hdc_src = NtGdiOpenDCW( &device_str, NULL, NULL, 0, TRUE, NULL, NULL, NULL );
+-        set_dc_drawable( surface->hdc_src, surface->window, &surface->rect, IncludeInferiors );
++        set_dc_drawable_visual( surface->hdc_src, surface->window, &surface->rect, IncludeInferiors, &surface->visual );
+ #ifdef SONAME_LIBXCOMPOSITE
+         if (usexcomposite) pXCompositeRedirectWindow( gdi_display, surface->window, CompositeRedirectManual );
+ #endif
+@@ -421,6 +496,7 @@
+     HWND hwnd = client->hwnd, toplevel = NtUserGetAncestor( hwnd, GA_ROOT );
+     struct x11drv_win_data *data;
+     RECT rect_dst, rect;
++    XVisualInfo visual;
+     Drawable window;
+     HRGN region;
+ 
+@@ -451,9 +527,14 @@
                      data->rects.client.top - data->rects.visible.top );
          release_win_data( data );
      }
 +    else if (region) get_dc_drawable( hdc, &rect_dst ); /* only the DC knows where it is in the window of another process */
  
      if (get_dc_drawable( surface->hdc_dst, &rect ) != window || !EqualRect( &rect, &rect_dst ))
-         set_dc_drawable( surface->hdc_dst, window, &rect_dst, IncludeInferiors );
-@@ -484,6 +553,7 @@
+-        set_dc_drawable( surface->hdc_dst, window, &rect_dst, IncludeInferiors );
++    {
++        /* the picture and the window may be of different kinds: only one of them has see-through parts */
++        get_window_visual( window, &visual );
++        set_dc_drawable_visual( surface->hdc_dst, window, &rect_dst, IncludeInferiors, &visual );
++    }
+     if (region) NtGdiExtSelectClipRgn( surface->hdc_dst, region, RGN_COPY );
+ 
+     NtGdiStretchBlt( surface->hdc_dst, 0, 0, rect_dst.right - rect_dst.left, rect_dst.bottom - rect_dst.top,
+@@ -484,6 +565,8 @@
      Colormap colormap;
  
      if (format && !visual_from_pixel_format( format, &visual )) return None;
-+    if (!format) get_glass_visual( hwnd, &visual );
++    /* with GLX the window has to be of the kind that the format names */
++    if (!format || use_egl) get_glass_visual( hwnd, &visual );
  
      if (visual.visualid == default_visual.visualid) colormap = default_colormap;
      else colormap = XCreateColormap( gdi_display, get_dummy_parent(), visual.visual, visual_class_alloc( visual.class ) );
+@@ -491,6 +574,7 @@
+ 
+     if (!(surface = client_surface_create( sizeof(*surface), &x11drv_client_surface_funcs, hwnd ))) goto failed;
+     surface->colormap = colormap;
++    surface->visual = visual;
+ 
+     if (!get_surface_rect( hwnd, &surface->rect, NtUserGetDpiForWindow( hwnd ) )) goto failed;
+     if (!(surface->window = create_client_window( hwnd, surface->rect, &visual, colormap ))) goto failed;
 --- a/dlls/winex11.drv/window.c
 +++ b/dlls/winex11.drv/window.c
-@@ -2350,6 +2350,22 @@
+@@ -508,6 +508,9 @@
+ static unsigned long get_mwm_decorations( struct x11drv_win_data *data, DWORD style, DWORD ex_style )
+ {
+     if (EqualRect( &data->rects.window, &data->rects.visible )) return 0;
++    /* it has its own title bar: only the frame around it is left out */
++    if ((style & WS_CAPTION) == WS_CAPTION &&
++        data->rects.visible.top - data->rects.window.top <= data->rects.visible.left - data->rects.window.left) return 0;
+     return get_mwm_decorations_for_style( style, ex_style );
+ }
+ 
+@@ -2031,6 +2034,48 @@
+     return pending;
+ }
+ 
++/***********************************************************************
++ *              show_question
++ *
++ * A window that takes no input waits for the answer to a question in another window. The desktop does not know that: when the person
++ * asks for this window, its question may be behind it, or behind all others.
++ */
++BOOL show_question( HWND hwnd )
++{
++    struct x11drv_thread_data *data = x11drv_thread_data();
++    HWND question = 0, *list;
++    Window window;
++    XEvent xev = {0};
++    int i;
++
++    if (NtUserIsWindowEnabled( hwnd ) || !is_net_supported( x11drv_atom(_NET_ACTIVE_WINDOW) )) return FALSE;
++    if (!(list = build_hwnd_list())) return FALSE;
++    for (i = 0; list[i] != HWND_BOTTOM && !question; i++)
++    {
++        HWND owner = list[i];
++        UINT style = NtUserGetWindowLongW( list[i], GWL_STYLE );
++
++        if ((style & (WS_VISIBLE | WS_DISABLED)) != WS_VISIBLE) continue;
++        while ((owner = NtUserGetWindowRelative( owner, GW_OWNER )) && owner != hwnd) /* nothing */;
++        if (owner == hwnd && (window = X11DRV_get_whole_window( list[i] ))) question = list[i];
++    }
++    free( list );
++    if (!question) return FALSE;
++
++    TRACE( "%p waits for %p/%lx\n", hwnd, question, window );
++    xev.xclient.type = ClientMessage;
++    xev.xclient.window = window;
++    xev.xclient.message_type = x11drv_atom(_NET_ACTIVE_WINDOW);
++    xev.xclient.display = data->display;
++    xev.xclient.send_event = True;
++    xev.xclient.format = 32;
++    xev.xclient.data.l[0] = 2; /* source: pager */
++    XSendEvent( data->display, DefaultRootWindow( data->display ), False,
++                SubstructureRedirectMask | SubstructureNotifyMask, &xev );
++    XFlush( data->display );
++    return TRUE;
++}
++
+ void set_net_active_window( HWND hwnd, HWND previous )
+ {
+     struct x11drv_thread_data *data = x11drv_thread_data();
+@@ -2350,6 +2395,39 @@
  
  
  /**********************************************************************
@@ -2175,10 +2303,27 @@
 +
 +
 +/**********************************************************************
++ *		get_window_visual
++ *
++ * What kind of window it is, also when it belongs to another process.
++ */
++void get_window_visual( Window window, XVisualInfo *visual )
++{
++    XWindowAttributes attr;
++
++    *visual = default_visual;
++    if (!window || window == root_window) return;
++    /* it may be gone by now, which is an error that is ignored */
++    if (!XGetWindowAttributes( gdi_display, window, &attr ) || attr.depth == default_visual.depth) return;
++    if (!XMatchVisualInfo( gdi_display, DefaultScreen( gdi_display ), attr.depth, attr.visual->class, visual )) *visual = default_visual;
++}
++
++
++/**********************************************************************
   *		create_client_window
   */
  Window create_client_window( HWND hwnd, RECT client_rect, const XVisualInfo *visual, Colormap colormap )
-@@ -2469,6 +2485,23 @@
+@@ -2469,6 +2547,23 @@
  
  
  /**********************************************************************
@@ -2202,7 +2347,7 @@
   *		destroy_whole_window
   *
   * Destroy the whole X window for a given window.
-@@ -2489,6 +2522,7 @@
+@@ -2489,6 +2584,7 @@
          if (!already_destroyed)
          {
              XSync( gdi_display, False ); /* make sure XReparentWindow requests have completed before destroying whole_window */
@@ -2210,7 +2355,16 @@
              XDestroyWindow( data->display, data->whole_window );
          }
      }
-@@ -3169,12 +3203,16 @@
+@@ -3042,7 +3138,7 @@
+     else
+     {
+         escape.drawable = X11DRV_get_whole_window( top );
+-        escape.visual = default_visual; /* FIXME: use the right visual for other process window */
++        get_window_visual( escape.drawable, &escape.visual );
+     }
+ 
+     if (!escape.drawable) return; /* don't create a GC for foreign windows */
+@@ -3169,12 +3265,16 @@
  BOOL X11DRV_WindowPosChanging( HWND hwnd, UINT swp_flags, BOOL shaped, const struct window_rects *rects )
  {
      struct x11drv_win_data *data = get_win_data( hwnd );
@@ -2227,7 +2381,7 @@
  
      ret = !!data->whole_window; /* use default surface if we don't have a window */
      release_win_data( data );
-@@ -3645,7 +3683,8 @@
+@@ -3645,7 +3745,8 @@
          goto failed;
      }
  
@@ -2239,11 +2393,20 @@
      {
 --- a/dlls/winex11.drv/x11drv.h
 +++ b/dlls/winex11.drv/x11drv.h
-@@ -723,6 +723,7 @@
+@@ -713,6 +713,7 @@
+ extern void window_configure_notify( struct x11drv_win_data *data, unsigned long serial, const RECT *rect );
+ 
+ extern void set_net_active_window( HWND hwnd, HWND previous );
++extern BOOL show_question( HWND hwnd );
+ extern Window get_net_active_window( Display *display );
+ extern void net_active_window_notify( unsigned long serial, Window window, Time time );
+ extern void net_active_window_init( struct x11drv_thread_data *data );
+@@ -723,6 +724,8 @@
  extern void window_set_user_time( struct x11drv_win_data *data, Time time, BOOL init );
  extern UINT get_window_net_wm_state( Display *display, Window window );
  extern void make_window_embedded( struct x11drv_win_data *data );
 +extern BOOL get_glass_visual( HWND hwnd, XVisualInfo *visual );
++extern void get_window_visual( Window window, XVisualInfo *visual );
  extern Window create_client_window( HWND hwnd, RECT client_rect, const XVisualInfo *visual, Colormap colormap );
  extern void detach_client_window( struct x11drv_win_data *data, Window client_window );
  extern void attach_client_window( struct x11drv_win_data *data, Window client_window );
@@ -2762,3 +2925,85 @@
          }
      }
  
+--- a/dlls/win32u/defwnd.c
++++ b/dlls/win32u/defwnd.c
+@@ -993,6 +993,9 @@
+         break;
+ 
+     case SC_MAXIMIZE:
++        /* A window that is made maximized and not shown yet stays hidden until it is shown. Browsers that were maximized when they
++         * were closed ask for this in the middle of making their window, and end when it comes up then. */
++        if ((get_window_long( hwnd, GWL_STYLE ) & (WS_MAXIMIZE | WS_VISIBLE)) == WS_MAXIMIZE) break;
+         if (is_iconic(hwnd)) NtUserShowOwnedPopups( hwnd, TRUE );
+         NtUserShowWindow( hwnd, SW_MAXIMIZE );
+         break;
+--- a/programs/explorer/appbar.c
++++ b/programs/explorer/appbar.c
+@@ -198,8 +198,8 @@
+         }
+         return TRUE;
+     case ABM_GETSTATE:
+-        FIXME( "SHAppBarMessage(ABM_GETSTATE): stub\n" );
+-        return ABS_ALWAYSONTOP | ABS_AUTOHIDE;
++        /* The taskbar stays where it is. Browsers keep two rows of pixels free at the bottom for one that hides itself. */
++        return ABS_ALWAYSONTOP;
+     case ABM_GETTASKBARPOS:
+         FIXME( "SHAppBarMessage(ABM_GETTASKBARPOS, hwnd=%p): stub\n", hwnd );
+         /* Report the taskbar is at the bottom of the screen. */
+--- a/dlls/winex11.drv/event.c
++++ b/dlls/winex11.drv/event.c
+@@ -734,6 +734,7 @@
+ 
+             NtUserPostMessage( hwnd, WM_SYSCOMMAND, SC_CLOSE, 0 );
+         }
++        else show_question( hwnd );
+     }
+     else if (protocol == x11drv_atom(WM_TAKE_FOCUS))
+     {
+@@ -765,6 +766,7 @@
+             set_focus( event->display, hwnd, event_time );
+             return;
+         }
++        show_question( hwnd );
+         /* try to find some other window to give the focus to */
+         hwnd = get_focus();
+         if (hwnd) hwnd = NtUserGetAncestor( hwnd, GA_ROOT );
+@@ -851,6 +853,7 @@
+     /* ignore wm specific NotifyUngrab / NotifyGrab events w.r.t focus */
+     if (event->mode == NotifyGrab || event->mode == NotifyUngrab) return FALSE;
+ 
++    show_question( hwnd );
+     xim_set_focus( hwnd, TRUE );
+ 
+     if (use_take_focus) return TRUE;
+--- a/dlls/winex11.drv/x11drv_main.c
++++ b/dlls/winex11.drv/x11drv_main.c
+@@ -89,7 +89,6 @@
+ static void *err_callback_arg;               /* error callback argument */
+ static int err_callback_result;              /* error callback result */
+ static unsigned long err_serial;             /* serial number of first request */
+-static int (*old_error_handler)( Display *, XErrorEvent * );
+ static BOOL use_xim = TRUE;
+ static WCHAR input_style[20];
+ 
+@@ -291,7 +290,10 @@
+              error_evt->serial, error_evt->request_code );
+         assert( 0 );
+     }
+-    old_error_handler( display, error_evt );
++    /* One picture that could not be drawn, or a window that another process has closed meanwhile, is no reason to end the program,
++     * which is what the handler of Xlib does. */
++    ERR( "error %d of request %d.%d (resource %lx, serial %ld), went on\n", error_evt->error_code, error_evt->request_code,
++         error_evt->minor_code, error_evt->resourceid, error_evt->serial );
+     return 0;
+ }
+ 
+@@ -648,7 +650,7 @@
+     fcntl( ConnectionNumber(display), F_SETFD, 1 ); /* set close on exec flag */
+     root_window = DefaultRootWindow( display );
+     gdi_display = display;
+-    old_error_handler = XSetErrorHandler( error_handler );
++    XSetErrorHandler( error_handler );
+ 
+     init_pixmap_formats( display );
+     init_visuals( display, DefaultScreen( display ));

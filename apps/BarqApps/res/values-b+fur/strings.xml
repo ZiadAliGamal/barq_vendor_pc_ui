@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Registrazione e montaggio suono</string>
     <string name="about_blender">Modelli 3D e animazione</string>
+    <string name="about_chrome">Un navigadôr che al riprodûs ancje i films protets, come chei di Netflix</string>
     <string name="about_filezilla">File sui server: FTP e SFTP</string>
     <string name="about_geany">Un editor di codice</string>
     <string name="about_gimp">Modificazions</string>

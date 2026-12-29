@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Âm thanh ghi và chỉnh sửa</string>
     <string name="about_blender">Mô hình 3D và hình ảnh động</string>
+    <string name="about_chrome">Trình duyệt phát được cả phim được bảo vệ, như của Netflix</string>
     <string name="about_filezilla">Tệp trên máy chủ: FTP và FTP</string>
     <string name="about_geany">Trình chỉnh sửa cho mã</string>
     <string name="about_gimp">Chỉnh sửa ảnh</string>

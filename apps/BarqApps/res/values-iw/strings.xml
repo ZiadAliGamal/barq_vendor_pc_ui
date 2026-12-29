@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">הקלטה ועריכה</string>
     <string name="about_blender">מודלים 3D ואנימציה</string>
+    <string name="about_chrome">דפדפן שמפעיל גם סרטים מוגנים, כמו של Netflix</string>
     <string name="about_filezilla">קבצים בשרתים: FTP ו-SFTP</string>
     <string name="about_geany">עורך קוד</string>
     <string name="about_gimp">עריכת תמונות</string>

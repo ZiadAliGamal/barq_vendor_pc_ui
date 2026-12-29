@@ -45,10 +45,13 @@ near() { # FONT NAME;NAME...
     echo '  <alias><family>monospace</family><prefer><family>Ubuntu Sans Mono</family></prefer></alias>'
     echo '</fontconfig>'
 } >/etc/fonts/conf.d/56-barq.conf
-printf '[org.gnome.desktop.interface]\nfont-name="Ubuntu Sans 11"\ndocument-font-name="Ubuntu Sans 11"\nmonospace-font-name="Ubuntu Sans Mono 13"\n' \
-    >/usr/share/glib-2.0/schemas/95_barq.gschema.override && glib-compile-schemas /usr/share/glib-2.0/schemas
+# Programs that draw their own title bar show only the button that closes unless they are told of the others.
+{
+    printf '[org.gnome.desktop.interface]\nfont-name="Ubuntu Sans 11"\ndocument-font-name="Ubuntu Sans 11"\nmonospace-font-name="Ubuntu Sans Mono 13"\n'
+    printf '[org.gnome.desktop.wm.preferences]\nbutton-layout="appmenu:minimize,maximize,close"\n'
+} >/usr/share/glib-2.0/schemas/95_barq.gschema.override && glib-compile-schemas /usr/share/glib-2.0/schemas
 for version in 3.0 4.0; do
-    mkdir -p "/etc/xdg/gtk-$version" && printf '[Settings]\ngtk-font-name=Ubuntu Sans 11\n' >"/etc/xdg/gtk-$version/settings.ini"
+    mkdir -p "/etc/xdg/gtk-$version" && printf '[Settings]\ngtk-font-name=Ubuntu Sans 11\ngtk-decoration-layout=appmenu:minimize,maximize,close\n' >"/etc/xdg/gtk-$version/settings.ini"
 done
 fc-cache
 finish

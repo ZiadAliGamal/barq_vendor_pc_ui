@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Звук за снимање и уређивање</string>
     <string name="about_blender">3Д модели и анимација</string>
+    <string name="about_chrome">Прегледач који пушта и заштићене филмове, као што су они на Netflix-у</string>
     <string name="about_filezilla">Датотеке на серверима: FTP и SFTP</string>
     <string name="about_geany">Уредник за кôд</string>
     <string name="about_gimp">Уређивање слика</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Grabatu eta editatu soinua</string>
     <string name="about_blender">3D ereduak eta animazioa</string>
+    <string name="about_chrome">Babestutako filmak ere erreproduzitzen dituen nabigatzailea, Netflixekoak adibidez</string>
     <string name="about_filezilla">Fitxategiak zerbitzarietan: FTP eta SFTP</string>
     <string name="about_geany">Kodearen editorea</string>
     <string name="about_gimp">Argazkiak editatzea</string>

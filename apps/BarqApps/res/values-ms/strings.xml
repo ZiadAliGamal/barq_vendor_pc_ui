@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Rakaman dan penyuntingan bunyi</string>
     <string name="about_blender">Model 3D dan animasi</string>
+    <string name="about_chrome">Penyemak imbas yang turut memainkan filem dilindungi, seperti daripada Netflix</string>
     <string name="about_filezilla">Fail pada pelayan: FTP dan SFTP</string>
     <string name="about_geany">Editor untuk kod</string>
     <string name="about_gimp">Mengedit foto</string>

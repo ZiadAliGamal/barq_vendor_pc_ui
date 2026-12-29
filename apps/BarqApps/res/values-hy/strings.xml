@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Նվագարկվում եւ խառնվում է</string>
     <string name="about_blender">3D մոդելներ եւ նշաններ</string>
+    <string name="about_chrome">Դիտարկիչ, որը նվագարկում է նաև պաշտպանված ֆիլմեր, օրինակ՝ Netflix-ի</string>
     <string name="about_filezilla">Ծառայող ֆայլեր՝ FTP եւ SPP</string>
     <string name="about_geany">Կոդերի համար խմբագրում</string>
     <string name="about_gimp">Տեղափոխվում են լուսանկարներ</string>

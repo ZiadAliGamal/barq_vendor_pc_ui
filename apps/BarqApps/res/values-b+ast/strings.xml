@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Grabación y edición del soníu</string>
     <string name="about_blender">Modelos y animación 3D</string>
+    <string name="about_chrome">Un restolador que tamién reproduz películes protexíes, como les de Netflix</string>
     <string name="about_filezilla">Ficheros en servidores: FTP y SFTP</string>
     <string name="about_geany">Un editor pa códigu</string>
     <string name="about_gimp">Editando semeyes</string>

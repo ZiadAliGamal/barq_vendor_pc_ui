@@ -83,10 +83,12 @@ object Setup {
 
     /** What the scripts find in /usr/local/lib/barq: the name there, and the one in assets/. */
     private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py")
-    private val MAC_TOOLS = UBUNTU_TOOLS + mapOf("barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "mac-parts.tar.xz" to "mac-parts.tar.xz")
+    private val MAC_TOOLS = UBUNTU_TOOLS + mapOf(
+        "barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "kinds.py" to "barq-kinds.py", "mac-parts.tar.xz" to "mac-parts.tar.xz",
+    )
     private val TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-windows" to "barq-windows", "barq-windows.asc" to "barq-windows.asc", "fonts.py" to "barq-fonts.py", "look.py" to "barq-look.py",
-        "names.py" to "barq-names.py", "net.py" to "barq-net.py", "mended.tar.xz" to "mended.tar.xz",
+        "names.py" to "barq-names.py", "net.py" to "barq-net.py", "kinds.py" to "barq-kinds.py", "mended.tar.xz" to "mended.tar.xz",
         "speed.tar.xz" to "speed.tar.xz",
     )
 

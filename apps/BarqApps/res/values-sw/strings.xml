@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Sauti ya kurekodi na kuhariri</string>
     <string name="about_blender">Mifano ya 3D na michoro</string>
+    <string name="about_chrome">Kivinjari kinachocheza pia filamu zilizolindwa, kama za Netflix</string>
     <string name="about_filezilla">Faili kwenye seva: FTP na FTP</string>
     <string name="about_geany">Mhariri wa msimbo</string>
     <string name="about_gimp">Kuhariri picha</string>

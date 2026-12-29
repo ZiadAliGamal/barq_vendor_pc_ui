@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">录音和编辑音效</string>
     <string name="about_blender">3D 模型和动画</string>
+    <string name="about_chrome">也能播放受保护影片（如 Netflix）的浏览器</string>
     <string name="about_filezilla">服务器上的文件：FTP和SFTP</string>
     <string name="about_geany">代码编辑器</string>
     <string name="about_gimp">编辑照片</string>

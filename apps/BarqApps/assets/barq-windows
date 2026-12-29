@@ -2,7 +2,7 @@
 # barq-windows: Windows programs on Barq OS. Barq Apps puts this into the Ubuntu container; it runs as the container's user,
 # and slim and locale as root.
 #   open FILE            an installer or a program: .exe .msi .bat .cmd .lnk .reg
-#   run SHORTCUT         an entry of the start menu that `menu` made
+#   run SHORTCUT [FILE]  an entry of the start menu that `menu` made; with FILE it opens that
 #   show LINK|FILE       opens it with the apps of Barq OS; Windows programs do that with every link, and with files that none of them knows
 #   menu                 makes those entries out of what the installers left, and takes back those of removed programs
 #   follow               does that whenever they change, until the last Windows program ends; open and run start it
@@ -214,6 +214,10 @@ registry() {
     # The media keys of Windows, which are only half there: what a browser gives them with the first video, its picture, has nowhere to go,
     # and the browser ends. Without them it does as on a Windows that has none.
     echo '"windows.media.mediacontrol"=""'
+    # The part of browsers for protected films looks closely at the Windows it runs on, does not accept this one, and then keeps a whole
+    # processor busy without an answer while the page waits. Without it the page hears at once that there is none. Chrome for Linux, from
+    # the App center, has the one that its maker supports.
+    echo '"widevinecdm"=""'
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Control Panel\Desktop'
     printf '"LogPixels"=dword:%08x\n"FontSmoothing"="%d"\n"FontSmoothingType"=dword:%08x\n"FontSmoothingOrientation"=dword:%08x\n' \
         $((96 * $(percent) / 100)) "$smoothing" "$kind" "$order"
@@ -534,8 +538,23 @@ open() {
         return 1
     fi
     cd "$(dirname "$file")" 2>/dev/null || cd "$HOME" || return 1
+    sticks
     beside follow
     start /wait /unix "$file"
+}
+
+# SHORTCUT [FILE]: an entry of the start menu, alone or with a file of the person's. The program opens that in the way it told Windows of
+# (barq-kinds.py); one that never told gets the name of the file, as Windows does with a file that is dropped on a program.
+run() {
+    local entry class='' kind=''
+    sticks
+    beside follow
+    [[ -n ${2:-} ]] || { start /unix "$1"; return; }
+    entry=$APPLICATIONS/$(entry_of "$1")
+    [[ -e $entry ]] && class=$(value "$entry" StartupWMClass)
+    [[ -z $class ]] || kind=$(python3 "$TOOLS/kinds.py" windows "$WINEPREFIX" "$class" "$2")
+    if [[ -n $kind ]]; then start /ProgIDOpen "$kind" "$(winepath -w "$2" 2>/dev/null)"
+    else start /unix "$1" "$(winepath -w "$2" 2>/dev/null)"; fi
 }
 
 # Every program of the container opens things with xdg-open. The apps see the person's own folders only, so of a file from elsewhere,
@@ -610,6 +629,9 @@ show() {
 # A quoted word of an Exec line, by the rules of desktop entries.
 quoted() { printf '"%s"' "$(printf %s "$1" | sed -e 's/\\/\\\\\\\\/g' -e 's/["`$]/\\\\&/g' -e 's/%/%%/g')"; }
 
+# The name of the entry of the start menu for a SHORTCUT.
+entry_of() { printf 'windows-%s.desktop' "$(printf %s "$1" | cksum | cut -d' ' -f1)"; }
+
 value() { sed -n "s/^$2=//p" "$1" | head -1; }
 
 # Where installers put shortcuts: the person's and the common start menu.
@@ -670,7 +692,8 @@ missed() {
 declare -A ASKED=()
 
 menu() {
-    local entry shortcut class name made found keep=()
+    local entry shortcut class name made found at types keep=() entries=() shortcuts=() classes=() names=()
+    declare -A main=()
     mkdir -p "$APPLICATIONS"
     from_desktop
     missed
@@ -686,13 +709,23 @@ menu() {
         # A program that somebody deleted without its uninstaller leaves its shortcut, but has no picture any more.
         [[ -n $(value "$entry" Icon) || ${shortcut,,} == *.url ||
             -n $(find "$(value "$entry" Path)" -maxdepth 1 -iname "$class" -print -quit 2>/dev/null) ]] || continue
-        made=windows-$(printf %s "$shortcut" | cksum | cut -d' ' -f1).desktop
+        entries+=("$entry") shortcuts+=("$shortcut") classes+=("$class") names+=("$name")
+        # Of the several entries of one program, such as another look or a reset of its settings, the shortest name is the program itself.
+        at=${main[${class,,}.]:-}
+        [[ -n $at && ${#name} -ge ${#names[at]} ]] || main[${class,,}.]=$((${#names[@]} - 1))
+    done < <(find "$APPLICATIONS/wine" -name '*.desktop' -print0 2>/dev/null)
+    # What each of them opens, for "Open with" of the system.
+    mapfile -t types < <([[ ${#classes[@]} == 0 ]] || printf '%s\n' "${classes[@]}" | python3 "$TOOLS/kinds.py" windows "$WINEPREFIX" 2>/dev/null)
+    for at in "${!entries[@]}"; do
+        entry=${entries[at]} shortcut=${shortcuts[at]} class=${classes[at]} made=$(entry_of "${shortcuts[at]}")
         keep+=("$made")
-        printf '%s\n' '[Desktop Entry]' 'Type=Application' "Name=$name" "Exec=barq-windows run $(quoted "$shortcut")" \
-            "Icon=$(value "$entry" Icon)" ${class:+"StartupWMClass=$class"} 'Categories=Windows;' >"$APPLICATIONS/.$made"
+        [[ ${main[${class,,}.]} == "$at" ]] || types[at]=''
+        printf '%s\n' '[Desktop Entry]' 'Type=Application' "Name=${names[at]}" \
+            "Exec=barq-windows run $(quoted "$shortcut")${types[at]:+ %f}" "Icon=$(value "$entry" Icon)" ${class:+"StartupWMClass=$class"} \
+            ${types[at]:+"MimeType=${types[at]}"} 'Categories=Windows;' >"$APPLICATIONS/.$made"
         if cmp -s "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; then rm -f "$APPLICATIONS/.$made"
         else mv -f "$APPLICATIONS/.$made" "$APPLICATIONS/$made"; fi
-    done < <(find "$APPLICATIONS/wine" -name '*.desktop' -print0 2>/dev/null)
+    done
     for entry in "$APPLICATIONS"/windows-*.desktop; do
         [[ -e $entry && " ${keep[*]:-} " != *" ${entry##*/} "* ]] && rm -f "$entry"
     done
@@ -723,6 +756,7 @@ follow() {
         if [[ $now == "$before" ]]; then looks=$((looks + 1)); else looks=0; fi
         before=$now
         bring_back
+        sticks
         # Installers begin soon after a program was opened. Later a look now and then is enough, and a game has the processor for itself.
         sleep $((looks < 60 ? 3 : 15))
     done
@@ -865,9 +899,32 @@ tool() {
     esac
 }
 
+# USB drives and memory cards: the system puts them into /media, by the name that is theirs for good, and Windows programs look for them
+# under a letter of their own. Each gets the next free one from E on, and has it again the next time.
+sticks() {
+    local stick link letter place is_known
+    declare -A taken=()
+    for link in "$WINEPREFIX"/dosdevices/?:; do [[ -L $link ]] && taken[$(basename "${link%:}")]=$(readlink "$link"); done
+    for stick in /media/*/; do
+        stick=${stick%/} place='' is_known=''
+        [[ -d $stick && ! -L $stick && -n $(ls -A "$stick" 2>/dev/null) ]] || continue
+        for letter in "${!taken[@]}"; do [[ ${taken[$letter]} != "$stick" ]] || is_known=1; done
+        [[ -z $is_known ]] || continue
+        for letter in {e..y}; do [[ -n ${taken[$letter]:-} ]] || { place=$letter; break; }; done
+        # None is free: that of one that is not there now.
+        for letter in {e..y}; do [[ -n $place || ${taken[$letter]:-} != /media/* || -d ${taken[$letter]} ]] || place=$letter; done
+        [[ -n $place ]] && drive "$place" "$stick" && taken[$place]=$stick
+    done
+    return 0
+}
+
 drives() {
-    local link
-    for link in "$WINEPREFIX"/dosdevices/?:; do printf '%s\t%s\n' "$(basename "${link%:}" | tr '[:lower:]' '[:upper:]')" "$(readlink "$link")"; done
+    local link place
+    sticks
+    for link in "$WINEPREFIX"/dosdevices/?:; do
+        place=$(readlink "$link")
+        [[ $place == /media/* && ! -d $place ]] || printf '%s\t%s\n' "$(basename "${link%:}" | tr '[:lower:]' '[:upper:]')" "$place"
+    done
 }
 
 drive() {
@@ -1029,8 +1086,7 @@ case $command in
 esac
 environment
 case $command in
-    open | show | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
-    run) beside follow; start /unix "$1" ;;
+    open | run | show | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
     settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
     set) set_one "$1" "$2" ;;
     version) version_for "$1" "$2" ;;

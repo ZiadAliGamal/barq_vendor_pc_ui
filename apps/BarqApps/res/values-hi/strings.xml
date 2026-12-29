@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">रिकॉर्डिंग और संपादन की आवाज़</string>
     <string name="about_blender">3 डी मॉडल और एनीमेशन</string>
+    <string name="about_chrome">ऐसा ब्राउज़र जो Netflix जैसी सुरक्षित फ़िल्में भी चलाता है</string>
     <string name="about_filezilla">सर्वर पर मौजूद फ़ाइलें: एफ़टीपी और एफ़टीपी</string>
     <string name="about_geany">कोड के लिए एक संपादक</string>
     <string name="about_gimp">फ़ोटो एडिटिंग</string>

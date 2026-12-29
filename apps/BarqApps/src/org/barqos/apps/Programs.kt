@@ -14,6 +14,8 @@ data class Program(val name: String, val packages: String, @StringRes val about:
 
     companion object {
         val POPULAR = listOf(
+            // Not of Ubuntu's own store: Google's, for the protected films that no program for Windows or Mac can show here (packages.sh).
+            Program("Google Chrome", "google-chrome-stable", R.string.about_chrome),
             Program("LibreOffice", "libreoffice libreoffice-gtk3 libreoffice-l10n-ar", R.string.about_libreoffice),
             Program("GIMP", "gimp", R.string.about_gimp),
             Program("VLC", "vlc", R.string.about_vlc),

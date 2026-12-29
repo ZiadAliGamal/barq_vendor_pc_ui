@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Səs yazmaq və redaktə etmək</string>
     <string name="about_blender">3D modellər və animasiyalar</string>
+    <string name="about_chrome">Netflix filmləri kimi qorunan filmləri də oxudan brauzer</string>
     <string name="about_filezilla">Serverlərdə fayllar: FTP və SFTP</string>
     <string name="about_geany">Kod üçün redaktor</string>
     <string name="about_gimp">Fotoşəkilləri redaktə edin</string>

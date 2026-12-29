@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Tovushni tahrirlash va tahrirlash</string>
     <string name="about_blender">3D modellar va animatsiya</string>
+    <string name="about_chrome">Netflix kabi himoyalangan filmlarni ham ijro etadigan brauzer</string>
     <string name="about_filezilla">Serverlardagi fayllar: FTP va SFTP</string>
     <string name="about_geany">Kod uchun muharrir</string>
     <string name="about_gimp">Rasmlarni tahrirlash</string>

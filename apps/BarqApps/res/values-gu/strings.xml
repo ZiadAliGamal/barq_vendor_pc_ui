@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">રેકોર્ડિંગ અને એડિટિંગ સાઉન્ડ</string>
     <string name="about_blender">3D મોડલ્સ અને એનિમેશન</string>
+    <string name="about_chrome">Netflix જેવી સુરક્ષિત ફિલ્મો પણ ચલાવતું બ્રાઉઝર</string>
     <string name="about_filezilla">સર્વર્સ પરની ફાઇલો: FTP અને SFTP</string>
     <string name="about_geany">કોડ માટે સંપાદક</string>
     <string name="about_gimp">ફોટાઓમાં ફેરફાર કરી રહ્યા છીએ</string>

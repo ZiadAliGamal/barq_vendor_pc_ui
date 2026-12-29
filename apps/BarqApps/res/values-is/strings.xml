@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Hljóðritun og útgáfa</string>
     <string name="about_blender">3D módel og fjör</string>
+    <string name="about_chrome">Vafri sem spilar líka varðar kvikmyndir, t.d. frá Netflix</string>
     <string name="about_filezilla">Skrár á netþjónum: FTP og SFTP</string>
     <string name="about_geany">Ritstjóri fyrir kóða</string>
     <string name="about_gimp">Breyta myndum</string>

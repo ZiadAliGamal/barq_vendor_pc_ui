@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Жаздырылып жана түзөтүү</string>
     <string name="about_blender">3D modelи жана анимациясы</string>
+    <string name="about_chrome">Netflix сыяктуу корголгон тасмаларды да ойноткон браузер</string>
     <string name="about_filezilla">Серверлерден файлдар: FTP жана SFTP</string>
     <string name="about_geany">Кодтун редактору</string>
     <string name="about_gimp">Сүрөттөрдү түзөтүү</string>

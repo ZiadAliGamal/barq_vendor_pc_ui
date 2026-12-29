@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Ήχος καταγραφής και επεξεργασίας</string>
     <string name="about_blender">3D μοντέλα και κινουμένων σχεδίων</string>
+    <string name="about_chrome">Πρόγραμμα περιήγησης που παίζει και προστατευμένες ταινίες, όπως του Netflix</string>
     <string name="about_filezilla">Αρχεία στους διακομιστές: FTP και SFTP</string>
     <string name="about_geany">Επεξεργαστής για κωδικό</string>
     <string name="about_gimp">Επεξεργασία φωτογραφιών</string>

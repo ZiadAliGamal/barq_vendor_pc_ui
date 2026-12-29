@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">เสียงบันทึกและการแก้ไข</string>
     <string name="about_blender">โมเดลและภาพเคลื่อนไหว 3 มิติ</string>
+    <string name="about_chrome">เบราว์เซอร์ที่เล่นภาพยนตร์ที่มีการป้องกันได้ด้วย เช่น ของ Netflix</string>
     <string name="about_filezilla">ไฟล์บนเซิร์ฟเวอร์: FTP และ SFTP</string>
     <string name="about_geany">เครื่องมือแก้ไขสําหรับรหัส</string>
     <string name="about_gimp">กําลังแก้ไขรูปภาพ</string>

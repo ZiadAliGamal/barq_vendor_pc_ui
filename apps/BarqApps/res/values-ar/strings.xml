@@ -57,6 +57,7 @@
     <string name="about_blender">النماذج ثلاثية الأبعاد والتحريك</string>
     <string name="about_obs">تسجيل الشاشة والبث المباشر</string>
     <string name="about_qbittorrent">ملفات التورنت</string>
+    <string name="about_chrome">متصفح يشغّل أيضًا الأفلام المحمية، مثل أفلام Netflix</string>
     <string name="about_filezilla">الملفات على الخوادم: FTP وSFTP</string>
     <string name="about_geany">محرّر للأكواد</string>
     <string name="looking">جارٍ فحص الملف…</string>

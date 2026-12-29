@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Запіс і рэдагаванне гуку</string>
     <string name="about_blender">3D-мадэлі і анімацыя</string>
+    <string name="about_chrome">Браўзер, які прайгравае і абароненыя фільмы, напрыклад з Netflix</string>
     <string name="about_filezilla">Файлы на серверах: FTP і SFTP</string>
     <string name="about_geany">Рэдактар кода</string>
     <string name="about_gimp">Рэдагаванне фатаграфій</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ಧ್ವನಿ ರೆಕಾರ್ಡಿಂಗ್ ಮತ್ತು ಎಡಿಟಿಂಗ್</string>
     <string name="about_blender">3D ಮಾದರಿಗಳು ಮತ್ತು ಅನಿಮೇಷನ್</string>
+    <string name="about_chrome">Netflix ನಂತಹ ಸಂರಕ್ಷಿತ ಚಲನಚಿತ್ರಗಳನ್ನೂ ಪ್ಲೇ ಮಾಡುವ ಬ್ರೌಸರ್</string>
     <string name="about_filezilla">ಸರ್ವರ್ ಗಳ ಫೈಲ್ ಗಳು: FTP ಮತ್ತು FTP</string>
     <string name="about_geany">ಕೋಡ್ ಗಾಗಿ ಸಂಪಾದಕ</string>
     <string name="about_gimp">ಫೋಟೋಗಳನ್ನು ಸಂಪಾದಿಸಲಾಗುತ್ತಿದೆ</string>

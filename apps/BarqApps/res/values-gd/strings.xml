@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Fuaim càradh is deasachadh</string>
     <string name="about_blender">Mùnaichean is beòthachadh 3D</string>
+    <string name="about_chrome">Brabhsair a chluicheas filmichean fo dhìon cuideachd, mar an fheadhainn aig Netflix</string>
     <string name="about_filezilla">Faidhlichean air frithealaichean: FTP is SFTP</string>
     <string name="about_geany">Deasaiche airson còd</string>
     <string name="about_gimp">A’ deasachadh dealbhan</string>

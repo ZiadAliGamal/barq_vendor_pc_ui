@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Skaņas ierakstīšana un rediģēšana</string>
     <string name="about_blender">3D modeļi un vizualizācija</string>
+    <string name="about_chrome">Pārlūks, kas atskaņo arī aizsargātas filmas, piemēram, no Netflix</string>
     <string name="about_filezilla">Failus serveros: FTP un SFTP</string>
     <string name="about_geany">Redaktors kodam</string>
     <string name="about_gimp">Fotoattēlu rediģēšana</string>

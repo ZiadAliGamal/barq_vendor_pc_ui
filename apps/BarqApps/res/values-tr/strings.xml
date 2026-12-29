@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Kayıt ve düzenleme sesi</string>
     <string name="about_blender">3D modeller ve animasyon</string>
+    <string name="about_chrome">Netflix’inkiler gibi korumalı filmleri de oynatan bir tarayıcı</string>
     <string name="about_filezilla">Sunuculardaki dosyalar: FTP ve SFTP</string>
     <string name="about_geany">Kod editörü</string>
     <string name="about_gimp">Fotoğrafları düzenle</string>

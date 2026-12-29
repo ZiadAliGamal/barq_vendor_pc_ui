@@ -10,7 +10,7 @@ SUM=c07a6857933c1fc60dff5448d79f39c92481c1e9db5aa628db9d0358446e0701
 HERE=$(cd "$(dirname "$0")" && pwd) OUT=$(realpath -m "$1") WORK=${2:-$(mktemp -d)}
 LIBRARIES=(ntdll gdi32 comctl32 comctl32_v6 uxtheme mscms advapi32 combase rpcrt4 shcore winhttp
     user32 kernel32 kernelbase setupapi wintypes windows.storage bcp47langs propsys userenv powrprof uiautomationcore wshom.ocx gdiplus)
-PROGRAMS=(notepad)
+PROGRAMS=(notepad explorer)
 
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -q

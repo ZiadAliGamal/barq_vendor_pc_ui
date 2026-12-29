@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">So d\'enregistrament i edició</string>
     <string name="about_blender">Models 3D i animació</string>
+    <string name="about_chrome">Un navegador que també reprodueix pel·lícules protegides, com les de Netflix</string>
     <string name="about_filezilla">Fitxers en servidors: FTP i SFTP</string>
     <string name="about_geany">Un editor per al codi</string>
     <string name="about_gimp">S\'estan enviant fotos</string>

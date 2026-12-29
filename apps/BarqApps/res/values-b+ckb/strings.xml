@@ -39,4 +39,5 @@
     <string name="arm_about">بۆ یاری و ئەپەکان کە تەنها بۆ پرۆسێسەری ARM دروستکراون</string>
     <string name="arm_size">زیاتریان کار پێ دەکات، بەتایبەتی یارییەکان. کۆمپیوتەرەکەت لە ئینتەرنێتەوە دایدەبەزێنێت: نزیکەی 55 مێگابایت. لە کۆتاییدا جارێک هەڵدەستێتەوە.</string>
     <string name="arm_restart_off">ARM Translator لەگەڵ هەڵستانەوەی داهاتوودا لادەبرێت.</string>
+    <string name="about_chrome">وێبگەڕێک کە فیلمی پارێزراویش لێدەدات، وەک ئەوانەی Netflix</string>
 </resources>

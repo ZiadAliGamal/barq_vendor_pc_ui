@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Gravação e edição de som</string>
     <string name="about_blender">Modelos 3D e animação</string>
+    <string name="about_chrome">Um navegador que também reproduz filmes protegidos, como os da Netflix</string>
     <string name="about_filezilla">Arquivos em servidores: FTP e SFTP</string>
     <string name="about_geany">Um editor de código</string>
     <string name="about_gimp">Edição de fotos</string>
