@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Opname en redigering van klank</string>
     <string name="about_blender">3D-modelle en animasie</string>
+    <string name="add_to_start">Voeg by beginkieslys</string>
     <string name="about_chrome">’n Blaaier wat ook beskermde flieks speel, soos dié van Netflix</string>
     <string name="about_filezilla">Lêers op bedieners: FTP en SFTP</string>
     <string name="about_geany">’n Redakteur vir kode</string>

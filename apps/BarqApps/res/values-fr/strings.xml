@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Enregistrement et modification du son</string>
     <string name="about_blender">Modèles 3D et animation</string>
+    <string name="add_to_start">Ajouter au menu Démarrer</string>
     <string name="about_chrome">Un navigateur qui lit aussi les films protégés, comme ceux de Netflix</string>
     <string name="about_filezilla">Fichiers sur les serveurs : FTP et SFTP</string>
     <string name="about_geany">Un éditeur pour le code</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Geluid opnemen en bewerken</string>
     <string name="about_blender">3D-modellen en animatie</string>
+    <string name="add_to_start">Toevoegen aan startmenu</string>
     <string name="about_chrome">Een browser die ook beveiligde films afspeelt, zoals die van Netflix</string>
     <string name="about_filezilla">Bestanden op servers: FTP en SFTP</string>
     <string name="about_geany">Een editor voor code</string>

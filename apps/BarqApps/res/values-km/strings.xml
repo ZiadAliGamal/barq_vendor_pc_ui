@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ថត និងកែសំឡេង</string>
     <string name="about_blender">គំរូ 3D និង ចលនា</string>
+    <string name="add_to_start">បន្ថែមទៅម៉ឺនុយចាប់ផ្ដើម</string>
     <string name="about_chrome">កម្មវិធីរុករកដែលចាក់ភាពយន្តមានការការពារផងដែរ ដូចជារបស់ Netflix</string>
     <string name="about_filezilla">ឯកសារ នៅលើ ម៉ាស៊ីន បម្រើ៖ FTP និង SFTP</string>
     <string name="about_geany">កម្មវិធី និពន្ធ សម្រាប់ កូដ</string>

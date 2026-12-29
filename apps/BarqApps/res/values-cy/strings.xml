@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Cofnodi a golygu sain</string>
     <string name="about_blender">Modelau 3D ac animeiddio</string>
+    <string name="add_to_start">Ychwanegu at y ddewislen gychwyn</string>
     <string name="about_chrome">Porwr sydd hefyd yn chwarae ffilmiau wedi’u diogelu, fel rhai Netflix</string>
     <string name="about_filezilla">Ffeiliau ar weinyddion: FTP a SFTP</string>
     <string name="about_geany">Golygydd ar gyfer cod</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Hang rögzítése és szerkesztése</string>
     <string name="about_blender">3D-s modellek és animáció</string>
+    <string name="add_to_start">Hozzáadás a Start menühöz</string>
     <string name="about_chrome">Böngésző, amely a védett filmeket is lejátssza, például a Netflixét</string>
     <string name="about_filezilla">Fájlok a szervereken: FTP és SFTP</string>
     <string name="about_geany">Kódszerkesztő</string>

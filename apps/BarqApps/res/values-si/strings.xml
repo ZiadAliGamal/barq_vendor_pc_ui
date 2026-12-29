@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">පටිගත කිරීම සහ සංස්කරණය කිරීමේ ශබ්දය</string>
     <string name="about_blender">3D ආකෘති සහ සජීවීකරණය</string>
+    <string name="add_to_start">ආරම්භක මෙනුවට එක් කරන්න</string>
     <string name="about_chrome">Netflix වැනි ආරක්ෂිත චිත්‍රපට ද වාදනය කරන බ්‍රව්සරයක්</string>
     <string name="about_filezilla">සේවාදායක මත ගොනු: FTP සහ SFTP</string>
     <string name="about_geany">කේතය සඳහා සංස්කාරකයක්</string>

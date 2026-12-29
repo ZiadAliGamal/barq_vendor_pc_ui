@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">రికార్డింగ్, ఎడిటింగ్ సౌండ్</string>
     <string name="about_blender">3D మోడల్స్, యానిమేషన్</string>
+    <string name="add_to_start">స్టార్ట్ మెనూకు జోడించండి</string>
     <string name="about_chrome">Netflix వంటి రక్షిత సినిమాలను కూడా ప్లే చేసే బ్రౌజర్</string>
     <string name="about_filezilla">సర్వర్లపై ఫైళ్లు: FTP మరియుSFTP</string>
     <string name="about_geany">కోడ్ కోసం ఎడిటర్</string>

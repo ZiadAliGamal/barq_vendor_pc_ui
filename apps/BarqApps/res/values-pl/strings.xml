@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Nagrywanie i edytowanie</string>
     <string name="about_blender">Modele i animacja 3D</string>
+    <string name="add_to_start">Dodaj do menu Start</string>
     <string name="about_chrome">Przeglądarka, która odtwarza też chronione filmy, na przykład z Netflixa</string>
     <string name="about_filezilla">Pliki na serwerach: FTP i SFTP</string>
     <string name="about_geany">Edytor kodu</string>

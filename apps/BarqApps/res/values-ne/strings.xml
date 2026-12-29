@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">रेकर्डि and र सम्पादन ध्वनि</string>
     <string name="about_blender">3D मोडेल र एनिमेशन</string>
+    <string name="add_to_start">स्टार्ट मेनुमा थप्नुहोस्</string>
     <string name="about_chrome">Netflix का जस्ता सुरक्षित चलचित्र पनि चलाउने ब्राउजर</string>
     <string name="about_filezilla">सर्भरहरूमा फाइलहरू: FTP र SFTP</string>
     <string name="about_geany">कोडका लागि सम्पादक</string>

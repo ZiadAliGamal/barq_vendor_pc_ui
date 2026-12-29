@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Merekam dan mengedit suara</string>
     <string name="about_blender">Model dan animasi 3D</string>
+    <string name="add_to_start">Tambahkan ke menu Mulai</string>
     <string name="about_chrome">Browser yang juga memutar film yang dilindungi, seperti dari Netflix</string>
     <string name="about_filezilla">File di server: FTP dan SFTP</string>
     <string name="about_geany">Editor untuk kode</string>

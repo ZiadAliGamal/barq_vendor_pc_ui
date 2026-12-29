@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ଡିଭାଇସ କରୁଅଛି ଏବଂ ସାଉଣ୍ଡ ଡିଲିଟ କରୁଅଛି</string>
     <string name="about_blender">3D ମୋଡ୍ସ ଏବଂ ଜୀବନାୟନ</string>
+    <string name="add_to_start">ଷ୍ଟାର୍ଟ ମେନୁରେ ଯୋଗ କରନ୍ତୁ</string>
     <string name="about_chrome">Netflix ପରି ସୁରକ୍ଷିତ ଚଳଚ୍ଚିତ୍ର ମଧ୍ୟ ଚଲାଉଥିବା ବ୍ରାଉଜର</string>
     <string name="about_filezilla">ସର୍ଭରଗୁଡ଼ିକରେ ଫାଇଲଗୁଡ଼ିକ: FTP ଏବଂ SFTP</string>
     <string name="about_geany">କୋଡ ପାଇଁ ଏକ ସମ୍ପାଦକ</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">റെക്കോർഡിംഗ്, എഡിറ്റിംഗ് ശബ്ദം</string>
     <string name="about_blender">3D മോഡലുകളും ആനിമേഷൻ</string>
+    <string name="add_to_start">സ്റ്റാർട്ട് മെനുവിൽ ചേർക്കുക</string>
     <string name="about_chrome">Netflix-ലേതു പോലുള്ള സംരക്ഷിത സിനിമകളും പ്ലേ ചെയ്യുന്ന ബ്രൗസർ</string>
     <string name="about_filezilla">സെർവറുകളിലെ ഫയലുകൾ: FTP, SFTP</string>
     <string name="about_geany">കോഡിനുള്ള എഡിറ്റർ</string>

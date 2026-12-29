@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Optagelse og redigering af lyd</string>
     <string name="about_blender">3D-modeller og animation</string>
+    <string name="add_to_start">Føj til startmenuen</string>
     <string name="about_chrome">En browser, der også afspiller beskyttede film, f.eks. fra Netflix</string>
     <string name="about_filezilla">Filer på servere: FTP og SFTP</string>
     <string name="about_geany">En redaktør for kode</string>

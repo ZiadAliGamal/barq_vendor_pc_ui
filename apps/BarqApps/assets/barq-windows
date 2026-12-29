@@ -3,6 +3,7 @@
 # and slim and locale as root.
 #   open FILE            an installer or a program: .exe .msi .bat .cmd .lnk .reg
 #   run SHORTCUT [FILE]  an entry of the start menu that `menu` made; with FILE it opens that
+#   add FILE             puts a program into the start menu that has no installer, wherever it lies; its own picture comes along
 #   show LINK|FILE       opens it with the apps of Barq OS; Windows programs do that with every link, and with files that none of them knows
 #   menu                 makes those entries out of what the installers left, and takes back those of removed programs
 #   follow               does that whenever they change, until the last Windows program ends; open and run start it
@@ -205,6 +206,8 @@ registry() {
     # A program for .NET 5 to 9 runs with the one that is here (net10).
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Environment'; echo '"DOTNET_ROLL_FORWARD"="Major"'
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\X11 Driver'; echo "\"GrabFullscreen\"=\"$grab\""
+    # A game that asks for a resolution of its own gets it, drawn to the size of the screen. The screen itself never changes.
+    echo '"EmulateModeset"="Y"'
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\Drivers'
     if [[ ${SETTINGS[sound]} == on ]]; then echo '"Audio"=-'; else echo '"Audio"=""'; fi
     printf '\n[%s]\n' 'HKEY_CURRENT_USER\Software\Wine\DllOverrides'
@@ -543,6 +546,24 @@ open() {
     start /wait /unix "$file"
 }
 
+# A shortcut like one of an installer. From there on it is a program like all others (menu).
+add() {
+    local script=$WINDOWS/temp/barq-add-$BASHPID.vbs name=${1##*/} result
+    [[ -f $1 ]] || return 1
+    mkdir -p "$OWN"
+    printf '%s\r\n' 'Set shell = CreateObject("WScript.Shell")' \
+        'Set link = shell.CreateShortcut(shell.ExpandEnvironmentStrings("%BARQ_LINK%"))' \
+        'link.TargetPath = shell.ExpandEnvironmentStrings("%BARQ_FILE%")' \
+        'link.WorkingDirectory = shell.ExpandEnvironmentStrings("%BARQ_FOLDER%")' 'link.Save' >"$script"
+    BARQ_LINK=$(winepath -w "$OWN/${name%.*}.lnk" 2>/dev/null) BARQ_FILE=$(winepath -w "$1" 2>/dev/null) \
+        BARQ_FOLDER=$(winepath -w "$(dirname "$1")" 2>/dev/null) wine wscript //nologo "C:\\windows\\temp\\${script##*/}"
+    rm -f "$script"
+    [[ -s $OWN/${name%.*}.lnk ]]
+    result=$?
+    menu
+    return "$result"
+}
+
 # SHORTCUT [FILE]: an entry of the start menu, alone or with a file of the person's. The program opens that in the way it told Windows of
 # (barq-kinds.py); one that never told gets the name of the file, as Windows does with a file that is dropped on a program.
 run() {
@@ -638,6 +659,8 @@ value() { sed -n "s/^$2=//p" "$1" | head -1; }
 START_MENUS=("$C/users/$USER/AppData/Roaming/Microsoft/Windows/Start Menu" "$C/ProgramData/Microsoft/Windows/Start Menu")
 # Some programs put one on the desktop alone. A copy of it here is as good as one of the start menu, for as long as the first one is there.
 FROM_DESKTOP=${START_MENUS[0]}/Programs/Barq
+# And those that the person put there.
+OWN="${START_MENUS[0]}/Programs/Barq own"
 
 # The shortcut that an entry stands for: the same path in one of the start menus.
 shortcut_of() {
@@ -1079,14 +1102,14 @@ command=$1; shift
 load
 # shellcheck disable=SC2086 # several words
 case $command in
-    run | open | begin | tool) refresh || exit 1; turn -s; system ${BARQ_LOOK:-} ;;
+    run | open | add | begin | tool) refresh || exit 1; turn -s; system ${BARQ_LOOK:-} ;;
     remove) turn -s ;;
     prepare | part | rest) turn -x ;;
     set | system | version | drive) turn ;;
 esac
 environment
 case $command in
-    open | run | show | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
+    open | run | add | show | list | menu | follow | remove | starters | starter | begin | programs | tool | drives | drive | parts | part | prepare | rest | slim | message | letters | speed | system) "$command" "$@" ;;
     settings) for key in "${!SETTINGS[@]}"; do printf '%s=%s\n' "$key" "${SETTINGS[$key]}"; done | sort ;;
     set) set_one "$1" "$2" ;;
     version) version_for "$1" "$2" ;;

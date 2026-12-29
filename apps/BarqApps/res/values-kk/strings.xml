@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Дыбысты жазу және редакциялау</string>
     <string name="about_blender">3D модельдері мен анимациясы</string>
+    <string name="add_to_start">Бастау мәзіріне қосу</string>
     <string name="about_chrome">Netflix сияқты қорғалған фильмдерді де ойнататын браузер</string>
     <string name="about_filezilla">Сервердегі файлдар: FTP және SFTP</string>
     <string name="about_geany">Код үшін редактор</string>

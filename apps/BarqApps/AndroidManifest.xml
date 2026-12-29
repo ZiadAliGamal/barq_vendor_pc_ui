@@ -234,6 +234,20 @@
             </intent-filter>
         </activity>
 
+        <!-- In "Open with" for a program without an installer, such as a game on a USB drive: it gets its place beside the others. -->
+        <activity-alias
+            android:name=".AddActivity"
+            android:exported="true"
+            android:label="@string/add_to_start"
+            android:targetActivity=".OpenActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/x-msdos-program" />
+            </intent-filter>
+        </activity-alias>
+
         <!-- The page for Google's apps in the first setup, which is made for the installer's add-ons, opens this one. -->
         <activity
             android:name=".GoogleActivity"

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ხმოვანი და რედაქტირება</string>
     <string name="about_blender">3D მოდელები და ანიმაცია</string>
+    <string name="add_to_start">დამატება საწყის მენიუში</string>
     <string name="about_chrome">ბრაუზერი, რომელიც დაცულ ფილმებსაც უკრავს, მაგალითად Netflix-ისას</string>
     <string name="about_filezilla">ფაილები სერვერებზე: FTP და SFTP</string>
     <string name="about_geany">კოდის რედაქტორი</string>

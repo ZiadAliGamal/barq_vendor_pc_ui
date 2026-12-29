@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Ukurekhoda nokuhlela umsindo</string>
     <string name="about_blender">Izifanekiso ze-3D nezifanekiso</string>
+    <string name="add_to_start">Engeza kumenyu yokuqala</string>
     <string name="about_chrome">Isiphequluli esidlala namafilimu avikelwe, njengalawo we-Netflix</string>
     <string name="about_filezilla">Amafayela kumaseva: FTP ne-SF</string>
     <string name="about_geany">Umhleli wekhodi</string>

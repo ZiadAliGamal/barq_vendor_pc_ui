@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ບັນທຶກສຽງ ແລະ ແກ້ໄຂ</string>
     <string name="about_blender">ຮູບແບບ ແລະ ຮູບແບບອັກສອນ 3D</string>
+    <string name="add_to_start">ເພີ່ມໃສ່ເມນູເລີ່ມຕົ້ນ</string>
     <string name="about_chrome">ໂປຣແກຣມທ່ອງເວັບທີ່ຫຼິ້ນໜັງທີ່ມີການປ້ອງກັນໄດ້ນຳ ເຊັ່ນ ຂອງ Netflix</string>
     <string name="about_filezilla">ໄຟລ໌ຢູ່ເຊີບເວີ: FTP ແລະ SFTP</string>
     <string name="about_geany">ຕົວແກ້ໄຂສໍາລັບລະຫັດ</string>

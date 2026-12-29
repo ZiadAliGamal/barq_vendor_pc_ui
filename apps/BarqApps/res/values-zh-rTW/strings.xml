@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">錄音和編輯音效</string>
     <string name="about_blender">3D 模型和動畫</string>
+    <string name="add_to_start">新增至開始功能表</string>
     <string name="about_chrome">也能播放受保護影片（如 Netflix）的瀏覽器</string>
     <string name="about_filezilla">伺服器上的檔案：FTP和SFTP</string>
     <string name="about_geany">程式碼編輯器</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Дууг бичих болон засах дуу</string>
     <string name="about_blender">3D загвар болон анимация</string>
+    <string name="add_to_start">Эхлэл цэсэнд нэмэх</string>
     <string name="about_chrome">Netflix зэрэг хамгаалагдсан киног ч тоглуулдаг хөтөч</string>
     <string name="about_filezilla">Сервер дээрх файлууд: FTP болон SFTP</string>
     <string name="about_geany">Кодын редактор</string>

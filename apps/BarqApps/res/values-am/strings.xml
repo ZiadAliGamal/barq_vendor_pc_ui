@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">የመቅዳት እና የማርትዕ ድምፅ</string>
     <string name="about_blender">የ3D ሞዴሎች እና ቅንብሮች</string>
+    <string name="add_to_start">ወደ ጀምር ምናሌ አክል</string>
     <string name="about_chrome">እንደ Netflix ያሉ የተጠበቁ ፊልሞችንም የሚያጫውት አሳሽ</string>
     <string name="about_filezilla">በአገልጋዮች ላይ ያሉ ፋይሎች፦ FTP እና SFTP</string>
     <string name="about_geany">ለኮድ አዘጋጅ</string>

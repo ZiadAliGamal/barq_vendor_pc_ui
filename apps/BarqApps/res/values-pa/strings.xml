@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ਧੁਨੀ ਰਿਕਾਰਡ ਅਤੇ ਸੰਪਾਦਨ</string>
     <string name="about_blender">3D ਮਾਡਲ ਅਤੇ ਐਨੀਮੇਸ਼ਨ</string>
+    <string name="add_to_start">ਸਟਾਰਟ ਮੀਨੂ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="about_chrome">ਬ੍ਰਾਊਜ਼ਰ ਜੋ Netflix ਵਰਗੀਆਂ ਸੁਰੱਖਿਅਤ ਫ਼ਿਲਮਾਂ ਵੀ ਚਲਾਉਂਦਾ ਹੈ</string>
     <string name="about_filezilla">ਸਰਵਰਾਂ \'ਤੇ ਫ਼ਾਈਲਾਂ: FTP ਅਤੇ SFTP</string>
     <string name="about_geany">ਕੋਡ ਲਈ ਸੰਪਾਦਕ</string>

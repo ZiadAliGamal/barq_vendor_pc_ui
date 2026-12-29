@@ -47,6 +47,7 @@
     <string name="failure_unreadable">The file could not be read.</string>
     <string name="failure_architecture">This package is made for another kind of processor.</string>
     <string name="failure_other">Something went wrong. Try again.</string>
+    <string name="add_to_start">Add to the start menu</string>
     <string name="about_chrome">A browser that also plays protected films, such as those of Netflix</string>
     <string name="about_libreoffice">Documents, spreadsheets and presentations</string>
     <string name="about_gimp">Editing photos</string>

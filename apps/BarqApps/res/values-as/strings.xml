@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">ধ্বনি ৰেকৰ্ড কৰি সম্পাদনা কৰক</string>
     <string name="about_blender">3D মডেল আৰু এনিমেশ্বন</string>
+    <string name="add_to_start">আৰম্ভ মেনুত যোগ কৰক</string>
     <string name="about_chrome">Netflix ৰ দৰে সুৰক্ষিত চিনেমাও চলোৱা এটা ব্ৰাউজাৰ</string>
     <string name="about_filezilla">চাৰ্ভাৰত থকা ফাইল: FTP আৰু SFTP</string>
     <string name="about_geany">ক’ডৰ বাবে এটা সম্পাদক</string>

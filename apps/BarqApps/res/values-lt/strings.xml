@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Garso įrašymas ir redagavimas</string>
     <string name="about_blender">3D modeliai ir animacija</string>
+    <string name="add_to_start">Pridėti prie pradžios meniu</string>
     <string name="about_chrome">Naršyklė, kuri leidžia ir apsaugotus filmus, pvz., „Netflix“</string>
     <string name="about_filezilla">Failai serveriuose: FTP ir SFTP</string>
     <string name="about_geany">Redaktoriaus kodas</string>

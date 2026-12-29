@@ -91,9 +91,11 @@ class OpenActivity : ComponentActivity() {
             if (part == Part.MAC) runCatching { SystemLook.tellMac(container, SystemLook.of(this@OpenActivity)) }
             if (part == Part.MAC) Containers.open(container.name, listOf("barq-mac", "open", path))
         }
-        if (part == Part.WINDOWS) Windows.open(container, "open", path)
+        val isAdded = part == Part.WINDOWS && intent.component?.className?.endsWith(".AddActivity") == true
+        if (part == Part.WINDOWS) Windows.open(container, if (isAdded) "add" else "open", path)
         // Its window takes some seconds.
-        Toast.makeText(this, getString(R.string.opening, name), Toast.LENGTH_LONG).show()
+        val words = if (isAdded) getString(R.string.add_to_start) + ": " + name.substringBeforeLast('.') else getString(R.string.opening, name)
+        Toast.makeText(this, words, Toast.LENGTH_LONG).show()
         finish()
     }
 

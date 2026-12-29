@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">녹음 및 편집 소리</string>
     <string name="about_blender">3D 모델 및 애니메이션</string>
+    <string name="add_to_start">시작 메뉴에 추가</string>
     <string name="about_chrome">Netflix 같은 보호된 영화도 재생하는 브라우저</string>
     <string name="about_filezilla">서버의 파일: FTP 및 SFTP</string>
     <string name="about_geany">코드 편집기</string>

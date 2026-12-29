@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Nahrávání a úprava zvuku</string>
     <string name="about_blender">3D modely a animace</string>
+    <string name="add_to_start">Přidat do nabídky Start</string>
     <string name="about_chrome">Prohlížeč, který přehrává i chráněné filmy, třeba z Netflixu</string>
     <string name="about_filezilla">Soubory na serverech: FTP a SFTP</string>
     <string name="about_geany">Editor kódu</string>

@@ -2,6 +2,7 @@
 <resources>
     <string name="about_audacity">Pag-record at pag-edit ng tunog</string>
     <string name="about_blender">3D na mga modelo at animation</string>
+    <string name="add_to_start">Idagdag sa Start menu</string>
     <string name="about_chrome">Browser na nagpe-play din ng mga protektadong pelikula, gaya ng sa Netflix</string>
     <string name="about_filezilla">Mga file sa mga server: FTP at SFTP</string>
     <string name="about_geany">Isang editor para sa code</string>
