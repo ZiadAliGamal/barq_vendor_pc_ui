@@ -8,11 +8,12 @@ import android.provider.OpenableColumns
 import android.util.Log
 import java.util.UUID
 import org.barqos.apps.core.Names
+import org.barqos.apps.core.Neighbors
 
 /**
  * A file as the container sees it. The person's storage is the container's home, so a file in it has a path there already, and so has
- * one on a USB drive, where an installer finds the files beside it. One out of another app is copied into the storage first, through
- * Android's storage provider: the system's own apps have no storage of their own.
+ * one on a USB drive, where an installer finds the files beside it. One out of another app, or on a drive that the container does not
+ * get, is copied into the storage first, through Android's storage provider: the system's own apps have no storage of their own.
  */
 class Files(private val context: Context) {
     private val userId = Process.myUid() / 100_000
@@ -58,10 +59,43 @@ class Files(private val context: Context) {
     private fun copy(uri: Uri, home: String): String? = runCatching {
         removeOldCopies()
         val folder = folder(".cache", "barq-apps", UUID.randomUUID().toString())
-        val copy = DocumentsContract.createDocument(resolver, folder, "application/octet-stream", Names.safe(nameOf(uri))) ?: return null
-        resolver.openInputStream(uri)!!.use { input -> resolver.openOutputStream(copy)!!.use { input.copyTo(it) } }
+        val copy = copy(uri, folder, Names.safe(nameOf(uri)))
+        copyNeighbors(uri, folder)
         "$home/${DocumentsContract.getDocumentId(copy).substringAfter(':')}"
     }.onFailure { Log.w("BarqApps", "copy: $it") }.getOrNull()
+
+    private fun copy(uri: Uri, folder: Uri, name: String): Uri {
+        val copy = requireNotNull(DocumentsContract.createDocument(resolver, folder, "application/octet-stream", name))
+        resolver.openInputStream(uri)!!.use { input -> resolver.openOutputStream(copy)!!.use { input.copyTo(it) } }
+        return copy
+    }
+
+    /** What an installer on a drive has beside it comes along: it is of no use without. */
+    private fun copyNeighbors(uri: Uri, folder: Uri) {
+        if (uri.authority != STORAGE || !nameOf(uri).lowercase().run { endsWith(".exe") || endsWith(".msi") }) return
+        val id = DocumentsContract.getDocumentId(uri)
+        // DRIVE:folder/setup.exe or DRIVE:setup.exe
+        val parent = if ('/' in id) id.substringBeforeLast('/') else "${id.substringBefore(':')}:"
+        val all = Neighbors.of(parent, INSTALLER_BYTES, INSTALLER_FILES, ::childrenOf) ?: return Unit.also { Log.i("BarqApps", "too much beside $id") }
+        val folders = mutableMapOf("" to folder)
+        for (entry in all) {
+            if (entry.id == id) continue
+            val into = folders.getValue(entry.path.substringBeforeLast('/', ""))
+            val name = entry.path.substringAfterLast('/')
+            if (entry.isFolder) folders[entry.path] = requireNotNull(DocumentsContract.createDocument(resolver, into, DocumentsContract.Document.MIME_TYPE_DIR, name))
+            else copy(DocumentsContract.buildDocumentUri(STORAGE, entry.id), into, name)
+        }
+    }
+
+    private fun childrenOf(id: String): List<Neighbors.Entry> {
+        val columns = arrayOf(DocumentsContract.Document.COLUMN_DOCUMENT_ID, DocumentsContract.Document.COLUMN_DISPLAY_NAME, DocumentsContract.Document.COLUMN_MIME_TYPE,
+            DocumentsContract.Document.COLUMN_SIZE)
+        return resolver.query(DocumentsContract.buildChildDocumentsUri(STORAGE, id), columns, null, null, null)?.use { cursor ->
+            buildList {
+                while (cursor.moveToNext()) add(Neighbors.Entry(cursor.getString(0), cursor.getString(1), cursor.getString(2) == DocumentsContract.Document.MIME_TYPE_DIR, cursor.getLong(3)))
+            }
+        }.orEmpty()
+    }
 
     /** A copy is for opening once: after a week it goes. */
     private fun removeOldCopies() {
@@ -93,5 +127,8 @@ class Files(private val context: Context) {
     private companion object {
         const val STORAGE = "com.android.externalstorage.documents"
         const val KEPT_MS = 7 * 24 * 3600 * 1000L
+        /** More than this beside an installer is not its own: a drive with everything on it. */
+        const val INSTALLER_BYTES = 6L shl 30
+        const val INSTALLER_FILES = 5000
     }
 }

@@ -167,13 +167,16 @@ def menu():
 
 
 def runs_here(head):
-    """Whether a program can run on this processor, by its first bytes. Of what is not a program nobody knows, so it may try."""
+    """Whether a program can run on this processor, by its first bytes. None of what is no program at all."""
     if head[:4] == b'\xcf\xfa\xed\xfe':
         return int.from_bytes(head[4:8], 'little') == INTEL
     if head[:4] in (b'\xca\xfe\xba\xbe', b'\xca\xfe\xba\xbf'):
         size = 20 if head[3] == 0xbe else 32
         return INTEL in [int.from_bytes(head[8 + size * i:12 + size * i]) for i in range(min(int.from_bytes(head[4:8]), 20))]
-    return head[:4] != b'\xce\xfa\xed\xfe'  # of 32 bits
+    if head[:4] in (b'\xce\xfa\xed\xfe', b'\xfe\xed\xfa\xce', b'\xfe\xed\xfa\xcf'):  # of 32 bits, and for PowerPC
+        return False
+    # Some are a script, which names what reads it.
+    return bool(re.match(rb'#![ \t]*/', head)) or None
 
 
 def is_whole(path):
@@ -223,7 +226,7 @@ def install_app(folder):
     back when that does not get into its place: now, or else the next time that somebody looks (MEND)."""
     name = f'{folder.stem}.app'
     lock = installing()  # until this returns
-    done = shell('new=$(mktemp -d /Applications/.new.XXXXXX) && { cp -R "$1" "$new/new" && [ -e "$new/new/Contents/Info.plist" ] && echo "$new" || { rm -rf "$new"; exit 1; }; }',
+    done = shell('new=$(mktemp -d /Applications/.new.XXXXXX) && { cp -R "$1" "$new/new" && [ -e "$new/new/Contents/Info.plist" ] && chmod -R u+x "$new/new/Contents/MacOS" && echo "$new" || { rm -rf "$new"; exit 1; }; }',
                  inside(folder), capture_output=True, text=True)
     place = done.stdout.strip()
     if done.returncode or not place.startswith('/Applications/.new.'):
@@ -256,13 +259,17 @@ def install_package(file):
     return shell('installer -pkg "$1" -target /', inside(file), stdout=subprocess.DEVNULL).returncode == 0
 
 
+# Programs that come along with another one, by their names.
+HELPS = re.compile('uninstall|remove|helper|updater', re.I)
+
+
 def main_of(apps, name):
     """The one to open of several that came together: not what removes or helps another, and rather the one that the file is called after."""
     name = re.sub('[^a-z0-9]', '', name.lower())
     def order(app):
         its = app.lower().removesuffix('.app')
         plain = re.sub('[^a-z0-9]', '', its)
-        return bool(re.search('uninstall|remove|helper|updater', its)), -len(plain) if plain in name else 0
+        return bool(HELPS.search(its)), -len(plain) if plain in name else 0
     return min(apps, key=order)
 
 
@@ -296,18 +303,21 @@ def open_file(file):
                     tell(name, DAMAGED)
                 return 1
             apps, packages = look_through(work)
-            if any(is_for_here(app) is False for app in apps):
-                wrong = NOT_FOR_HERE
+            others = [app.stem for app in apps if is_for_here(app) is False]
+            wrong = NOT_FOR_HERE if others else ''
             new = [n for app in apps if is_for_here(app) and (n := install_app(app))]
-            for package in packages if not new and not wrong else []:
+            # What helps a package, such as a program that removes it again, may be for another processor: that says nothing about the package.
+            for package in packages if not new else []:
                 is_through = install_package(package) or is_through
+            if is_through and all(HELPS.search(its) for its in others):
+                wrong = ''
             if apps and not new and not packages:
                 wrong = wrong or DAMAGED
     after = installed() or {}
     changed = sorted(app for app in after if before.get(app) != after[app])
     menu()
     new = new or changed
-    if not new and is_through:
+    if not new and is_through and not wrong:
         # The same version once more, or something without a program of its own.
         tell(name, 'تم التثبيت.' if IS_ARABIC else 'Installed.')
         return 0
@@ -431,7 +441,7 @@ def run(app):
         return 1
     if not stays:
         head = shell('head -c 4096 "$1"', program, capture_output=True).stdout
-        tell(app.removesuffix('.app'), NOT_FOR_HERE if not runs_here(head) else 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
+        tell(app.removesuffix('.app'), NOT_FOR_HERE if runs_here(head) is False else 'أُغلق البرنامج فور فتحه. لا تعمل كل برامج Mac هنا بعد.' if IS_ARABIC else 'It closed right after it was opened. Not every program for Mac runs here yet.')
         return 1
     return 0
 

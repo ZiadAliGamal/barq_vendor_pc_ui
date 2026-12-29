@@ -38,7 +38,7 @@ WINDOWS=$C/windows
 LOOKS=$WINDOWS/resources/themes/barq
 TOOLS=/usr/local/lib/barq
 KEPT=/var/lib/barq/windows.conf
-QUIETED=/var/lib/barq/windows.not-at-start
+AT_START=/var/lib/barq/windows.not-at-start
 LOADED=/var/cache/barq/windows
 APPLICATIONS=${XDG_DATA_HOME:-$HOME/.local/share}/applications
 
@@ -72,6 +72,23 @@ keep() {
 }
 
 percent() { if [[ ${SETTINGS[scale]} == auto ]]; then echo "${SETTINGS[system-scale]}"; else echo "${SETTINGS[scale]}"; fi; }
+# Whether the Windows folder has what every program needs. A look or a font that is missing is no reason not to open one; these are.
+ESSENTIAL=({system32,syswow64}/{ntdll,kernel32,kernelbase,user32,gdi32,win32u,advapi32,rpcrt4,ole32,shell32,msvcrt,ucrtbase}.dll system32/{services,explorer}.exe)
+is_usable() {
+    local file
+    for file in "${ESSENTIAL[@]}"; do [[ -s $WINDOWS/$file ]] || return 1; done
+    [[ -s $WINEPREFIX/system.reg && -s $WINEPREFIX/user.reg ]]
+}
+# Puts them back into a folder that has lost some: without them not even what makes the folder runs.
+put_back() {
+    local file from
+    [[ -d $WINDOWS/system32 ]] || return 0
+    for file in "${ESSENTIAL[@]}"; do
+        from=$ROOT/lib/wine/x86_64-windows/${file##*/}
+        [[ $file != syswow64/* ]] || from=$ROOT/lib/wine/i386-windows/${file##*/}
+        [[ -s $WINDOWS/$file || ! -s $from || ! -d $WINDOWS/${file%/*} ]] || cp --remove-destination "$from" "$WINDOWS/$file"
+    done
+}
 runs() { pgrep -r R,S,D -xu "$UID" wineserver >/dev/null; }
 
 # A program that the person opens and the setup, which works on the same Windows without a screen, go one after the other. An update of
@@ -420,6 +437,7 @@ prepare() {
     elif is_old || ! runs; then
         # Without a window about it. What starts without a screen stays without one, so it has to end before the first program. With
         # --restart the programs that start with the computer stay out of it (`begin` starts those).
+        put_back
         DISPLAY='' WAYLAND_DISPLAY='' quiet wineboot --update --restart
         wineserver -k
         rm -f "$TURN.person"
@@ -427,7 +445,7 @@ prepare() {
         [[ $ROOT/share/wine/wine.inf -nt $WINEPREFIX/.update-timestamp ]] || touch "$WINEPREFIX/.parts"
     fi
     [[ -z $counter ]] || kill "$counter"
-    [[ -e $WINDOWS/system32/kernel32.dll ]] && { runs || ! is_old; } || return 1
+    is_usable && { runs || ! is_old; } || return 1
     say share look
     # Without this it is done once more the next time.
     link_copies || { rm -f "$WINEPREFIX/.parts"; return 1; }
@@ -462,21 +480,36 @@ speed() {
 # once do it once, and with others open it waits for the next time. What failed of it is no reason not to open: the next program tries
 # again, and until then Windows brings its folder up to date by itself when it starts.
 refresh() {
-    is_old && ! runs || return 0
+    { is_old || ! is_usable; } && ! runs || return 0
     exec 9>"$TURN"
     flock -w 300 -x 9 || return 1
-    if is_old && ! runs; then prepare 9>&- || echo "barq-windows: not all of the Windows folder is up to date" >&2; fi
+    if { is_old || ! is_usable; } && ! runs; then
+        # A folder that lacks some of it is made again as if it were old.
+        is_usable || rm -f "$WINEPREFIX/.parts"
+        prepare 9>&- || echo "barq-windows: not all of the Windows folder is up to date" >&2
+    fi
     exec 9>&-
-    [[ -e $WINDOWS/system32/kernel32.dll ]]
+    is_usable
 }
 
 # ---- programs ----
 
-# A message in a window like those of Windows: TITLE TEXT
-message() {
-    local file=$WINDOWS/temp/barq.vbs
-    printf 'MsgBox "%s", 48, "%s"\r\n' "${2//\"/\"\"}" "${1//\"/\"\"}" | iconv -f UTF-8 -t UTF-16 >"$file"
-    WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d' wine wscript //nologo 'C:\windows\temp\barq.vbs'
+# A window like those of Windows with TITLE and TEXT, and with the buttons and the picture of KIND. The answer is the one of MsgBox: 1 for
+# OK, 6 for yes, 7 for no. The letters come from the environment, since what reads a script knows those of one language only.
+box() {
+    local file=$WINDOWS/temp/barq-box-$BASHPID.vbs result
+    printf '%s\r\n' 'Set shell = CreateObject("WScript.Shell")' \
+        "WScript.Quit MsgBox(shell.ExpandEnvironmentStrings(\"%BARQ_TEXT%\"), $3, shell.ExpandEnvironmentStrings(\"%BARQ_TITLE%\"))" >"$file"
+    BARQ_TITLE=$1 BARQ_TEXT=$2 WINEDLLOVERRIDES='winemenubuilder.exe=d;mscoree=d' wine wscript //nologo "C:\\windows\\temp\\${file##*/}"
+    result=$?
+    rm -f "$file"
+    return "$result"
+}
+message() { box "$1" "$2" 48; }
+# Whether the person says yes. No answer, as without a screen, is neither yes (0) nor no (1).
+ask() {
+    box "$1" "$2" 36
+    case $? in 6) return 0 ;; 7) return 1 ;; *) return 2 ;; esac
 }
 
 # The processor a program is made for: x86, x64, arm, or nothing for other files.
@@ -507,7 +540,8 @@ open() {
 
 # Every program of the container opens things with xdg-open. The apps see the person's own folders only, so of a file from elsewhere,
 # such as a manual beside its program, they get a copy. In front of its name with a point stands what it was: a sum, and the file it is
-# from. What the person writes into it goes into that file too, unless that changed meanwhile: then the copy stays as it is.
+# from. What the person writes into it goes into that file too. When that changed meanwhile, the person says which one it is to be the
+# next time that it opens, and the other goes into the documents.
 copies() { printf %s "$(readlink -f -- "${PC_STORAGE:-$HOME}")/.barq/opened"; }
 bring_back() {
     local mark copy sum from now
@@ -523,6 +557,23 @@ bring_back() {
         [[ -f $from && $(cksum <"$from") == "$sum" ]] && cp -- "$copy" "$from.barq-new" && chmod --reference="$from" "$from.barq-new" &&
             mv -f -- "$from.barq-new" "$from" && printf '%s\n%s\n' "$now" "$from" >"$mark" || touch "$mark"
     done < <(find "$(copies)" -name '.*.from' -print0 2>/dev/null)
+}
+# FILE under another name in the documents: with the time, as both may come from one program.
+put_aside() {
+    local name=${1##*/} ending=''
+    [[ $name != ?*.* ]] || ending=.${name##*.}
+    mkdir -p "$2/Documents" && cp -- "$1" "$2/Documents/${name%"$ending"} ($(date +'%Y-%m-%d %H.%M.%S'))$ending"
+}
+# FILE and the person's changed COPY of it, both changed: STORAGE, MARK.
+choose() {
+    local text='This file was changed in two places: by you, in an app, and by its program. Do you want to keep yours? The other one goes into your documents.'
+    [[ $LANG != ar* ]] || text='عُدِّل هذا الملف في مكانين: عدّلتَه أنت في تطبيق، وعدّله البرنامج أيضًا. هل تريد الاحتفاظ بنسختك؟ تُحفظ النسخة الأخرى في مستنداتك.'
+    ask "${1##*/}" "$text"
+    case $? in
+        0) put_aside "$1" "$3" && cp -- "$2" "$1.barq-new" && chmod --reference="$1" "$1.barq-new" && mv -f -- "$1.barq-new" "$1" ;;
+        1) put_aside "$2" "$3" && cp -- "$1" "$2" ;;
+        *) return 0 ;;
+    esac && printf '%s\n%s\n' "$(cksum <"$1")" "$1" >"$4"
 }
 show() {
     local file=$1 storage=${PC_STORAGE:-$HOME} copies copy mark sum
@@ -547,6 +598,8 @@ show() {
             [[ -e $mark || ! -e $copy || $file -nt $copy ]] || printf '%s\n%s\n' "$sum" "$file" >"$mark"
             if [[ ! -e $copy || ! -e $mark || $(cksum <"$copy") == "$(head -n 1 "$mark")" ]]; then
                 cp -- "$file" "$copy" && printf '%s\n%s\n' "$sum" "$file" >"$mark"
+            elif [[ $sum != "$(head -n 1 "$mark")" && $sum != "$(cksum <"$copy")" ]]; then
+                choose "$file" "$copy" "$storage" "$mark"
             fi
             [[ ! -e $copy ]] || file=$copy
         fi
@@ -568,18 +621,19 @@ FROM_DESKTOP=${START_MENUS[0]}/Programs/Barq
 shortcut_of() {
     local inside=${1#"$APPLICATIONS/wine/"} folder kind
     for folder in "${START_MENUS[@]}"; do
-        for kind in lnk url; do
-            [[ -e $folder/${inside%.desktop}.$kind ]] && printf %s "$folder/${inside%.desktop}.$kind" && return
+        for kind in "$folder/${inside%.desktop}".{[lL][nN][kK],[uU][rR][lL]}; do
+            [[ -e $kind ]] && printf %s "$kind" && return
         done
     done
     return 1
 }
 
-shortcuts() { find "${START_MENUS[@]}" \( -name '*.lnk' -o -name '*.url' \) "$@" 2>/dev/null; }
+# Windows makes no difference between .lnk and .LNK, and some installers write it so.
+shortcuts() { find "${START_MENUS[@]}" \( -iname '*.lnk' -o -iname '*.url' \) "$@" 2>/dev/null; }
 
 # Steam, Epic and others make their games' shortcuts as addresses that they open themselves (steam://rungameid/...). Those of web pages
 # are no programs.
-is_game() { [[ $1 == *.url && -e $1 ]] && grep -aqiE '^URL=[a-z][a-z0-9.+-]+:' "$1" && ! grep -aqiE '^URL=(https?|file|mailto|ftp):' "$1"; }
+is_game() { [[ ${1,,} == *.url && -e $1 ]] && grep -aqiE '^URL=[a-z][a-z0-9.+-]+:' "$1" && ! grep -aqiE '^URL=(https?|file|mailto|ftp):' "$1"; }
 
 # The file that a shortcut starts, where that is not the program: Discord, Slack and others are opened by what keeps them up to date
 # (Update.exe --processStart Discord.exe). Their windows are the program's.
@@ -587,13 +641,13 @@ started_by() { tr -d '\0' <"$1" | grep -aoiE -- '--processStart(AndWait)?[ ="]+[
 
 from_desktop() {
     local file name
-    for file in "$FROM_DESKTOP"/*.{lnk,url}; do
+    for file in "$FROM_DESKTOP"/*.{[lL][nN][kK],[uU][rR][lL]}; do
         name=${file##*/}
         [[ -e $file && ! -e $C/users/$USER/Desktop/$name && ! -e $C/users/Public/Desktop/$name ]] && rm -f "$file"
     done
-    for file in {"$C/users/$USER/Desktop","$C/users/Public/Desktop"}/*.{lnk,url}; do
+    for file in {"$C/users/$USER/Desktop","$C/users/Public/Desktop"}/*.{[lL][nN][kK],[uU][rR][lL]}; do
         name=${file##*/}
-        [[ -e $file && $file != *.url ]] || is_game "$file" || continue
+        [[ -e $file && ${file,,} != *.url ]] || is_game "$file" || continue
         [[ -z $(shortcuts -name "${name//[\\\[*?]/?}" -print -quit) ]] || continue
         mkdir -p "$FROM_DESKTOP" && cp "$file" "$FROM_DESKTOP/"
     done
@@ -608,7 +662,7 @@ missed() {
         [[ -e $APPLICATIONS/wine/${inside%.*}.desktop || ${ASKED[$shortcut]:-0} -ge 3 ]] && continue
         ASKED[$shortcut]=$((${ASKED[$shortcut]:-0} + 1))
         kind=()
-        if [[ $shortcut == *.url ]]; then is_game "$shortcut" && kind=(-u) || continue; fi
+        if [[ ${shortcut,,} == *.url ]]; then is_game "$shortcut" && kind=(-u) || continue; fi
         inside=${shortcut#"$C/"}
         timeout 60 wine winemenubuilder "${kind[@]}" "C:\\${inside//\//\\}" >/dev/null 2>&1 8>&-
     done < <(shortcuts -print0)
@@ -627,10 +681,10 @@ menu() {
         class=$(value "$entry" StartupWMClass) name=$(value "$entry" Name)
         if [[ ${class,,} == update.exe ]]; then found=$(started_by "$shortcut"); class=${found:-$class}; fi
         # Programs only: manuals, web pages and uninstallers are in the way there.
-        if [[ $shortcut == *.url ]]; then is_game "$shortcut" || continue; class=''
+        if [[ ${shortcut,,} == *.url ]]; then is_game "$shortcut" || continue; class=''
         else [[ ${class,,} =~ \.(exe|bat|cmd)$ && ! ${class,,} =~ ^(unins|uninst|setup) && ! ${name,,} =~ (uninstall|remove) ]] || continue; fi
         # A program that somebody deleted without its uninstaller leaves its shortcut, but has no picture any more.
-        [[ -n $(value "$entry" Icon) || $shortcut == *.url ||
+        [[ -n $(value "$entry" Icon) || ${shortcut,,} == *.url ||
             -n $(find "$(value "$entry" Path)" -maxdepth 1 -iname "$class" -print -quit 2>/dev/null) ]] || continue
         made=windows-$(printf %s "$shortcut" | cksum | cut -d' ' -f1).desktop
         keep+=("$made")
@@ -663,7 +717,7 @@ follow() {
     renice -n -10 -p "$(pgrep -xu "$UID" wineserver)" &>/dev/null
     while runs; do
         now=$(find "$APPLICATIONS/wine" "${START_MENUS[@]}" "$C/users/$USER/Desktop/" "$C/users/Public/Desktop/" \
-            \( -name '*.lnk' -o -name '*.url' -o -name '*.desktop' \) -printf '%p %T@\n' 2>/dev/null | sort | cksum)
+            \( -iname '*.lnk' -o -iname '*.url' -o -name '*.desktop' \) -printf '%p %T@\n' 2>/dev/null | sort | cksum)
         # Only when nothing has changed since the last look: an installer that writes them is through by then.
         [[ $now == "$seen" || $now != "$before" ]] || { menu; seen=$now; }
         if [[ $now == "$before" ]]; then looks=$((looks + 1)); else looks=0; fi
@@ -702,14 +756,15 @@ remove() {
 }
 
 # Steam, Discord and others write a line for themselves into the registry, or put a shortcut into a folder, and Windows starts them when a
-# person signs in. Each as NAME<TAB>WHAT TO START; read from the files, which needs nobody to run for it.
+# person signs in. Each as NAME<TAB>WHAT TO START<TAB>yes|no; read from the files, which needs nobody to run for it. With NAME yes|no
+# the person says so. That is kept by what is started, as several programs may have one name, and one of them may go.
 asked() {
-    python3 - "$WINEPREFIX" <<'PYTHON'
-import re, sys
+    python3 - "$WINEPREFIX" "$AT_START" "$@" <<'PYTHON'
+import os, re, sys
 from pathlib import Path
-prefix = Path(sys.argv[1])
+prefix, kept, change = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3:]
 value = re.compile(r'"((?:[^"\\]|\\.)*)"=(?:str\(2\):)?"((?:[^"\\]|\\.)*)"')
-key = re.compile(r'\[Software\\\\(Wow6432Node\\\\)?Microsoft\\\\Windows\\\\CurrentVersion\\\\Run\]')
+key = re.compile(r'\[Software\\\\(Wow6432Node\\\\)?Microsoft\\\\Windows\\\\CurrentVersion\\\\Run\]', re.I)
 def plain(text):
     return re.sub(r'\\(x[0-9a-f]{1,4}|.)', lambda m: chr(int(m[1][1:], 16)) if len(m[1]) > 1 else m[1], text)
 found = []
@@ -725,30 +780,48 @@ for file in ('user.reg', 'system.reg'):
             found.append((plain(match[1]), f'"{bare[1]}"{bare[2] or ""}' if bare and ' ' in bare[1] else what))
 folders = [*prefix.glob('drive_c/users/*/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup'),
            prefix / 'drive_c/ProgramData/Microsoft/Windows/Start Menu/Programs/Startup']
-for shortcut in sorted(file for folder in folders for file in folder.glob('*.lnk')):
+for shortcut in sorted(file for folder in folders if folder.is_dir() for file in folder.iterdir() if file.suffix.lower() == '.lnk'):
     found.append((shortcut.stem, '"Z:' + str(shortcut).replace('/', '\\') + '"'))
 # Several may have one name, as Updater; each gets its own switch. The same line in two places is one program.
 seen = {}
 for name, what in found:
-    if re.search(r'[\t\n\r]', name + what) or what in seen.values():
+    if re.search(r'[\t\n\r]', name + what) or what in [w for w, _ in seen.values()]:
         continue
     number, its = 1, name
     while its in seen:
         number += 1
         its = f'{name} ({number})'
-    seen[its] = what
-    print(its, what, sep='\t')
+    seen[its] = what, name
+# What was said about each until now, the latest last. Versions until December 2026 kept the names of those that may not start.
+before = kept.read_text('utf-8', 'replace') if kept.exists() else ''
+lines = [line.split('\t') for line in before.splitlines()]
+said = {line[2]: (line[0], line[1]) for line in lines if len(line) == 3}
+names = {line[0] for line in lines if len(line) == 1}
+now, gone = {}, {what: its for what, its in said.items() if what not in [w for w, _ in seen.values()]}
+for its, (what, name) in seen.items():
+    if what in said:
+        state = said[what][0]
+    elif names:
+        state = 'no' if its in names else 'yes'
+    else:
+        # After an update its line may be another one: then it is the one of its name that is not there any more.
+        state = next((state for state, old in reversed(gone.values()) if old == name), 'yes')
+    if change and change[0] == its:
+        state = change[1]
+    now[what] = state, name
+    print(its, what, state, sep='\t')
+after = ''.join(f'{state}\t{name}\t{what}\n' for what, (state, name) in [*list(gone.items())[-100:], *now.items()])
+if after != before and now:
+    beside = kept.with_name(f'{kept.name}.{os.getpid()}')
+    beside.write_text(after, 'utf-8')
+    os.replace(beside, kept)
 PYTHON
 }
-may_start() { [[ ! -e $QUIETED ]] || ! grep -qxF -- "$1" "$QUIETED"; }
-starters() { asked | while IFS=$'\t' read -r name _; do printf '%s\t%s\n' "$name" "$(may_start "$name" && echo yes || echo no)"; done; }
-starter() {
-    { [[ -e $QUIETED ]] && grep -vxF -- "$1" "$QUIETED"; [[ $2 == no ]] && printf '%s\n' "$1"; } >"$QUIETED.new"
-    mv -f "$QUIETED.new" "$QUIETED"
-}
+starters() { asked | cut -f 1,3; }
+starter() { asked "$1" "$2" >/dev/null; }
 begin() {
-    local name what file=$WINDOWS/temp/barq-start.cmd
-    asked | while IFS=$'\t' read -r name what; do may_start "$name" && printf 'start "" %s\r\n' "$what"; done >"$file.new"
+    local name what state file=$WINDOWS/temp/barq-start.cmd
+    asked | while IFS=$'\t' read -r name what state; do [[ $state == no ]] || printf 'start "" %s\r\n' "$what"; done >"$file.new"
     [[ -s $file.new ]] || return 0
     { printf '@echo off\r\nchcp 65001 >nul\r\n'; cat "$file.new"; } >"$file"
     rm -f "$file.new"
@@ -895,8 +968,17 @@ directx() {
 
 # Direct3D 8 to 12 on Vulkan: $LOADED/vulkan has x64 and x32 with the libraries that fit this graphics chip. "vulkan off" goes back to
 # those on OpenGL, for a computer without Vulkan.
+vulkan_back() {
+    local file
+    for file in "$WINDOWS"/{system32,syswow64}/*.barq-old; do
+        [[ ! -e $file ]] || if [[ $file -ef ${file%.barq-old}.dll ]]; then rm -f "$file"; else mv -f "$file" "${file%.barq-old}.dll"; fi
+    done
+    for file in "$WINDOWS"/{system32,syswow64}/*.barq-none; do [[ -e $file ]] && rm -f "${file%.barq-none}".{dll,barq,barq-none}; done
+}
 vulkan() {
     local pair file name into new=()
+    # One that was cut off in the middle, such as when the computer went off.
+    vulkan_back
     if [[ ${1:-} != off ]]; then
         # All of them come beside the ones from before first: neither a full disk nor a package that lacks some may leave a half.
         rm -f "$WINDOWS"/{system32,syswow64}/*.barq-new
@@ -908,7 +990,15 @@ vulkan() {
                 return 1
             done
         done
-        for into in "${new[@]}"; do touch "$into.barq" && mv -f "$into.barq-new" "$into.dll" || return 1; done
+        # Until all of them are in their places, the ones from before keep a second name, by which they come back.
+        for into in "${new[@]}"; do
+            if [[ -e $into.dll ]]; then ln -f "$into.dll" "$into.barq-old" || cp -f "$into.dll" "$into.barq-old"; else : >"$into.barq-none"; fi &&
+                touch "$into.barq" && mv -f "$into.barq-new" "$into.dll" && continue
+            vulkan_back
+            rm -f "$WINDOWS"/{system32,syswow64}/*.barq-new
+            return 1
+        done
+        rm -f "$WINDOWS"/{system32,syswow64}/*.barq-{old,none}
     fi
     # Not a part of one version beside another.
     for file in "$WINDOWS"/{system32,syswow64}/{d3d*,dxgi}.barq; do
@@ -945,7 +1035,7 @@ case $command in
     set) set_one "$1" "$2" ;;
     version) version_for "$1" "$2" ;;
     stop) wineserver -k; sleep 1 ;;
-    erase) wineserver -k; sleep 1; rm -rf "$WINEPREFIX" "$KEPT" "$KEPT.lock" "$QUIETED" "$APPLICATIONS"/windows-*.desktop "$APPLICATIONS/wine"; mkdir -p "$WINEPREFIX" ;;
+    erase) wineserver -k; sleep 1; rm -rf "$WINEPREFIX" "$KEPT" "$KEPT.lock" "$AT_START" "$APPLICATIONS"/windows-*.desktop "$APPLICATIONS/wine"; mkdir -p "$WINEPREFIX" ;;
     locale) [[ $1 =~ ^[a-z]{2,3}(_[A-Z]{2})?$ ]] && { locale -a | grep -qix "$1.utf8" || localedef -i "$1" -f UTF-8 "$1.UTF-8"; } ;;
     *) echo "barq-windows: $command?" >&2; exit 2 ;;
 esac 9>&-

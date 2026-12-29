@@ -37,6 +37,20 @@ class CoreTest {
     }
 
     @Test
+    fun `what lies beside an installer comes along, but not a whole drive`() {
+        val drive = mapOf(
+            "D:game" to listOf(Neighbors.Entry("D:game/Setup.exe", "Setup.exe", false, 10), Neighbors.Entry("D:game/Res", "Res", true, 0), Neighbors.Entry("D:game/Data1.bin", "Data1.bin", false, 30)),
+            "D:game/Res" to listOf(Neighbors.Entry("D:game/Res/x", "x", true, 0), Neighbors.Entry("D:game/Res/a.png", "a.png", false, 5)),
+            "D:game/Res/x" to listOf(Neighbors.Entry("D:game/Res/x/b", "b", false, 5)),
+        )
+        fun of(bytes: Long, count: Int) = Neighbors.of("D:game", bytes, count) { drive[it].orEmpty() }?.map { it.path }
+        assertEquals(listOf("Setup.exe", "Res", "Data1.bin", "Res/x", "Res/a.png", "Res/x/b"), of(50, 6))
+        assertNull(of(49, 6))
+        assertNull(of(50, 5))
+        assertEquals(emptyList<String>(), Neighbors.of("D:", 1, 1) { emptyList() }?.map { it.path })
+    }
+
+    @Test
     fun `the script's own lines and apt's percentages are understood, the rest is not`() {
         assertEquals(Line.Step("windows_folder"), Line.of("@step windows_folder\r"))
         assertEquals(Line.Failed("offline"), Line.of("@fail offline"))
