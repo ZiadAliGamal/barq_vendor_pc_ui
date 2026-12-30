@@ -61,8 +61,8 @@ unpack() {
 
 as_person() { setpriv --reuid 1000 --regid 1000 --init-groups env HOME="/home/$PERSON" USER="$PERSON" PC_STORAGE="${PC_STORAGE:-/home/$PERSON}" "$@"; }
 
-# Films keep the screen on in every program (barq-awake.py). Needs python3-gi.
+# Films keep the screen on in every program (barq-awake.py), and protected ones say where they play (barq-films.py). Needs python3-gi.
 awake() {
-    install -m 755 /usr/local/lib/barq/awake.py /usr/local/bin/barq-awake && install -d /usr/share/dbus-1/services &&
+    install -m 755 /usr/local/lib/barq/awake.py /usr/local/bin/barq-awake && install -m 755 /usr/local/lib/barq/films.py /usr/local/bin/barq-films && install -d /usr/share/dbus-1/services &&
         printf '[D-BUS Service]\nName=org.freedesktop.ScreenSaver\nExec=/usr/local/bin/barq-awake service\n' >/usr/share/dbus-1/services/org.freedesktop.ScreenSaver.service
 }

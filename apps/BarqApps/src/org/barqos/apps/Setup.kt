@@ -82,7 +82,7 @@ object Setup {
     private val SOUND = listOf(Share("sound", 0, 225))
 
     /** What the scripts find in /usr/local/lib/barq: the name there, and the one in assets/. */
-    private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py")
+    private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py", "films.py" to "barq-films.py")
     private val MAC_TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "kinds.py" to "barq-kinds.py", "mac-parts.tar.xz" to "mac-parts.tar.xz",
     )
@@ -267,6 +267,7 @@ object Setup {
                 script(context, its, "leave") {}
             }
             preferences(context).edit().remove("finished").remove(MADE).apply()
+            Browser.changed(context, isThere = false)
         } finally {
             look(context)
         }

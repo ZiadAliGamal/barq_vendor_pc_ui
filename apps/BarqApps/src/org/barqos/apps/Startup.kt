@@ -215,6 +215,7 @@ class StartupService : Service() {
             open(apps)
             bringUpToDate()
             open(programs)
+            Browser.arrange(this@StartupService)
             withContext(Dispatchers.IO) { Startup.beginWindows(this@StartupService) }
             stopSelf()
         }

@@ -418,6 +418,9 @@ def run(app):
     if not app or not wait_for_screen():
         return 1
     follow(os.environ.get('BARQ_LOOK', '').split())
+    # Tells the person where a protected film plays when a browser is asked for one (barq-films.py).
+    if films := shutil.which('barq-films'):
+        subprocess.Popen([films], start_new_session=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
     looked = asked('[ -d "$1" ] || echo gone; ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}')
     if looked is None:

@@ -8,6 +8,9 @@ PRODUCT_PACKAGES += $(foreach m,$(wildcard $(BARQ_UI_DIR)/overlay/*/AndroidManif
 # Our wallpapers in Wallpaper & style, in place of the photos (wallpapers/make_wallpapers.py draws them before the build).
 PRODUCT_PACKAGES += BarqWallpapers
 
+# The browser: stands for Google Chrome of the Ubuntu part (apps/BarqBrowser).
+PRODUCT_PACKAGES += BarqBrowser
+
 # Settings that no overlay can reach, written once on the first start.
 PRODUCT_COPY_FILES += \
     $(BARQ_UI_DIR)/defaults/barq-defaults.rc:$(TARGET_COPY_OUT_PRODUCT)/etc/init/barq-defaults.rc \

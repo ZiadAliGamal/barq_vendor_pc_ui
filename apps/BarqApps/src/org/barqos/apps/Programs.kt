@@ -67,6 +67,7 @@ object Programs {
         val shares = Shares(Setup.sharesOf(context, "packages").map { if (isInstall) it else Share(it.name, 0, it.work) })
         val values = mapOf("ACTION" to if (isInstall) "install" else "remove", "NAMES" to packages)
         Setup.script(context, container, "packages", values) { onPart(shares.take(it)) }
+        if (Browser.concerns(packages)) Browser.changed(context, isInstall)
     }
 
     /** What a .deb says about itself: package, version, size and description. Null when it is none. */

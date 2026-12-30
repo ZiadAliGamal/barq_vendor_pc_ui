@@ -1,0 +1,22 @@
+package {
+    default_applicable_licenses: ["vendor_barq_ui_BarqBrowser_license"],
+}
+
+license {
+    name: "vendor_barq_ui_BarqBrowser_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+}
+
+// Google Chrome on the desktop: stands for that of the Ubuntu part (BarqApps, Browser.kt).
+android_app {
+    name: "BarqBrowser",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    certificate: "platform",
+    product_specific: true,
+    overrides: ["PcChromium"],
+    required: ["BarqApps"],
+}

@@ -6,6 +6,11 @@
     package="org.barqos.apps"
     android:sharedUserId="android.uid.system">
 
+    <!-- The app that stands for the browser (BarqBrowser) hands pages over, and nobody else: others open them as with any browser. -->
+    <permission
+        android:name="org.barqos.apps.permission.BROWSE"
+        android:protectionLevel="signature" />
+
     <!-- Ubuntu from images.linuxcontainers.org, Google's apps from gitlab.com; everything else is downloaded inside the container. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- The name servers of the network go into the container. -->
@@ -16,6 +21,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Google's part is there after the next start: a button for it. -->
     <uses-permission android:name="android.permission.REBOOT" />
+    <!-- Tells the desktop that the browser's picture is another one (Browser.kt). -->
+    <uses-permission android:name="android.permission.CHANGE_COMPONENT_ENABLED_STATE" />
     <!-- Opens what the person chose when they sign in. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
@@ -260,6 +267,20 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+
+        <!-- A page for the browser of the system, which is one of the Ubuntu part. -->
+        <activity
+            android:name=".BrowserActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:permission="org.barqos.apps.permission.BROWSE"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Apps.Open" />
+
+        <service
+            android:name=".BrowserJob"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
 
         <service
             android:name=".SetupService"

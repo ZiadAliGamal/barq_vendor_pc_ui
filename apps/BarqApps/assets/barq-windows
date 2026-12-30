@@ -763,6 +763,8 @@ menu() {
 # ended, and others, such as Steam, write some of their own later.
 follow() {
     local seen='' now before='' looks=0
+    # Tells the person where a protected film plays when a browser is asked for one (barq-films.py).
+    ! command -v barq-films >/dev/null || setsid -f barq-films </dev/null >/dev/null 2>&1
     exec 8>"/tmp/.barq-menu-$UID"
     flock -n 8 || return 0
     # Parts of large programs that all their processes share (mended/README.md), of those that nobody opened for a month.

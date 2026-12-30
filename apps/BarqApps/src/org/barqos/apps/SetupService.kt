@@ -35,6 +35,7 @@ class SetupService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == ACTION_RESTART) AddOn.restart(this)
+        if (intent?.action == ACTION_BROWSER) return bringBrowser(intent.getBooleanExtra(EXTRA_QUIET, false))
         val part = intent?.getStringExtra(EXTRA_PART)?.let(Part::valueOf) ?: return START_NOT_STICKY.also { if (job?.isActive != true) stopSelf() }
         val manager = getSystemService(NotificationManager::class.java)
         manager.createNotificationChannel(NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW))
@@ -55,10 +56,39 @@ class SetupService : Service() {
             Setup.turnOn(this@SetupService, part)
             shown.cancel()
             asked -= part
-            if (asked.isEmpty()) stopForeground(STOP_FOREGROUND_REMOVE)
+            if (asked.isEmpty() && !isBrowserAsked) stopForeground(STOP_FOREGROUND_REMOVE)
             // Stopped by the person: they know. And nobody asked for what the start of the computer brings up to date.
             Setup.states.value.getValue(part).takeIf { it is State.On || it is State.Failed || it is State.Restart }
                 ?.takeIf { !intent.getBooleanExtra(EXTRA_QUIET, false) }?.let { manager.notify(RESULT, notificationOf(it, part)) }
+            if (asked.isEmpty() && !isBrowserAsked) stopSelf()
+        }
+        return START_NOT_STICKY
+    }
+
+    private var isBrowserAsked = false
+
+    /** The browser of the system, with Ubuntu when that is not there yet (Browser.kt). Waits for its turn like the others. */
+    private fun bringBrowser(isQuiet: Boolean): Int {
+        val manager = getSystemService(NotificationManager::class.java)
+        manager.createNotificationChannel(NotificationChannel(CHANNEL, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW))
+        startForeground(PROGRESS, notificationOf(State.Working("prepare", 0f), Browser.NAME), ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
+        if (isBrowserAsked) return START_NOT_STICKY
+        isBrowserAsked = true
+        val before = job
+        job = scope.launch {
+            before?.join()
+            val shown = launch {
+                Browser.state.filterIsInstance<State.Working>().distinctUntilChangedBy { it.step to (it.done * 100).toInt() }.collect { state ->
+                    manager.notify(PROGRESS, notificationOf(state, Browser.NAME))
+                    delay(NOTIFY_MS)
+                }
+            }
+            Browser.bring(this@SetupService)
+            shown.cancel()
+            isBrowserAsked = false
+            if (asked.isEmpty()) stopForeground(STOP_FOREGROUND_REMOVE)
+            // One that nobody asked for tries again at the next start, and says nothing when that fails.
+            Browser.state.value.takeIf { it is State.On || it is State.Failed && !isQuiet }?.let { manager.notify(RESULT, notificationOf(it, Browser.NAME)) }
             if (asked.isEmpty()) stopSelf()
         }
         return START_NOT_STICKY
@@ -66,8 +96,9 @@ class SetupService : Service() {
 
     override fun onDestroy() = scope.cancel()
 
-    private fun notificationOf(state: State, part: Part): Notification {
-        val title = getString(titleOf(part))
+    private fun notificationOf(state: State, part: Part) = notificationOf(state, getString(titleOf(part)))
+
+    private fun notificationOf(state: State, title: String): Notification {
         val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE)
         val notification = Notification.Builder(this, CHANNEL).setSmallIcon(R.drawable.ic_apps).setContentTitle(title).setContentIntent(open)
         when (state) {
@@ -88,6 +119,7 @@ class SetupService : Service() {
 
     companion object {
         private const val ACTION_RESTART = "restart"
+        private const val ACTION_BROWSER = "browser"
         private const val EXTRA_PART = "part"
         private const val EXTRA_QUIET = "quiet"
         private const val CHANNEL = "setup"
@@ -98,6 +130,10 @@ class SetupService : Service() {
         /** [isQuiet]: without a word about how it ended. */
         fun start(context: Context, part: Part, isQuiet: Boolean = false) {
             context.startForegroundService(Intent(context, SetupService::class.java).putExtra(EXTRA_PART, part.name).putExtra(EXTRA_QUIET, isQuiet))
+        }
+
+        fun startBrowser(context: Context, isQuiet: Boolean = false) {
+            context.startForegroundService(Intent(context, SetupService::class.java).setAction(ACTION_BROWSER).putExtra(EXTRA_QUIET, isQuiet))
         }
 
         fun titleOf(part: Part) = when (part) {

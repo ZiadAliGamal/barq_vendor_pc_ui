@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The browser of the system is Google Chrome of the Ubuntu part, which plays protected films too; this app stands for it on Android's
+     side. The App center opens it there, and gets it when it is not there yet. An app of its own, since the desktop and the taskbar look for
+     an app, and since Android lets the person choose another browser. The globe is only seen before the computer had a connection: after that
+     the desktop shows Google's picture (Browser.kt of the App center, Chrome.java of the desktop). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.barqos.browser">
+
+    <uses-permission android:name="org.barqos.apps.permission.BROWSE" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar">
+
+        <activity
+            android:name=".PageActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity="">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.APP_BROWSER" />
+                <category android:name="android.intent.category.BROWSABLE" />
+            </intent-filter>
+            <!-- What makes an app a browser for Android. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.WEB_SEARCH" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Does nothing. The App center turns it on and off when the picture is another one, so that the desktop looks again. -->
+        <receiver
+            android:name=".PictureChanged"
+            android:enabled="false"
+            android:exported="false" />
+    </application>
+</manifest>
