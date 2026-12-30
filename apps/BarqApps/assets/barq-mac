@@ -2,7 +2,8 @@
 """Programs for Mac in the Ubuntu container, for the App center and the start menu.
 
   barq-mac open FILE        opens a file: installs what is in a .dmg, .pkg or .zip, runs a program
-  barq-mac run NAME.app     opens an installed program
+  barq-mac run NAME.app [FILE]
+                            opens an installed program, and that file with it
   barq-mac list             the installed ones, a line each: NAME.app<TAB>its name
   barq-mac remove NAME.app
   barq-mac prepare          makes the folder that they see as their Mac
@@ -32,6 +33,7 @@ from xml.parsers.expat import ExpatError
 
 PLACE = Path('/var/lib/barq/mac')
 LAYER = Path('/opt/darling/bin')
+TOOLS = Path('/usr/local/lib/barq')
 PERSON = Path(os.environ.get('HOME', '/home/user'))
 SHARE = Path(os.environ.get('XDG_DATA_HOME') or PERSON / '.local/share')
 MENU, ICONS = SHARE / 'applications', SHARE / 'icons/barq-mac'
@@ -145,19 +147,26 @@ def menu():
         (ICONS / f'{old.stem}.png').unlink(missing_ok=True)
     for app, its in apps.items():
         entry = entry_of(app)
-        # Some programs bring themselves up to date: with another description they may have another name and picture.
+        # Some programs bring themselves up to date: with another description they may have another name and picture. The number says how
+        # these entries are made.
+        its = f'2 {its}'
         if f'X-Barq-Sum={its}'.encode() in read(entry).split(b'\n'):
             continue
         icon = ICONS / f'{entry.stem}.png'
         with tempfile.TemporaryDirectory(dir=PLACE) as work:
             # Its description and its pictures, where this can read them.
-            shell('cp "$1/Contents/Info.plist" "$2/"; cp "$1"/Contents/Resources/*.icns "$2/" 2>/dev/null', f'/Applications/{app}', inside(work), stdout=subprocess.DEVNULL)
+            (Path(work) / 'Contents').mkdir()
+            shell('cp "$1/Contents/Info.plist" "$2/" && cp "$2/Info.plist" "$2/Contents/"; cp "$1"/Contents/Resources/*.icns "$2/" 2>/dev/null', f'/Applications/{app}', inside(work), stdout=subprocess.DEVNULL)
             picture = picture_of(Path(work))
+            # For "Open with": what the program says that it opens.
+            kinds = subprocess.run([sys.executable, TOOLS / 'kinds.py', 'mac', work], capture_output=True, text=True).stdout.strip()
         name = app.removesuffix('.app')
         # In quotes a few letters need a backslash, which itself needs one in such a file; a percent sign stands for files.
         word = re.sub(r'(["`$\\])', r'\\\1', app).replace('\\', '\\\\').replace('%', '%%')
-        lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{word}"', 'Terminal=false', f'StartupWMClass={name}',
+        lines = ['[Desktop Entry]', 'Type=Application', f'Name={name}', f'Exec=barq-mac run "{word}"{" %f" if kinds else ""}', 'Terminal=false', f'StartupWMClass={name}',
                  'Categories=Mac;', f'X-Barq-App={app}', f'X-Barq-Sum={its}']
+        if kinds:
+            lines.append(f'MimeType={kinds}')
         if picture:
             icon.write_bytes(picture)
             lines.append(f'Icon={icon}')
@@ -414,7 +423,7 @@ def program_of(app):
     return f'/Applications/{app}/Contents/MacOS/{name or app.removesuffix(".app")}'
 
 
-def run(app):
+def run(app, file=None):
     if not app or not wait_for_screen():
         return 1
     follow(os.environ.get('BARQ_LOOK', '').split())
@@ -422,6 +431,7 @@ def run(app):
     if films := shutil.which('barq-films'):
         subprocess.Popen([films], start_new_session=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     # Chrome and the browsers made of it ask something before anything else, in a window that stays empty here, and wait for the answer.
+    # And their question about the pages of last time covers the tabs here; the history has those pages.
     looked = asked('[ -d "$1" ] || echo gone; ls -d "$1"/Contents/Frameworks/*/Versions/*/Helpers/chrome_crashpad_handler', f'/Applications/{app}')
     if looked is None:
         tell(app.removesuffix('.app'), NOT_STARTED)
@@ -430,14 +440,19 @@ def run(app):
         tell(app.removesuffix('.app'), 'لم يعد هذا البرنامج موجودًا.' if IS_ARABIC else 'This program is not there any more.')
         menu()
         return 1
-    words = ['--no-first-run'] if any(line.endswith('handler') for line in looked) else []
-    if open_ones_of(app):
+    words = ['--no-first-run', '--hide-crash-restore-bubble'] if any(line.endswith('handler') for line in looked) else []
+    files = [inside(file)] if file and Path(file).exists() else []
+    is_open = open_ones_of(app)
+    if is_open and not files:
         return darling('open', '-a', f'/Applications/{app}', *(['--args', *words] if words else [])).returncode
     # Not with `open`: a program that it starts looks for the names of others in another place than the one where its own helpers write
     # theirs. Browsers, and the many programs made of one, never got the picture that their helper drew, and their windows stayed empty.
     program = program_of(app)
-    started = subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program, *words], env=ENVIRONMENT, start_new_session=True,
+    started = subprocess.Popen(['darling', 'shell', 'sh', '-c', 'cd / && exec "$@"', 'sh', program, *words, *files], env=ENVIRONMENT, start_new_session=True,
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    if is_open:
+        # `open` finds no file of the container. Started again, a browser gives it to its open window, and others open a second one with it.
+        return 0
     stays = stays_open(app, started)
     if stays is None:
         tell(app.removesuffix('.app'), 'لم يبدأ البرنامج بعد دقيقتين. جرّب مرة أخرى.' if IS_ARABIC else 'It has not started after two minutes. Try it again.')
@@ -454,7 +469,7 @@ def main():
     if command == 'open':
         sys.exit(open_file(Path(words[0])))
     if command == 'run':
-        sys.exit(run(words[0]))
+        sys.exit(run(*words[:2]))
     if command == 'list':
         # What the start menu has, without starting the layer for it.
         apps = set()
