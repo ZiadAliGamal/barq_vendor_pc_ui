@@ -33,6 +33,7 @@
         <package android:name="com.android.vending" />
         <package android:name="org.lineageos.pcterminal" />
         <package android:name="org.lineageos.pcfiles" />
+        <package android:name="org.lineageos.pcdiagnostics" />
         <package android:name="org.barqos.browser" />
     </queries>
 
