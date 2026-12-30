@@ -176,6 +176,10 @@ class Files(http.server.BaseHTTPRequestHandler):
         is_new = not os.path.exists(path)
         if not is_new and not os.access(path, os.W_OK):
             raise Refused(403)
+        # Of a disk, or of the person's share of it. What does not fit is not begun.
+        free = os.statvfs(os.path.dirname(path))
+        if int(self.headers.get('Content-Length') or 0) > free.f_bavail * free.f_frsize:
+            raise Refused(507)
         with tempfile.NamedTemporaryFile(dir=os.path.dirname(path), prefix='.barq-', delete=False) as file:
             try:
                 for part in self.body():
