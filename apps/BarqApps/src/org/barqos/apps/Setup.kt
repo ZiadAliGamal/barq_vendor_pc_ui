@@ -82,7 +82,7 @@ object Setup {
     private val SOUND = listOf(Share("sound", 0, 225))
 
     /** What the scripts find in /usr/local/lib/barq: the name there, and the one in assets/. */
-    private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py", "films.py" to "barq-films.py")
+    private val UBUNTU_TOOLS = mapOf("awake.py" to "barq-awake.py", "films.py" to "barq-films.py", "files.py" to "barq-files.py")
     private val MAC_TOOLS = UBUNTU_TOOLS + mapOf(
         "barq-mac" to "barq-mac", "mend.py" to "barq-mend.py", "kinds.py" to "barq-kinds.py", "mac-parts.tar.xz" to "mac-parts.tar.xz",
     )
@@ -150,6 +150,7 @@ object Setup {
                 if (before is State.Failed && now == (if (before.isUpdate) State.Old else State.Off)) all else all + (part to now)
             }
         }
+        Systems.tell(context)
     }
 
     private fun preferences(context: Context) = context.getSharedPreferences("setup", Context.MODE_PRIVATE)
