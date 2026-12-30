@@ -29,10 +29,11 @@ FOLDERS = {
     'mac': '/var/lib/barq/mac/.darling',
     'ubuntu': '/',
 }
-# Android's own files, which the app shows already, and what is no file. For a Mac, what the system keeps for itself.
+# Android's own files, which the app shows already, and what is no file. On a Mac, what the Finder does not show either.
 HIDDEN = {
     'ubuntu': {'proc', 'sys', 'dev', 'run', 'media', 'mnt', 'lost+found'},
-    'mac': {'.darlinginit', '.init.pid', 'proc', 'dev', 'sys', 'run', 'Volumes'},
+    'mac': set('proc dev run Volumes bin sbin lib usr var private etc tmp opt cores Network System Developer .nofollow .start.lock .darling-prefix '
+               '.darling-image-mirror .darlinginit .init.pid'.split()),
     'windows': set(),
 }
 KEPT = Path(os.environ.get('XDG_CACHE_HOME') or Path.home() / '.cache') / 'barq-files'
@@ -280,7 +281,7 @@ def answers():
     try:
         last = json.loads(KEPT.read_text())
         # A number that was given to another program since then is not it.
-        if b'barq-files' not in Path(f'/proc/{int(last["process"])}/cmdline').read_bytes():
+        if b'files.py\0serve' not in Path(f'/proc/{int(last["process"])}/cmdline').read_bytes():
             return None
         with socket.create_connection(('127.0.0.1', int(last['port'])), 1):
             return last['port'], last['password']
